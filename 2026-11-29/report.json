@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T04:02:31+08:00",
+  "requested": 3,
+  "selected": 3,
+  "source_repo": "https://github.com/hehonghui/awesome-english-ebooks",
+  "issue": {
+    "publication": "The Economist",
+    "issue": "2026-11-28",
+    "file": "01_economist/te_2026.11.28/TheEconomist.2026.11.28.epub"
+  },
+  "criteria": {
+    "requested_count": 3,
+    "full_text_only": true,
+    "exclude_paywalled_without_full_text": true,
+    "exclude_podcast_video_gallery": true,
+    "exclude_sponsored_or_advertorial": true,
+    "reading_length": "英语母语者约5-10分钟，正文约1000-1400词",
+    "cross_day_dedup": true,
+    "dedup_scope": "2026-11-24 至 2026-11-28 已发布 content.json（含标题与URL）"
+  },
+  "selected_articles": [
+    {
+      "source": "The Economist",
+      "title": "AI has conquered mathematics’ greatest challenge",
+      "published": "2026-11-20",
+      "word_count": 1092,
+      "url": "https://www.economist.com/science-and-technology/2026/11/20/ai-has-conquered-mathematics-greatest-challenge",
+      "file": "01_the-economist_2026-11-20_ai-has-conquered-mathematics-greatest-challenge"
+    },
+    {
+      "source": "The Economist",
+      "title": "Nuclear-arms control is on hold until China catches up",
+      "published": "2026-11-25",
+      "word_count": 1019,
+      "url": "https://www.economist.com/china/2026/11/25/nuclear-arms-control-is-on-hold-until-china-catches-up",
+      "file": "02_the-economist_2026-11-25_nuclear-arms-control-is-on-hold-until-china-catches-up"
+    },
+    {
+      "source": "The Economist",
+      "title": "Meet the world’s favourite African coup leader",
+      "published": "2026-11-26",
+      "word_count": 1034,
+      "url": "https://www.economist.com/middle-east-and-africa/2026/11/26/meet-the-worlds-favourite-african-coup-leader",
+      "file": "03_the-economist_2026-11-26_meet-the-worlds-favourite-african-coup-leader"
+    }
+  ],
+  "notes": [
+    "抓取时点为 2026-11-29T04:02:31+08:00（UTC+8），最新一期 The Economist（2026-11-28 刊）已入库。",
+    "从该期 EPUB 抽取全文；EPUB 为完整版，不含付费墙截断，未改写、未编造。",
+    "已剔除栏目名、页脚推广、订阅/播客推广、图片说明等非正文元素。",
+    "已修正 EPUB 转换造成的 4 处英文缺空格（for what / theory building / how much / new. Meanwhile），不改变原文语义。",
+    "三篇分别覆盖科学、国际安全与非洲政治，主题互不重复；与 2026-11-24 至 2026-11-28 已发布文章无标题或 URL 重复。",
+    "三篇正文分别为 1095、1049、1065 词，按母语者 200-250 词/分钟计约 4.3-5.5 分钟，处于 5-10 分钟阅读区间。"
+  ],
+  "articles": [
+    {
+      "title": "AI has conquered mathematics’ greatest challenge",
+      "source": "The Economist",
+      "published": "2026-11-20",
+      "word_count": 1092,
+      "blocks": 12,
+      "url": "https://www.economist.com/science-and-technology/2026/11/20/ai-has-conquered-mathematics-greatest-challenge"
+    },
+    {
+      "title": "Nuclear-arms control is on hold until China catches up",
+      "source": "The Economist",
+      "published": "2026-11-25",
+      "word_count": 1019,
+      "blocks": 12,
+      "url": "https://www.economist.com/china/2026/11/25/nuclear-arms-control-is-on-hold-until-china-catches-up"
+    },
+    {
+      "title": "Meet the world’s favourite African coup leader",
+      "source": "The Economist",
+      "published": "2026-11-26",
+      "word_count": 1034,
+      "blocks": 10,
+      "url": "https://www.economist.com/middle-east-and-africa/2026/11/26/meet-the-worlds-favourite-african-coup-leader"
+    }
+  ]
+}
