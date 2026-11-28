@@ -15,7 +15,7 @@
     "exclude_paywalled_without_full_text": true,
     "exclude_podcast_video_gallery": true,
     "exclude_sponsored_or_advertorial": true,
-    "reading_length": "英语母语者约5-10分钟，正文约1000-1400词",
+    "reading_length": "英语母语者约5-10分钟，正文约1000-2200词（本轮所选约1000-1100词）",
     "cross_day_dedup": true,
     "dedup_scope": "2026-11-24 至 2026-11-28 已发布 content.json（含标题与URL）"
   },
@@ -51,7 +51,8 @@
     "已剔除栏目名、页脚推广、订阅/播客推广、图片说明等非正文元素。",
     "已修正 EPUB 转换造成的 4 处英文缺空格（for what / theory building / how much / new. Meanwhile），不改变原文语义。",
     "三篇分别覆盖科学、国际安全与非洲政治，主题互不重复；与 2026-11-24 至 2026-11-28 已发布文章无标题或 URL 重复。",
-    "三篇正文分别为 1095、1049、1065 词，按母语者 200-250 词/分钟计约 4.3-5.5 分钟，处于 5-10 分钟阅读区间。"
+    "三篇正文分别为 1092、1019、1034 词，按母语者约 200 词/分钟计约 5.1-5.5 分钟，处于 5-10 分钟阅读区间。",
+    "同刊另有3篇与 2026-11-28 已发布文章重复，2篇超过 2700 词（约 13 分钟以上），均已排除，详见 screened_out。"
   ],
   "articles": [
     {
@@ -77,6 +78,68 @@
       "word_count": 1034,
       "blocks": 10,
       "url": "https://www.economist.com/middle-east-and-africa/2026/11/26/meet-the-worlds-favourite-african-coup-leader"
+    }
+  ],
+  "screened_out": [
+    {
+      "source": "The Economist",
+      "title": "The rich world’s sexual recession is getting worse",
+      "reason": "2980词，按母语者约200词/分钟计约15分钟，超过10分钟上限。"
+    },
+    {
+      "source": "The Economist",
+      "title": "Humanoid robots are coming—sooner than you think",
+      "reason": "2710词，约13.5分钟，超过10分钟上限。"
+    },
+    {
+      "source": "The Economist",
+      "title": "Can America’s government afford “affordability”?",
+      "reason": "与2026-11-28已发布文章标题和URL重复（跨天去重）。"
+    },
+    {
+      "source": "The Economist",
+      "title": "The Gulf survived a short, hot war. A long, cold one will be harder",
+      "reason": "与2026-11-28已发布文章标题和URL重复（跨天去重）。"
+    },
+    {
+      "source": "The Economist",
+      "title": "How the manosphere cashes in on male insecurity",
+      "reason": "与2026-11-28已发布文章标题和URL重复（跨天去重）。"
+    },
+    {
+      "source": "The Economist",
+      "title": "What is the most important danger of personalised pricing?",
+      "reason": "栏目式合集，含多条互不相关的短讯，不是单一完整文章。"
+    },
+    {
+      "source": "The Economist",
+      "title": "Politics",
+      "reason": "栏目综述/一周要闻，不是单篇深度文章。"
+    },
+    {
+      "source": "The Economist",
+      "title": "Robots will have a staggering economic impact",
+      "reason": "996词，略低于1000词的长度门槛。"
+    },
+    {
+      "source": "The Economist",
+      "title": "AI will inspire a golden age of mathematics",
+      "reason": "924词，低于长度门槛，且与已选数学稿同题。"
+    },
+    {
+      "source": "The Economist",
+      "title": "Jensen Huang and the age of impunity",
+      "reason": "628词，篇幅过短。"
+    },
+    {
+      "source": "The Economist",
+      "title": "China releases the first-ever AI-generated movie",
+      "reason": "475词，篇幅过短。"
+    },
+    {
+      "source": "The Economist",
+      "title": "Jensen Huang returns. But Nvidia will never be the same",
+      "reason": "1282词，质量合格，列为备选；本轮未选以保持科学、国际安全、非洲政治三题材分布。"
     }
   ]
 }
