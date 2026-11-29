@@ -1,0 +1,117 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T04:06:28+08:00",
+  "requested": 5,
+  "selected": 5,
+  "source_repo": "https://github.com/hehonghui/awesome-english-ebooks",
+  "issues": [
+    {
+      "publication": "The Economist",
+      "issue": "2026-11-28",
+      "file": "01_economist/te_2026.11.28/TheEconomist.2026.11.28.epub"
+    },
+    {
+      "publication": "The New Yorker",
+      "issue": "2026-11-30",
+      "file": "02_new_yorker/2026.11.30/new_yorker.2026.11.30.epub"
+    }
+  ],
+  "criteria": {
+    "requested_count": 5,
+    "full_text_only": true,
+    "exclude_paywalled_without_full_text": true,
+    "exclude_podcast_video_gallery": true,
+    "exclude_sponsored_or_advertorial": true,
+    "reading_length": "英语母语者约5-10分钟，正文约950-1800词；本轮所选971-1305词（按190-200词/分钟约4.9-6.9分钟）",
+    "cross_day_dedup": true,
+    "dedup_scope": "2026-11-24 至 2026-11-29 已发布 content.json（含标题与URL，共31篇，含线上today 8篇）"
+  },
+  "selected_articles": [
+    {
+      "source": "The Economist",
+      "title": "Robots will have a staggering economic impact",
+      "published": "2026-11-26",
+      "word_count": 989,
+      "url": "https://www.economist.com/leaders/2026/11/26/robots-will-have-a-staggering-economic-impact"
+    },
+    {
+      "source": "The Economist",
+      "title": "The world’s back office aims to become a “deep-tech” powerhouse",
+      "published": "2026-11-23",
+      "word_count": 1067,
+      "url": "https://www.economist.com/asia/2026/11/23/the-worlds-back-office-aims-to-become-a-deep-tech-powerhouse"
+    },
+    {
+      "source": "The Economist",
+      "title": "Why the EU’s cohesion funds should be phased out",
+      "published": "2026-11-26",
+      "word_count": 975,
+      "url": "https://www.economist.com/europe/2026/11/26/why-the-eus-cohesion-funds-should-be-phased-out"
+    },
+    {
+      "source": "The Economist",
+      "title": "In praise of experimenting on children",
+      "published": "2026-11-26",
+      "word_count": 971,
+      "url": "https://www.economist.com/britain/2026/11/26/in-praise-of-experimenting-on-children"
+    },
+    {
+      "source": "The New Yorker",
+      "title": "The Middling State of the Sitcom",
+      "published": "2026-11-30",
+      "word_count": 1304,
+      "url": "https://www.newyorker.com/magazine/2026/11/30/the-middling-state-of-the-sitcom"
+    }
+  ],
+  "notes": [
+    "抓取时点为 2026-11-30T04:00+08:00（UTC+8）。所用两期电子书均已入库。",
+    "The Economist 2026-11-28 期与 The New Yorker 2026-11-30 期 EPUB 抽取全文；EPUB 为完整版，不含付费墙截断，未改写、未编造。",
+    "已剔除刊物栏目标签、图片说明、页脚推广、订阅/播客推广及 zlibrary 下载标记等非正文元素。",
+    "已修正 EPUB 转换造成的缺空格与一处断行连字符（bovi-ne → bovine），不改变原文语义。",
+    "五篇分别覆盖科技与经济、印度科技产业、欧盟财政、英国教育、美国电视文化，主题互不重复。",
+    "与 2026-11-24 至 2026-11-29 已发布文章无标题或 URL 重复。",
+    "同刊另有多篇长文超过4000词（约20分钟以上）或不足900词，已排除；最短篇971词按200词/分钟约4.9分钟，已贴近5分钟下限，未再收录更短文章。"
+  ],
+  "articles": [
+    {
+      "title": "Robots will have a staggering economic impact",
+      "source": "The Economist",
+      "published": "2026-11-26",
+      "word_count": 989,
+      "blocks": 11,
+      "url": "https://www.economist.com/leaders/2026/11/26/robots-will-have-a-staggering-economic-impact"
+    },
+    {
+      "title": "The world’s back office aims to become a “deep-tech” powerhouse",
+      "source": "The Economist",
+      "published": "2026-11-23",
+      "word_count": 1067,
+      "blocks": 11,
+      "url": "https://www.economist.com/asia/2026/11/23/the-worlds-back-office-aims-to-become-a-deep-tech-powerhouse"
+    },
+    {
+      "title": "Why the EU’s cohesion funds should be phased out",
+      "source": "The Economist",
+      "published": "2026-11-26",
+      "word_count": 975,
+      "blocks": 7,
+      "url": "https://www.economist.com/europe/2026/11/26/why-the-eus-cohesion-funds-should-be-phased-out"
+    },
+    {
+      "title": "In praise of experimenting on children",
+      "source": "The Economist",
+      "published": "2026-11-26",
+      "word_count": 971,
+      "blocks": 11,
+      "url": "https://www.economist.com/britain/2026/11/26/in-praise-of-experimenting-on-children"
+    },
+    {
+      "title": "The Middling State of the Sitcom",
+      "source": "The New Yorker",
+      "published": "2026-11-30",
+      "word_count": 1304,
+      "blocks": 9,
+      "url": "https://www.newyorker.com/magazine/2026/11/30/the-middling-state-of-the-sitcom"
+    }
+  ]
+}
