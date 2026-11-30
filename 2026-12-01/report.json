@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T05:53:47+08:00",
+  "requested": 3,
+  "selected": 3,
+  "source_repo": "https://github.com/hehonghui/awesome-english-ebooks",
+  "issue": {
+    "publication": "The Economist",
+    "issue": "2026-11-28",
+    "file": "01_economist/te_2026.11.28/TheEconomist.2026.11.28.epub"
+  },
+  "criteria": {
+    "requested_count": 3,
+    "full_text_only": true,
+    "exclude_paywalled_without_full_text": true,
+    "exclude_podcast_video_gallery_letters": true,
+    "exclude_sponsored_or_advertorial": true,
+    "reading_length": "英语母语者约5-15分钟，正文约1000-2700词（按200-250词/分钟）",
+    "cross_day_dedup": true,
+    "dedup_scope": "2026-11-21 至 2026-11-30 已发布 content.json（50篇，按标题与URL）"
+  },
+  "selected_articles": [
+    {
+      "source": "The Economist",
+      "title": "Annette Green transformed Americans’ attitude to perfume",
+      "published": "2026-11-26",
+      "word_count": 999,
+      "url": "https://www.economist.com/obituary/2026/11/26/annette-green-transformed-americans-attitude-to-perfume",
+      "file": "01_annette-green-transformed-americans-attitude-to-perfume"
+    },
+    {
+      "source": "The Economist",
+      "title": "Congress takes aim at the red tape that makes it hard to build",
+      "published": "2026-11-26",
+      "word_count": 978,
+      "url": "https://www.economist.com/united-states/2026/11/26/congress-takes-aim-at-the-red-tape-that-makes-it-hard-to-build",
+      "file": "02_congress-takes-aim-at-the-red-tape-that-makes-it-hard-to-build"
+    },
+    {
+      "source": "The Economist",
+      "title": "Humanoid robots are coming—sooner than you think",
+      "published": "2026-11-26",
+      "word_count": 2702,
+      "url": "https://www.economist.com/briefing/2026/11/26/humanoid-robots-are-coming-sooner-than-you-think",
+      "file": "03_humanoid-robots-are-coming-sooner-than-you-think"
+    }
+  ],
+  "excluded_examples": [
+    {
+      "title": "The best books of 2026, as chosen by The Economist",
+      "reason": "3517词，按200词/分钟约17.6分钟，超过15分钟上限"
+    },
+    {
+      "title": "What is the most important danger of personalised pricing?",
+      "reason": "读者来信版块，多封短信合集，非单篇署名文章"
+    },
+    {
+      "title": "The rich world’s sexual recession is getting worse",
+      "reason": "2988词，虽在15分钟内，但主题与雅思备考受众匹配度较低，未选"
+    },
+    {
+      "title": "The Middling State of the Sitcom",
+      "reason": "2026-11-30 已发布，跨天去重"
+    }
+  ],
+  "notes": [
+    "抓取时点为 2026-12-01T05:53:47+08:00（UTC+8），最新一期 The Economist（2026-11-28 刊）已入库。",
+    "从该期 EPUB 抽取全文；EPUB 为完整版，无付费墙截断，未改写、未编造。",
+    "已剔除栏目名、图片说明、页脚推广、订阅/播客推广等非正文元素。",
+    "三篇分别覆盖文化人物、美国政策与机器人技术，主题互不重复；与已发布 50 篇无标题或 URL 重复。",
+    "三篇正文分别为 999、978、2702 词，按母语者 200-250 词/分钟计约 5.0-13.6 分钟，均处于 5-15 分钟阅读区间。"
+  ],
+  "articles": [
+    {
+      "title": "Annette Green transformed Americans’ attitude to perfume",
+      "source": "The Economist",
+      "published": "2026-11-26",
+      "word_count": 999,
+      "blocks": 10,
+      "url": "https://www.economist.com/obituary/2026/11/26/annette-green-transformed-americans-attitude-to-perfume"
+    },
+    {
+      "title": "Congress takes aim at the red tape that makes it hard to build",
+      "source": "The Economist",
+      "published": "2026-11-26",
+      "word_count": 978,
+      "blocks": 11,
+      "url": "https://www.economist.com/united-states/2026/11/26/congress-takes-aim-at-the-red-tape-that-makes-it-hard-to-build"
+    },
+    {
+      "title": "Humanoid robots are coming—sooner than you think",
+      "source": "The Economist",
+      "published": "2026-11-26",
+      "word_count": 2702,
+      "blocks": 35,
+      "url": "https://www.economist.com/briefing/2026/11/26/humanoid-robots-are-coming-sooner-than-you-think"
+    }
+  ]
+}
