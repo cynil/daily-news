@@ -26,7 +26,7 @@
     "word_count_floor": 1250,
     "word_count_ceiling": 3000,
     "cross_day_dedup": true,
-    "dedup_scope": "本地 daily-news 全部历史 content.json + 线上 today/content.json（共37篇，按标题与URL）"
+    "dedup_scope": "本地 daily-news 全部历史 content.json + 线上 today/content.json（去重后共34篇，按标题与URL）"
   },
   "selected_articles": [
     {
