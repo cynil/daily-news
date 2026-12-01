@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T06:38:38+08:00",
+  "requested": 3,
+  "selected": 3,
+  "source_repo": "https://github.com/hehonghui/awesome-english-ebooks",
+  "issues": [
+    {
+      "publication": "The Economist",
+      "issue": "2026-11-28",
+      "file": "01_economist/te_2026.11.28/TheEconomist.2026.11.28.epub"
+    },
+    {
+      "publication": "The New Yorker",
+      "issue": "2026-11-16",
+      "file": "02_new_yorker/2026.11.16/new_yorker.2026.11.16.epub"
+    }
+  ],
+  "criteria": {
+    "requested_count": 3,
+    "full_text_only": true,
+    "exclude_paywalled_without_full_text": true,
+    "exclude_podcast_video_gallery_letters": true,
+    "exclude_sponsored_or_advertorial": true,
+    "reading_length": "英语母语者5-15分钟；按200-250词/分钟折算约1250-3000词",
+    "word_count_floor": 1250,
+    "word_count_ceiling": 3000,
+    "cross_day_dedup": true,
+    "dedup_scope": "本地 daily-news 全部历史 content.json + 线上 today/content.json（共37篇，按标题与URL）"
+  },
+  "selected_articles": [
+    {
+      "source": "The Economist",
+      "title": "Jensen Huang returns. But Nvidia will never be the same",
+      "published": "2026-11-23",
+      "word_count": 1274,
+      "minutes_at_200_250wpm": "5.1-6.4",
+      "url": "https://www.economist.com/business/2026/11/23/jensen-huang-returns-but-nvidia-will-never-be-the-same",
+      "file": "01_the-economist_2026-11-23_jensen-huang-returns-but-nvidia-will-never-be-the-same"
+    },
+    {
+      "source": "The New Yorker",
+      "title": "Breaking the Decade-Long Trump Fever",
+      "published": "2026-11-16",
+      "word_count": 1684,
+      "minutes_at_200_250wpm": "6.7-8.4",
+      "url": "https://www.newyorker.com/magazine/2026/11/16/breaking-the-decade-long-trump-fever",
+      "file": "02_the-new-yorker_2026-11-16_breaking-the-decade-long-trump-fever"
+    },
+    {
+      "source": "The New Yorker",
+      "title": "Why Are We So Good at Feeling Bad?",
+      "published": "2026-11-16",
+      "word_count": 2724,
+      "minutes_at_200_250wpm": "10.9-13.6",
+      "url": "https://www.newyorker.com/magazine/2026/11/16/why-are-we-so-good-at-feeling-bad",
+      "file": "03_the-new-yorker_2026-11-16_why-are-we-so-good-at-feeling-bad"
+    }
+  ],
+  "excluded_examples": [
+    {
+      "title": "The Uses of Impeachment",
+      "source": "The New Yorker",
+      "reason": "1042词，按250词/分钟约4.2分钟，低于5分钟下限"
+    },
+    {
+      "title": "The rich world’s sexual recession is getting worse",
+      "source": "The Economist",
+      "reason": "2975词，200词/分钟约14.9分钟，贴近15分钟上限；为保证阅读时长余量未选"
+    },
+    {
+      "title": "What is the most important danger of personalised pricing?",
+      "source": "The Economist",
+      "reason": "读者来信合集，非单篇署名文章"
+    },
+    {
+      "title": "The best books of 2026, as chosen by The Economist",
+      "source": "The Economist",
+      "reason": "3504词，按200词/分钟约17.5分钟，超过15分钟上限"
+    }
+  ],
+  "notes": [
+    "抓取时点为 2026-12-02T06:38:38+08:00（UTC+8）。",
+    "全部正文来自 EPUB 完整版，无付费墙截断；未改写、未编造，仅清理转换产生的空格与页脚推广。",
+    "已剔除栏目名、导语、图片说明、订阅/下载推广等非正文元素。",
+    "三篇分别覆盖科技商业、美国政治与心理/书评，主题互不重复；与本地及线上已发布文章无标题或URL重复。",
+    "三篇正文分别为 1274、1684、2724 词，按200-250词/分钟计约 5.1-6.4、6.7-8.4、10.9-13.6 分钟，均在5-15分钟区间。"
+  ],
+  "articles": [
+    {
+      "title": "Jensen Huang returns. But Nvidia will never be the same",
+      "source": "The Economist",
+      "published": "2026-11-23",
+      "word_count": 1274,
+      "blocks": 15,
+      "url": "https://www.economist.com/business/2026/11/23/jensen-huang-returns-but-nvidia-will-never-be-the-same"
+    },
+    {
+      "title": "Breaking the Decade-Long Trump Fever",
+      "source": "The New Yorker",
+      "published": "2026-11-16",
+      "word_count": 1684,
+      "blocks": 13,
+      "url": "https://www.newyorker.com/magazine/2026/11/16/breaking-the-decade-long-trump-fever"
+    },
+    {
+      "title": "Why Are We So Good at Feeling Bad?",
+      "source": "The New Yorker",
+      "published": "2026-11-16",
+      "word_count": 2724,
+      "blocks": 31,
+      "url": "https://www.newyorker.com/magazine/2026/11/16/why-are-we-so-good-at-feeling-bad"
+    }
+  ]
+}
