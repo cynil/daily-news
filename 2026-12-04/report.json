@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T04:09:44+08:00",
+  "requested": 5,
+  "selected": 5,
+  "sources": [
+    "https://github.com/hehonghui/awesome-english-ebooks"
+  ],
+  "criteria": {
+    "requested_count": 5,
+    "full_text_only": true,
+    "exclude_paywalled_without_full_text": true,
+    "exclude_podcast_video_gallery_letters": true,
+    "exclude_sponsored_or_advertorial": true,
+    "reading_length": "英语母语者5-15分钟；按200-250词/分钟折算约1250-3000词",
+    "word_count_floor": 1250,
+    "word_count_ceiling": 3000,
+    "cross_day_dedup": true,
+    "dedup_scope": "GitHub daily-news 仓库 gh-pages 历史 + 本地历史；合计 74 个标题、74 个URL"
+  },
+  "selected_articles": [
+    {
+      "source": "The Atlantic",
+      "title": "Bring Back the Blue-Book Exam",
+      "published": "2026-09-02",
+      "word_count": 1723,
+      "minutes_at_200_250wpm": "6.9-8.6",
+      "url": "https://www.theatlantic.com/magazine/2026/09/higher-education-in-person-written-exams/687954/",
+      "file": "01_the-atlantic_2026-09-02_bring-back-the-blue-book-exam"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "Hard-Luck Men in Hardscrabble Towns",
+      "published": "2026-09-02",
+      "word_count": 2115,
+      "minutes_at_200_250wpm": "8.5-10.6",
+      "url": "https://www.theatlantic.com/magazine/2026/09/richard-russo-fiction-under-the-falls/687958/",
+      "file": "02_the-atlantic_2026-09-02_hard-luck-men-in-hardscrabble-towns"
+    },
+    {
+      "source": "The Economist",
+      "title": "Despite recent misses, political polling is more accurate than ever",
+      "published": "2026-11-12",
+      "word_count": 2522,
+      "minutes_at_200_250wpm": "10.1-12.6",
+      "url": "https://www.economist.com/international/2026/11/12/despite-recent-misses-political-polling-is-more-accurate-than-ever",
+      "file": "03_the-economist_2026-11-12_despite-recent-misses-political-polling-is-more-accurate-than-ever"
+    },
+    {
+      "source": "The Economist",
+      "title": "For boomers, economic boom times are over",
+      "published": "2026-11-10",
+      "word_count": 2185,
+      "minutes_at_200_250wpm": "8.7-10.9",
+      "url": "https://www.economist.com/finance-and-economics/2026/11/10/for-boomers-economic-boom-times-are-over",
+      "file": "04_the-economist_2026-11-10_for-boomers-economic-boom-times-are-over"
+    },
+    {
+      "source": "Wired",
+      "title": "China’s Renewable Energy Revolution Is a Huge Mess That Might Save the World",
+      "published": "2026-01-20",
+      "word_count": 2450,
+      "minutes_at_200_250wpm": "9.8-12.2",
+      "url": "https://www.wired.com/story/china-renewable-energy-revolution/",
+      "file": "05_wired_2026-01-20_chinas-renewable-energy-revolution-is-a-huge-mess-that-might-save-the-world"
+    }
+  ],
+  "notes": [
+    "抓取时点为 2026-12-04T04:09:44+08:00（UTC+8）。",
+    "正文来自 awesome-english-ebooks 提供的杂志 EPUB 完整版，无付费墙截断。",
+    "未改写、未编造，仅清理转换空格、图注、相关阅读与页脚推广。",
+    "已剔除播客、视频、图集、读者来信、产品导购等非目标体裁。",
+    "五篇正文分别为 1723、2115、2522、2185、2450 词，按200-250词/分钟计约 6.9-8.6、8.5-10.6、10.1-12.6、8.7-10.9、9.8-12.2 分钟，均在5-15分钟区间。"
+  ],
+  "articles": [
+    {
+      "title": "Bring Back the Blue-Book Exam",
+      "source": "The Atlantic",
+      "published": "2026-09-02",
+      "word_count": 1723,
+      "blocks": 16,
+      "url": "https://www.theatlantic.com/magazine/2026/09/higher-education-in-person-written-exams/687954/"
+    },
+    {
+      "title": "Hard-Luck Men in Hardscrabble Towns",
+      "source": "The Atlantic",
+      "published": "2026-09-02",
+      "word_count": 2115,
+      "blocks": 19,
+      "url": "https://www.theatlantic.com/magazine/2026/09/richard-russo-fiction-under-the-falls/687958/"
+    },
+    {
+      "title": "Despite recent misses, political polling is more accurate than ever",
+      "source": "The Economist",
+      "published": "2026-11-12",
+      "word_count": 2522,
+      "blocks": 27,
+      "url": "https://www.economist.com/international/2026/11/12/despite-recent-misses-political-polling-is-more-accurate-than-ever"
+    },
+    {
+      "title": "For boomers, economic boom times are over",
+      "source": "The Economist",
+      "published": "2026-11-10",
+      "word_count": 2185,
+      "blocks": 23,
+      "url": "https://www.economist.com/finance-and-economics/2026/11/10/for-boomers-economic-boom-times-are-over"
+    },
+    {
+      "title": "China’s Renewable Energy Revolution Is a Huge Mess That Might Save the World",
+      "source": "Wired",
+      "published": "2026-01-20",
+      "word_count": 2450,
+      "blocks": 25,
+      "url": "https://www.wired.com/story/china-renewable-energy-revolution/"
+    }
+  ]
+}
