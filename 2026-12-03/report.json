@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T08:50:32+08:00",
+  "requested": 3,
+  "selected": 3,
+  "sources": [
+    "https://github.com/hehonghui/awesome-english-ebooks",
+    "https://www.quantamagazine.org"
+  ],
+  "criteria": {
+    "requested_count": 3,
+    "full_text_only": true,
+    "exclude_paywalled_without_full_text": true,
+    "exclude_podcast_video_gallery_letters": true,
+    "exclude_sponsored_or_advertorial": true,
+    "reading_length": "英语母语者5-15分钟；按200-250词/分钟折算约1250-3000词",
+    "word_count_floor": 1250,
+    "word_count_ceiling": 3000,
+    "cross_day_dedup": true,
+    "dedup_scope": "GitHub daily-news 仓库 gh-pages 历史 + 本地历史 + 线上前一天；合计 66 个标题、66 个URL"
+  },
+  "selected_articles": [
+    {
+      "source": "Quanta Magazine",
+      "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
+      "published": "2026-12-02",
+      "word_count": 2028,
+      "minutes_at_200_250wpm": "8.1-10.1",
+      "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+      "file": "01_quanta-magazine_2026-12-02_with-a-counterexample-mathematicians-show-that-its-an-unfair-world"
+    },
+    {
+      "source": "The New Yorker",
+      "title": "Bruce Norris’s Ferociously Challenging “Downstate”",
+      "published": "2026-11-30",
+      "word_count": 1631,
+      "minutes_at_200_250wpm": "6.5-8.2",
+      "url": "https://www.newyorker.com/magazine/2026/11/30/downstate-theatre-review",
+      "file": "02_the-new-yorker_2026-11-30_bruce-norriss-ferociously-challenging-downstate"
+    },
+    {
+      "source": "Wired",
+      "title": "Goodbye, World: The End of Programmers",
+      "published": "2026-11-23",
+      "word_count": 2350,
+      "minutes_at_200_250wpm": "9.4-11.8",
+      "url": "https://www.wired.com/story/goodbye-world-the-end-of-programmers/",
+      "file": "03_wired_2026-11-23_goodbye-world-the-end-of-programmers"
+    }
+  ],
+  "notes": [
+    "抓取时点为 2026-12-03T08:50:32+08:00（UTC+8）。",
+    "Quanta 为公开网页全文；New Yorker / Wired 正文来自杂志 EPUB 完整版，无付费墙截断。",
+    "未改写、未编造，仅清理转换空格、图注、相关阅读与页脚推广。",
+    "已剔除播客、视频、图集、读者来信、产品导购等非目标体裁。",
+    "三篇正文分别为 2028、1631、2350 词，按200-250词/分钟计约 8.1-10.1、6.5-8.2、9.4-11.8 分钟，均在5-15分钟区间。"
+  ],
+  "articles": [
+    {
+      "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
+      "source": "Quanta Magazine",
+      "published": "2026-12-02",
+      "word_count": 2028,
+      "blocks": 43,
+      "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/"
+    },
+    {
+      "title": "Bruce Norris’s Ferociously Challenging “Downstate”",
+      "source": "The New Yorker",
+      "published": "2026-11-30",
+      "word_count": 1631,
+      "blocks": 9,
+      "url": "https://www.newyorker.com/magazine/2026/11/30/downstate-theatre-review"
+    },
+    {
+      "title": "Goodbye, World: The End of Programmers",
+      "source": "Wired",
+      "published": "2026-11-23",
+      "word_count": 2350,
+      "blocks": 31,
+      "url": "https://www.wired.com/story/goodbye-world-the-end-of-programmers/"
+    }
+  ]
+}
