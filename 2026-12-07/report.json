@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T04:02:12+08:00",
+  "requested": 5,
+  "selected": 5,
+  "sources": [
+    "https://github.com/hehonghui/awesome-english-ebooks"
+  ],
+  "criteria": {
+    "requested_count": 5,
+    "full_text_only": true,
+    "exclude_paywalled_without_full_text": true,
+    "exclude_podcast_video_gallery_letters": true,
+    "exclude_sponsored_or_advertorial": true,
+    "reading_length": "英语母语者5-15分钟；按200-250词/分钟折算约1250-3000词",
+    "word_count_floor": 1250,
+    "word_count_ceiling": 3000,
+    "cross_day_dedup": true,
+    "dedup_scope": "GitHub daily-news 仓库 gh-pages 历史 + 本地历史；合计 94 个标题、94 个URL"
+  },
+  "selected_articles": [
+    {
+      "source": "The Atlantic",
+      "title": "J. D. Vance’s New Book Wasn’t Meant to Be Read",
+      "published": "2026-09-02",
+      "word_count": 1756,
+      "minutes_at_200_250wpm": "7.0-8.8",
+      "url": "https://www.theatlantic.com/magazine/2026/09/jd-vance-communion-review-catholicism/687959/",
+      "file": "01_the-atlantic_2026-09-02_j-d-vances-new-book-wasnt-meant-to-be-read"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "Pete Hegseth, You Call That a Pull-Up?",
+      "published": "2026-09-02",
+      "word_count": 1404,
+      "minutes_at_200_250wpm": "5.6-7.0",
+      "url": "https://www.theatlantic.com/magazine/2026/09/pete-hegseth-workout-videos-fitness/687955/",
+      "file": "02_the-atlantic_2026-09-02_pete-hegseth-you-call-that-a-pull-up"
+    },
+    {
+      "source": "Wired",
+      "title": "Why Minnesota Can’t Do More to Stop ICE",
+      "published": "2026-01-25",
+      "word_count": 2677,
+      "minutes_at_200_250wpm": "10.7-13.4",
+      "url": "https://www.wired.com/story/why-minnesota-cant-do-more-to-stop-ice/",
+      "file": "03_wired_2026-01-25_why-minnesota-cant-do-more-to-stop-ice"
+    },
+    {
+      "source": "Wired",
+      "title": "Why No One Wants to Date Tech Bros",
+      "published": "2026-09-24",
+      "word_count": 1323,
+      "minutes_at_200_250wpm": "5.3-6.6",
+      "url": "https://www.wired.com/story/tech-bros-dating-palantir-tesla/",
+      "file": "04_wired_2026-09-24_why-no-one-wants-to-date-tech-bros"
+    },
+    {
+      "source": "Wired",
+      "title": "Your First Humanoid Robot Coworker Will Probably Be Chinese",
+      "published": "2026-01-20",
+      "word_count": 2284,
+      "minutes_at_200_250wpm": "9.1-11.4",
+      "url": "https://www.wired.com/story/china-humanoid-robot-coworkers/",
+      "file": "05_wired_2026-01-20_your-first-humanoid-robot-coworker-will-probably-be-chinese"
+    }
+  ],
+  "notes": [
+    "抓取时点为 2026-12-07T04:02:12+08:00（UTC+8）。",
+    "正文来自 awesome-english-ebooks 提供的杂志 EPUB 完整版，无付费墙截断。",
+    "未改写、未编造，仅清理转换空格、图注、相关阅读与页脚推广。",
+    "已剔除播客、视频、图集、读者来信、产品导购等非目标体裁。",
+    "五篇正文分别为 1756、1404、2677、1323、2284 词，按200-250词/分钟计约 7.0-8.8、5.6-7.0、10.7-13.4、5.3-6.6、9.1-11.4 分钟，均在5-15分钟区间。"
+  ],
+  "articles": [
+    {
+      "title": "J. D. Vance’s New Book Wasn’t Meant to Be Read",
+      "source": "The Atlantic",
+      "published": "2026-09-02",
+      "word_count": 1756,
+      "blocks": 17,
+      "url": "https://www.theatlantic.com/magazine/2026/09/jd-vance-communion-review-catholicism/687959/"
+    },
+    {
+      "title": "Pete Hegseth, You Call That a Pull-Up?",
+      "source": "The Atlantic",
+      "published": "2026-09-02",
+      "word_count": 1404,
+      "blocks": 13,
+      "url": "https://www.theatlantic.com/magazine/2026/09/pete-hegseth-workout-videos-fitness/687955/"
+    },
+    {
+      "title": "Why Minnesota Can’t Do More to Stop ICE",
+      "source": "Wired",
+      "published": "2026-01-25",
+      "word_count": 2677,
+      "blocks": 37,
+      "url": "https://www.wired.com/story/why-minnesota-cant-do-more-to-stop-ice/"
+    },
+    {
+      "title": "Why No One Wants to Date Tech Bros",
+      "source": "Wired",
+      "published": "2026-09-24",
+      "word_count": 1323,
+      "blocks": 23,
+      "url": "https://www.wired.com/story/tech-bros-dating-palantir-tesla/"
+    },
+    {
+      "title": "Your First Humanoid Robot Coworker Will Probably Be Chinese",
+      "source": "Wired",
+      "published": "2026-01-20",
+      "word_count": 2284,
+      "blocks": 32,
+      "url": "https://www.wired.com/story/china-humanoid-robot-coworkers/"
+    }
+  ]
+}
