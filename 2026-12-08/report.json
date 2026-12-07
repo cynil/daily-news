@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T04:06:16+08:00",
+  "requested": 5,
+  "selected": 5,
+  "sources": [
+    "Quanta Magazine",
+    "Scientific American",
+    "Wired"
+  ],
+  "criteria": {
+    "requested_count": 5,
+    "full_text_only": true,
+    "exclude_paywalled_without_full_text": true,
+    "exclude_podcast_video_gallery_letters": true,
+    "exclude_sponsored_or_advertorial": true,
+    "reading_length": "英语母语者5-15分钟；按200-250词/分钟折算约1250-3000词",
+    "word_count_floor": 1250,
+    "word_count_ceiling": 3000,
+    "cross_day_dedup": true,
+    "dedup_scope": "GitHub daily-news 仓库 gh-pages 历史 + 本地历史；合计 104 个标题、104 个URL"
+  },
+  "selected_articles": [
+    {
+      "source": "Quanta Magazine",
+      "title": "Is AI the End of Math As We Know It?",
+      "published": "2026-10-05",
+      "word_count": 2749,
+      "minutes_at_200_250wpm": "11.0-13.7",
+      "url": "https://www.quantamagazine.org/is-ai-the-end-of-math-as-we-know-it-20261005/",
+      "file": "01_quanta-magazine_2026-10-05_is-ai-the-end-of-math-as-we-know-it"
+    },
+    {
+      "source": "Quanta Magazine",
+      "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
+      "published": "2026-12-07",
+      "word_count": 2543,
+      "minutes_at_200_250wpm": "10.2-12.7",
+      "url": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
+      "file": "02_quanta-magazine_2026-12-07_what-can-we-learn-from-the-absurdity-of-boltzmann-brains"
+    },
+    {
+      "source": "Scientific American",
+      "title": "A new ‘ultracold’ competition is heating up between the U.S. and China in space",
+      "published": "2026-12-03",
+      "word_count": 1856,
+      "minutes_at_200_250wpm": "7.4-9.3",
+      "url": "https://www.scientificamerican.com/article/a-new-ultracold-competition-is-heating-up-between-the-u-s-and-china-in-space/",
+      "file": "03_scientific-american_2026-12-03_a-new-ultracold-competition-is-heating-up-between-the-u-s-and-china-in-space"
+    },
+    {
+      "source": "Scientific American",
+      "title": "Slime molds beat mathematicians at complex problems",
+      "published": "2026-11-24",
+      "word_count": 1314,
+      "minutes_at_200_250wpm": "5.3-6.6",
+      "url": "https://www.scientificamerican.com/article/slime-molds-beat-mathematicians-at-complex-problems/",
+      "file": "04_scientific-american_2026-11-24_slime-molds-beat-mathematicians-at-complex-problems"
+    },
+    {
+      "source": "Wired",
+      "title": "China’s AI Boyfriend Business Is Taking On a Life of Its Own",
+      "published": "2026-01-20",
+      "word_count": 1496,
+      "minutes_at_200_250wpm": "6.0-7.5",
+      "url": "https://www.wired.com/story/china-ai-boyfriends/",
+      "file": "05_wired_2026-01-20_chinas-ai-boyfriend-business-is-taking-on-a-life-of-its-own"
+    }
+  ],
+  "notes": [
+    "抓取时点为 2026-12-08T04:06:16+08:00（UTC+8）。",
+    "正文来自 Quanta Magazine、Scientific American、Wired 的公开网页/EPUB 完整版，无付费墙截断。",
+    "未改写、未编造，仅清理转换空格、图注、相关阅读与页脚推广。",
+    "已剔除播客、视频、图集、读者来信、产品导购等非目标体裁。",
+    "五篇正文分别为 2749、2543、1856、1314、1496 词，按200-250词/分钟计约 11.0-13.7、10.2-12.7、7.4-9.3、5.3-6.6、6.0-7.5 分钟，均在5-15分钟区间。"
+  ],
+  "articles": [
+    {
+      "title": "Is AI the End of Math As We Know It?",
+      "source": "Quanta Magazine",
+      "published": "2026-10-05",
+      "word_count": 2749,
+      "blocks": 46,
+      "url": "https://www.quantamagazine.org/is-ai-the-end-of-math-as-we-know-it-20261005/"
+    },
+    {
+      "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
+      "source": "Quanta Magazine",
+      "published": "2026-12-07",
+      "word_count": 2543,
+      "blocks": 29,
+      "url": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/"
+    },
+    {
+      "title": "A new ‘ultracold’ competition is heating up between the U.S. and China in space",
+      "source": "Scientific American",
+      "published": "2026-12-03",
+      "word_count": 1856,
+      "blocks": 31,
+      "url": "https://www.scientificamerican.com/article/a-new-ultracold-competition-is-heating-up-between-the-u-s-and-china-in-space/"
+    },
+    {
+      "title": "Slime molds beat mathematicians at complex problems",
+      "source": "Scientific American",
+      "published": "2026-11-24",
+      "word_count": 1314,
+      "blocks": 19,
+      "url": "https://www.scientificamerican.com/article/slime-molds-beat-mathematicians-at-complex-problems/"
+    },
+    {
+      "title": "China’s AI Boyfriend Business Is Taking On a Life of Its Own",
+      "source": "Wired",
+      "published": "2026-01-20",
+      "word_count": 1496,
+      "blocks": 23,
+      "url": "https://www.wired.com/story/china-ai-boyfriends/"
+    }
+  ]
+}
