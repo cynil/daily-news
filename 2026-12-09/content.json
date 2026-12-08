@@ -1,0 +1,879 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T04:08:14+08:00",
+  "count": 5,
+  "articles": [
+    {
+      "title": "The Health Department Built a System to Fight Misinformation. Then Trump Dismantled It.",
+      "author": "Annie Waldman",
+      "published": "2026-12-08",
+      "source": "ProPublica",
+      "url": "https://www.propublica.org/article/health-misinformation-spread-cdc-hhs-trump",
+      "word_count": 2755,
+      "body_markdown": "Emily Marris’ daughter nearly died of an E. coli infection after drinking unpasteurized milk. Since then, the California mother has spent nights scrolling through Facebook communities typing in blunt warnings about its dangers. She wishes someone had done the same for her in January 2025, when a mom in one of the groups suggested raw goat milk for her daughter’s stomach troubles.\n\nJust months earlier, the federal government had been poised to help moms like Marris.\n\nPublic health officials, worried that bogus claims about raw milk’s benefits on social media were causing people to get sick, or even die, had convened a team of health influencers to battle the claims in an online campaign highlighting the risks of unpasteurized milk.\n\nThe team, supported by the Centers for Disease Control and Prevention, had shot campaign videos and was ready to launch when President Donald Trump was elected in November 2024. Fearing retribution from the incoming administration, federal officials not only froze that social media push, they began to curtail the other work the CDC and National Institutes of Health did to track and tackle health misinformation, ProPublica learned.\n\nThe pivot, which undermined one of their central missions, included scrubbing reports and starting to water down language on their websites. “I think the calculation among staff was that if they just hide everything that could be construed as controversial, then maybe they wouldn’t find us, and the staff would be safe,” said former NIH program director Wen-Ying Sylvia Chou.\n\nIn hindsight, their efforts would seem naive. Almost immediately, the Trump administration launched a much more aggressive campaign against many of the agencies’ signature public health efforts while simultaneously disseminating information health experts and officials have considered dangerously distorted.\n\nProPublica has spent the year chronicling the harmful and even fatal impacts of health misinformation on American children and how the second Trump administration has failed to adequately respond to the resulting crises or warn the public of the growing risks.\n\nBabies are bleeding to death as parents reject a critical vitamin K shot. Children are being hospitalized with life-threatening infections after drinking raw milk. The nation lost its hard-fought measles-free status this November as deaths and severe illness among the unvaccinated continue to mount; the CDC has tallied 12 dead so far this year.\n\nThough much has been reported about the deep cuts and policy shifts that have remade America’s health agencies, there has been no reckoning with the nation’s significant reversal on misinformation, largely because the most meaningful work the federal government had been doing was invisible to those benefiting from it.\n\nDuring the COVID-19 pandemic, the Department of Health and Human Services built a little-known but internationally respected system to treat misinformation like the public health threat that it was.\n\nA team of CDC experts analyzed news articles and social media data for false claims to help federal agencies fight them with good information. “There was a lot of optimism that this team, by reporting out misinformation, would be the cure,” said Christopher Voegeli, a behavioral scientist who served as its leader.\n\nMeanwhile, the NIH funded scores of grants to study inaccurate information that either kept people from taking healthy measures like getting vaccinated or treated for opioid misuse, or steered them toward dubious alternatives like unproven stem-cell therapies.\n\nThese efforts were inspired by a global recognition that social media algorithms had given misinformation a new capacity to destabilize health systems. Around the same time, the United Kingdom, Austria and Germany launched their own programs as world leaders embraced the notion that governments had the responsibility to intervene.\n\n“We’re in the middle of a knowledge crisis unlike anything we’ve ever seen,” said Timothy Caulfield, a law professor and misinformation researcher at the University of Alberta. “It’s killing people, if you think about the impact it’s having on things like vaccines.”\n\nThose who once did this work for America’s federal agencies detailed for ProPublica how the United States built up, and tore down, a system that could have saved lives.\n\n“We were finally getting steam, and then it fell apart,” said Voegeli. “It will be hard to build it back.”\n\n### “Sandbags to Stop a Tsunami”\n\nFive years ago, Surgeon General Vivek Murthy warned Americans of a contagion wreaking havoc alongside COVID-19.\n\nAn infodemic of misinformation had led Americans to ingest disinfectants like bleach in hopes of preventing the disease. And hundreds of thousands of people had turned to the antimalarial drug hydroxychloroquine following Trump’s false claims that it was a panacea.\n\n“We must confront misinformation as a nation,” Murthy declared from the White House briefing room. “Lives are depending on it.”\n\nIt’s not unusual for public health crises to be rife by misinformation. In 1918, when the Spanish flu killed millions amid World War I, conspiracies arose that it was intentionally being spread by German spies. And in the early days of the HIV/AIDS epidemic, rumors circulated that it had been developed as a bioweapon by the CIA.\n\nThe difference now was a digital firehose pumping out false claims. At the end of 2020, the World Health Organization made an unprecedented call to action for its global partners to take on the infodemic: “Fully aware of the limits of top-down approaches,” the organization said, “we call upon the implementation of interventions that engage with, listen to, inform, and empower people so that they can make decisions to protect themselves and others.”\n\nThe following year, the Biden administration assembled what it initially called the Insights Team to figure out how misinformation was shaping public sentiment, specifically related to vaccines.\n\n“We’re in the middle of a knowledge crisis unlike anything we’ve ever seen. It’s killing people, if you think about the impact it’s having on things like vaccines.” Timothy Caulfield, a law professor and misinformation researcher at the University of Alberta\n\n“We’re in the middle of a knowledge crisis unlike anything we’ve ever seen. It’s killing people, if you think about the impact it’s having on things like vaccines.”\n\nOfficials eventually tapped Voegeli to lead it for a reason. The 42-year-old Kansan with a doctorate in psychology had written his dissertation on the “perceived credibility of government health information” after witnessing a battle in Wichita over water fluoridation. Opponents had justifiable reasons for being worried, he told ProPublica, even if the information they were repeating was often wrong.\n\n“There is more than just somebody being stupid, which I feel like is the common narrative around misinformation,” he said.\n\nHe saw it, instead, as a canary in the coal mine revealing gaps in real knowledge. Ignoring this need risked pushing the public further away from credible science. “Any time people feel like we have looked past them, they become disenfranchised, institutional trust suffers and misinformation becomes a little easier to believe,” Voegeli said.\n\nTo take on vaccine misinformation, Voegeli’s team scoured the internet for it and reviewed internal data, then assigned risk levels to themes that emerged based on how widespread claims were and how likely they were to cause people to reject the new COVID-19 shots. In early 2022, for example, red alerts involved allegations that vaccines were “killing, permanently damaging and disabling children,” causing miscarriages and making it harder for women to conceive.\n\nVoegeli recalls meeting a woman in a vaccine skepticism focus group who was in her early 40s and had experienced more than half a dozen miscarriages. “She would do anything and everything to not lose another one,” he said. “You don’t need a lack of trust in science to do that. That’s just a mom’s worry and fear.”\n\nThe team members reported what they’d learned across health agencies, along with recommendations for how to address it. “We were putting up sandbags to stop a tsunami,” Voegeli said.\n\nOther CDC officials tried to tackle bad information at the source, meeting with social media platforms like Facebook and flagging posts like ones that claimed the COVID-19 vaccine was part of a depopulation scheme. While federal officials did not force companies to take action, Facebook put warning labels on millions of posts and removed others.\n\nThe collaboration led to a 2022 lawsuit filed by two Republican state attorneys general, who alleged the government was working with the companies to curtail free speech “under the guise of combating ‘misinformation.’” The Supreme Court ultimately ruled that the plaintiffs failed to prove that government pressure caused the content to be removed.\n\nThe Biden administration leaned further into its mission in 2023, when the CDC expanded Voegeli’s remit to encompass roughly a dozen topics, covering misinformation that touched on everything from monkeypox to the fentanyl crisis.\n\nWhen a rash of misinformation about sunscreen popped up in 2024, with claims its sunblocking chemicals were causing cancer instead of preventing it, the team connected with officials at the Food and Drug Administration who later rolled out social media content to dispel the misconceptions.\n\nThat same year, when Florida’s surgeon general ignited a frenzy after claiming messenger-RNA-based vaccines contaminate human cells, Voegeli’s team flagged the misinformation, allowing the agency to quickly put up social media posts to clarify the science behind the shots.\n\nAnd a few months later, the team noted a barrage of posts promoting the alleged benefits of unpasteurized milk, which coincided with a spate of outbreaks linked to raw dairy. Officials recognized they needed to do more to reach people on social media platforms, from Facebook to TikTok.\n\n“I would never have thought to go to the CDC to look for information on the dangers of raw milk,” said Marris, the mom who was turned on to raw milk by members of her community. Instead, she searched online for its benefits. “Google’s going to show you what you want to see. It’s going to tell you what is most popular or what is trending.”\n\nThe CDC enlisted a handful of prominent health influencers, several of them doctors and dietitians who together had millions of followers, to produce social videos that spoke directly to parents like her.\n\n### “Changing Words”\n\nIn the days after Trump won the 2024 election, Voegeli and his colleagues started to get surprising guidance from their leaders at the CDC.\n\nOfficials told Voegeli’s team to strike from their reports references related to the health issues Trump focused on during his campaign. The same orders applied to his choice for health secretary, Robert F. Kennedy Jr., who was sowing doubts about the safety of vaccination, as well as Dr. Mehmet Oz, the former talk show host eventually named to lead the Centers for Medicare and Medicaid Services. “We couldn’t talk about anything that Oz, RFK or Trump talked about on the campaign trail,” Voegeli said.\n\nThey also informed the team that some topics were off limits. During a call, Voegeli said, a CDC official went line by line through their list of misinformation key terms, flagging which ones to remove, including vaccines and raw milk. The team was also instructed to remove mentions of misinformation from the agency’s websites.\n\n“It was very disheartening, to say the least,” he said. “All these people I looked up to, they didn’t even want to fight the good fight.”\n\nVoegeli and others told ProPublica the outgoing administration was trying to shield staffers from political reprisal and potentially even more lawsuits.\n\nMeanwhile, NIH officials were taking a similar approach. “Literally, we were going over our website, and there was talk of changing words,” said Chou, who served as a program director at the National Cancer Institute, one of the more than two dozen NIH institutes and centers. A health communication scholar, Chou said she got what she described as “gentle” instructions to water down language on the website, including references to the word “misinformation.”\n\n“They didn’t like anything that’s directional, like ‘misinformation’ is bad,” she said. “Don’t say ‘mistrust,’ say ‘trust.’ Don’t say ‘misinformation,’ say ‘information quality research.’” Chou described these actions as “anticipatory compliance,” a strategy of self-censorship to protect against the unknowns to come.\n\nSoon after the Trump administration arrived, its new officials disbanded the CDC’s misinformation tracking team, laid off its staff and terminated its agenda. Voegeli left the CDC in March 2025, and with his departure, the work of the team was permanently dissolved.\n\nThe CDC’s raw milk awareness campaign, which had been frozen since the 2024 election, was also canceled. In March 2025, the influencers were told that the agency had killed it due to the sensitive nature of the topic. California dietitian Clara Nosek, one of the influencers, was troubled by the reversal. “In this climate, there are narratives that are being favored that are not necessarily rooted in science,” she told ProPublica.\n\nAt least two of the influencers still posted their raw milk videos, scrubbing any mention of the CDC, as the agency had requested. An agency official, who requested anonymity in order to speak about internal deliberations over the project, told ProPublica that the campaign had been killed by career staffers out of fear of retribution.\n\nIn March 2025, the new administration directed NIH staff to create a list of grants and contracts related to “fighting misinformation or disinformation,” following an executive order signed the day Trump took office that described the efforts as censorship of free speech “in a manner that advanced the Government’s preferred narrative about significant matters of public debate.”\n\nOfficials flagged and canceled scores of NIH-funded projects studying how misinformation interfered with prevention and care for conditions like cancer, HPV, HIV and COVID-19.\n\nChou stayed on for nearly a year, watching with dismay as her colleagues were fired en masse and grants were terminated for political reasons. She viewed the grant cancellations as “drone attacks,” she said, coming straight from the administration, bypassing the normal institutional channels. The administration’s actions, she said, have had a lasting impact. “The consequences were that program officers and grantees self-censor,” she said.\n\nChou resigned in January 2026 and has since become a vocal critic of the administration’s attacks on science. She told ProPublica that the administration’s shutdown of misinformation research will impact not just public health, but truth and democracy as well. “It strikes at the core of a democratic society,” she said. “For a functioning democracy to work, we have to be free to pursue science and truth without fear of running afoul with the powerful.”\n\nThe Trump administration is now actively engaged in spreading the kind of information public health officials fought to correct. Both Trump and Kennedy have promoted a link between Tylenol and autism during pregnancy, despite a lack of evidence for it. Kennedy has used his bully pulpit to push baseless claims about immunizations and downplay the efficacy of the COVID-19 vaccine, particularly for children. And at a Senate hearing earlier this year, he spread misleading information about hepatitis B transmission.\n\nWhen asked about the government’s shift on misinformation, HHS spokesperson Emily Hilliard said the department “will share accurate health information, explain its evidence, protect open debate, and reject government pressure to suppress speech. Americans deserve transparent answers grounded in gold-standard science.” She noted that the CDC continues to recommend vitamin K injections for newborns and has mounted an aggressive response to measles outbreaks across the country, claiming that the current health secretary has recommended vaccination as the most effective way to prevent the disease. She denied that the NIH had a list of banned terms and said federal research dollars should support work with measurable value.\n\nKennedy, through his department, did not respond to ProPublica’s questions about his role in spreading misinformation. Neither the CDC nor the NIH responded to our direct questions through HHS. The White House also did not respond to questions about the administration’s dissemination of false health claims.\n\nMisinformation experts have been stunned by the federal government’s reversal. Sander van der Linden, a professor of social psychology at the University of Cambridge who researches misinformation, worries that the current flood of falsehoods coming from the people in charge could permanently erode public trust.\n\nRecent research supports that concern. According to a June survey, only half of American adults said they trusted health recommendations from the CDC, compared with 77% early last year. Most said government guidance was too steered by leaders’ personal beliefs. At the same time, the survey showed that support for childhood vaccination may be lessening.\n\nFuture administrations could resume programs like the ones that have been dismantled, van der Linden said, but “the more difficult part is undoing the damage in the public consciousness that’s being done. The longer it festers, the greater the damage and the more difficult it is to undo.”",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Emily Marris’ daughter nearly died of an E. coli infection after drinking unpasteurized milk. Since then, the California mother has spent nights scrolling through Facebook communities typing in blunt warnings about its dangers. She wishes someone had done the same for her in January 2025, when a mom in one of the groups suggested raw goat milk for her daughter’s stomach troubles."
+        },
+        {
+          "type": "paragraph",
+          "text": "Just months earlier, the federal government had been poised to help moms like Marris."
+        },
+        {
+          "type": "paragraph",
+          "text": "Public health officials, worried that bogus claims about raw milk’s benefits on social media were causing people to get sick, or even die, had convened a team of health influencers to battle the claims in an online campaign highlighting the risks of unpasteurized milk."
+        },
+        {
+          "type": "paragraph",
+          "text": "The team, supported by the Centers for Disease Control and Prevention, had shot campaign videos and was ready to launch when President Donald Trump was elected in November 2024. Fearing retribution from the incoming administration, federal officials not only froze that social media push, they began to curtail the other work the CDC and National Institutes of Health did to track and tackle health misinformation, ProPublica learned."
+        },
+        {
+          "type": "paragraph",
+          "text": "The pivot, which undermined one of their central missions, included scrubbing reports and starting to water down language on their websites. “I think the calculation among staff was that if they just hide everything that could be construed as controversial, then maybe they wouldn’t find us, and the staff would be safe,” said former NIH program director Wen-Ying Sylvia Chou."
+        },
+        {
+          "type": "paragraph",
+          "text": "In hindsight, their efforts would seem naive. Almost immediately, the Trump administration launched a much more aggressive campaign against many of the agencies’ signature public health efforts while simultaneously disseminating information health experts and officials have considered dangerously distorted."
+        },
+        {
+          "type": "paragraph",
+          "text": "ProPublica has spent the year chronicling the harmful and even fatal impacts of health misinformation on American children and how the second Trump administration has failed to adequately respond to the resulting crises or warn the public of the growing risks."
+        },
+        {
+          "type": "paragraph",
+          "text": "Babies are bleeding to death as parents reject a critical vitamin K shot. Children are being hospitalized with life-threatening infections after drinking raw milk. The nation lost its hard-fought measles-free status this November as deaths and severe illness among the unvaccinated continue to mount; the CDC has tallied 12 dead so far this year."
+        },
+        {
+          "type": "paragraph",
+          "text": "Though much has been reported about the deep cuts and policy shifts that have remade America’s health agencies, there has been no reckoning with the nation’s significant reversal on misinformation, largely because the most meaningful work the federal government had been doing was invisible to those benefiting from it."
+        },
+        {
+          "type": "paragraph",
+          "text": "During the COVID-19 pandemic, the Department of Health and Human Services built a little-known but internationally respected system to treat misinformation like the public health threat that it was."
+        },
+        {
+          "type": "paragraph",
+          "text": "A team of CDC experts analyzed news articles and social media data for false claims to help federal agencies fight them with good information. “There was a lot of optimism that this team, by reporting out misinformation, would be the cure,” said Christopher Voegeli, a behavioral scientist who served as its leader."
+        },
+        {
+          "type": "paragraph",
+          "text": "Meanwhile, the NIH funded scores of grants to study inaccurate information that either kept people from taking healthy measures like getting vaccinated or treated for opioid misuse, or steered them toward dubious alternatives like unproven stem-cell therapies."
+        },
+        {
+          "type": "paragraph",
+          "text": "These efforts were inspired by a global recognition that social media algorithms had given misinformation a new capacity to destabilize health systems. Around the same time, the United Kingdom, Austria and Germany launched their own programs as world leaders embraced the notion that governments had the responsibility to intervene."
+        },
+        {
+          "type": "paragraph",
+          "text": "“We’re in the middle of a knowledge crisis unlike anything we’ve ever seen,” said Timothy Caulfield, a law professor and misinformation researcher at the University of Alberta. “It’s killing people, if you think about the impact it’s having on things like vaccines.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Those who once did this work for America’s federal agencies detailed for ProPublica how the United States built up, and tore down, a system that could have saved lives."
+        },
+        {
+          "type": "paragraph",
+          "text": "“We were finally getting steam, and then it fell apart,” said Voegeli. “It will be hard to build it back.”"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "“Sandbags to Stop a Tsunami”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Five years ago, Surgeon General Vivek Murthy warned Americans of a contagion wreaking havoc alongside COVID-19."
+        },
+        {
+          "type": "paragraph",
+          "text": "An infodemic of misinformation had led Americans to ingest disinfectants like bleach in hopes of preventing the disease. And hundreds of thousands of people had turned to the antimalarial drug hydroxychloroquine following Trump’s false claims that it was a panacea."
+        },
+        {
+          "type": "paragraph",
+          "text": "“We must confront misinformation as a nation,” Murthy declared from the White House briefing room. “Lives are depending on it.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "It’s not unusual for public health crises to be rife by misinformation. In 1918, when the Spanish flu killed millions amid World War I, conspiracies arose that it was intentionally being spread by German spies. And in the early days of the HIV/AIDS epidemic, rumors circulated that it had been developed as a bioweapon by the CIA."
+        },
+        {
+          "type": "paragraph",
+          "text": "The difference now was a digital firehose pumping out false claims. At the end of 2020, the World Health Organization made an unprecedented call to action for its global partners to take on the infodemic: “Fully aware of the limits of top-down approaches,” the organization said, “we call upon the implementation of interventions that engage with, listen to, inform, and empower people so that they can make decisions to protect themselves and others.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "The following year, the Biden administration assembled what it initially called the Insights Team to figure out how misinformation was shaping public sentiment, specifically related to vaccines."
+        },
+        {
+          "type": "quote",
+          "text": "“We’re in the middle of a knowledge crisis unlike anything we’ve ever seen. It’s killing people, if you think about the impact it’s having on things like vaccines.” Timothy Caulfield, a law professor and misinformation researcher at the University of Alberta"
+        },
+        {
+          "type": "paragraph",
+          "text": "“We’re in the middle of a knowledge crisis unlike anything we’ve ever seen. It’s killing people, if you think about the impact it’s having on things like vaccines.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Officials eventually tapped Voegeli to lead it for a reason. The 42-year-old Kansan with a doctorate in psychology had written his dissertation on the “perceived credibility of government health information” after witnessing a battle in Wichita over water fluoridation. Opponents had justifiable reasons for being worried, he told ProPublica, even if the information they were repeating was often wrong."
+        },
+        {
+          "type": "paragraph",
+          "text": "“There is more than just somebody being stupid, which I feel like is the common narrative around misinformation,” he said."
+        },
+        {
+          "type": "paragraph",
+          "text": "He saw it, instead, as a canary in the coal mine revealing gaps in real knowledge. Ignoring this need risked pushing the public further away from credible science. “Any time people feel like we have looked past them, they become disenfranchised, institutional trust suffers and misinformation becomes a little easier to believe,” Voegeli said."
+        },
+        {
+          "type": "paragraph",
+          "text": "To take on vaccine misinformation, Voegeli’s team scoured the internet for it and reviewed internal data, then assigned risk levels to themes that emerged based on how widespread claims were and how likely they were to cause people to reject the new COVID-19 shots. In early 2022, for example, red alerts involved allegations that vaccines were “killing, permanently damaging and disabling children,” causing miscarriages and making it harder for women to conceive."
+        },
+        {
+          "type": "paragraph",
+          "text": "Voegeli recalls meeting a woman in a vaccine skepticism focus group who was in her early 40s and had experienced more than half a dozen miscarriages. “She would do anything and everything to not lose another one,” he said. “You don’t need a lack of trust in science to do that. That’s just a mom’s worry and fear.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "The team members reported what they’d learned across health agencies, along with recommendations for how to address it. “We were putting up sandbags to stop a tsunami,” Voegeli said."
+        },
+        {
+          "type": "paragraph",
+          "text": "Other CDC officials tried to tackle bad information at the source, meeting with social media platforms like Facebook and flagging posts like ones that claimed the COVID-19 vaccine was part of a depopulation scheme. While federal officials did not force companies to take action, Facebook put warning labels on millions of posts and removed others."
+        },
+        {
+          "type": "paragraph",
+          "text": "The collaboration led to a 2022 lawsuit filed by two Republican state attorneys general, who alleged the government was working with the companies to curtail free speech “under the guise of combating ‘misinformation.’” The Supreme Court ultimately ruled that the plaintiffs failed to prove that government pressure caused the content to be removed."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Biden administration leaned further into its mission in 2023, when the CDC expanded Voegeli’s remit to encompass roughly a dozen topics, covering misinformation that touched on everything from monkeypox to the fentanyl crisis."
+        },
+        {
+          "type": "paragraph",
+          "text": "When a rash of misinformation about sunscreen popped up in 2024, with claims its sunblocking chemicals were causing cancer instead of preventing it, the team connected with officials at the Food and Drug Administration who later rolled out social media content to dispel the misconceptions."
+        },
+        {
+          "type": "paragraph",
+          "text": "That same year, when Florida’s surgeon general ignited a frenzy after claiming messenger-RNA-based vaccines contaminate human cells, Voegeli’s team flagged the misinformation, allowing the agency to quickly put up social media posts to clarify the science behind the shots."
+        },
+        {
+          "type": "paragraph",
+          "text": "And a few months later, the team noted a barrage of posts promoting the alleged benefits of unpasteurized milk, which coincided with a spate of outbreaks linked to raw dairy. Officials recognized they needed to do more to reach people on social media platforms, from Facebook to TikTok."
+        },
+        {
+          "type": "paragraph",
+          "text": "“I would never have thought to go to the CDC to look for information on the dangers of raw milk,” said Marris, the mom who was turned on to raw milk by members of her community. Instead, she searched online for its benefits. “Google’s going to show you what you want to see. It’s going to tell you what is most popular or what is trending.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "The CDC enlisted a handful of prominent health influencers, several of them doctors and dietitians who together had millions of followers, to produce social videos that spoke directly to parents like her."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "“Changing Words”"
+        },
+        {
+          "type": "paragraph",
+          "text": "In the days after Trump won the 2024 election, Voegeli and his colleagues started to get surprising guidance from their leaders at the CDC."
+        },
+        {
+          "type": "paragraph",
+          "text": "Officials told Voegeli’s team to strike from their reports references related to the health issues Trump focused on during his campaign. The same orders applied to his choice for health secretary, Robert F. Kennedy Jr., who was sowing doubts about the safety of vaccination, as well as Dr. Mehmet Oz, the former talk show host eventually named to lead the Centers for Medicare and Medicaid Services. “We couldn’t talk about anything that Oz, RFK or Trump talked about on the campaign trail,” Voegeli said."
+        },
+        {
+          "type": "paragraph",
+          "text": "They also informed the team that some topics were off limits. During a call, Voegeli said, a CDC official went line by line through their list of misinformation key terms, flagging which ones to remove, including vaccines and raw milk. The team was also instructed to remove mentions of misinformation from the agency’s websites."
+        },
+        {
+          "type": "paragraph",
+          "text": "“It was very disheartening, to say the least,” he said. “All these people I looked up to, they didn’t even want to fight the good fight.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Voegeli and others told ProPublica the outgoing administration was trying to shield staffers from political reprisal and potentially even more lawsuits."
+        },
+        {
+          "type": "paragraph",
+          "text": "Meanwhile, NIH officials were taking a similar approach. “Literally, we were going over our website, and there was talk of changing words,” said Chou, who served as a program director at the National Cancer Institute, one of the more than two dozen NIH institutes and centers. A health communication scholar, Chou said she got what she described as “gentle” instructions to water down language on the website, including references to the word “misinformation.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“They didn’t like anything that’s directional, like ‘misinformation’ is bad,” she said. “Don’t say ‘mistrust,’ say ‘trust.’ Don’t say ‘misinformation,’ say ‘information quality research.’” Chou described these actions as “anticipatory compliance,” a strategy of self-censorship to protect against the unknowns to come."
+        },
+        {
+          "type": "paragraph",
+          "text": "Soon after the Trump administration arrived, its new officials disbanded the CDC’s misinformation tracking team, laid off its staff and terminated its agenda. Voegeli left the CDC in March 2025, and with his departure, the work of the team was permanently dissolved."
+        },
+        {
+          "type": "paragraph",
+          "text": "The CDC’s raw milk awareness campaign, which had been frozen since the 2024 election, was also canceled. In March 2025, the influencers were told that the agency had killed it due to the sensitive nature of the topic. California dietitian Clara Nosek, one of the influencers, was troubled by the reversal. “In this climate, there are narratives that are being favored that are not necessarily rooted in science,” she told ProPublica."
+        },
+        {
+          "type": "paragraph",
+          "text": "At least two of the influencers still posted their raw milk videos, scrubbing any mention of the CDC, as the agency had requested. An agency official, who requested anonymity in order to speak about internal deliberations over the project, told ProPublica that the campaign had been killed by career staffers out of fear of retribution."
+        },
+        {
+          "type": "paragraph",
+          "text": "In March 2025, the new administration directed NIH staff to create a list of grants and contracts related to “fighting misinformation or disinformation,” following an executive order signed the day Trump took office that described the efforts as censorship of free speech “in a manner that advanced the Government’s preferred narrative about significant matters of public debate.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Officials flagged and canceled scores of NIH-funded projects studying how misinformation interfered with prevention and care for conditions like cancer, HPV, HIV and COVID-19."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chou stayed on for nearly a year, watching with dismay as her colleagues were fired en masse and grants were terminated for political reasons. She viewed the grant cancellations as “drone attacks,” she said, coming straight from the administration, bypassing the normal institutional channels. The administration’s actions, she said, have had a lasting impact. “The consequences were that program officers and grantees self-censor,” she said."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chou resigned in January 2026 and has since become a vocal critic of the administration’s attacks on science. She told ProPublica that the administration’s shutdown of misinformation research will impact not just public health, but truth and democracy as well. “It strikes at the core of a democratic society,” she said. “For a functioning democracy to work, we have to be free to pursue science and truth without fear of running afoul with the powerful.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Trump administration is now actively engaged in spreading the kind of information public health officials fought to correct. Both Trump and Kennedy have promoted a link between Tylenol and autism during pregnancy, despite a lack of evidence for it. Kennedy has used his bully pulpit to push baseless claims about immunizations and downplay the efficacy of the COVID-19 vaccine, particularly for children. And at a Senate hearing earlier this year, he spread misleading information about hepatitis B transmission."
+        },
+        {
+          "type": "paragraph",
+          "text": "When asked about the government’s shift on misinformation, HHS spokesperson Emily Hilliard said the department “will share accurate health information, explain its evidence, protect open debate, and reject government pressure to suppress speech. Americans deserve transparent answers grounded in gold-standard science.” She noted that the CDC continues to recommend vitamin K injections for newborns and has mounted an aggressive response to measles outbreaks across the country, claiming that the current health secretary has recommended vaccination as the most effective way to prevent the disease. She denied that the NIH had a list of banned terms and said federal research dollars should support work with measurable value."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kennedy, through his department, did not respond to ProPublica’s questions about his role in spreading misinformation. Neither the CDC nor the NIH responded to our direct questions through HHS. The White House also did not respond to questions about the administration’s dissemination of false health claims."
+        },
+        {
+          "type": "paragraph",
+          "text": "Misinformation experts have been stunned by the federal government’s reversal. Sander van der Linden, a professor of social psychology at the University of Cambridge who researches misinformation, worries that the current flood of falsehoods coming from the people in charge could permanently erode public trust."
+        },
+        {
+          "type": "paragraph",
+          "text": "Recent research supports that concern. According to a June survey, only half of American adults said they trusted health recommendations from the CDC, compared with 77% early last year. Most said government guidance was too steered by leaders’ personal beliefs. At the same time, the survey showed that support for childhood vaccination may be lessening."
+        },
+        {
+          "type": "paragraph",
+          "text": "Future administrations could resume programs like the ones that have been dismantled, van der Linden said, but “the more difficult part is undoing the damage in the public consciousness that’s being done. The longer it festers, the greater the damage and the more difficult it is to undo.”"
+        }
+      ],
+      "block_count": 60,
+      "paragraph_count": 57,
+      "heading_count": 2,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-09/01_propublica_2026-12-08_the-health-department-built-a-system-to-fight-misinformation-then-trump-dismantled-it.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-09/01_propublica_2026-12-08_the-health-department-built-a-system-to-fight-misinformation-then-trump-dismantled-it.json"
+    },
+    {
+      "title": "How gene-editing tech could make ultrarare diseases treatable",
+      "author": "Philip H. Iffland II",
+      "published": "2026-12-08",
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/how-gene-editing-tech-could-make-ultrarare-diseases-treatable/",
+      "word_count": 2020,
+      "body_markdown": "It was 2015, and I had just started a fellowship in the Temple University laboratory of Peter B. Crino, a world-renowned clinician-scientist studying rare genetic forms of epilepsy. My first few weeks in Crino’s lab were a whirlwind. One day I found myself in a small room on the top floor of the nonprofit Clinic for Special Children’s beautiful wood-beamed, Amish-built medical center outside Lancaster, Pa., where a team from the clinic and Crino were meeting with several Old Order Mennonite families impacted by pretzel syndrome, a rare neurological disorder found primarily in Plain Sect communities.\n\nI was completely out of my element, so I mostly sat at the back of the room trying not to be noticed. But I spoke with June, the mother of a child with pretzel syndrome—formally known as polyhydramnios, megalencephaly and symptomatic epilepsy, or PMSE—who told me about the seizures her daughter had every day and how the child would never learn to walk or talk or do most of the things children in her community did. She told me she wasn’t looking for a cure—she just wanted something to make her daughter’s life better. She said she hoped the work we were doing would bring a cure in the future.\n\nWhat I witnessed that day was, to me, a new way of caring for people living with rare diseases. In this approach, doctors, basic scientists, and patients and their families all work together to rapidly move therapies from the laboratory to the patients.\n\nPMSE is a rare and devastating neurodevelopmental disorder. Children with the syndrome have enlarged brains, severe medication-resistant epilepsy and intellectual disability, as well as skeletal deformities and malformed joints, which are why it came to be called pretzel syndrome. Premature death is common. Families were desperate for anything that would help improve the quality of their children’s lives.\n\nI listened as the researchers from the Clinic for Special Children described how they had uncovered the genetic mutation that causes PMSE: a deletion in the gene encoding a protein called STRADa, which is part of a crucial developmental and metabolic signaling pathway called the mechanistic target of rapamycin, or mTOR, pathway. Next Crino described how a student in his lab, Whitney E. Parker (now a neurosurgeon-scientist at the University of Maryland School of Medicine), developed a cell and mouse model to uncover the gene mutation’s impact on brain development.\n\nParker and colleagues discovered that losing STRADa caused the mTOR pathway to become hyperactive—a known trigger for some types of epilepsy. The lab and the Clinic for Special Children started a very small trial using the drug sirolimus (also known as rapamycin). Sirolimus is typically used during organ transplants to keep a patient’s immune cells from attacking the new organ, but Crino hypothesized that dampening mTOR activity in the brain could stop PMSE seizures and that sirolimus could achieve that effect. Amazingly, several of the patients in the trial had fewer seizures, and one parent noticed their child seemed to interact more with their family. For a disorder with no real treatment, this represented a huge improvement. These findings paved the way for larger trials in larger groups of people with similar disorders.\n\nPMSE is just one of thousands of known rare disorders. In the U.S., rare disorders are defined as those impacting fewer than 200,000 people nationwide; ultrarare disorders are those that affect fewer than 1 in 50,000 people. Some 10,000 known rare and ultrarare disorders affect more than 30 million people in the U.S. and more than 350 million people worldwide. Unfortunately, for more than 90 percent of rare diseases, no treatments have been approved by the U.S. Food and Drug Administration, and many of these illnesses are too rare for double-blind, placebo-controlled clinical trials to be feasible. This is where N -of-1 trials come in.\n\nWe are now in era where true precision gene editing and targeting are possible.\n\nWe are now in era where true precision gene editing and targeting are possible.\n\nBy the strictest definition, an N -of-1 trial is a clinical trial including a treatment phase and a placebo phase that is conducted on one person. More recently, however, the term has been applied to investigations in one person or a small group of people in which a novel therapeutic approach is deployed to treat a disease that would not be suitable for a large-scale randomized controlled trial.\n\nThese studies are increasingly feasible because of the massive increase in our ability to use advanced gene-sequencing techniques to detect and target disease-causing genetic mutations. Since 1995, researchers have discovered more than 1,000 genes that, when mutated, are associated with epilepsy. For many years our ability to target and fix those mutations lagged behind our ability to find them. But in the past several years technological advances such as antisense oligonucleotides, small interfering RNA (siRNAs), various types of CRISPR gene editing, and viral gene-delivery strategies have thrust us into an era where true precision gene editing and targeting are possible.\n\nEach of these tools works in its own way to change how cells function. Antisense oligonucleotides are short pieces of nucleic acids that can alter gene expression and the production of specific proteins. A siRNA uses a cell’s machinery to degrade messenger RNA and blocks the production of specific proteins. CRISPR can be used to either increase or decrease gene expression by targeting DNA directly. Viral gene-delivery strategies are currently used to provide functional genes to specific cells, but the next likely step is to use viral gene delivery to edit genes directly.\n\nAs advanced as these technologies are, the real power of N -of-1 individualized-medicine trials is found in the cross-collaboration among patients, health-care providers and scientists that enables us to move quickly from diagnosis to treatment. This is particularly true for ultrarare disorders. One genetic disorder I work on has six published cases, and I am the only person in the U.S. specifically funded to study it. This means I know many of the affected people personally. It is not uncommon to find me in a church basement collecting patient specimens or giving a lecture on recent findings to impacted individuals and their caregivers. Some projects I work on started as one might expect: a visit to a doctor’s office led to genetic testing, which resulted in a genetic diagnosis; the physician reached out to me to start a collaboration, and I went to meet the patient and collect samples to use in my lab. Others started with a phone call from a desperate family member who had read a paper that led them to me.\n\nThere are many rare disorders we either don’t understand well enough for an N -of-1 trial or don’t have the technology to treat, and in those cases “rapid” treatment still means years. In cases where the disease mechanism is known, however, potential treatments can be deployed quickly. Consider a 2025 N -of-1 trial to treat an infant, called KJ, with carbamoyl phosphate synthetase 1 deficiency. This disorder is an ultrarare error of metabolism that impacts the breakdown of ammonia created by amino acid metabolism. The buildup ultimately results in severe neurological complications and death. At the time, the only cure for KJ would have been a liver transplant, but many patients with his disease experience irreversible brain damage or die before the surgery is possible. To prevent this, physicians and scientists at Children’s Hospital of Philadelphia and several other U.S. universities and biotechnology companies designed a custom base-editing approach—a type of CRISPR gene editing that precisely edits one base pair in a gene—to correct KJ’s gene mutation, validated it through rigorous laboratory testing and then successfully delivered it to him with the approval of the FDA. All of this happened in approximately eight months. If it proves effective long-term, this N -of-1 study could have wide-reaching implications for other disorders in which patient-specific gene therapies can be validated and delivered rapidly.\n\nOne type of gene therapy has already made such a leap: antisense oligonucleotides (ASOs). In 2016 the FDA approved an ASO called nusinersen for a rare (but not N -of-1 rare) disorder called spinal muscular atrophy. In 2018 an N -of-1 trial was successfully conducted for an ASO to treat a patient with a neurodegenerative disorder known as Batten disease, and it caused a meaningful reduction in seizures. Since these initial successes, several companies and nonprofits have started making personalized ASO therapies for individuals with rare diseases. The most prominent of these is the n-Lorem Foundation, which was founded in 2020 with the goal of providing N -of-1 ASO therapies to people with “nano-rare” disorders free of charge. As of mid-2026, 240 patients had been accepted into the foundation’s program at a cost of approximately $1 million per patient for life—paid for by philanthropic donations and industry partnerships—and 50 patients had received therapies.\n\nAlthough N -of-1 trials have led to many success stories, we also have to ensure the ethical use of cutting-edge—sometimes untested—technologies and prioritize safety. Indeed, administration of ASO treatments has resulted in complications, including brain swelling, in several patients. N -of-1 trials in which the test drug is already FDA approved for another condition fall under “off-label” use—a common practice in medicine that is generally considered ethical. The greatest ethical complexity comes when an intervention hasn’t been proved safe in long-term human studies. The life-threatening nature of many rare disorders often precludes long-term safety trials. Instead novel interventions have to be rapidly validated in cellular systems and tested in small-animal and large-animal models. Computational models can also help scientists determine toxicity and off-target effects. At the same time, research institutions need to devise strategies for investigators to quickly obtain approval for therapeutics.\n\nWe have reached an inflection point in the rare-disorder community. Genetic diagnostics, drug repurposing and gene-editing technology will allow us to treat or manage an increasing number of rare disorders over time. The PubMed database shows 26 papers published in 2014 with “N -of-1” in the abstract or title. This year there were more than 140. My own lab’s work in this area continues to grow, and Crino and Parker are still close collaborators. In 2019 Crino founded the University of Maryland Clinical Center for Adults with Neurodevelopmental Disabilities and the Tuberous Sclerosis Complex Center of Maryland to address, in part, the unmet needs of people with rare neurodevelopmental disorders in the state, with the ultimate goal of moving their work toward N -of-1 trials.\n\nIn my lab, now at Nemours Children’s Hospital in Delaware, we are actively collaborating to repurpose mTOR inhibitors to treat genetic epilepsies. Another exciting area of research for us is a rare neurodevelopmental disorder, TANC2 -related disorder, for which the disease mechanism is unknown. Although the N -of-1 trial phase of this project is still a few years away, we are actively developing the gene-editing tools necessary to execute it. Our combination of clinical expertise and basic science labs puts us in an ideal position to carry out these kinds of trials.\n\nI often think about that day at the Clinic for Special Children and how a series of seemingly random events led me to an area of study that so few people used to be interested in but that is now at the forefront of biomedical research. Amid huge technological advances, the one thing that has remained the same is the patient-centered focus of this kind of work and how personal it can be for all involved. On the day I visited, I saw a quote hanging on a wall of the Clinic for Special Children, from physician D. Holmes Morton (the clinic’s co-founder), that summarizes this well: “Special children are not just interesting medical problems, subjects of grants and research. Nor should they be called burdens to their families and communities. They are children who need our help, and if we allow them to, they will teach us compassion. They are children who need our help, and if we allow them to, they will teach us love. If we come to know these children as we should, they will make us better scientists, better physicians, and thoughtful people.”",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "It was 2015, and I had just started a fellowship in the Temple University laboratory of Peter B. Crino, a world-renowned clinician-scientist studying rare genetic forms of epilepsy. My first few weeks in Crino’s lab were a whirlwind. One day I found myself in a small room on the top floor of the nonprofit Clinic for Special Children’s beautiful wood-beamed, Amish-built medical center outside Lancaster, Pa., where a team from the clinic and Crino were meeting with several Old Order Mennonite families impacted by pretzel syndrome, a rare neurological disorder found primarily in Plain Sect communities."
+        },
+        {
+          "type": "paragraph",
+          "text": "I was completely out of my element, so I mostly sat at the back of the room trying not to be noticed. But I spoke with June, the mother of a child with pretzel syndrome—formally known as polyhydramnios, megalencephaly and symptomatic epilepsy, or PMSE—who told me about the seizures her daughter had every day and how the child would never learn to walk or talk or do most of the things children in her community did. She told me she wasn’t looking for a cure—she just wanted something to make her daughter’s life better. She said she hoped the work we were doing would bring a cure in the future."
+        },
+        {
+          "type": "paragraph",
+          "text": "What I witnessed that day was, to me, a new way of caring for people living with rare diseases. In this approach, doctors, basic scientists, and patients and their families all work together to rapidly move therapies from the laboratory to the patients."
+        },
+        {
+          "type": "paragraph",
+          "text": "PMSE is a rare and devastating neurodevelopmental disorder. Children with the syndrome have enlarged brains, severe medication-resistant epilepsy and intellectual disability, as well as skeletal deformities and malformed joints, which are why it came to be called pretzel syndrome. Premature death is common. Families were desperate for anything that would help improve the quality of their children’s lives."
+        },
+        {
+          "type": "paragraph",
+          "text": "I listened as the researchers from the Clinic for Special Children described how they had uncovered the genetic mutation that causes PMSE: a deletion in the gene encoding a protein called STRADa, which is part of a crucial developmental and metabolic signaling pathway called the mechanistic target of rapamycin, or mTOR, pathway. Next Crino described how a student in his lab, Whitney E. Parker (now a neurosurgeon-scientist at the University of Maryland School of Medicine), developed a cell and mouse model to uncover the gene mutation’s impact on brain development."
+        },
+        {
+          "type": "paragraph",
+          "text": "Parker and colleagues discovered that losing STRADa caused the mTOR pathway to become hyperactive—a known trigger for some types of epilepsy. The lab and the Clinic for Special Children started a very small trial using the drug sirolimus (also known as rapamycin). Sirolimus is typically used during organ transplants to keep a patient’s immune cells from attacking the new organ, but Crino hypothesized that dampening mTOR activity in the brain could stop PMSE seizures and that sirolimus could achieve that effect. Amazingly, several of the patients in the trial had fewer seizures, and one parent noticed their child seemed to interact more with their family. For a disorder with no real treatment, this represented a huge improvement. These findings paved the way for larger trials in larger groups of people with similar disorders."
+        },
+        {
+          "type": "paragraph",
+          "text": "PMSE is just one of thousands of known rare disorders. In the U.S., rare disorders are defined as those impacting fewer than 200,000 people nationwide; ultrarare disorders are those that affect fewer than 1 in 50,000 people. Some 10,000 known rare and ultrarare disorders affect more than 30 million people in the U.S. and more than 350 million people worldwide. Unfortunately, for more than 90 percent of rare diseases, no treatments have been approved by the U.S. Food and Drug Administration, and many of these illnesses are too rare for double-blind, placebo-controlled clinical trials to be feasible. This is where N -of-1 trials come in."
+        },
+        {
+          "type": "quote",
+          "text": "We are now in era where true precision gene editing and targeting are possible."
+        },
+        {
+          "type": "paragraph",
+          "text": "We are now in era where true precision gene editing and targeting are possible."
+        },
+        {
+          "type": "paragraph",
+          "text": "By the strictest definition, an N -of-1 trial is a clinical trial including a treatment phase and a placebo phase that is conducted on one person. More recently, however, the term has been applied to investigations in one person or a small group of people in which a novel therapeutic approach is deployed to treat a disease that would not be suitable for a large-scale randomized controlled trial."
+        },
+        {
+          "type": "paragraph",
+          "text": "These studies are increasingly feasible because of the massive increase in our ability to use advanced gene-sequencing techniques to detect and target disease-causing genetic mutations. Since 1995, researchers have discovered more than 1,000 genes that, when mutated, are associated with epilepsy. For many years our ability to target and fix those mutations lagged behind our ability to find them. But in the past several years technological advances such as antisense oligonucleotides, small interfering RNA (siRNAs), various types of CRISPR gene editing, and viral gene-delivery strategies have thrust us into an era where true precision gene editing and targeting are possible."
+        },
+        {
+          "type": "paragraph",
+          "text": "Each of these tools works in its own way to change how cells function. Antisense oligonucleotides are short pieces of nucleic acids that can alter gene expression and the production of specific proteins. A siRNA uses a cell’s machinery to degrade messenger RNA and blocks the production of specific proteins. CRISPR can be used to either increase or decrease gene expression by targeting DNA directly. Viral gene-delivery strategies are currently used to provide functional genes to specific cells, but the next likely step is to use viral gene delivery to edit genes directly."
+        },
+        {
+          "type": "paragraph",
+          "text": "As advanced as these technologies are, the real power of N -of-1 individualized-medicine trials is found in the cross-collaboration among patients, health-care providers and scientists that enables us to move quickly from diagnosis to treatment. This is particularly true for ultrarare disorders. One genetic disorder I work on has six published cases, and I am the only person in the U.S. specifically funded to study it. This means I know many of the affected people personally. It is not uncommon to find me in a church basement collecting patient specimens or giving a lecture on recent findings to impacted individuals and their caregivers. Some projects I work on started as one might expect: a visit to a doctor’s office led to genetic testing, which resulted in a genetic diagnosis; the physician reached out to me to start a collaboration, and I went to meet the patient and collect samples to use in my lab. Others started with a phone call from a desperate family member who had read a paper that led them to me."
+        },
+        {
+          "type": "paragraph",
+          "text": "There are many rare disorders we either don’t understand well enough for an N -of-1 trial or don’t have the technology to treat, and in those cases “rapid” treatment still means years. In cases where the disease mechanism is known, however, potential treatments can be deployed quickly. Consider a 2025 N -of-1 trial to treat an infant, called KJ, with carbamoyl phosphate synthetase 1 deficiency. This disorder is an ultrarare error of metabolism that impacts the breakdown of ammonia created by amino acid metabolism. The buildup ultimately results in severe neurological complications and death. At the time, the only cure for KJ would have been a liver transplant, but many patients with his disease experience irreversible brain damage or die before the surgery is possible. To prevent this, physicians and scientists at Children’s Hospital of Philadelphia and several other U.S. universities and biotechnology companies designed a custom base-editing approach—a type of CRISPR gene editing that precisely edits one base pair in a gene—to correct KJ’s gene mutation, validated it through rigorous laboratory testing and then successfully delivered it to him with the approval of the FDA. All of this happened in approximately eight months. If it proves effective long-term, this N -of-1 study could have wide-reaching implications for other disorders in which patient-specific gene therapies can be validated and delivered rapidly."
+        },
+        {
+          "type": "paragraph",
+          "text": "One type of gene therapy has already made such a leap: antisense oligonucleotides (ASOs). In 2016 the FDA approved an ASO called nusinersen for a rare (but not N -of-1 rare) disorder called spinal muscular atrophy. In 2018 an N -of-1 trial was successfully conducted for an ASO to treat a patient with a neurodegenerative disorder known as Batten disease, and it caused a meaningful reduction in seizures. Since these initial successes, several companies and nonprofits have started making personalized ASO therapies for individuals with rare diseases. The most prominent of these is the n-Lorem Foundation, which was founded in 2020 with the goal of providing N -of-1 ASO therapies to people with “nano-rare” disorders free of charge. As of mid-2026, 240 patients had been accepted into the foundation’s program at a cost of approximately $1 million per patient for life—paid for by philanthropic donations and industry partnerships—and 50 patients had received therapies."
+        },
+        {
+          "type": "paragraph",
+          "text": "Although N -of-1 trials have led to many success stories, we also have to ensure the ethical use of cutting-edge—sometimes untested—technologies and prioritize safety. Indeed, administration of ASO treatments has resulted in complications, including brain swelling, in several patients. N -of-1 trials in which the test drug is already FDA approved for another condition fall under “off-label” use—a common practice in medicine that is generally considered ethical. The greatest ethical complexity comes when an intervention hasn’t been proved safe in long-term human studies. The life-threatening nature of many rare disorders often precludes long-term safety trials. Instead novel interventions have to be rapidly validated in cellular systems and tested in small-animal and large-animal models. Computational models can also help scientists determine toxicity and off-target effects. At the same time, research institutions need to devise strategies for investigators to quickly obtain approval for therapeutics."
+        },
+        {
+          "type": "paragraph",
+          "text": "We have reached an inflection point in the rare-disorder community. Genetic diagnostics, drug repurposing and gene-editing technology will allow us to treat or manage an increasing number of rare disorders over time. The PubMed database shows 26 papers published in 2014 with “N -of-1” in the abstract or title. This year there were more than 140. My own lab’s work in this area continues to grow, and Crino and Parker are still close collaborators. In 2019 Crino founded the University of Maryland Clinical Center for Adults with Neurodevelopmental Disabilities and the Tuberous Sclerosis Complex Center of Maryland to address, in part, the unmet needs of people with rare neurodevelopmental disorders in the state, with the ultimate goal of moving their work toward N -of-1 trials."
+        },
+        {
+          "type": "paragraph",
+          "text": "In my lab, now at Nemours Children’s Hospital in Delaware, we are actively collaborating to repurpose mTOR inhibitors to treat genetic epilepsies. Another exciting area of research for us is a rare neurodevelopmental disorder, TANC2 -related disorder, for which the disease mechanism is unknown. Although the N -of-1 trial phase of this project is still a few years away, we are actively developing the gene-editing tools necessary to execute it. Our combination of clinical expertise and basic science labs puts us in an ideal position to carry out these kinds of trials."
+        },
+        {
+          "type": "paragraph",
+          "text": "I often think about that day at the Clinic for Special Children and how a series of seemingly random events led me to an area of study that so few people used to be interested in but that is now at the forefront of biomedical research. Amid huge technological advances, the one thing that has remained the same is the patient-centered focus of this kind of work and how personal it can be for all involved. On the day I visited, I saw a quote hanging on a wall of the Clinic for Special Children, from physician D. Holmes Morton (the clinic’s co-founder), that summarizes this well: “Special children are not just interesting medical problems, subjects of grants and research. Nor should they be called burdens to their families and communities. They are children who need our help, and if we allow them to, they will teach us compassion. They are children who need our help, and if we allow them to, they will teach us love. If we come to know these children as we should, they will make us better scientists, better physicians, and thoughtful people.”"
+        }
+      ],
+      "block_count": 19,
+      "paragraph_count": 18,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-09/02_scientific-american_2026-12-08_how-gene-editing-tech-could-make-ultrarare-diseases-treatable.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-09/02_scientific-american_2026-12-08_how-gene-editing-tech-could-make-ultrarare-diseases-treatable.json"
+    },
+    {
+      "title": "Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?",
+      "author": "Joel Sams",
+      "published": "2026-12-03",
+      "source": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/",
+      "word_count": 2330,
+      "body_markdown": "A century ago, the 11-day disappearance of Agatha Christie unfolded just like one of the English author’s own best-selling mystery novels.\n\nOn December 3, 1926, Christie kissed her daughter goodnight; climbed into her Morris Cowley automobile; and left her home in Sunningdale, a village in the ceremonial English county of Berkshire. The next morning, authorities found the car halfway down a grassy slope at Newlands Corner, near Guildford, about 15 miles away. The vehicle was “well off the main road,” with its headlights still on and its hood thrown into the bushes, a police report noted.\n\nInside the car, officers recovered a fur coat, a suitcase and Christie’s driver’s license. What they didn’t find was the driver—and no one would for another ten days.\n\nSpeculation burned through the media as thousands of police officers and volunteers searched for the missing writer. Detective novelists Arthur Conan Doyle and Dorothy L. Sayers assisted with the search, and the Daily News offered a £100 reward for information that aided Christie’s recovery.\n\nOn December 12, two men reported their suspicion that Christie was staying at the Swan Hydropathic Hotel in Harrogate, North Yorkshire, more than 200 miles north of Guildford. She was checked in as Teresa Neele, borrowing the last name of the woman with whom her then-husband, Archibald (better known as Archie), was having an affair. She claimed to have lost her memory. Brought to Harrogate on December 14 to identify his wife, Archie confirmed that Teresa and Christie were one and the same, bringing the official disappearance to a close and launching a vicious round of fresh scrutiny.\n\nCommentators of the day and some of Christie’s biographers since have speculated that she intended to punish her husband or even to frame him for murder. Others have pointed out that the resulting media attention turned Christie, who was already a best-selling author, into a true celebrity.\n\nA century later, Christie’s disappearance continues to fascinate readers and biographers alike. More than a historical curiosity, the episode provides clues regarding the psychology of an intractably private author and opens a window into the world she inhabited.\n\nThe disappearance “casts a shadow, positive or negative, over everything that follows,” says Gill Plain, a literary scholar at the University of St. Andrews in Scotland and the author of Agatha Christie: A Very Short Introduction. “But she’s a really evasive writer. She has a particular skill at confounding your expectations and assumptions.”\n\n## The “great rupture of 1926”\n\nKnown today as the best-selling fiction author of all time, Christie wrote 66 detective novels and 14 short story collections, including titles like And Then There Were None, Murder on the Orient Express and Death on the Nile. She was the creator of the beloved characters Hercule Poirot and Miss Marple, and her work has been adapted hundreds of times for film, television and theater. June 1926 marked the publication of her sixth novel, The Murder of Roger Ackroyd, which was so popular that a second printing was ordered just a few weeks after the initial release.\n\nBut 1926 was also a year of loss. Christie’s mother, Clara Miller, died that April. Toward the end of the year, Archie announced that he’d been having an affair with a woman named Nancy Neele and asked for a divorce. By December 3, Christie had reached a breaking point.\n\n“I left home that night in a state of high nervous strain, with the intention of doing something desperate,” Christie told the Daily Mail in 1928. “I drove in my car over the crest of the Downs in the direction of a quarry. The car struck something, and I was flung against the steering wheel and injured my chest and my head. I was dazed by the blow and lost my memory.”\n\nChristie’s actions following the crash and her true state of mind over the following days are contested. Experts have offered varying theories: Authorized biographer Janet Morgan accepts the possibility of amnesia, for example, while Jared Cade, author of Agatha Christie and the 11 Missing Days, frames the disappearance as a “deliberately staged” act of vengeance that spun out of control.\n\nWhat’s clear, however, is that public scrutiny—both during and after Christie’s disappearance—was relentless.\n\n“Through the dark years of 1927 and 1928, she became the person she would not otherwise have been,” author Laura Thompson writes in Agatha Christie: An English Mystery. “She became a writer. Her dreams became her work, and her work became everything. … It was the way to survive the great rupture of 1926: either that or go under.”\n\n## Two steps forward, one step back\n\nThanks to a combination of gender stereotypes, market incentives and the timeless human appetite for a good scandal, Christie’s private pain became a matter of public obsession.\n\n“As late as February 1928, Agatha’s disappearance was still in the news, her behavior having become a byword for duplicitous conduct,” writes Thompson, who is also the author of a recently published account of the disappearance.\n\nThe market was partly to blame. In the 1920s, the United Kingdom had more newspaper readers per capita than almost any other country in the world, says Adrian Bingham, a historian at England’s University of Sheffield. Between World War I and World War II, the national popular press sought to reach working-class audiences, creating an intensely competitive media environment. In the popular press—typified by the Daily Mail, the Daily Express and the Daily Mirror—the race for headlines could outrun ethical concerns.\n\n“This is where there’s a sort of difference to, say, the U.S. environment, where there are fairly entrenched notions of objectivity,” Bingham says. “There’s a set of ethical commitments to journalism, whereas on the popular end of the newspaper market, it’s absolutely about competition. It’s about getting the story.”\n\nFor British journalists, Christie’s disappearance was impossible to resist, conjuring up headlines like “‘Mystery Novelist Disappears in Own Mystery,’ that sort of thing,” Bingham explains. “Christie was not really a household name at that point in time, but the story is so good that you don’t need that level of fame to make the story.”\n\nHistorian Lucy Worsley, author of Agatha Christie: An Elusive Woman, says that reader appetite for salacious stories drove newspaper coverage of what was essentially a personal tragedy. But she also believes that Christie faced additional scrutiny as a woman in the public eye.\n\n“There were quite a lot of reasons in 1926 why it might have seemed appropriate to put her back in her box,” Worsley says. “She’d been very successful. She’d broken boundaries. She had been a woman in a man’s world. … There’s this great sort of two steps forward for women in the early 1920s, and then every time that that happens, there’s a backlash, and it’s one step back again.”\n\nEloise Moss, a historian at the University of Manchester in England, points out that the breakdown of a marriage would have exacted great social costs for a woman in Christie’s position.\n\n“This is a woman who was not born in the interwar period,” Moss says. “This is a woman from a much older family background, where having lost a husband to an extramarital affair would have been deeply embarrassing. It’s the sort of thing that, for her mother’s generation, would have caused social ostracism. Times were changing in the 1920s, but things don’t change that fast.”\n\nMoss, the author of a cultural history of hotels in Britain, also highlights the role of the Hydropathic Hotel—now the Old Swan Hotel—in Christie’s construction of a new identity as Mrs. Teresa Neele.\n\n“She was no longer the well-behaved wife and mother,” Moss says. “Her story fits in with my overall analysis of hotels in that period, as spaces in which guests could test out different versions of themselves, a different version of what it meant to be a woman in the modern period.”\n\n## Loss of memory\n\nThe Christie family’s official explanation for the novelist’s disappearance was loss of memory—a version of events that took root almost immediately.\n\nPolice had called Archie on December 14 to tell him they suspected his wife was staying at the Hydropathic Hotel. He arrived in North Yorkshire that evening and “took up a position in the lounge” where he could look for her unobserved, according to the London Times.\n\nAfter the couple came face to face, the hotel’s manager reported that Christie “only seemed to regard [Archie] as an acquaintance whose identity she could not quite fix.”\n\nArchie, for his part, confirmed his wife’s identity to a reporter. He added, “She has suffered from the most complete loss of memory, and I do not think she knows who she is. … I am hoping to take her to London tomorrow to see a doctor.”\n\nHotel staff had long suspected Christie’s true identity, but decorum at the time discouraged disclosing such revelations to authorities. As news spread that the missing novelist was alive, if not quite well, public opinion soured. Experts cast doubt on her loss-of-memory claim; a member of Parliament called the disappearance a “cruel hoax” and demanded an account of what the search had cost the government. (The reported number was modest: just £12 and 10 shillings, or roughly $910 today).\n\nAfter her return, two doctors diagnosed Christie with “unquestionably genuine loss of memory.” The author agreed to see a psychiatrist, who helped her recover her memories “of much that had occurred,” Morgan writes in her authorized biography, which draws on correspondence and family interviews to fill in the gaps between the car crash on December 3 and Christie’s identification in Harrogate on December 14.\n\nIt’s impossible to say with certainty what Christie experienced 100 years ago, but advances in neuroscience have shed new light on memory disorders, including the kind of amnesia that the novelist described. Her reported symptoms are similar to dissociative amnesia, also known as psychogenic amnesia, which is clinically defined as the “inability to recall important autobiographical information, typically of a traumatic or stressful nature, that is inconsistent with ordinary forgetting.”\n\n“Unlike at the time, when [Christie] was being judged by her peers and people that she knew, we now know that the scientific evidence supports the existence of a phenomenon like this,” says Michael Anderson, a memory researcher at the University of Cambridge in England. “It occurs, and to highly credible people with a range of backgrounds. I think this recommends that we look back with some sympathy to her and think that this could have been a real thing.”\n\nAnderson supervised doctoral research by Laura Marsh, a psychologist who studied people experiencing dissociative amnesia. Her work aimed to test the theory that dissociative amnesia is “an inhibitory kind of shutdown response in the face of overwhelming stress,” she says.\n\nWhat Marsh found supported the theory. Subjects were shown reminders from the time period they had forgotten—the “amnesic window”—as well as time periods they remembered and stimuli they had never encountered before.\n\nWhen subjects saw reminders from the era they had forgotten, researchers observed engagement of the prefrontal region of the brain, which was “actively inhibiting, or kind of shutting down, the hippocampus,” the area of the brain responsible for memory and learning, Marsh says.\n\n“This is evidence that people are involuntarily engaging this suppression mechanism,” Anderson says. “We think that what’s happening is that they’re recruiting this process spontaneously and suppressing the hippocampus, and they genuinely feel as though they don’t remember, because they’re interrupting the remembering process themselves.”\n\nDissociative amnesia is a well-documented phenomenon, but it’s also extremely rare, which Anderson says contributes to skepticism when people claim to have lost their memories.\n\n“It’s not a once-in-a-lifetime thing, but it’s rare enough that the overwhelming majority of people will never have encountered somebody like this,” Anderson explains. “So you look at that and you think, ‘I can’t imagine that ever happening. If those events happened to me, I would remember it. So I don’t believe them.’”\n\n## An unfinished portrait\n\nAlready reserved by nature, Christie became “quite obsessed with privacy” following the events of 1926, says Plain, the literary scholar from the University of St. Andrews. “She doesn’t like to give interviews. She controls access to her photos.”\n\nAlthough she remained tight-lipped about her personal life, Christie revisited the events of 1926 throughout her career. Plain points to the novel Unfinished Portrait, written in 1934 under the pseudonym Mary Westmacott.\n\n“People don’t know at that point who Westmacott is, and it really does work through the psychology of the disappearance,” Plain says. “We have a depiction of breakdown very similar to what people think happened to Christie—the abrupt departure, memory loss. We have the death of the mother. We have the breakdown of the marriage. It’s all there.”\n\nIn one of the novel’s opening scenes, the narrator consoles a young woman who is contemplating suicide.\n\n“I’ve known that blinding despair that can only see one way out—and I tell you, child—that it passes,” he says. “Grief doesn’t last forever. Nothing lasts. There is only one true consoler and healer—time. Give time its chance.”\n\nStill, Plain cautions against reading too much between the lines: “You can pick up one book and say, ‘Christie believes this,’ and then you pick up the next book, and you say, ‘Oh no, obviously she doesn’t.’”\n\nChristie’s evasiveness has stymied biographers, too. Worsley highlights the challenge of writing about someone who tried, during her lifetime, to avoid the public eye.\n\n“I’d love to know if I’m correct in reading her life as an extended effort to stop me from knowing all that much about her,” Worsley says. “I think she was really trying to protect and to insulate herself from people like me.”\n\nBut while many of the circumstances and interpretations of Christie’s 1926 disappearance remain unresolved, Worsley believes the right answer is also the simplest.\n\n“I would tell [Christie] that, in 1926, I believe her—as simple as that,” Worsley says. “She told the world what happened, and the world didn’t believe her. But I do.”",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A century ago, the 11-day disappearance of Agatha Christie unfolded just like one of the English author’s own best-selling mystery novels."
+        },
+        {
+          "type": "paragraph",
+          "text": "On December 3, 1926, Christie kissed her daughter goodnight; climbed into her Morris Cowley automobile; and left her home in Sunningdale, a village in the ceremonial English county of Berkshire. The next morning, authorities found the car halfway down a grassy slope at Newlands Corner, near Guildford, about 15 miles away. The vehicle was “well off the main road,” with its headlights still on and its hood thrown into the bushes, a police report noted."
+        },
+        {
+          "type": "paragraph",
+          "text": "Inside the car, officers recovered a fur coat, a suitcase and Christie’s driver’s license. What they didn’t find was the driver—and no one would for another ten days."
+        },
+        {
+          "type": "paragraph",
+          "text": "Speculation burned through the media as thousands of police officers and volunteers searched for the missing writer. Detective novelists Arthur Conan Doyle and Dorothy L. Sayers assisted with the search, and the Daily News offered a £100 reward for information that aided Christie’s recovery."
+        },
+        {
+          "type": "paragraph",
+          "text": "On December 12, two men reported their suspicion that Christie was staying at the Swan Hydropathic Hotel in Harrogate, North Yorkshire, more than 200 miles north of Guildford. She was checked in as Teresa Neele, borrowing the last name of the woman with whom her then-husband, Archibald (better known as Archie), was having an affair. She claimed to have lost her memory. Brought to Harrogate on December 14 to identify his wife, Archie confirmed that Teresa and Christie were one and the same, bringing the official disappearance to a close and launching a vicious round of fresh scrutiny."
+        },
+        {
+          "type": "paragraph",
+          "text": "Commentators of the day and some of Christie’s biographers since have speculated that she intended to punish her husband or even to frame him for murder. Others have pointed out that the resulting media attention turned Christie, who was already a best-selling author, into a true celebrity."
+        },
+        {
+          "type": "paragraph",
+          "text": "A century later, Christie’s disappearance continues to fascinate readers and biographers alike. More than a historical curiosity, the episode provides clues regarding the psychology of an intractably private author and opens a window into the world she inhabited."
+        },
+        {
+          "type": "paragraph",
+          "text": "The disappearance “casts a shadow, positive or negative, over everything that follows,” says Gill Plain, a literary scholar at the University of St. Andrews in Scotland and the author of Agatha Christie: A Very Short Introduction. “But she’s a really evasive writer. She has a particular skill at confounding your expectations and assumptions.”"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The “great rupture of 1926”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Known today as the best-selling fiction author of all time, Christie wrote 66 detective novels and 14 short story collections, including titles like And Then There Were None, Murder on the Orient Express and Death on the Nile. She was the creator of the beloved characters Hercule Poirot and Miss Marple, and her work has been adapted hundreds of times for film, television and theater. June 1926 marked the publication of her sixth novel, The Murder of Roger Ackroyd, which was so popular that a second printing was ordered just a few weeks after the initial release."
+        },
+        {
+          "type": "paragraph",
+          "text": "But 1926 was also a year of loss. Christie’s mother, Clara Miller, died that April. Toward the end of the year, Archie announced that he’d been having an affair with a woman named Nancy Neele and asked for a divorce. By December 3, Christie had reached a breaking point."
+        },
+        {
+          "type": "paragraph",
+          "text": "“I left home that night in a state of high nervous strain, with the intention of doing something desperate,” Christie told the Daily Mail in 1928. “I drove in my car over the crest of the Downs in the direction of a quarry. The car struck something, and I was flung against the steering wheel and injured my chest and my head. I was dazed by the blow and lost my memory.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Christie’s actions following the crash and her true state of mind over the following days are contested. Experts have offered varying theories: Authorized biographer Janet Morgan accepts the possibility of amnesia, for example, while Jared Cade, author of Agatha Christie and the 11 Missing Days, frames the disappearance as a “deliberately staged” act of vengeance that spun out of control."
+        },
+        {
+          "type": "paragraph",
+          "text": "What’s clear, however, is that public scrutiny—both during and after Christie’s disappearance—was relentless."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Through the dark years of 1927 and 1928, she became the person she would not otherwise have been,” author Laura Thompson writes in Agatha Christie: An English Mystery. “She became a writer. Her dreams became her work, and her work became everything. … It was the way to survive the great rupture of 1926: either that or go under.”"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Two steps forward, one step back"
+        },
+        {
+          "type": "paragraph",
+          "text": "Thanks to a combination of gender stereotypes, market incentives and the timeless human appetite for a good scandal, Christie’s private pain became a matter of public obsession."
+        },
+        {
+          "type": "paragraph",
+          "text": "“As late as February 1928, Agatha’s disappearance was still in the news, her behavior having become a byword for duplicitous conduct,” writes Thompson, who is also the author of a recently published account of the disappearance."
+        },
+        {
+          "type": "paragraph",
+          "text": "The market was partly to blame. In the 1920s, the United Kingdom had more newspaper readers per capita than almost any other country in the world, says Adrian Bingham, a historian at England’s University of Sheffield. Between World War I and World War II, the national popular press sought to reach working-class audiences, creating an intensely competitive media environment. In the popular press—typified by the Daily Mail, the Daily Express and the Daily Mirror—the race for headlines could outrun ethical concerns."
+        },
+        {
+          "type": "paragraph",
+          "text": "“This is where there’s a sort of difference to, say, the U.S. environment, where there are fairly entrenched notions of objectivity,” Bingham says. “There’s a set of ethical commitments to journalism, whereas on the popular end of the newspaper market, it’s absolutely about competition. It’s about getting the story.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "For British journalists, Christie’s disappearance was impossible to resist, conjuring up headlines like “‘Mystery Novelist Disappears in Own Mystery,’ that sort of thing,” Bingham explains. “Christie was not really a household name at that point in time, but the story is so good that you don’t need that level of fame to make the story.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Historian Lucy Worsley, author of Agatha Christie: An Elusive Woman, says that reader appetite for salacious stories drove newspaper coverage of what was essentially a personal tragedy. But she also believes that Christie faced additional scrutiny as a woman in the public eye."
+        },
+        {
+          "type": "paragraph",
+          "text": "“There were quite a lot of reasons in 1926 why it might have seemed appropriate to put her back in her box,” Worsley says. “She’d been very successful. She’d broken boundaries. She had been a woman in a man’s world. … There’s this great sort of two steps forward for women in the early 1920s, and then every time that that happens, there’s a backlash, and it’s one step back again.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Eloise Moss, a historian at the University of Manchester in England, points out that the breakdown of a marriage would have exacted great social costs for a woman in Christie’s position."
+        },
+        {
+          "type": "paragraph",
+          "text": "“This is a woman who was not born in the interwar period,” Moss says. “This is a woman from a much older family background, where having lost a husband to an extramarital affair would have been deeply embarrassing. It’s the sort of thing that, for her mother’s generation, would have caused social ostracism. Times were changing in the 1920s, but things don’t change that fast.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Moss, the author of a cultural history of hotels in Britain, also highlights the role of the Hydropathic Hotel—now the Old Swan Hotel—in Christie’s construction of a new identity as Mrs. Teresa Neele."
+        },
+        {
+          "type": "paragraph",
+          "text": "“She was no longer the well-behaved wife and mother,” Moss says. “Her story fits in with my overall analysis of hotels in that period, as spaces in which guests could test out different versions of themselves, a different version of what it meant to be a woman in the modern period.”"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Loss of memory"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Christie family’s official explanation for the novelist’s disappearance was loss of memory—a version of events that took root almost immediately."
+        },
+        {
+          "type": "paragraph",
+          "text": "Police had called Archie on December 14 to tell him they suspected his wife was staying at the Hydropathic Hotel. He arrived in North Yorkshire that evening and “took up a position in the lounge” where he could look for her unobserved, according to the London Times."
+        },
+        {
+          "type": "paragraph",
+          "text": "After the couple came face to face, the hotel’s manager reported that Christie “only seemed to regard [Archie] as an acquaintance whose identity she could not quite fix.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Archie, for his part, confirmed his wife’s identity to a reporter. He added, “She has suffered from the most complete loss of memory, and I do not think she knows who she is. … I am hoping to take her to London tomorrow to see a doctor.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hotel staff had long suspected Christie’s true identity, but decorum at the time discouraged disclosing such revelations to authorities. As news spread that the missing novelist was alive, if not quite well, public opinion soured. Experts cast doubt on her loss-of-memory claim; a member of Parliament called the disappearance a “cruel hoax” and demanded an account of what the search had cost the government. (The reported number was modest: just £12 and 10 shillings, or roughly $910 today)."
+        },
+        {
+          "type": "paragraph",
+          "text": "After her return, two doctors diagnosed Christie with “unquestionably genuine loss of memory.” The author agreed to see a psychiatrist, who helped her recover her memories “of much that had occurred,” Morgan writes in her authorized biography, which draws on correspondence and family interviews to fill in the gaps between the car crash on December 3 and Christie’s identification in Harrogate on December 14."
+        },
+        {
+          "type": "paragraph",
+          "text": "It’s impossible to say with certainty what Christie experienced 100 years ago, but advances in neuroscience have shed new light on memory disorders, including the kind of amnesia that the novelist described. Her reported symptoms are similar to dissociative amnesia, also known as psychogenic amnesia, which is clinically defined as the “inability to recall important autobiographical information, typically of a traumatic or stressful nature, that is inconsistent with ordinary forgetting.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Unlike at the time, when [Christie] was being judged by her peers and people that she knew, we now know that the scientific evidence supports the existence of a phenomenon like this,” says Michael Anderson, a memory researcher at the University of Cambridge in England. “It occurs, and to highly credible people with a range of backgrounds. I think this recommends that we look back with some sympathy to her and think that this could have been a real thing.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Anderson supervised doctoral research by Laura Marsh, a psychologist who studied people experiencing dissociative amnesia. Her work aimed to test the theory that dissociative amnesia is “an inhibitory kind of shutdown response in the face of overwhelming stress,” she says."
+        },
+        {
+          "type": "paragraph",
+          "text": "What Marsh found supported the theory. Subjects were shown reminders from the time period they had forgotten—the “amnesic window”—as well as time periods they remembered and stimuli they had never encountered before."
+        },
+        {
+          "type": "paragraph",
+          "text": "When subjects saw reminders from the era they had forgotten, researchers observed engagement of the prefrontal region of the brain, which was “actively inhibiting, or kind of shutting down, the hippocampus,” the area of the brain responsible for memory and learning, Marsh says."
+        },
+        {
+          "type": "paragraph",
+          "text": "“This is evidence that people are involuntarily engaging this suppression mechanism,” Anderson says. “We think that what’s happening is that they’re recruiting this process spontaneously and suppressing the hippocampus, and they genuinely feel as though they don’t remember, because they’re interrupting the remembering process themselves.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Dissociative amnesia is a well-documented phenomenon, but it’s also extremely rare, which Anderson says contributes to skepticism when people claim to have lost their memories."
+        },
+        {
+          "type": "paragraph",
+          "text": "“It’s not a once-in-a-lifetime thing, but it’s rare enough that the overwhelming majority of people will never have encountered somebody like this,” Anderson explains. “So you look at that and you think, ‘I can’t imagine that ever happening. If those events happened to me, I would remember it. So I don’t believe them.’”"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "An unfinished portrait"
+        },
+        {
+          "type": "paragraph",
+          "text": "Already reserved by nature, Christie became “quite obsessed with privacy” following the events of 1926, says Plain, the literary scholar from the University of St. Andrews. “She doesn’t like to give interviews. She controls access to her photos.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Although she remained tight-lipped about her personal life, Christie revisited the events of 1926 throughout her career. Plain points to the novel Unfinished Portrait, written in 1934 under the pseudonym Mary Westmacott."
+        },
+        {
+          "type": "paragraph",
+          "text": "“People don’t know at that point who Westmacott is, and it really does work through the psychology of the disappearance,” Plain says. “We have a depiction of breakdown very similar to what people think happened to Christie—the abrupt departure, memory loss. We have the death of the mother. We have the breakdown of the marriage. It’s all there.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "In one of the novel’s opening scenes, the narrator consoles a young woman who is contemplating suicide."
+        },
+        {
+          "type": "paragraph",
+          "text": "“I’ve known that blinding despair that can only see one way out—and I tell you, child—that it passes,” he says. “Grief doesn’t last forever. Nothing lasts. There is only one true consoler and healer—time. Give time its chance.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Still, Plain cautions against reading too much between the lines: “You can pick up one book and say, ‘Christie believes this,’ and then you pick up the next book, and you say, ‘Oh no, obviously she doesn’t.’”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Christie’s evasiveness has stymied biographers, too. Worsley highlights the challenge of writing about someone who tried, during her lifetime, to avoid the public eye."
+        },
+        {
+          "type": "paragraph",
+          "text": "“I’d love to know if I’m correct in reading her life as an extended effort to stop me from knowing all that much about her,” Worsley says. “I think she was really trying to protect and to insulate herself from people like me.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "But while many of the circumstances and interpretations of Christie’s 1926 disappearance remain unresolved, Worsley believes the right answer is also the simplest."
+        },
+        {
+          "type": "paragraph",
+          "text": "“I would tell [Christie] that, in 1926, I believe her—as simple as that,” Worsley says. “She told the world what happened, and the world didn’t believe her. But I do.”"
+        }
+      ],
+      "block_count": 53,
+      "paragraph_count": 49,
+      "heading_count": 4,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-09/03_smithsonian-magazine_2026-12-03_agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-09/03_smithsonian-magazine_2026-12-03_agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing.json"
+    },
+    {
+      "title": "Dutch Elm Disease Virtually Wiped Out America's Most Iconic Tree. Now, Scientists Are Engineering a Comeback for the Beloved Species",
+      "author": "Sal Vaglica",
+      "published": "2026-11-20",
+      "source": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/innovation/dutch-elm-disease-virtually-wiped-out-americas-most-iconic-tree-now-scientists-are-engineering-a-comeback-for-the-beloved-species-180989899/",
+      "word_count": 2082,
+      "body_markdown": "In some ways, Leila Wilson’s idyllic relationship with the American elm is a familiar story. “We had a big elm on the hill of our driveway that we put a tire swing on when I was a kid,” says the U.S. Forest Service research ecologist, recalling her childhood home outside of New Haven, which is known as Elm City. Countless grandparents have a similar story to tell. What’s unique about Wilson’s recollection is the timing. Her childhood memories date back to the 1980s, and by then millions of American elms were gone—already felled by a fungus.\n\nWilson’s father, a forester, understood the significance of the family tree, which still stands. When she was in high school, he told her about the U.S. Department of Agriculture’s elm program in central Ohio, where researchers still fight Dutch elm disease—the office where she now works.\n\nThis summer, Wilson and her team, armed with vials of the fungus, laid the groundwork for significant breakthroughs by killing healthy elms. If the science holds—and with a little luck—researchers could identify more than two dozen genetically diverse American elms in the next few years to help restore forests. The USDA has been working toward this goal since it began screening elms for disease resistance around 1937; a genetically diverse population could better withstand Dutch elm disease and other future threats. Most homeowners don’t realize disease-resistant elms are already available, but this research could give the USDA its widest selection yet for restoring forests. Some of the trees may eventually reach nurseries for homeowners to plant.\n\n## How the American elm became symbolic\n\nFrom the mid-1800s into the early 1900s, Americans planted millions of elms along streets and throughout public spaces, in part because the trees tolerated a wide range of conditions, including poor soil, compaction and urban pollution. “The village improvers, the first and most significant thing they do, project they undertake, is the planting of these elm trees,” said Thomas J. Campanella, a historian of city planning and the urban built environment at Cornell University, during an October 2022 appearance on the podcast “This Old Tree.”\n\nUnlike oak or maple, elms have interlocking grain that makes their wood difficult to split, so loggers saw little value in them. Their appeal lay instead in their graceful, architectural form: a vase- or umbrella-shaped crown with limbs that arch up and outward. When elms grow on opposite sides of a road, their sweeping branches create the cathedral-like canopy over the street that became their hallmark. That branching is why Frederick Law Olmsted and Calvert Vaux wanted rows of elms lining Central Park’s Mall.\n\n“Other trees can do that, but to me, the elm has this movement that is really beautiful and almost like a dancer,” Wilson says.\n\nBeginning around 1840, American elms shaded—and gave their name to—streets across the country. The USDA estimated that, at their peak, elms numbered 77 million in the urban landscape, a figure that excluded those in yards, like Wilson’s. Then by the 1950s, Dutch elm disease brought a real-life nightmare to Elm Street, killing the trees on a national scale.\n\n## The unwelcome arrival of Dutch elm disease\n\nDutch elm disease likely originated in Asia and was first studied in the Netherlands in 1919. The disease probably reached the United States in 1930 through the port of New York in European elm logs destined for furniture veneer. Bark beetles and connections between neighboring trees’ roots spread the fungus, triggering blockages in an elm’s water-conducting vessels, severing the supply to the canopy. Leaves yellow, wilt and fall, and branches die back as the infection spreads, eventually killing the tree. The most common way to protect an elm is to inject it with a preventive fungicide every one to three years—not exactly a DIY task.\n\nIn 1930, Curtis May, a research technician at the Ohio Agricultural Experiment Station, first identified the disease after receiving samples of trees from Ohio, collected by plant pathologist Paul Tilford in Cleveland and Cincinnati. Christine Buisman, a visiting Dutch scientist, confirmed the diagnosis.\n\nThe disease traveled longer distances when people transported infested elm logs for firewood. Because the American elm’s native range is vast—stretching from Canada south to Texas, and from the East Coast across the Appalachian Mountains to Wyoming—the environmental loss has reached well beyond Main Street. The blight has killed more than 55 percent of the elm trees in the U.S.\n\nScientists have been trying to understand and outsmart Dutch elm disease since Franklin D. Roosevelt was in office. Those who went to school, walked their town’s main street, played in a local park or visited a government building in the 1960s may remember a big, old elm that got sick and had to be cut down—whether in one of those public spaces or in their own backyard. The research into restoring elms isn’t really about returning front yards and boulevards to prewar glory, though both places have benefited from the work.\n\nAmerican elm is a foundation species in river floodplain forests, stabilizing streambanks and feeding native insects, birds and small mammals. Dutch elm disease—which is still active—has left floodplains vulnerable to invasive species. “Elms tolerate these floodplains, and that’s a tough ecosystem that a lot of trees can’t tolerate,” says Benjamin Held, a researcher in the University of Minnesota’s plant pathology department who has been working to reintroduce elms. “A number of tree species grow in floodplains, but relatively few are well adapted to the periodic flooding and saturated soils that characterize that environment—elm is one of those species.”\n\nThese large, long-lived trees helped shape the canopy, the conditions beneath it, and ecosystem processes like water use and nutrient cycling. The decline has become especially consequential in recent years, as the emerald ash borer, an invasive beetle, kills ash trees, one of the elm’s closest ecological substitutes.\n\n## A promising experiment\n\nThis summer, scientists from the USDA and the Nature Conservancy walked through tidy rows of elms in Vermont fields. Carrying cordless drills and pipettes—essentially syringes—filled with the Dutch elm disease fungus, Wilson, fellow research ecologist Kathleen Knight, plant pathologist John Butnor, Nature Conservancy scientist Gus Goodwin and their teams went to work. The task was repetitive: bore a small hole in the trunk, squeeze in some fungus goop and move on. Researchers are testing 5,000 elms in Benson, near the New York border, and 700 in Lemington, about eight miles south of Canada, deliberately infecting trees that range in age from 6 to 12 years old to identify the most disease-resistant survivors.\n\nAnd now comes the waiting. There is always a lot of waiting when dealing with plant pathology. The trees in these test fields took years to grow from seed. Now, Wilson and her team await the fallout. “We rate them for two years, so about summer 2028, we’ll dive into the data we collect early that summer and that’s when we make decisions,” Wilson says.\n\nThe USDA also has elm stock at two sites in Ohio, closer to Wilson’s office. Researchers infected those trees last year. “So we are already actively looking at the data, but it’s about two to two and a half years until we decide which trees will end up in seed orchards and serve as parents for progeny that can be used for reforestation,” she says.\n\nWilson and her colleagues at the U.S. Forest Service’s Northern Research Station are working to restore American elms across New England. “For New England, ideally we’d have 30 [trees], which is the gold standard for tree species restoration,” Wilson says. With 30 or more trees, the team has enough genetic diversity to help repopulate the region. “Capturing a large amount of genetic diversity is important to enable the population to adapt to future challenges, including changes to the Dutch elm disease fungus, and other changes, like new invasive species or changes in temperature.”\n\nOnce researchers identify the ideal specimens, they will plant clones of the parent species in seed orchards in Shelburne, Vermont, and elsewhere in New England for further study. The trees will grow there for about 15 years before producing seeds to plant across the region. “It’s hard work, it’s hard science, it’s really slow, and the wins do not come easily or quickly,” Wilson says. Nursery growers, researchers and scientists have identified about 20 disease-resistant American elms since the early 1920s. Homeowners can buy several of these Dutch elm disease-resistant cultivars, or cultivated varieties bred and selected for specific traits, though tracking them down usually requires going beyond a local garden center. These deliberately bred elms share similar growth traits and can grow two or more feet a year, reaching up to 70 feet tall and wide. Their trunks split into broad, arching branches that form a classic crown.\n\n“Princeton” is the classic American elm: vase-shaped, with glossy green leaves. Found in a New Jersey cemetery in 1922, it was selected for its looks long before Dutch elm disease became widespread. “Jefferson,” descended from a survivor of the National Mall’s 1930s plantings, leafs out earlier and holds its foliage later than most elms. Sold as Prairie Expedition, “Lewis & Clark” thrives in the country’s coldest regions. And “St. Croix,” which the fifth-generation family-owned Bailey Nurseries introduced in 2015, traces its roots to a century-old elm in Afton, Minnesota. Beyond their similar shapes and sizes, these elms share a common origin: each cultivar is a naturally occurring genetic variation. Each tree sold under one of these names is a genetic clone of an original.\n\nThe Vermont test plots contain stock drawn from American elms that are adapted to climates across New England and have shown resistance to the fungus. “Dutch elm disease is killing the trees that are most susceptible, leaving trees that are less susceptible to breed,” Wilson says, adding that the progeny of those trees should have better disease resistance. Researchers produced the trees in the plots through controlled pollination, using four selections with proven Dutch elm disease resistance, including “Princeton” and “Valley Forge,” as mother trees and regional survivors as pollen donors. “That’s an advantage that science in the ’30s,’40s and ’50s just didn’t have,” she adds.\n\nBut if scientists already have a handful of proven, Dutch elm disease-resistant cultivars, why not cross those? “We want as much of the genetic diversity that’s in the elm population to come forward with disease tolerance,” says Goodwin. “The idea of a super tree isn’t really what we’re after, because the idea is a population of trees that are adapted to our area that have higher-than-average disease tolerance.”\n\nTinkering with the genetics also carries a risk of losing the very trait you’re trying to preserve. “I haven’t seen as many of the American elms be crossbred, and it could be that when you breed two together, the disease resistance falls out,” says Eric North, program manager of urban forestry at the Arbor Day Foundation.\n\nFinding new disease resistance from as many different cultivars as possible takes more time than breeding from a small pool of reliably resistant trees, but it also gives future plantings, both in the forest and your neighborhood, a better genetic chance at fighting Dutch elm disease. That emphasis on variety marks a shift from the old practice of lining streets with genetically similar trees. “Modern urban and community forestry is moving towards a diversified planting palette, because we don’t know what the next insect or pathogen that’s out there is going to be. So we need to hedge our bets environmentally and economically, because it’s a massive blow when you have huge percentages of your community forest dying in a very short amount of time,” says Ryan Murphy, a University of Minnesota researcher working on elms alongside Held.\n\nThe USDA’s Vermont trials may be decades from restoring elms, but for Wilson, the work already brings her full circle, from that elm in New Haven that she swung from. “I think the elm is just beautiful, but the fact that it’s a workhorse and has such a large range that it can grow in almost any environment—it’s just so flexible, and for conservation, that’s a very useful tool,” she says.\n\nWhile the aim of the work in Vermont is to restore forests and floodplains with disease-resistant elms, the benefits will eventually reach town squares and front yards.\n\n“We are interested in elms as an urban tree because of the historical legacy,” Wilson says. “I grew up right outside of ‘Elm City’…. It’s part of the city’s identity, and that resonates with me.”",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In some ways, Leila Wilson’s idyllic relationship with the American elm is a familiar story. “We had a big elm on the hill of our driveway that we put a tire swing on when I was a kid,” says the U.S. Forest Service research ecologist, recalling her childhood home outside of New Haven, which is known as Elm City. Countless grandparents have a similar story to tell. What’s unique about Wilson’s recollection is the timing. Her childhood memories date back to the 1980s, and by then millions of American elms were gone—already felled by a fungus."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wilson’s father, a forester, understood the significance of the family tree, which still stands. When she was in high school, he told her about the U.S. Department of Agriculture’s elm program in central Ohio, where researchers still fight Dutch elm disease—the office where she now works."
+        },
+        {
+          "type": "paragraph",
+          "text": "This summer, Wilson and her team, armed with vials of the fungus, laid the groundwork for significant breakthroughs by killing healthy elms. If the science holds—and with a little luck—researchers could identify more than two dozen genetically diverse American elms in the next few years to help restore forests. The USDA has been working toward this goal since it began screening elms for disease resistance around 1937; a genetically diverse population could better withstand Dutch elm disease and other future threats. Most homeowners don’t realize disease-resistant elms are already available, but this research could give the USDA its widest selection yet for restoring forests. Some of the trees may eventually reach nurseries for homeowners to plant."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "How the American elm became symbolic"
+        },
+        {
+          "type": "paragraph",
+          "text": "From the mid-1800s into the early 1900s, Americans planted millions of elms along streets and throughout public spaces, in part because the trees tolerated a wide range of conditions, including poor soil, compaction and urban pollution. “The village improvers, the first and most significant thing they do, project they undertake, is the planting of these elm trees,” said Thomas J. Campanella, a historian of city planning and the urban built environment at Cornell University, during an October 2022 appearance on the podcast “This Old Tree.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Unlike oak or maple, elms have interlocking grain that makes their wood difficult to split, so loggers saw little value in them. Their appeal lay instead in their graceful, architectural form: a vase- or umbrella-shaped crown with limbs that arch up and outward. When elms grow on opposite sides of a road, their sweeping branches create the cathedral-like canopy over the street that became their hallmark. That branching is why Frederick Law Olmsted and Calvert Vaux wanted rows of elms lining Central Park’s Mall."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Other trees can do that, but to me, the elm has this movement that is really beautiful and almost like a dancer,” Wilson says."
+        },
+        {
+          "type": "paragraph",
+          "text": "Beginning around 1840, American elms shaded—and gave their name to—streets across the country. The USDA estimated that, at their peak, elms numbered 77 million in the urban landscape, a figure that excluded those in yards, like Wilson’s. Then by the 1950s, Dutch elm disease brought a real-life nightmare to Elm Street, killing the trees on a national scale."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The unwelcome arrival of Dutch elm disease"
+        },
+        {
+          "type": "paragraph",
+          "text": "Dutch elm disease likely originated in Asia and was first studied in the Netherlands in 1919. The disease probably reached the United States in 1930 through the port of New York in European elm logs destined for furniture veneer. Bark beetles and connections between neighboring trees’ roots spread the fungus, triggering blockages in an elm’s water-conducting vessels, severing the supply to the canopy. Leaves yellow, wilt and fall, and branches die back as the infection spreads, eventually killing the tree. The most common way to protect an elm is to inject it with a preventive fungicide every one to three years—not exactly a DIY task."
+        },
+        {
+          "type": "paragraph",
+          "text": "In 1930, Curtis May, a research technician at the Ohio Agricultural Experiment Station, first identified the disease after receiving samples of trees from Ohio, collected by plant pathologist Paul Tilford in Cleveland and Cincinnati. Christine Buisman, a visiting Dutch scientist, confirmed the diagnosis."
+        },
+        {
+          "type": "paragraph",
+          "text": "The disease traveled longer distances when people transported infested elm logs for firewood. Because the American elm’s native range is vast—stretching from Canada south to Texas, and from the East Coast across the Appalachian Mountains to Wyoming—the environmental loss has reached well beyond Main Street. The blight has killed more than 55 percent of the elm trees in the U.S."
+        },
+        {
+          "type": "paragraph",
+          "text": "Scientists have been trying to understand and outsmart Dutch elm disease since Franklin D. Roosevelt was in office. Those who went to school, walked their town’s main street, played in a local park or visited a government building in the 1960s may remember a big, old elm that got sick and had to be cut down—whether in one of those public spaces or in their own backyard. The research into restoring elms isn’t really about returning front yards and boulevards to prewar glory, though both places have benefited from the work."
+        },
+        {
+          "type": "paragraph",
+          "text": "American elm is a foundation species in river floodplain forests, stabilizing streambanks and feeding native insects, birds and small mammals. Dutch elm disease—which is still active—has left floodplains vulnerable to invasive species. “Elms tolerate these floodplains, and that’s a tough ecosystem that a lot of trees can’t tolerate,” says Benjamin Held, a researcher in the University of Minnesota’s plant pathology department who has been working to reintroduce elms. “A number of tree species grow in floodplains, but relatively few are well adapted to the periodic flooding and saturated soils that characterize that environment—elm is one of those species.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "These large, long-lived trees helped shape the canopy, the conditions beneath it, and ecosystem processes like water use and nutrient cycling. The decline has become especially consequential in recent years, as the emerald ash borer, an invasive beetle, kills ash trees, one of the elm’s closest ecological substitutes."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "A promising experiment"
+        },
+        {
+          "type": "paragraph",
+          "text": "This summer, scientists from the USDA and the Nature Conservancy walked through tidy rows of elms in Vermont fields. Carrying cordless drills and pipettes—essentially syringes—filled with the Dutch elm disease fungus, Wilson, fellow research ecologist Kathleen Knight, plant pathologist John Butnor, Nature Conservancy scientist Gus Goodwin and their teams went to work. The task was repetitive: bore a small hole in the trunk, squeeze in some fungus goop and move on. Researchers are testing 5,000 elms in Benson, near the New York border, and 700 in Lemington, about eight miles south of Canada, deliberately infecting trees that range in age from 6 to 12 years old to identify the most disease-resistant survivors."
+        },
+        {
+          "type": "paragraph",
+          "text": "And now comes the waiting. There is always a lot of waiting when dealing with plant pathology. The trees in these test fields took years to grow from seed. Now, Wilson and her team await the fallout. “We rate them for two years, so about summer 2028, we’ll dive into the data we collect early that summer and that’s when we make decisions,” Wilson says."
+        },
+        {
+          "type": "paragraph",
+          "text": "The USDA also has elm stock at two sites in Ohio, closer to Wilson’s office. Researchers infected those trees last year. “So we are already actively looking at the data, but it’s about two to two and a half years until we decide which trees will end up in seed orchards and serve as parents for progeny that can be used for reforestation,” she says."
+        },
+        {
+          "type": "paragraph",
+          "text": "Wilson and her colleagues at the U.S. Forest Service’s Northern Research Station are working to restore American elms across New England. “For New England, ideally we’d have 30 [trees], which is the gold standard for tree species restoration,” Wilson says. With 30 or more trees, the team has enough genetic diversity to help repopulate the region. “Capturing a large amount of genetic diversity is important to enable the population to adapt to future challenges, including changes to the Dutch elm disease fungus, and other changes, like new invasive species or changes in temperature.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Once researchers identify the ideal specimens, they will plant clones of the parent species in seed orchards in Shelburne, Vermont, and elsewhere in New England for further study. The trees will grow there for about 15 years before producing seeds to plant across the region. “It’s hard work, it’s hard science, it’s really slow, and the wins do not come easily or quickly,” Wilson says. Nursery growers, researchers and scientists have identified about 20 disease-resistant American elms since the early 1920s. Homeowners can buy several of these Dutch elm disease-resistant cultivars, or cultivated varieties bred and selected for specific traits, though tracking them down usually requires going beyond a local garden center. These deliberately bred elms share similar growth traits and can grow two or more feet a year, reaching up to 70 feet tall and wide. Their trunks split into broad, arching branches that form a classic crown."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Princeton” is the classic American elm: vase-shaped, with glossy green leaves. Found in a New Jersey cemetery in 1922, it was selected for its looks long before Dutch elm disease became widespread. “Jefferson,” descended from a survivor of the National Mall’s 1930s plantings, leafs out earlier and holds its foliage later than most elms. Sold as Prairie Expedition, “Lewis & Clark” thrives in the country’s coldest regions. And “St. Croix,” which the fifth-generation family-owned Bailey Nurseries introduced in 2015, traces its roots to a century-old elm in Afton, Minnesota. Beyond their similar shapes and sizes, these elms share a common origin: each cultivar is a naturally occurring genetic variation. Each tree sold under one of these names is a genetic clone of an original."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Vermont test plots contain stock drawn from American elms that are adapted to climates across New England and have shown resistance to the fungus. “Dutch elm disease is killing the trees that are most susceptible, leaving trees that are less susceptible to breed,” Wilson says, adding that the progeny of those trees should have better disease resistance. Researchers produced the trees in the plots through controlled pollination, using four selections with proven Dutch elm disease resistance, including “Princeton” and “Valley Forge,” as mother trees and regional survivors as pollen donors. “That’s an advantage that science in the ’30s,’40s and ’50s just didn’t have,” she adds."
+        },
+        {
+          "type": "paragraph",
+          "text": "But if scientists already have a handful of proven, Dutch elm disease-resistant cultivars, why not cross those? “We want as much of the genetic diversity that’s in the elm population to come forward with disease tolerance,” says Goodwin. “The idea of a super tree isn’t really what we’re after, because the idea is a population of trees that are adapted to our area that have higher-than-average disease tolerance.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tinkering with the genetics also carries a risk of losing the very trait you’re trying to preserve. “I haven’t seen as many of the American elms be crossbred, and it could be that when you breed two together, the disease resistance falls out,” says Eric North, program manager of urban forestry at the Arbor Day Foundation."
+        },
+        {
+          "type": "paragraph",
+          "text": "Finding new disease resistance from as many different cultivars as possible takes more time than breeding from a small pool of reliably resistant trees, but it also gives future plantings, both in the forest and your neighborhood, a better genetic chance at fighting Dutch elm disease. That emphasis on variety marks a shift from the old practice of lining streets with genetically similar trees. “Modern urban and community forestry is moving towards a diversified planting palette, because we don’t know what the next insect or pathogen that’s out there is going to be. So we need to hedge our bets environmentally and economically, because it’s a massive blow when you have huge percentages of your community forest dying in a very short amount of time,” says Ryan Murphy, a University of Minnesota researcher working on elms alongside Held."
+        },
+        {
+          "type": "paragraph",
+          "text": "The USDA’s Vermont trials may be decades from restoring elms, but for Wilson, the work already brings her full circle, from that elm in New Haven that she swung from. “I think the elm is just beautiful, but the fact that it’s a workhorse and has such a large range that it can grow in almost any environment—it’s just so flexible, and for conservation, that’s a very useful tool,” she says."
+        },
+        {
+          "type": "paragraph",
+          "text": "While the aim of the work in Vermont is to restore forests and floodplains with disease-resistant elms, the benefits will eventually reach town squares and front yards."
+        },
+        {
+          "type": "paragraph",
+          "text": "“We are interested in elms as an urban tree because of the historical legacy,” Wilson says. “I grew up right outside of ‘Elm City’…. It’s part of the city’s identity, and that resonates with me.”"
+        }
+      ],
+      "block_count": 29,
+      "paragraph_count": 26,
+      "heading_count": 3,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-09/04_smithsonian-magazine_2026-11-20_dutch-elm-disease-virtually-wiped-out-americas-most-iconic-tree-now-scientists-are-engineering-a-comeback-for-the-beloved-species.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-09/04_smithsonian-magazine_2026-11-20_dutch-elm-disease-virtually-wiped-out-americas-most-iconic-tree-now-scientists-are-engineering-a-comeback-for-the-beloved-species.json"
+    },
+    {
+      "title": "Thousands of Companies Are Driving China’s AI Boom. A Government Registry Tracks Them All",
+      "author": "Yi-Ling Liu",
+      "published": "2026-01-20",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/china-ai-boom-algorithm-registry/",
+      "word_count": 1851,
+      "body_markdown": "When DeepSeek burst onto the global stage in January 2025, it seemed to appear out of nowhere. But the large language model was just one of the thousands of generative AI tools that have been released in China since 2023—and there’s a public archive of every single one of them.\n\nThe country’s top internet regulator, the Cyberspace Administration of China (CAC), requires that any company launching an AI tool with “public opinion properties or social mobilization capabilities\" first file it in a public database: the algorithm registry. In a submission, developers must show how their products avoid 31 categories of risk, from age and gender discrimination to psychological harm to “violating core socialist values.”\n\nApplicants submit their filing to their local CAC (say, the Shanghai CAC for Shanghai-registered firms), which forwards applications to the central CAC for final approval. Only then is a tool publicly listed in the algorithm registry. While the European Union is pursuing a single, comprehensive AI Act, notes Matt Sheehan, a research scholar at the Carnegie Endowment for International Peace, China’s approach to regulation is more ad hoc, targeting specific algorithms and building up iterative standards. (The US has no comparable registration system or centralized regulatory agency.)\n\nOver time, the CAC has inadvertently created the most detailed map of a nation’s AI ecosystem anywhere in the world.\n\nOpen the CAC’s update from August 2024 and you’ll find DeepSeek listed as entry 152, a single row in a neatly packed table. Scroll through the table and you’ll find an AI that manages homestays and an AI that drafts patents. One assists ob-gyns in a Shanghai maternity ward; another helps manage state power grids. Kendra Schaefer and her colleagues at Trivium China, a Beijing-based policy consultancy, have been compiling the CAC’s updates into a comprehensive database, enriched with their own research.\n\n## A Broad View of the Boom\n\nNearly 80 percent of China’s generative AI registrations are clustered in and around its top tech hubs—Beijing, Shenzhen, Shanghai, and Hangzhou. Each city has its strengths: Beijing’s elite universities, national labs, and political strength give it an edge in large-scale innovation; Shenzhen (in Guangdong) is home to a dense hardware supply chain and vast pool of engineering talent; Shanghai, close to multinationals, excels at commercialization; and Hangzhou (in Zhejiang) is fueled by Alibaba’s ecommerce empire.\n\nBut innovation spreads far beyond the coasts. Chongqing is positioning itself as an AI manufacturing and logistics node; and heavy state investment has helped Hefei, in Anhui Province, become known as “China’s speech valley” for its cluster of speech-recognition firms, including iFlyTek. Filings also originate in less obvious regions like Guizhou, China’s “Big Data Valley,” where massive data centers power Huawei’s Pangu model, and Inner Mongolia, where state enterprises are integrating AI into mining and agriculture.\n\nIn the Trivium dataset, state-linked listings—from state-owned enterprises to government-backed research institutes—make up 22 percent of filings. Many state-linked firms partner with Big Tech to build their AI: PetroChina, for example, teamed up with Huawei and iFlyTek to create oil and gas applications; State Grid used DeepSeek to build a model optimizing power grids.\n\nForeign firms make up just 0.5 percent of filings. Ikea, for example, has a smart shopper algorithm that generates product recommendations. Yum China, the parent company that operates Kentucky Fried Chicken in China, listed a model that generates menus and promotional material.\n\n## Zeroing In on the Competition\n\nMore than half of the listings in the algorithm registry are for what Schaefer calls cross-sector technologies. These range from foundational models to “general purpose” text generators to a wide array of multimedia tools—voice swappers, 3D renderers, image makers. “Nobody wants to be caught in a situation where they depend on a competitor’s technology,” Schaefer says. Unlike in the US, where OpenAI, Anthropic, and Google DeepMind dominate the market, China’s competition to build foundational AI remains diverse and contested. But building these models is costly, and the market is beginning to consolidate. China’s six “AI tigers”—Moonshot, Minimax, Zhipu, Baichuan, 0.1AI, and Stepfun—are all backed by Alibaba or Tencent. ByteDance’s Doubao surpassed DeepSeek as China’s most popular chatbot, but its spot at the top is not assured.\n\nWhile the giants duke it out for chatbot supremacy, startups are hard at work in every sector imaginable.\n\nFounder Derek Li says his 12-year-old company is leaps beyond the ed-tech competition. They “put wheels on a horse,” he says, bolting AI onto their existing stale software. Squirrel claims to diagnose knowledge gaps, measure progress, and adjust lessons in real time.\n\nWhen China banned for-profit tutoring in 2021, the company’s revenues collapsed overnight. It pivoted to licensing its platform to franchisees who also sold the company’s AI-powered tablets. Squirrel’s network includes more than 3,000 centers across China, serving 1.2 million students. Now, the company is eyeing expansion to the US.\n\nLi, who withdrew his sons from a private school in Shanghai so that they could be home-schooled on Squirrel’s platform, says that “in the future, teachers won’t teach knowledge.” Instead, he says, “they’ll become data analysts, understanding learning reports and students’ ability, and psychologists, understanding emotions and shaping their personalities.”\n\nAI Kanshe (translated as “AI Sees Tongue”) is a traditional Chinese medicine startup that analyzes health through images of the tongue, palms, and face. The company was founded by Li Wenhua, a former employee of Yaoshi Bang, one of China’s earliest online pharmaceutical platforms. A longtime student of tongue and hand diagnosis, Li wanted to combine the diagnostic methods of traditional Chinese medicine with modern machine vision. The company serves both consumers and health practitioners across clinics, pharmacies, and some hospitals, offering tools to support diagnosis and decisionmaking. Its model is trained on more than 100,000 annotated images of tongues, hands, and faces.\n\nFounded in 2024 by Wu Song, a former Wall Street quant trader, Zhongtan Puhui Cloud Technology develops AI-driven tools for carbon accounting. The green transition, Wu says, still relies on cumbersome human labor that could be automated.\n\nZhongtan Puhui builds AI agents that handle a number of carbon accounting tasks, including carbon footprinting and emissions audits. Its clients range from China Minmetals Group and DHL to small and medium-sized exporters in the Yangtze River Delta.\n\nAccording to the company, its AI agents can pull real-time data directly from power plants, allowing them to complete a task that once took up to 30 days in 15 minutes—for a tenth of the price.\n\nZhongtan Puhui plans to expand into European countries. It has recently added English, French, Portuguese, and German versions and plans to sell the product on Amazon Cloud and Microsoft Azure.\n\nInspired after seeing Honda’s Asimo robot at a tech fair in Japan, Zhou Jian founded UBtech in 2012. He spent six years perfecting the robot’s servo actuators—the “joints” that enable movement—before unveiling the company's first robot, Alpha. In 2023, UBtech became the first humanoid company to list on the Hong Kong Stock Exchange.\n\nBased in Shenzhen, the company now produces robots for factories, schools, health care facilities, and homes. Its flagship Walker S series, designed for industrial and logistics work, is used by automakers like BYD and Zeekr; its Jimu and uKIT robotics kits teach students coding and AI; Alpha Mini, its child-friendly humanoid, is in nursery schools in Seoul. The company also develops robots for elder care and companionship, as well as consumer devices like smart vacuums and lawn mowers.\n\nUBtech retrains existing foundational models, first through simulated environments, then in mock factory environments, before deployment in real production lines. The company currently sells to more than 40 countries, with roughly a third of its revenue coming from overseas markets.\n\nXVerse is building lifelike virtual worlds for entertainment. The company was founded by former Tencent vice president Yao Xing. After leading Tencent to develop a Go-playing AI, Yao concluded that AGI progresses fastest when its goals are clear and measurable—as in the game of Go—but that most real-world challenges are open-ended. So in 2020, he left Tencent to found XVerse, aiming to build complex, simulated worlds where AI could learn, act, and evolve.\n\nIn 2024, the company launched its flagship product, Saylo, which turns chat conversations into immersive AI-driven story videos. Users create personalized virtual characters and explore branching plots in real time. The app has 20 million users worldwide. The company also built its own large-language model, XVerse MoE, trained on diverse data sources including news, code, literature, and academic papers.\n\nThe company is also developing an AI-driven game, Zhaoyang Legend, set in a fantasy realm where players must ascend to the throne as a young crown prince and manage a kingdom. The game evolves dynamically based on players’ decisions, creating endless possible plots and endings.\n\nBubblePal, a golf-ball-sized orb, transforms children’s toys into chatty companions. Clip it onto a stuffed Peppa Pig and the toy will talk back in Peppa’s voice. The device can switch between more than 40 personalities, from Disney’s Buzz Lightyear to the Monkey King, and speak in multiple languages and dialects, including French, German, Cantonese, and Sichuanese. A companion app lets parents set learning goals, such as encouraging more English conversation, and track weekly “growth reports” that analyze a child’s conversations, emotions, and interests. Since its launch last summer, more than 300,000 units have been sold.\n\nThe toy is made by Haivivi, a Chinese company founded in 2021 by Li Yong, a former Alibaba executive who helped develop the company’s smart speaker. Realizing that many of the smart speaker’s users were children, Li decided to make children’s toys, and in 2023 pivoted to AI companions. He relocated from Beijing to Shenzhen to tap into the city’s electronics supply chain.\n\nAccording to the company, its models undergo strict data reviews and monitoring to prevent inappropriate speech. In addition to going through the rigorous algorithm registry vetting process, it follows the CAC rules for protecting minors’ data. BubblePal is also available in the US, Canada, and the UK, with plans for further expansion. Haivivi aims to add more popular characters such as Lucky Cat and develop product lines for young adults, like AI-powered tarot cards.\n\n## What the Registry Doesn’t Show: Chinese AI Is Going Global\n\nIn recent years, the term chuhai—“to go overseas”—has become a buzzword as Chinese firms look abroad to escape slowing consumption and weak capital markets back home. China produces about a quarter of the world’s top 100 AI products by revenue, and most of them target overseas markets. A top earner for the Hangzhou company Glority, for example, is a plant-identification app called PictureThis, which is popular outside China.\n\nTo avoid geopolitical trip wires, some Chinese tech companies have been distancing themselves from their roots by hiring foreign staff, setting up headquarters in Singapore or California, or leaving China altogether. A company called Butterfly Effect, for example, was founded in China and built a general-purpose AI agent called Manus. Shortly after the US established export controls on Nvidia chips, the company relocated to Singapore, laid off most of its Chinese staff, and scrubbed all of its content from Chinese social media.\n\nButterfly Effect’s ambiguous identity raises a deeper question: What does it mean to be a “Chinese” AI company?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When DeepSeek burst onto the global stage in January 2025, it seemed to appear out of nowhere. But the large language model was just one of the thousands of generative AI tools that have been released in China since 2023—and there’s a public archive of every single one of them."
+        },
+        {
+          "type": "paragraph",
+          "text": "The country’s top internet regulator, the Cyberspace Administration of China (CAC), requires that any company launching an AI tool with “public opinion properties or social mobilization capabilities\" first file it in a public database: the algorithm registry. In a submission, developers must show how their products avoid 31 categories of risk, from age and gender discrimination to psychological harm to “violating core socialist values.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Applicants submit their filing to their local CAC (say, the Shanghai CAC for Shanghai-registered firms), which forwards applications to the central CAC for final approval. Only then is a tool publicly listed in the algorithm registry. While the European Union is pursuing a single, comprehensive AI Act, notes Matt Sheehan, a research scholar at the Carnegie Endowment for International Peace, China’s approach to regulation is more ad hoc, targeting specific algorithms and building up iterative standards. (The US has no comparable registration system or centralized regulatory agency.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Over time, the CAC has inadvertently created the most detailed map of a nation’s AI ecosystem anywhere in the world."
+        },
+        {
+          "type": "paragraph",
+          "text": "Open the CAC’s update from August 2024 and you’ll find DeepSeek listed as entry 152, a single row in a neatly packed table. Scroll through the table and you’ll find an AI that manages homestays and an AI that drafts patents. One assists ob-gyns in a Shanghai maternity ward; another helps manage state power grids. Kendra Schaefer and her colleagues at Trivium China, a Beijing-based policy consultancy, have been compiling the CAC’s updates into a comprehensive database, enriched with their own research."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "A Broad View of the Boom"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nearly 80 percent of China’s generative AI registrations are clustered in and around its top tech hubs—Beijing, Shenzhen, Shanghai, and Hangzhou. Each city has its strengths: Beijing’s elite universities, national labs, and political strength give it an edge in large-scale innovation; Shenzhen (in Guangdong) is home to a dense hardware supply chain and vast pool of engineering talent; Shanghai, close to multinationals, excels at commercialization; and Hangzhou (in Zhejiang) is fueled by Alibaba’s ecommerce empire."
+        },
+        {
+          "type": "paragraph",
+          "text": "But innovation spreads far beyond the coasts. Chongqing is positioning itself as an AI manufacturing and logistics node; and heavy state investment has helped Hefei, in Anhui Province, become known as “China’s speech valley” for its cluster of speech-recognition firms, including iFlyTek. Filings also originate in less obvious regions like Guizhou, China’s “Big Data Valley,” where massive data centers power Huawei’s Pangu model, and Inner Mongolia, where state enterprises are integrating AI into mining and agriculture."
+        },
+        {
+          "type": "paragraph",
+          "text": "In the Trivium dataset, state-linked listings—from state-owned enterprises to government-backed research institutes—make up 22 percent of filings. Many state-linked firms partner with Big Tech to build their AI: PetroChina, for example, teamed up with Huawei and iFlyTek to create oil and gas applications; State Grid used DeepSeek to build a model optimizing power grids."
+        },
+        {
+          "type": "paragraph",
+          "text": "Foreign firms make up just 0.5 percent of filings. Ikea, for example, has a smart shopper algorithm that generates product recommendations. Yum China, the parent company that operates Kentucky Fried Chicken in China, listed a model that generates menus and promotional material."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Zeroing In on the Competition"
+        },
+        {
+          "type": "paragraph",
+          "text": "More than half of the listings in the algorithm registry are for what Schaefer calls cross-sector technologies. These range from foundational models to “general purpose” text generators to a wide array of multimedia tools—voice swappers, 3D renderers, image makers. “Nobody wants to be caught in a situation where they depend on a competitor’s technology,” Schaefer says. Unlike in the US, where OpenAI, Anthropic, and Google DeepMind dominate the market, China’s competition to build foundational AI remains diverse and contested. But building these models is costly, and the market is beginning to consolidate. China’s six “AI tigers”—Moonshot, Minimax, Zhipu, Baichuan, 0.1AI, and Stepfun—are all backed by Alibaba or Tencent. ByteDance’s Doubao surpassed DeepSeek as China’s most popular chatbot, but its spot at the top is not assured."
+        },
+        {
+          "type": "paragraph",
+          "text": "While the giants duke it out for chatbot supremacy, startups are hard at work in every sector imaginable."
+        },
+        {
+          "type": "paragraph",
+          "text": "Founder Derek Li says his 12-year-old company is leaps beyond the ed-tech competition. They “put wheels on a horse,” he says, bolting AI onto their existing stale software. Squirrel claims to diagnose knowledge gaps, measure progress, and adjust lessons in real time."
+        },
+        {
+          "type": "paragraph",
+          "text": "When China banned for-profit tutoring in 2021, the company’s revenues collapsed overnight. It pivoted to licensing its platform to franchisees who also sold the company’s AI-powered tablets. Squirrel’s network includes more than 3,000 centers across China, serving 1.2 million students. Now, the company is eyeing expansion to the US."
+        },
+        {
+          "type": "paragraph",
+          "text": "Li, who withdrew his sons from a private school in Shanghai so that they could be home-schooled on Squirrel’s platform, says that “in the future, teachers won’t teach knowledge.” Instead, he says, “they’ll become data analysts, understanding learning reports and students’ ability, and psychologists, understanding emotions and shaping their personalities.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "AI Kanshe (translated as “AI Sees Tongue”) is a traditional Chinese medicine startup that analyzes health through images of the tongue, palms, and face. The company was founded by Li Wenhua, a former employee of Yaoshi Bang, one of China’s earliest online pharmaceutical platforms. A longtime student of tongue and hand diagnosis, Li wanted to combine the diagnostic methods of traditional Chinese medicine with modern machine vision. The company serves both consumers and health practitioners across clinics, pharmacies, and some hospitals, offering tools to support diagnosis and decisionmaking. Its model is trained on more than 100,000 annotated images of tongues, hands, and faces."
+        },
+        {
+          "type": "paragraph",
+          "text": "Founded in 2024 by Wu Song, a former Wall Street quant trader, Zhongtan Puhui Cloud Technology develops AI-driven tools for carbon accounting. The green transition, Wu says, still relies on cumbersome human labor that could be automated."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zhongtan Puhui builds AI agents that handle a number of carbon accounting tasks, including carbon footprinting and emissions audits. Its clients range from China Minmetals Group and DHL to small and medium-sized exporters in the Yangtze River Delta."
+        },
+        {
+          "type": "paragraph",
+          "text": "According to the company, its AI agents can pull real-time data directly from power plants, allowing them to complete a task that once took up to 30 days in 15 minutes—for a tenth of the price."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zhongtan Puhui plans to expand into European countries. It has recently added English, French, Portuguese, and German versions and plans to sell the product on Amazon Cloud and Microsoft Azure."
+        },
+        {
+          "type": "paragraph",
+          "text": "Inspired after seeing Honda’s Asimo robot at a tech fair in Japan, Zhou Jian founded UBtech in 2012. He spent six years perfecting the robot’s servo actuators—the “joints” that enable movement—before unveiling the company's first robot, Alpha. In 2023, UBtech became the first humanoid company to list on the Hong Kong Stock Exchange."
+        },
+        {
+          "type": "paragraph",
+          "text": "Based in Shenzhen, the company now produces robots for factories, schools, health care facilities, and homes. Its flagship Walker S series, designed for industrial and logistics work, is used by automakers like BYD and Zeekr; its Jimu and uKIT robotics kits teach students coding and AI; Alpha Mini, its child-friendly humanoid, is in nursery schools in Seoul. The company also develops robots for elder care and companionship, as well as consumer devices like smart vacuums and lawn mowers."
+        },
+        {
+          "type": "paragraph",
+          "text": "UBtech retrains existing foundational models, first through simulated environments, then in mock factory environments, before deployment in real production lines. The company currently sells to more than 40 countries, with roughly a third of its revenue coming from overseas markets."
+        },
+        {
+          "type": "paragraph",
+          "text": "XVerse is building lifelike virtual worlds for entertainment. The company was founded by former Tencent vice president Yao Xing. After leading Tencent to develop a Go-playing AI, Yao concluded that AGI progresses fastest when its goals are clear and measurable—as in the game of Go—but that most real-world challenges are open-ended. So in 2020, he left Tencent to found XVerse, aiming to build complex, simulated worlds where AI could learn, act, and evolve."
+        },
+        {
+          "type": "paragraph",
+          "text": "In 2024, the company launched its flagship product, Saylo, which turns chat conversations into immersive AI-driven story videos. Users create personalized virtual characters and explore branching plots in real time. The app has 20 million users worldwide. The company also built its own large-language model, XVerse MoE, trained on diverse data sources including news, code, literature, and academic papers."
+        },
+        {
+          "type": "paragraph",
+          "text": "The company is also developing an AI-driven game, Zhaoyang Legend, set in a fantasy realm where players must ascend to the throne as a young crown prince and manage a kingdom. The game evolves dynamically based on players’ decisions, creating endless possible plots and endings."
+        },
+        {
+          "type": "paragraph",
+          "text": "BubblePal, a golf-ball-sized orb, transforms children’s toys into chatty companions. Clip it onto a stuffed Peppa Pig and the toy will talk back in Peppa’s voice. The device can switch between more than 40 personalities, from Disney’s Buzz Lightyear to the Monkey King, and speak in multiple languages and dialects, including French, German, Cantonese, and Sichuanese. A companion app lets parents set learning goals, such as encouraging more English conversation, and track weekly “growth reports” that analyze a child’s conversations, emotions, and interests. Since its launch last summer, more than 300,000 units have been sold."
+        },
+        {
+          "type": "paragraph",
+          "text": "The toy is made by Haivivi, a Chinese company founded in 2021 by Li Yong, a former Alibaba executive who helped develop the company’s smart speaker. Realizing that many of the smart speaker’s users were children, Li decided to make children’s toys, and in 2023 pivoted to AI companions. He relocated from Beijing to Shenzhen to tap into the city’s electronics supply chain."
+        },
+        {
+          "type": "paragraph",
+          "text": "According to the company, its models undergo strict data reviews and monitoring to prevent inappropriate speech. In addition to going through the rigorous algorithm registry vetting process, it follows the CAC rules for protecting minors’ data. BubblePal is also available in the US, Canada, and the UK, with plans for further expansion. Haivivi aims to add more popular characters such as Lucky Cat and develop product lines for young adults, like AI-powered tarot cards."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What the Registry Doesn’t Show: Chinese AI Is Going Global"
+        },
+        {
+          "type": "paragraph",
+          "text": "In recent years, the term chuhai—“to go overseas”—has become a buzzword as Chinese firms look abroad to escape slowing consumption and weak capital markets back home. China produces about a quarter of the world’s top 100 AI products by revenue, and most of them target overseas markets. A top earner for the Hangzhou company Glority, for example, is a plant-identification app called PictureThis, which is popular outside China."
+        },
+        {
+          "type": "paragraph",
+          "text": "To avoid geopolitical trip wires, some Chinese tech companies have been distancing themselves from their roots by hiring foreign staff, setting up headquarters in Singapore or California, or leaving China altogether. A company called Butterfly Effect, for example, was founded in China and built a general-purpose AI agent called Manus. Shortly after the US established export controls on Nvidia chips, the company relocated to Singapore, laid off most of its Chinese staff, and scrubbed all of its content from Chinese social media."
+        },
+        {
+          "type": "paragraph",
+          "text": "Butterfly Effect’s ambiguous identity raises a deeper question: What does it mean to be a “Chinese” AI company?"
+        }
+      ],
+      "block_count": 34,
+      "paragraph_count": 31,
+      "heading_count": 3,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-09/05_wired_2026-01-20_thousands-of-companies-are-driving-chinas-ai-boom-a-government-registry-tracks-them-all.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-09/05_wired_2026-01-20_thousands-of-companies-are-driving-chinas-ai-boom-a-government-registry-tracks-them-all.json"
+    }
+  ]
+}

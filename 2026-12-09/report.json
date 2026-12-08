@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T04:08:14+08:00",
+  "requested": 5,
+  "selected": 5,
+  "sources": [
+    "ProPublica",
+    "Scientific American",
+    "Smithsonian Magazine",
+    "Wired"
+  ],
+  "criteria": {
+    "requested_count": 5,
+    "full_text_only": true,
+    "exclude_paywalled_without_full_text": true,
+    "exclude_podcast_video_gallery_letters": true,
+    "exclude_sponsored_or_advertorial": true,
+    "reading_length": "英语母语者5-15分钟；按200-250词/分钟折算约1250-3000词",
+    "word_count_floor": 1250,
+    "word_count_ceiling": 3000,
+    "cross_day_dedup": true,
+    "dedup_scope": "GitHub daily-news 仓库 gh-pages 历史 + 本地历史；合计 114 个标题、114 个URL"
+  },
+  "selected_articles": [
+    {
+      "source": "ProPublica",
+      "title": "The Health Department Built a System to Fight Misinformation. Then Trump Dismantled It.",
+      "published": "2026-12-08",
+      "word_count": 2755,
+      "minutes_at_200_250wpm": "11.0-13.8",
+      "url": "https://www.propublica.org/article/health-misinformation-spread-cdc-hhs-trump",
+      "file": "01_propublica_2026-12-08_the-health-department-built-a-system-to-fight-misinformation-then-trump-dismantled-it"
+    },
+    {
+      "source": "Scientific American",
+      "title": "How gene-editing tech could make ultrarare diseases treatable",
+      "published": "2026-12-08",
+      "word_count": 2020,
+      "minutes_at_200_250wpm": "8.1-10.1",
+      "url": "https://www.scientificamerican.com/article/how-gene-editing-tech-could-make-ultrarare-diseases-treatable/",
+      "file": "02_scientific-american_2026-12-08_how-gene-editing-tech-could-make-ultrarare-diseases-treatable"
+    },
+    {
+      "source": "Smithsonian Magazine",
+      "title": "Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?",
+      "published": "2026-12-03",
+      "word_count": 2330,
+      "minutes_at_200_250wpm": "9.3-11.7",
+      "url": "https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/",
+      "file": "03_smithsonian-magazine_2026-12-03_agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing"
+    },
+    {
+      "source": "Smithsonian Magazine",
+      "title": "Dutch Elm Disease Virtually Wiped Out America's Most Iconic Tree. Now, Scientists Are Engineering a Comeback for the Beloved Species",
+      "published": "2026-11-20",
+      "word_count": 2082,
+      "minutes_at_200_250wpm": "8.3-10.4",
+      "url": "https://www.smithsonianmag.com/innovation/dutch-elm-disease-virtually-wiped-out-americas-most-iconic-tree-now-scientists-are-engineering-a-comeback-for-the-beloved-species-180989899/",
+      "file": "04_smithsonian-magazine_2026-11-20_dutch-elm-disease-virtually-wiped-out-americas-most-iconic-tree-now-scientists-are-engineering-a-comeback-for-the-beloved-species"
+    },
+    {
+      "source": "Wired",
+      "title": "Thousands of Companies Are Driving China’s AI Boom. A Government Registry Tracks Them All",
+      "published": "2026-01-20",
+      "word_count": 1851,
+      "minutes_at_200_250wpm": "7.4-9.3",
+      "url": "https://www.wired.com/story/china-ai-boom-algorithm-registry/",
+      "file": "05_wired_2026-01-20_thousands-of-companies-are-driving-chinas-ai-boom-a-government-registry-tracks-them-all"
+    }
+  ],
+  "notes": [
+    "抓取时点为 2026-12-09T04:08:14+08:00（UTC+8）。",
+    "正文来自 ProPublica、Scientific American、Smithsonian Magazine、Wired 的公开网页/EPUB 完整版，无付费墙截断。",
+    "未改写、未编造，仅清理转换空格、图注、相关阅读与页脚推广。",
+    "已剔除播客、视频、图集、读者来信、产品导购等非目标体裁。",
+    "五篇正文分别为 2755、2020、2330、2082、1851 词，按200-250词/分钟计约 11.0-13.8、8.1-10.1、9.3-11.7、8.3-10.4、7.4-9.3 分钟，均在5-15分钟区间。"
+  ],
+  "articles": [
+    {
+      "title": "The Health Department Built a System to Fight Misinformation. Then Trump Dismantled It.",
+      "source": "ProPublica",
+      "published": "2026-12-08",
+      "word_count": 2755,
+      "blocks": 60,
+      "url": "https://www.propublica.org/article/health-misinformation-spread-cdc-hhs-trump"
+    },
+    {
+      "title": "How gene-editing tech could make ultrarare diseases treatable",
+      "source": "Scientific American",
+      "published": "2026-12-08",
+      "word_count": 2020,
+      "blocks": 19,
+      "url": "https://www.scientificamerican.com/article/how-gene-editing-tech-could-make-ultrarare-diseases-treatable/"
+    },
+    {
+      "title": "Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?",
+      "source": "Smithsonian Magazine",
+      "published": "2026-12-03",
+      "word_count": 2330,
+      "blocks": 53,
+      "url": "https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/"
+    },
+    {
+      "title": "Dutch Elm Disease Virtually Wiped Out America's Most Iconic Tree. Now, Scientists Are Engineering a Comeback for the Beloved Species",
+      "source": "Smithsonian Magazine",
+      "published": "2026-11-20",
+      "word_count": 2082,
+      "blocks": 29,
+      "url": "https://www.smithsonianmag.com/innovation/dutch-elm-disease-virtually-wiped-out-americas-most-iconic-tree-now-scientists-are-engineering-a-comeback-for-the-beloved-species-180989899/"
+    },
+    {
+      "title": "Thousands of Companies Are Driving China’s AI Boom. A Government Registry Tracks Them All",
+      "source": "Wired",
+      "published": "2026-01-20",
+      "word_count": 1851,
+      "blocks": 34,
+      "url": "https://www.wired.com/story/china-ai-boom-algorithm-registry/"
+    }
+  ]
+}
