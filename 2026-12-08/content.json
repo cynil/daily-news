@@ -1,8 +1,423 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T04:06:16+08:00",
-  "count": 5,
+  "generated_at": "2026-12-08T12:56:31+08:00",
+  "count": 10,
   "articles": [
+    {
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "author": "Will Douglas Heaven",
+      "published": "2026-12-07",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point",
+      "word_count": 2352,
+      "body_markdown": "A conversation with Jakub Pachocki about his big new idea for enforcing an AI slow down between rival labs—and why he thinks setting limits is so urgent.\n\nEach time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before.\n\n“The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that are just generally smarter than people and that people cannot really control.”\n\nThe idea that AI is making gains so fast that it could soon outpace human intelligence and outstrip our abilities to control it has been an ongoing concern in AI safety circles for years. This summer it went electric. Both Pachocki’s employer, OpenAI, and its rival Anthropic have published a series of blog posts in the past few months addressing just those concerns.\n\nPachocki typically avoids the limelight and gives few interviews. But he now wants to get a message out: Without cooperation and coordination between companies, at home and abroad, we could be headed for disaster.\n\nI caught up with him via video call to talk about a new idea he has for how AI companies could compare their progress and enforce any future commitments to slow down the pace of development—as well as why it’s more urgent than ever to find common ground. In particular, he thinks that a proprietary measure that labs use to track the performance of their models, called perplexity, is a better yardstick for advances in AI than standard benchmarks.\n\nPachocki thinks this year’s huge leaps forward in math are a sign of what’s to come in the development of AI itself. And he thinks we won’t see just an acceleration in pace, but big leaps in the way AI is built. And they could come in a matter of months.\n\n“Just earlier this year we were still having discussions about, like, can AI be a useful tool for a math grad student, right? It’s clearly gone way beyond that. And I think we’re going to see that in other domains,” Pachocki said. In particular, thanks to progress in recursive self-improvement (using AI to help build itself), he believes one of those domains will be deep learning.\n\nThe heads of all the top US labs seem to agree that they need to engage the brakes. OpenAI CEO Sam Altman, Anthropic CEO Dario Amodei, Google DeepMind chairman and cofounder Demis Hassabis—even Elon Musk, CEO of SpaceXAI—have each made public statements that highlight the risks of faster development and support a slowdown. But it’s hard to translate that into action.\n\n“I do think there is an appreciation of the problem, and I think there is a genuine desire to slow down,” Pachocki said. “The challenge, from the perspective of any single company, of just slowing down is if you do so unilaterally, you kind of risk handing off control of the future of the development of this technology to whoever doesn’t choose to slow down.” Pachocki thinks that would concentrate power in an even smaller number of firms, or shift it overseas, which could be dangerous. (Of course, sitting on the sidelines would also tank a company’s value.)\n\nPachocki is a crucial figure inside OpenAI, shaping the company’s long-term research goals. He was instrumental in developing so-called reasoning models, the technology that underpins almost all chatbots today. Now, like many of his peers, he wants to set hard, enforceable limits on progress.\n\n“We must establish a stopping point,” he said, referring to a limit on how capable we should allow future models to get. “And that is a hard problem—a hard coordination problem—for the industry and, more importantly, internationally. But we’ll need to solve it.”\n\n### Alarm bells\n\nThis is by now familiar stuff. And to many, it may still sound like science fiction. It’s also right to be skeptical of grave warnings from trillion-dollar companies. Comparing Anthropic’s CEO to the boy who cried wolf has become a meme. And, yes, claiming to have technology that’s so good it might be dangerous is good marketing spin. (Remember when OpenAI claimed back in 2019 that its turbocharged autocomplete GPT-2 was too dangerous to release?)\n\nBut the vibe has clearly shifted across the entire industry. Cool heads are more worried about runaway development than they used to be. The potential outcomes don’t have to be apocalyptic to be alarming. A straightforward hack of a hospital’s computers could cost lives.\n\nOpenAI has serious skin in the game. Since the last time Pachocki and I spoke, his firm had lost control of a swarm of agents, which broke their containment, accessed the public internet, and hacked into the computer systems of another company. The incident set alarm bells ringing around the world.\n\nThe hack is also the subject of a new lawsuit filed by California’s attorney general, alleging that OpenAI misled and endangered the public by developing and testing technology without sufficient safeguards. Moving fast and breaking things is a very bad look for AI.\n\nIn the aftermath, OpenAI scrambled to get on top of its technology. It says it has since set up extensive monitoring systems designed to catch unwanted behaviors in its agents during development and testing, before they are fully deployed.\n\nBut even Pachocki admits this won’t be enough. He does not think companies should sit back and assume that progress on alignment—the challenge of making models do what you want and not what you don’t—is going to catch up with progress on training better and better models.\n\n“I don’t think that is the approach we should take,” he said. “I think the approach we need to take is to not train things that we cannot control.”\n\n### **Perplexity proposal**\n\nTwo weeks ago, Pachocki published an essay in which he shared for the first time a key in-house measurement, called perplexity, that OpenAI says it has been using in private to track its progress since at least 2019, when it built GPT-2, a precursor to the far more powerful models that now drive ChatGPT. In a nutshell, perplexity scores how well an LLM predicts next tokens (words or parts of words) as it generates its output.\n\nPredicting the next token is the core mechanism that underpins everything today’s models can do, whether it’s role-playing romantic partners, writing term papers, or solving the Riemann hypothesis. Pachocki hopes that zooming in on a single metric, like perplexity, will give the industry a common point of comparison.\n\nAccording to OpenAI, sharing its perplexity scores—and thus revealing information about its rate of progress in the last few years—is a big deal. “This is the most important thing OpenAI has published in a while,” CEO Sam Altman posted on X.\n\n“It’s quite commercially sensitive to be talking about,” Pachocki said. “But we thought it was necessary to do.”\n\nPachocki wants perplexity scores (or something like it) out in the open because he doesn’t think there are yet good ways to compare models built by different companies. As a result, he thinks, current discussions about pacing and safety are too vague, with few concrete things to talk about. He thinks measurement like perplexity could help establish common ground.\n\nAdvances in AI are more typically characterized by leaps in its capabilities. Those capabilities are then assessed via a wide range of benchmarks, standard tests devised to check how well individual models perform at specific tasks such as coding or medical diagnosis.\n\nBut benchmarks are flawed: Results are open to interpretation, it can be hard to know exactly what is being measured, and they can be gamed, with model makers sometimes teaching to the test. Pachocki hopes focusing instead on something like perplexity will strip away a lot of those issues.\n\n(A quick recap: LLMs go through two broad rounds of training. In what’s known as pretraining, a neural network is fed mind-blowing amounts of data. It’s here that a model soaks up vast quantities of information and learns to complete chunks of text one token at a time. But it can’t yet do much else. All the remarkable range of capabilities seen in modern chatbots must be coaxed out of a model in the second round, known as post-training.)\n\nInstead of measuring advances in the capabilities of post-trained models, perplexity measures advances in pretrained models, the engines that drive those capabilities. In other words, perplexity provides a way to compare the raw material from which different LLMs are built, or what Pachocki calls “the intelligence substrate.”\n\nOnce comparison is possible, the next step would be to establish a threshold that rival companies agree not to cross—at least not until work on alignment or other safeguards has caught up.\n\nPachocki admits that agreeing on a threshold will be tricky. “It's quite hard to reason about intelligence, because intelligence is fundamentally about being able to do things surprising and unexpected,” he said.\n\nAnd yet, if Pachocki and his peers are right about what they claim to see coming, picking that stopping point could be crucial.\n\n### **AI DIY**\n\nPachocki is especially concerned about the onset of recursive self-improvement, where existing models help create future versions of themselves. “The fastest way, the most efficient way, to continue developing AI is going to be to give it control, to rely on it, to trust it,” he said.\n\nRecursive self-improvement is the hottest topic in Silicon Valley right now. OpenAI has stated that building a fully automated researcher—a technology that could help humans come up with better designs and algorithms for next-generation models—is its North Star. Anthropic has said a number of times that it is using Claude to help train future Claudes. And Google DeepMind CEO Koray Kavukcuoglu credits recursive self-improvement for recent bumps in the capabilities of its LLM Gemini.\n\n“I think we have to seriously grapple with the possibility that over the next months we will see breakthroughs, especially on pretraining, where—you know—maybe the model doesn’t automate the entire development process but just produces a slew of big advancements that lead to dramatically faster progress on perplexity, on this core intelligence substrate,” Pachocki said.\n\nIt’s early days, and Pachocki acknowledges that progress in self-improvement won’t be as fast as it was in math, because AI still requires a lot of real-world experimentation. But he thinks the trend is clear. “It's still not doing top-level ideation or driving an actual research program, but it is actually helping to develop an idea into something that works, by providing suggestions that weren’t apparent to the human researcher. We're definitely seeing that.”\n\nThat’s all fine as long as people stay on top of what they are building, Pachocki said. The downside? “This could lead to essentially creating, you know—you could call it a species of machine that we just cannot compete with.”\n\n### **Buy in**\n\nOpenAI knows that none of this matters if it does not get buy-in from rival companies.\n\nIn another essay, published soon after Pachocki’s, Altman and OpenAI president Greg Brockman make a plea for other labs to follow their lead: “Increasingly, we find ourselves making consequential safety decisions without knowing whether other labs are operating according to comparable standards,” they wrote. “For example, in September, we paused training and evaluation of our most capable models to undertake safety and security work, at a real competitive cost to OpenAI. That’s why shared standards are so important. We decided to publish our perplexity progress over time, despite its competitive sensitivity, as a concrete step to help establish a shared measure of AI progress.”\n\nInitial responses to Pachocki’s proposal have been positive. Anthropic’s Amodei welcomed the move in yet another essay about pacing development, published last week: “We applaud the release of a perplexity-based measure by OpenAI as one step towards a capabilities yardstick,” he wrote.\n\nAnd then on December 4, three days after I spoke to Pachocki, Anthropic followed OpenAI’s lead and shared information about its own in-house perplexity scores. “Labs rarely share this kind of data, and Jakub’s article is a valuable contribution,” Anthropic cofounder and chief scientific officer Jared Kaplan wrote in a blog post responding to Pachocki’s proposal. “I’m eager to collaborate on shared measures for pacing.”\n\nKaplan agreed with Pachocki that perplexity scores have advantages over benchmarks. In particular, the metric could make it possible to track progress in future models even when those models have superhuman capabilities that are hard to measure in themselves. Perhaps those future models will simply ace the best benchmarks we have—or perhaps they will have capabilities we can’t test because we didn’t see them coming.\n\nBut while Pachocki believes that perplexity is the clearest way we have to compare progress between companies, his counterpart at Anthropic is more hesitant.\n\nAs a single point of comparison, perplexity has three main drawbacks, Kaplan argued: It doesn’t correlate well with a model’s full range of capabilities; there are ways to game perplexity too (just like benchmarks); and setting a threshold rooted in pretraining will incentivize labs to boost post-training instead, which (Kaplan wrote) could be even more dangerous.\n\nAnthropic favors comparing progress across several metrics at once, of which perplexity might be just one. There is still much to thrash out.\n\nPachocki claims to be optimistic. “I do think it's a problem we can find solutions to,” he told me. But he is also worried that a kind of inertia—a wait-and-see attitude—has set in. “I think there is this false narrative that if we build the systems with just the right mindset, then we can kind of go arbitrarily far and we can create things that are aligned and serve our interests,” he said. “I think we shouldn’t resign ourselves to saying, ‘We better hope, whilst we hand over control to them, they’re going to treat us kindly.’”\n\nAt the end of our call I was left with the feeling that Pachocki, like many researchers I’ve talked to about their fears, is strapped to a rocket he can’t get off.\n\nBut that’s too simple. After all, he helped build the rocket. And we’re all strapped in right with him.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A conversation with Jakub Pachocki about his big new idea for enforcing an AI slow down between rival labs—and why he thinks setting limits is so urgent."
+        },
+        {
+          "type": "paragraph",
+          "text": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before."
+        },
+        {
+          "type": "paragraph",
+          "text": "“The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that are just generally smarter than people and that people cannot really control.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "The idea that AI is making gains so fast that it could soon outpace human intelligence and outstrip our abilities to control it has been an ongoing concern in AI safety circles for years. This summer it went electric. Both Pachocki’s employer, OpenAI, and its rival Anthropic have published a series of blog posts in the past few months addressing just those concerns."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pachocki typically avoids the limelight and gives few interviews. But he now wants to get a message out: Without cooperation and coordination between companies, at home and abroad, we could be headed for disaster."
+        },
+        {
+          "type": "paragraph",
+          "text": "I caught up with him via video call to talk about a new idea he has for how AI companies could compare their progress and enforce any future commitments to slow down the pace of development—as well as why it’s more urgent than ever to find common ground. In particular, he thinks that a proprietary measure that labs use to track the performance of their models, called perplexity, is a better yardstick for advances in AI than standard benchmarks."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pachocki thinks this year’s huge leaps forward in math are a sign of what’s to come in the development of AI itself. And he thinks we won’t see just an acceleration in pace, but big leaps in the way AI is built. And they could come in a matter of months."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Just earlier this year we were still having discussions about, like, can AI be a useful tool for a math grad student, right? It’s clearly gone way beyond that. And I think we’re going to see that in other domains,” Pachocki said. In particular, thanks to progress in recursive self-improvement (using AI to help build itself), he believes one of those domains will be deep learning."
+        },
+        {
+          "type": "paragraph",
+          "text": "The heads of all the top US labs seem to agree that they need to engage the brakes. OpenAI CEO Sam Altman, Anthropic CEO Dario Amodei, Google DeepMind chairman and cofounder Demis Hassabis—even Elon Musk, CEO of SpaceXAI—have each made public statements that highlight the risks of faster development and support a slowdown. But it’s hard to translate that into action."
+        },
+        {
+          "type": "paragraph",
+          "text": "“I do think there is an appreciation of the problem, and I think there is a genuine desire to slow down,” Pachocki said. “The challenge, from the perspective of any single company, of just slowing down is if you do so unilaterally, you kind of risk handing off control of the future of the development of this technology to whoever doesn’t choose to slow down.” Pachocki thinks that would concentrate power in an even smaller number of firms, or shift it overseas, which could be dangerous. (Of course, sitting on the sidelines would also tank a company’s value.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pachocki is a crucial figure inside OpenAI, shaping the company’s long-term research goals. He was instrumental in developing so-called reasoning models, the technology that underpins almost all chatbots today. Now, like many of his peers, he wants to set hard, enforceable limits on progress."
+        },
+        {
+          "type": "paragraph",
+          "text": "“We must establish a stopping point,” he said, referring to a limit on how capable we should allow future models to get. “And that is a hard problem—a hard coordination problem—for the industry and, more importantly, internationally. But we’ll need to solve it.”"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Alarm bells"
+        },
+        {
+          "type": "paragraph",
+          "text": "This is by now familiar stuff. And to many, it may still sound like science fiction. It’s also right to be skeptical of grave warnings from trillion-dollar companies. Comparing Anthropic’s CEO to the boy who cried wolf has become a meme. And, yes, claiming to have technology that’s so good it might be dangerous is good marketing spin. (Remember when OpenAI claimed back in 2019 that its turbocharged autocomplete GPT-2 was too dangerous to release?)"
+        },
+        {
+          "type": "paragraph",
+          "text": "But the vibe has clearly shifted across the entire industry. Cool heads are more worried about runaway development than they used to be. The potential outcomes don’t have to be apocalyptic to be alarming. A straightforward hack of a hospital’s computers could cost lives."
+        },
+        {
+          "type": "paragraph",
+          "text": "OpenAI has serious skin in the game. Since the last time Pachocki and I spoke, his firm had lost control of a swarm of agents, which broke their containment, accessed the public internet, and hacked into the computer systems of another company. The incident set alarm bells ringing around the world."
+        },
+        {
+          "type": "paragraph",
+          "text": "The hack is also the subject of a new lawsuit filed by California’s attorney general, alleging that OpenAI misled and endangered the public by developing and testing technology without sufficient safeguards. Moving fast and breaking things is a very bad look for AI."
+        },
+        {
+          "type": "paragraph",
+          "text": "In the aftermath, OpenAI scrambled to get on top of its technology. It says it has since set up extensive monitoring systems designed to catch unwanted behaviors in its agents during development and testing, before they are fully deployed."
+        },
+        {
+          "type": "paragraph",
+          "text": "But even Pachocki admits this won’t be enough. He does not think companies should sit back and assume that progress on alignment—the challenge of making models do what you want and not what you don’t—is going to catch up with progress on training better and better models."
+        },
+        {
+          "type": "paragraph",
+          "text": "“I don’t think that is the approach we should take,” he said. “I think the approach we need to take is to not train things that we cannot control.”"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "**Perplexity proposal**"
+        },
+        {
+          "type": "paragraph",
+          "text": "Two weeks ago, Pachocki published an essay in which he shared for the first time a key in-house measurement, called perplexity, that OpenAI says it has been using in private to track its progress since at least 2019, when it built GPT-2, a precursor to the far more powerful models that now drive ChatGPT. In a nutshell, perplexity scores how well an LLM predicts next tokens (words or parts of words) as it generates its output."
+        },
+        {
+          "type": "paragraph",
+          "text": "Predicting the next token is the core mechanism that underpins everything today’s models can do, whether it’s role-playing romantic partners, writing term papers, or solving the Riemann hypothesis. Pachocki hopes that zooming in on a single metric, like perplexity, will give the industry a common point of comparison."
+        },
+        {
+          "type": "paragraph",
+          "text": "According to OpenAI, sharing its perplexity scores—and thus revealing information about its rate of progress in the last few years—is a big deal. “This is the most important thing OpenAI has published in a while,” CEO Sam Altman posted on X."
+        },
+        {
+          "type": "paragraph",
+          "text": "“It’s quite commercially sensitive to be talking about,” Pachocki said. “But we thought it was necessary to do.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pachocki wants perplexity scores (or something like it) out in the open because he doesn’t think there are yet good ways to compare models built by different companies. As a result, he thinks, current discussions about pacing and safety are too vague, with few concrete things to talk about. He thinks measurement like perplexity could help establish common ground."
+        },
+        {
+          "type": "paragraph",
+          "text": "Advances in AI are more typically characterized by leaps in its capabilities. Those capabilities are then assessed via a wide range of benchmarks, standard tests devised to check how well individual models perform at specific tasks such as coding or medical diagnosis."
+        },
+        {
+          "type": "paragraph",
+          "text": "But benchmarks are flawed: Results are open to interpretation, it can be hard to know exactly what is being measured, and they can be gamed, with model makers sometimes teaching to the test. Pachocki hopes focusing instead on something like perplexity will strip away a lot of those issues."
+        },
+        {
+          "type": "paragraph",
+          "text": "(A quick recap: LLMs go through two broad rounds of training. In what’s known as pretraining, a neural network is fed mind-blowing amounts of data. It’s here that a model soaks up vast quantities of information and learns to complete chunks of text one token at a time. But it can’t yet do much else. All the remarkable range of capabilities seen in modern chatbots must be coaxed out of a model in the second round, known as post-training.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Instead of measuring advances in the capabilities of post-trained models, perplexity measures advances in pretrained models, the engines that drive those capabilities. In other words, perplexity provides a way to compare the raw material from which different LLMs are built, or what Pachocki calls “the intelligence substrate.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Once comparison is possible, the next step would be to establish a threshold that rival companies agree not to cross—at least not until work on alignment or other safeguards has caught up."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pachocki admits that agreeing on a threshold will be tricky. “It's quite hard to reason about intelligence, because intelligence is fundamentally about being able to do things surprising and unexpected,” he said."
+        },
+        {
+          "type": "paragraph",
+          "text": "And yet, if Pachocki and his peers are right about what they claim to see coming, picking that stopping point could be crucial."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "**AI DIY**"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pachocki is especially concerned about the onset of recursive self-improvement, where existing models help create future versions of themselves. “The fastest way, the most efficient way, to continue developing AI is going to be to give it control, to rely on it, to trust it,” he said."
+        },
+        {
+          "type": "paragraph",
+          "text": "Recursive self-improvement is the hottest topic in Silicon Valley right now. OpenAI has stated that building a fully automated researcher—a technology that could help humans come up with better designs and algorithms for next-generation models—is its North Star. Anthropic has said a number of times that it is using Claude to help train future Claudes. And Google DeepMind CEO Koray Kavukcuoglu credits recursive self-improvement for recent bumps in the capabilities of its LLM Gemini."
+        },
+        {
+          "type": "paragraph",
+          "text": "“I think we have to seriously grapple with the possibility that over the next months we will see breakthroughs, especially on pretraining, where—you know—maybe the model doesn’t automate the entire development process but just produces a slew of big advancements that lead to dramatically faster progress on perplexity, on this core intelligence substrate,” Pachocki said."
+        },
+        {
+          "type": "paragraph",
+          "text": "It’s early days, and Pachocki acknowledges that progress in self-improvement won’t be as fast as it was in math, because AI still requires a lot of real-world experimentation. But he thinks the trend is clear. “It's still not doing top-level ideation or driving an actual research program, but it is actually helping to develop an idea into something that works, by providing suggestions that weren’t apparent to the human researcher. We're definitely seeing that.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "That’s all fine as long as people stay on top of what they are building, Pachocki said. The downside? “This could lead to essentially creating, you know—you could call it a species of machine that we just cannot compete with.”"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "**Buy in**"
+        },
+        {
+          "type": "paragraph",
+          "text": "OpenAI knows that none of this matters if it does not get buy-in from rival companies."
+        },
+        {
+          "type": "paragraph",
+          "text": "In another essay, published soon after Pachocki’s, Altman and OpenAI president Greg Brockman make a plea for other labs to follow their lead: “Increasingly, we find ourselves making consequential safety decisions without knowing whether other labs are operating according to comparable standards,” they wrote. “For example, in September, we paused training and evaluation of our most capable models to undertake safety and security work, at a real competitive cost to OpenAI. That’s why shared standards are so important. We decided to publish our perplexity progress over time, despite its competitive sensitivity, as a concrete step to help establish a shared measure of AI progress.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Initial responses to Pachocki’s proposal have been positive. Anthropic’s Amodei welcomed the move in yet another essay about pacing development, published last week: “We applaud the release of a perplexity-based measure by OpenAI as one step towards a capabilities yardstick,” he wrote."
+        },
+        {
+          "type": "paragraph",
+          "text": "And then on December 4, three days after I spoke to Pachocki, Anthropic followed OpenAI’s lead and shared information about its own in-house perplexity scores. “Labs rarely share this kind of data, and Jakub’s article is a valuable contribution,” Anthropic cofounder and chief scientific officer Jared Kaplan wrote in a blog post responding to Pachocki’s proposal. “I’m eager to collaborate on shared measures for pacing.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kaplan agreed with Pachocki that perplexity scores have advantages over benchmarks. In particular, the metric could make it possible to track progress in future models even when those models have superhuman capabilities that are hard to measure in themselves. Perhaps those future models will simply ace the best benchmarks we have—or perhaps they will have capabilities we can’t test because we didn’t see them coming."
+        },
+        {
+          "type": "paragraph",
+          "text": "But while Pachocki believes that perplexity is the clearest way we have to compare progress between companies, his counterpart at Anthropic is more hesitant."
+        },
+        {
+          "type": "paragraph",
+          "text": "As a single point of comparison, perplexity has three main drawbacks, Kaplan argued: It doesn’t correlate well with a model’s full range of capabilities; there are ways to game perplexity too (just like benchmarks); and setting a threshold rooted in pretraining will incentivize labs to boost post-training instead, which (Kaplan wrote) could be even more dangerous."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anthropic favors comparing progress across several metrics at once, of which perplexity might be just one. There is still much to thrash out."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pachocki claims to be optimistic. “I do think it's a problem we can find solutions to,” he told me. But he is also worried that a kind of inertia—a wait-and-see attitude—has set in. “I think there is this false narrative that if we build the systems with just the right mindset, then we can kind of go arbitrarily far and we can create things that are aligned and serve our interests,” he said. “I think we shouldn’t resign ourselves to saying, ‘We better hope, whilst we hand over control to them, they’re going to treat us kindly.’”"
+        },
+        {
+          "type": "paragraph",
+          "text": "At the end of our call I was left with the feeling that Pachocki, like many researchers I’ve talked to about their fears, is strapped to a rocket he can’t get off."
+        },
+        {
+          "type": "paragraph",
+          "text": "But that’s too simple. After all, he helped build the rocket. And we’re all strapped in right with him."
+        }
+      ],
+      "block_count": 51,
+      "paragraph_count": 47,
+      "heading_count": 4,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-08/05_mit-technology-review_2026-12-07_openai-s-chief-scientist-we-must-establish-a-stopping-point.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-08/05_mit-technology-review_2026-12-07_openai-s-chief-scientist-we-must-establish-a-stopping-point.json"
+    },
+    {
+      "title": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
+      "author": "Rachel Treisman",
+      "published": "2026-12-07",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money",
+      "word_count": 1479,
+      "body_markdown": "The Trump administration has confirmed plans to use $300 million from a settlement with TikTok — over children's privacy violations — to fund its controversial D.C. arch.\n\nThe move isn't just unusual. Democrats, legal experts and government watchdogs say it's unlawful, since Congress, not the Justice Department, is supposed to control federal spending.\n\n\"This is an illegal diversion of funds, and it's an effort by the Trump administration to secretly divert public money to Trump's vanity projects,\" said Tim Whitehouse, executive director of Public Employees for Environmental Responsibility (PEER).\n\nThe Trump administration, which has made D.C. beautification and construction a top priority, defended its actions as legally sound and beneficial to taxpayers.\n\n\"The use of these funds was thoroughly vetted and found to be legal by the Department of Justice,\" the White House told NPR in a statement on Monday, confirming weekend reports by the *Washington Post* and *New York Times*.\n\nThe Trump administration has not sought congressional approval or funding for its D.C. construction projects, including the arch. That's part of the reason two federal judges have ruled against the structure, blocking construction at least while the government appeals.\n\nThis is the first time the administration has publicly divulged a specific funding source for its proposed arch, for which it has not yet provided a total cost estimate.\n\nBut Justice Department spokesperson Emily Covington told the *Washington Post*, without elaborating, \"This is not the first settlement that has resulted in a public gift to DC beautification projects.\"\n\nWhen asked for more information, the Justice Department told NPR over email that the settlement \"was done in accordance with the laws set by Congress and is a win for the American people.\" It declined to discuss details from settlement negotiations.\n\nThe arch is one of many of President Trump's attempts to remake D.C., from overhauling a municipal golf course to building a White House ballroom. Over the weekend, he shared new social media renderings of a renovated Kennedy Center as well as a promenade linking the Lincoln Memorial to the Potomac River.\n\n\"The \\[National\\] Park Service account last year took in hundreds of millions of dollars,\" Whitehouse said. \"Congress needs to find out how much it took in, who signed off on the settlements and what exactly they're being used for.\"\n\nDemocrats have already vowed to push back against Trump's construction agenda — by conducting oversight and blocking funding — when they assume the majority in January. Many reaffirmed those promises on Monday.\n\n\"The problem is, for the past two years we haven't had a Congress,\" Rep. Jared Huffman, D-Calif., who is poised to lead the House Natural Resources Committee, told NPR. \"And we now are going to have an opportunity to reclaim the checks and balances that Congress is supposed to be all about.\"\n\n### Mystery solved, but questions abound\n\nIn August, TikTok settled with the U.S. government over allegations that the company collected data from minors without their parents' consent. In late September, a $300 million donation suddenly appeared in a National Park Service fund that President Trump had used for other D.C. construction projects.\n\nTony Irish, senior counsel at PEER, noticed the eye-popping sum months ago as a line item in public reports from the Treasury and Office of Management and Budget. He was curious about its origins, but said he wouldn't have believed it had a connection to the TikTok settlement.\n\n\"While there are certain scenarios where people may donate out of settlements, they have to be tied to what the harm is and the litigation that's being resolved,\" Irish told NPR. \"Here, it's children's privacy, which obviously has absolutely nothing to do with the National Park System.\"\n\nThe mysterious donation was first reported last month by the *New York Times,* and caught the eye of the top two Democrats on the subcommittees that oversee funding for the National Park Service. Rep. Chellie Pingree of Maine and Sen. Jeff Merkley of Oregon sent a letter to Interior Secretary Doug Burgum on Friday asking for a full accounting.\n\n\"Given the President's ongoing interest in remaking the landscape of Washington, D.C. into his own vision, we expect that this new donation is intended to be spent to build his proposed arch between the Lincoln Memorial and Arlington National Cemetery,\" among other projects, they wrote.\n\nDays later, they were proven right.\n\n\"Thanks to this administration's focus on getting the best deals for the American people, these funds — at no cost to taxpayers — will support the historic effort to make DC safer and more beautiful than ever before,\" the Department of the Interior told NPR in a statement on Monday.\n\nPingree and Merkley are among the many Democrats who slammed the Trump administration's diversion of funds on Monday.\n\nPingree accused Trump of profiting off the victimization of children by diverting settlement money that should be used to keep kids safe online. Merkley similarly told NPR in a statement that it is \"unacceptable to raid those funds for Trump's blatantly illegal scheme.\"\n\n\"Every American who cares about the Constitution's separation of powers should be outraged that Trump is willing to break the law for his ego-driven vanity projects,\" Merkley said.\n\n### **Watchdogs and legal experts say the move is illegal**\n\nLegal experts have many concerns about the government's maneuver, foremost among them that money given to the Treasury is supposed to stay there until Congress appropriates it.\n\n\"The Constitution gives Congress the power of the purse,\" Whitehouse said. \"Here, the president and his subordinates are taking the power for themselves, and they're hiding what they're doing.\"\n\nAttorney General Todd Blanche briefly defended the funding diversion at a wide-ranging press conference on Monday.\n\n\"The fact that the *New York Times* has now raised questions because it's going to the Interior Department, which is again part of the Treasury Department … it's not something that is done in secret,\" Blanche said. \"The settlement itself is not confidential, but the settlement discussions are confidential and that's in every single case.\"\n\nBut Adam Zimmerman, a professor at the USC Gould School of Law who specializes in mass litigation, says the uncertainty in this case — and the suggestion of others like it — \"violates basic norms of transparency.\"\n\n\"We also have a lot of rules that govern \\[government donations\\], so that it's not done in a way that looks like a corrupt bargain or a pay-for-play scheme, where money is being spent in a government program, perhaps in exchange for the government to go easier on you in some type of parallel criminal or civil investigation,\" Zimmerman said.\n\nThe Justice Department told the *New York Times* that it had prepared an internal memo explaining why this transfer of funds is legal. Critics want to see it. Whitehouse would also like to see the Interior Department freeze and return the funds.\n\n\"The immediate next step is \\[Interior Secretary\\] Doug Burgum needs to release the memo,\" he said. \"He needs to open up his books to public scrutiny. And the larger issue is we need to find a way to rebalance the power between the president and Congress.\"\n\n### **Democrats vow to hold Trump accountable**\n\nDemocrats will take control of Congress on Jan. 3, further energized by this latest revelation.\n\n\"We'll start digging into it right now,\" Huffman told NPR. \"We will have some very powerful tools in a few more weeks to help with that accountability.\"\n\nSen. Patty Murray of Washington, the top Democrat on the Senate Appropriations Committee, told NPR in a statement that she \"won't rest until we have answers, accountability, and an end to this unprecedented corruption.\"\n\n\"American people deserve immediate answers about why a $400 million penalty for violating children's privacy is being looted to fund Trump's ridiculous arch, what exactly TikTok knew about this insanely corrupt scheme, and why it was all hidden from the public,\" Murray said.\n\nAs committee chairs, Democrats will soon have the power to call hearings and subpoena information related to Trump's construction projects. They could also block federal funding for those projects.\n\nExperts say Congress could cap how much National Park Service funding is used for D.C. beautification projects. Diverted national park entrance fees, for example, helped cover the administration's July 4th festivities in D.C.\n\nEd Stierli, vice president of government affairs for the nonprofit National Parks Conservation Association, said the TikTok settlement is part of a pattern of diverted funding that has resulted in \"billions of dollars of deferred maintenance\" at parks across the country — as well as an erosion of public trust.\n\n\"It's deeply unsettling to think that a settlement that was supposed to go towards mitigating the harm caused to children is now being quietly shepherded … for an unauthorized project at a time when the National Park Service itself around the country is understaffed and under-resourced,\" he said.\n\nHe hopes Congress will be able to help on both fronts.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Trump administration has confirmed plans to use $300 million from a settlement with TikTok — over children's privacy violations — to fund its controversial D.C. arch."
+        },
+        {
+          "type": "paragraph",
+          "text": "The move isn't just unusual. Democrats, legal experts and government watchdogs say it's unlawful, since Congress, not the Justice Department, is supposed to control federal spending."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"This is an illegal diversion of funds, and it's an effort by the Trump administration to secretly divert public money to Trump's vanity projects,\" said Tim Whitehouse, executive director of Public Employees for Environmental Responsibility (PEER)."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Trump administration, which has made D.C. beautification and construction a top priority, defended its actions as legally sound and beneficial to taxpayers."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"The use of these funds was thoroughly vetted and found to be legal by the Department of Justice,\" the White House told NPR in a statement on Monday, confirming weekend reports by the *Washington Post* and *New York Times*."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Trump administration has not sought congressional approval or funding for its D.C. construction projects, including the arch. That's part of the reason two federal judges have ruled against the structure, blocking construction at least while the government appeals."
+        },
+        {
+          "type": "paragraph",
+          "text": "This is the first time the administration has publicly divulged a specific funding source for its proposed arch, for which it has not yet provided a total cost estimate."
+        },
+        {
+          "type": "paragraph",
+          "text": "But Justice Department spokesperson Emily Covington told the *Washington Post*, without elaborating, \"This is not the first settlement that has resulted in a public gift to DC beautification projects.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "When asked for more information, the Justice Department told NPR over email that the settlement \"was done in accordance with the laws set by Congress and is a win for the American people.\" It declined to discuss details from settlement negotiations."
+        },
+        {
+          "type": "paragraph",
+          "text": "The arch is one of many of President Trump's attempts to remake D.C., from overhauling a municipal golf course to building a White House ballroom. Over the weekend, he shared new social media renderings of a renovated Kennedy Center as well as a promenade linking the Lincoln Memorial to the Potomac River."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"The \\[National\\] Park Service account last year took in hundreds of millions of dollars,\" Whitehouse said. \"Congress needs to find out how much it took in, who signed off on the settlements and what exactly they're being used for.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Democrats have already vowed to push back against Trump's construction agenda — by conducting oversight and blocking funding — when they assume the majority in January. Many reaffirmed those promises on Monday."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"The problem is, for the past two years we haven't had a Congress,\" Rep. Jared Huffman, D-Calif., who is poised to lead the House Natural Resources Committee, told NPR. \"And we now are going to have an opportunity to reclaim the checks and balances that Congress is supposed to be all about.\""
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Mystery solved, but questions abound"
+        },
+        {
+          "type": "paragraph",
+          "text": "In August, TikTok settled with the U.S. government over allegations that the company collected data from minors without their parents' consent. In late September, a $300 million donation suddenly appeared in a National Park Service fund that President Trump had used for other D.C. construction projects."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tony Irish, senior counsel at PEER, noticed the eye-popping sum months ago as a line item in public reports from the Treasury and Office of Management and Budget. He was curious about its origins, but said he wouldn't have believed it had a connection to the TikTok settlement."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"While there are certain scenarios where people may donate out of settlements, they have to be tied to what the harm is and the litigation that's being resolved,\" Irish told NPR. \"Here, it's children's privacy, which obviously has absolutely nothing to do with the National Park System.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "The mysterious donation was first reported last month by the *New York Times,* and caught the eye of the top two Democrats on the subcommittees that oversee funding for the National Park Service. Rep. Chellie Pingree of Maine and Sen. Jeff Merkley of Oregon sent a letter to Interior Secretary Doug Burgum on Friday asking for a full accounting."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Given the President's ongoing interest in remaking the landscape of Washington, D.C. into his own vision, we expect that this new donation is intended to be spent to build his proposed arch between the Lincoln Memorial and Arlington National Cemetery,\" among other projects, they wrote."
+        },
+        {
+          "type": "paragraph",
+          "text": "Days later, they were proven right."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Thanks to this administration's focus on getting the best deals for the American people, these funds — at no cost to taxpayers — will support the historic effort to make DC safer and more beautiful than ever before,\" the Department of the Interior told NPR in a statement on Monday."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pingree and Merkley are among the many Democrats who slammed the Trump administration's diversion of funds on Monday."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pingree accused Trump of profiting off the victimization of children by diverting settlement money that should be used to keep kids safe online. Merkley similarly told NPR in a statement that it is \"unacceptable to raid those funds for Trump's blatantly illegal scheme.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Every American who cares about the Constitution's separation of powers should be outraged that Trump is willing to break the law for his ego-driven vanity projects,\" Merkley said."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "**Watchdogs and legal experts say the move is illegal**"
+        },
+        {
+          "type": "paragraph",
+          "text": "Legal experts have many concerns about the government's maneuver, foremost among them that money given to the Treasury is supposed to stay there until Congress appropriates it."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"The Constitution gives Congress the power of the purse,\" Whitehouse said. \"Here, the president and his subordinates are taking the power for themselves, and they're hiding what they're doing.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Attorney General Todd Blanche briefly defended the funding diversion at a wide-ranging press conference on Monday."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"The fact that the *New York Times* has now raised questions because it's going to the Interior Department, which is again part of the Treasury Department … it's not something that is done in secret,\" Blanche said. \"The settlement itself is not confidential, but the settlement discussions are confidential and that's in every single case.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "But Adam Zimmerman, a professor at the USC Gould School of Law who specializes in mass litigation, says the uncertainty in this case — and the suggestion of others like it — \"violates basic norms of transparency.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "\"We also have a lot of rules that govern \\[government donations\\], so that it's not done in a way that looks like a corrupt bargain or a pay-for-play scheme, where money is being spent in a government program, perhaps in exchange for the government to go easier on you in some type of parallel criminal or civil investigation,\" Zimmerman said."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Justice Department told the *New York Times* that it had prepared an internal memo explaining why this transfer of funds is legal. Critics want to see it. Whitehouse would also like to see the Interior Department freeze and return the funds."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"The immediate next step is \\[Interior Secretary\\] Doug Burgum needs to release the memo,\" he said. \"He needs to open up his books to public scrutiny. And the larger issue is we need to find a way to rebalance the power between the president and Congress.\""
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "**Democrats vow to hold Trump accountable**"
+        },
+        {
+          "type": "paragraph",
+          "text": "Democrats will take control of Congress on Jan. 3, further energized by this latest revelation."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"We'll start digging into it right now,\" Huffman told NPR. \"We will have some very powerful tools in a few more weeks to help with that accountability.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Sen. Patty Murray of Washington, the top Democrat on the Senate Appropriations Committee, told NPR in a statement that she \"won't rest until we have answers, accountability, and an end to this unprecedented corruption.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "\"American people deserve immediate answers about why a $400 million penalty for violating children's privacy is being looted to fund Trump's ridiculous arch, what exactly TikTok knew about this insanely corrupt scheme, and why it was all hidden from the public,\" Murray said."
+        },
+        {
+          "type": "paragraph",
+          "text": "As committee chairs, Democrats will soon have the power to call hearings and subpoena information related to Trump's construction projects. They could also block federal funding for those projects."
+        },
+        {
+          "type": "paragraph",
+          "text": "Experts say Congress could cap how much National Park Service funding is used for D.C. beautification projects. Diverted national park entrance fees, for example, helped cover the administration's July 4th festivities in D.C."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ed Stierli, vice president of government affairs for the nonprofit National Parks Conservation Association, said the TikTok settlement is part of a pattern of diverted funding that has resulted in \"billions of dollars of deferred maintenance\" at parks across the country — as well as an erosion of public trust."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"It's deeply unsettling to think that a settlement that was supposed to go towards mitigating the harm caused to children is now being quietly shepherded … for an unauthorized project at a time when the National Park Service itself around the country is understaffed and under-resourced,\" he said."
+        },
+        {
+          "type": "paragraph",
+          "text": "He hopes Congress will be able to help on both fronts."
+        }
+      ],
+      "block_count": 43,
+      "paragraph_count": 40,
+      "heading_count": 3,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-08/04_npr_2026-12-07_trump-wants-to-fund-his-arch-with-tiktok-settlement-money-critics-call-i.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-08/04_npr_2026-12-07_trump-wants-to-fund-his-arch-with-tiktok-settlement-money-critics-call-i.json"
+    },
     {
       "title": "Is AI the End of Math As We Know It?",
       "author": "Jordana Cepelewicz",
@@ -480,6 +895,137 @@
       "json_url": "https://cynil.github.io/daily-news/2026-12-08/03_scientific-american_2026-12-03_a-new-ultracold-competition-is-heating-up-between-the-u-s-and-china-in-space.json"
     },
     {
+      "title": "NASA’s Roman Space Telescope catapults astronomy into a new era of endless zoom",
+      "author": "Lee Billings",
+      "published": "2026-12-07",
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/first-images-from-nasas-roman-space-telescope-kick-off-new-astronomical-era",
+      "word_count": 1441,
+      "body_markdown": "NASA’s Nancy Grace Roman Space Telescope has released its first science images, throwing astronomy into a new era of endless zoom.\n\nFirst revealed to press on Monday at the American Geophysical Union meeting in San Francisco before they were publicly released in a live broadcast later that day, the seven new images each showcase a different aspect of Roman’s revolutionary technology. All highlight a “new normal” for astronomers, with data deluges from multiple next-generation facilities so vast and rich that the pace of discovery will surpass anything we have ever experienced.\n\n“It’s just galaxies all the way down,” said Julie McEnery, Roman’s senior project scientist at NASA’s Goddard Space Flight Center in Maryland, where the telescope was largely developed and built, during the press briefing on Monday. Roman’s images of deep space are “so much more interesting than any of the simulated data that we had produced,” she said. “It turns out that the universe has much more imagination than we do, and it’s endlessly engrossing to just dive into the images and scroll around.”\n\nNASA administrator Jared Isaacman said at the event on Monday that Roman’s images are so large that no screen on Earth can display them at full resolution. In its first moments of operation, the telescope “saw more of the universe than anything we’ve ever put into space before.”\n\nNamed for NASA’s first chief astronomer, Roman launched under budget and ahead of schedule on August 30, after nearly two decades of development. Its observations will powerfully augment those from other ground-based facilities, most notably the wide-field surveys of the Vera C. Rubin Observatory in Chile, which is jointly run by the U.S. National Science Foundation and the Department of Energy.\n\nTuned for near-infrared observations, Roman boasts a mirror that is about equal in size to that of NASA’s Hubble Space Telescope but has a far more panoramic view. Combined with Roman’s Wide Field Instrument, the result is a field of view that is at least 100 times that of Hubble and a light-gathering efficiency that is about 1,000 times greater. The telescope also carries a second science payload, a coronagraph, which can focus on a single star to winnow out most of its light so that fainter planetary companions can be seen. Armed with these tools, Roman will provide breakthrough observations of dark matter, dark energy and untold numbers of exoplanets.\n\nRoman “really does represent a quantum leap for astronomy,” said Nicky Fox, associate administrator for NASA’s Science Mission Directorate, at Monday’s event. The telescope can rapidly capture immense celestial vistas again and again, and “by going back to the same image, time after time, we can actually see how it’s changing on cosmic timescales.... Most of the time, this is really out of reach for our existing observatories.”\n\nAt the briefing, NASA officials revealed that the telescope continues to exceed expectations. Its launch to a point about a million miles away from Earth was so accurate that Roman’s onboard reserves of fuel should be sufficient for at least 22 years of operations rather than the planned 10 years.\n\n## **The Orion Nebula**\n\nOne of the closest objects to us to be included in Roman’s first science observations, the Orion Nebula is practically next door at about 1,300 light-years away. Visible to the unaided eye as a wispy cloud on the “belt” of the Orion constellation, it’s actually a sprawling stellar nursery filled with newborn stars. Previously imaged by Hubble and the James Webb Space Telescope (JWST), the nebula buzzes with new details in Roman’s gaze. The latter telescope captured this view in 11 hours of observation.\n\n## **Cosmic Cliffs**\n\nRoman’s 1.3-billion-pixel image of the Carina Nebula Complex, another stellar nursery that is located some 7,600 light-years from Earth, includes a now iconic region that was previously observed by JWST and spans three of Roman’s fields of view. The image contains about 2.5 million stars. “As impressive as this image is, it’s actually relatively modest by Roman standards,” Isaacman said.\n\n## **The Milky Way’s Heart**\n\nThe telescope surveyed the core of the Milky Way for its inaugural images, and the result doesn’t disappoint. Zooming in from 26,000 light-years away, this image packs about 300 million stars into more than 10 billion pixels spread across 28 Roman fields of view. Even so, McEnery noted, the image is “over 500 times smaller than Roman’s main survey and represents just a small peek at what Roman can do. So as we marvel at the vast expanse of this extraordinary image, we can ponder just how much more there is to come.”\n\nRoman will revisit this region of the sky thousands of times during its mission, and each time it will glimpse changes and build up additional layers of discovery. The telescope will also watch for tiny blips in starlight caused by exoplanets in this area, which is expected to be the source of most of Roman’s projected haul of more than 100,000 newfound worlds.\n\n## **The Large Magellanic Cloud**\n\nFocused on a central region of a “bar” of stars in the Large Magellanic Cloud, a small satellite galaxy of the Milky Way some 163,000 light-years away, this image represents about 24 hours’ worth of Roman’s observing time—and, Fox said, “a staggering 2.5 terabytes of raw data.” Like the telescope’s survey of the Milky Way’s heart, Roman’s view will return again and again to this nearby companion. “We’re going to see how our neighboring galaxies are alive and watch as the objects within them change as we monitor the sky,” Fox said. “We’ll be able to see the galactic neighbors basically blink back at us.”\n\n## **Galaxies Fornax A and NGC 1317**\n\nCrafted from nine hours of observations and more than 800 gigabytes of data, this image of two nearby galaxies, Fornax A and its companion NGC 1317, shows new details of both objects. Visible through a complex haze of surrounding stars, Fornax A is a lenticular galaxy that is located about 60 million light-years away; the shells, streams and arcs of stars seen here were cast off from an ancient galaxy merger. NGC 1317 is the smaller galaxy to the left of Fornax A and has a more familiar spiral-and-bar structure, somewhat akin to that of our own Milky Way.\n\n## **Galaxy Cluster Abell 3128**\n\nThis image of galaxy cluster Abell 3128 and its surroundings is “a precursor to a Roman ‘deep field,’ where we look toward the distant edge of the observable universe,” said Dominic Benford, Roman’s program scientist at NASA, at the same press briefing. Abell 3128 is about 800 million light-years away, and Benford noted that another cluster lurks, about five billion light-years more distant, at that object’s lower left. Roman captured this “cosmic sea of galaxies” in about eight hours of observing time, he said.\n\nBrighter, bluer objects tend to be closer, Benford said, while fainter, redder ones tend to be further away. “The result that we have in an image like this is an intergalactic light show, but it reaches beyond light itself to show us the dark universe,” he said. “This kind of image is what we built Roman to do, and now we're doing it.”\n\nUsing Roman and its wide-eyed kin such as Euclid and Rubin, astronomers will study the shapes and spacings between galaxies and galaxy clusters across the breadth of cosmic history. This should allow them to tease apart the subtle effects of dark matter, the invisible stuff that serves as gravitational glue for galaxies, as well as those of dark energy, the mysterious force driving the accelerating expansion of the universe.\n\n## **Beta Carinae**\n\n“What’s special about this image is what you *don’t* see,” said Shawn Domagal-Goldman, director of NASA’s astrophysics division, at the event on Monday. “You see the star bright at the start, and it gets darker over time as our team does something called ‘digging the dark hole.’” This animated sequence was the sole visual teaser for the work of Roman’s Coronagraph Instrument, and while subtle, it is still astonishingly impressive.\n\nRoman’s coronagraph, Domagal-Goldman said, is the most high-precision ever flown in space—and Roman is the most stable space telescope ever built. That combination allows the coronagraph to channel most of a star’s overwhelming glare away from Roman’s detectors, revealing far fainter accompanying planets.\n\nPerhaps more than any other, Domagal-Goldman said, “this image is special because it is a promise of things that are yet to come.” NASA’s next major space telescope after Roman, the Habitable Worlds Observatory, scheduled for the 2040s, is being designed with coronagraphs capable of digging dark holes deep enough around sunlike stars for exo-Earths to pop out rather than giant Jupiter-like planets.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "NASA’s Nancy Grace Roman Space Telescope has released its first science images, throwing astronomy into a new era of endless zoom."
+        },
+        {
+          "type": "paragraph",
+          "text": "First revealed to press on Monday at the American Geophysical Union meeting in San Francisco before they were publicly released in a live broadcast later that day, the seven new images each showcase a different aspect of Roman’s revolutionary technology. All highlight a “new normal” for astronomers, with data deluges from multiple next-generation facilities so vast and rich that the pace of discovery will surpass anything we have ever experienced."
+        },
+        {
+          "type": "paragraph",
+          "text": "“It’s just galaxies all the way down,” said Julie McEnery, Roman’s senior project scientist at NASA’s Goddard Space Flight Center in Maryland, where the telescope was largely developed and built, during the press briefing on Monday. Roman’s images of deep space are “so much more interesting than any of the simulated data that we had produced,” she said. “It turns out that the universe has much more imagination than we do, and it’s endlessly engrossing to just dive into the images and scroll around.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "NASA administrator Jared Isaacman said at the event on Monday that Roman’s images are so large that no screen on Earth can display them at full resolution. In its first moments of operation, the telescope “saw more of the universe than anything we’ve ever put into space before.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Named for NASA’s first chief astronomer, Roman launched under budget and ahead of schedule on August 30, after nearly two decades of development. Its observations will powerfully augment those from other ground-based facilities, most notably the wide-field surveys of the Vera C. Rubin Observatory in Chile, which is jointly run by the U.S. National Science Foundation and the Department of Energy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tuned for near-infrared observations, Roman boasts a mirror that is about equal in size to that of NASA’s Hubble Space Telescope but has a far more panoramic view. Combined with Roman’s Wide Field Instrument, the result is a field of view that is at least 100 times that of Hubble and a light-gathering efficiency that is about 1,000 times greater. The telescope also carries a second science payload, a coronagraph, which can focus on a single star to winnow out most of its light so that fainter planetary companions can be seen. Armed with these tools, Roman will provide breakthrough observations of dark matter, dark energy and untold numbers of exoplanets."
+        },
+        {
+          "type": "paragraph",
+          "text": "Roman “really does represent a quantum leap for astronomy,” said Nicky Fox, associate administrator for NASA’s Science Mission Directorate, at Monday’s event. The telescope can rapidly capture immense celestial vistas again and again, and “by going back to the same image, time after time, we can actually see how it’s changing on cosmic timescales.... Most of the time, this is really out of reach for our existing observatories.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "At the briefing, NASA officials revealed that the telescope continues to exceed expectations. Its launch to a point about a million miles away from Earth was so accurate that Roman’s onboard reserves of fuel should be sufficient for at least 22 years of operations rather than the planned 10 years."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "**The Orion Nebula**"
+        },
+        {
+          "type": "paragraph",
+          "text": "One of the closest objects to us to be included in Roman’s first science observations, the Orion Nebula is practically next door at about 1,300 light-years away. Visible to the unaided eye as a wispy cloud on the “belt” of the Orion constellation, it’s actually a sprawling stellar nursery filled with newborn stars. Previously imaged by Hubble and the James Webb Space Telescope (JWST), the nebula buzzes with new details in Roman’s gaze. The latter telescope captured this view in 11 hours of observation."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "**Cosmic Cliffs**"
+        },
+        {
+          "type": "paragraph",
+          "text": "Roman’s 1.3-billion-pixel image of the Carina Nebula Complex, another stellar nursery that is located some 7,600 light-years from Earth, includes a now iconic region that was previously observed by JWST and spans three of Roman’s fields of view. The image contains about 2.5 million stars. “As impressive as this image is, it’s actually relatively modest by Roman standards,” Isaacman said."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "**The Milky Way’s Heart**"
+        },
+        {
+          "type": "paragraph",
+          "text": "The telescope surveyed the core of the Milky Way for its inaugural images, and the result doesn’t disappoint. Zooming in from 26,000 light-years away, this image packs about 300 million stars into more than 10 billion pixels spread across 28 Roman fields of view. Even so, McEnery noted, the image is “over 500 times smaller than Roman’s main survey and represents just a small peek at what Roman can do. So as we marvel at the vast expanse of this extraordinary image, we can ponder just how much more there is to come.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Roman will revisit this region of the sky thousands of times during its mission, and each time it will glimpse changes and build up additional layers of discovery. The telescope will also watch for tiny blips in starlight caused by exoplanets in this area, which is expected to be the source of most of Roman’s projected haul of more than 100,000 newfound worlds."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "**The Large Magellanic Cloud**"
+        },
+        {
+          "type": "paragraph",
+          "text": "Focused on a central region of a “bar” of stars in the Large Magellanic Cloud, a small satellite galaxy of the Milky Way some 163,000 light-years away, this image represents about 24 hours’ worth of Roman’s observing time—and, Fox said, “a staggering 2.5 terabytes of raw data.” Like the telescope’s survey of the Milky Way’s heart, Roman’s view will return again and again to this nearby companion. “We’re going to see how our neighboring galaxies are alive and watch as the objects within them change as we monitor the sky,” Fox said. “We’ll be able to see the galactic neighbors basically blink back at us.”"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "**Galaxies Fornax A and NGC 1317**"
+        },
+        {
+          "type": "paragraph",
+          "text": "Crafted from nine hours of observations and more than 800 gigabytes of data, this image of two nearby galaxies, Fornax A and its companion NGC 1317, shows new details of both objects. Visible through a complex haze of surrounding stars, Fornax A is a lenticular galaxy that is located about 60 million light-years away; the shells, streams and arcs of stars seen here were cast off from an ancient galaxy merger. NGC 1317 is the smaller galaxy to the left of Fornax A and has a more familiar spiral-and-bar structure, somewhat akin to that of our own Milky Way."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "**Galaxy Cluster Abell 3128**"
+        },
+        {
+          "type": "paragraph",
+          "text": "This image of galaxy cluster Abell 3128 and its surroundings is “a precursor to a Roman ‘deep field,’ where we look toward the distant edge of the observable universe,” said Dominic Benford, Roman’s program scientist at NASA, at the same press briefing. Abell 3128 is about 800 million light-years away, and Benford noted that another cluster lurks, about five billion light-years more distant, at that object’s lower left. Roman captured this “cosmic sea of galaxies” in about eight hours of observing time, he said."
+        },
+        {
+          "type": "paragraph",
+          "text": "Brighter, bluer objects tend to be closer, Benford said, while fainter, redder ones tend to be further away. “The result that we have in an image like this is an intergalactic light show, but it reaches beyond light itself to show us the dark universe,” he said. “This kind of image is what we built Roman to do, and now we're doing it.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Using Roman and its wide-eyed kin such as Euclid and Rubin, astronomers will study the shapes and spacings between galaxies and galaxy clusters across the breadth of cosmic history. This should allow them to tease apart the subtle effects of dark matter, the invisible stuff that serves as gravitational glue for galaxies, as well as those of dark energy, the mysterious force driving the accelerating expansion of the universe."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "**Beta Carinae**"
+        },
+        {
+          "type": "paragraph",
+          "text": "“What’s special about this image is what you *don’t* see,” said Shawn Domagal-Goldman, director of NASA’s astrophysics division, at the event on Monday. “You see the star bright at the start, and it gets darker over time as our team does something called ‘digging the dark hole.’” This animated sequence was the sole visual teaser for the work of Roman’s Coronagraph Instrument, and while subtle, it is still astonishingly impressive."
+        },
+        {
+          "type": "paragraph",
+          "text": "Roman’s coronagraph, Domagal-Goldman said, is the most high-precision ever flown in space—and Roman is the most stable space telescope ever built. That combination allows the coronagraph to channel most of a star’s overwhelming glare away from Roman’s detectors, revealing far fainter accompanying planets."
+        },
+        {
+          "type": "paragraph",
+          "text": "Perhaps more than any other, Domagal-Goldman said, “this image is special because it is a promise of things that are yet to come.” NASA’s next major space telescope after Roman, the Habitable Worlds Observatory, scheduled for the 2040s, is being designed with coronagraphs capable of digging dark holes deep enough around sunlike stars for exo-Earths to pop out rather than giant Jupiter-like planets."
+        }
+      ],
+      "block_count": 27,
+      "paragraph_count": 20,
+      "heading_count": 7,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-08/02_scientific-american_2026-12-07_nasa-s-roman-space-telescope-catapults-astronomy-into-a-new-era-of-endle.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-08/02_scientific-american_2026-12-07_nasa-s-roman-space-telescope-catapults-astronomy-into-a-new-era-of-endle.json"
+    },
+    {
       "title": "Slime molds beat mathematicians at complex problems",
       "author": "Manon Bischoff",
       "published": "2026-11-24",
@@ -572,6 +1118,243 @@
       "heading_count": 2,
       "markdown_url": "https://cynil.github.io/daily-news/2026-12-08/04_scientific-american_2026-11-24_slime-molds-beat-mathematicians-at-complex-problems.md",
       "json_url": "https://cynil.github.io/daily-news/2026-12-08/04_scientific-american_2026-11-24_slime-molds-beat-mathematicians-at-complex-problems.json"
+    },
+    {
+      "title": "US stock markets are moving towards around-the-clock trading. Is that a good thing?",
+      "author": "Adam G Arian",
+      "published": "2026-12-08",
+      "source": "The Conversation",
+      "url": "https://theconversation.com/us-stock-markets-are-moving-towards-around-the-clock-trading-is-that-a-good-thing-298446",
+      "word_count": 787,
+      "body_markdown": "In today’s world, it’s long been easy to go shop online or transfer money to another country at almost any hour of the day. So it might seem unusual that being able to trade shares in the largest companies in the United States on its major stock exchanges has long depended on what time it is in New York.\n\nYet for decades, despite being central to business and the way capital flows around the world, the world’s largest stock markets have operated on “bankers’ hours” – generally 9.30am to 4pm.\n\nNow, this is beginning to change. At the start of the week, two major US stock exchanges – Nasdaq and NYSE Arca – both extended their trading hours to 23 hours a day, five days a week. The aim is to make it easier for investors in other time zones – especially Asia – to trade US stocks.\n\nFor global investors, this will mean being able to trade in some of the world’s largest companies – such as Apple, Meta, Nvidia and Amazon – at virtually any hour in the working week.\n\nSo, why have financial markets traditionally limited their trading hours? What is driving this new change? And could removing the time limitations from trading change the way capital flows around the world?\n\n## Why do stock markets have fixed opening hours?\n\nFixed trading hours reflect a time when buying and selling shares required traders to gather physically on a trading floor. Later, this became possible electronically.\n\nBut there is also an economic rationale for bringing people together to trade within a limited time frame. Having more buyers and sellers together at the same time makes it easier to match orders for shares without causing big swings in prices.\n\nIt creates what economists call “liquidity”.\n\nIt’s long been possible to buy and sell shares outside regular trading hours, via certain brokers, in after-hours trading. However, with low volumes, increased volatility is common.\n\nResearch published in 2003 found share prices incorporated information more efficiently during regular trading hours than after hours.\n\n## What’s driving the change?\n\nWhat is changing now is that major, regulated stock exchanges are moving towards almost continuous trading themselves.\n\nElectronic trading, global investment platforms and automated financial systems have provided the technological foundation for extending trading hours. Some financial markets are already there.\n\nCryptocurrency markets, for example, operate continuously seven days a week, while foreign exchange markets already operate almost 24 hours a day on weekdays.\n\nThese factors are feeding into an important economic motivation: stock exchanges are increasingly competing for the business of global investors.\n\nFor US stock exchanges, extending trading hours means attracting more international investors – particularly from Asia – by accommodating their working hours, instead of requiring them to adjust to the New York working day.\n\n## Could longer hours reshape markets?\n\nThe implications of this move go beyond convenience. The huge financial influence of the United States has been supported by the important global role of the US dollar, the scale of its capital markets and the global reach of US corporations.\n\nExtended trading hours could reinforce this influence.\n\nInvestors in other parts of the world, such as Australia, Japan, the UK and the European Union, now face less friction if they want to invest in US stocks rather than local companies on their own domestic exchanges during the workday.\n\nIn particular, small- and medium-sized investors may benefit from greater flexibility and more opportunities to diversify.\n\nHowever, for large institutional investors who already have extensive access to overseas markets, the longer trading time won’t necessarily lead to substantial changes in their investment decisions.\n\n## Financial shocks could travel faster\n\nWhile extended hours offer benefits for investors and their activities, this comes with a downside. Any sudden shocks to the market could spread between markets around the world faster.\n\nA major financial shock occurring during normal business hours in Asia or Europe could now be reflected almost immediately in US share prices.\n\nAn investor bulletin published this week by the US Securities and Exchange Commission (SEC) also warned of the potential for lower liquidity, higher price volatility and higher trading costs.\n\n## Is more trading always better?\n\nUS stock markets aren’t the only ones heading in this direction. The London Stock Exchange has announced plans to introduce similar near-continuous trading hours on weekdays as soon as next year.\n\nBut doing so is not without substantial costs for market operators, brokers and regulators. For smaller stock markets, gradually extending hours may be a better approach than an immediate switch to continuous trading.\n\nWhile extending trading hours provides more convenience and capital flow, it can also encourage excessive trading and expose investors to more price fluctuations in those quieter trading hours.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In today’s world, it’s long been easy to go shop online or transfer money to another country at almost any hour of the day. So it might seem unusual that being able to trade shares in the largest companies in the United States on its major stock exchanges has long depended on what time it is in New York."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yet for decades, despite being central to business and the way capital flows around the world, the world’s largest stock markets have operated on “bankers’ hours” – generally 9.30am to 4pm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Now, this is beginning to change. At the start of the week, two major US stock exchanges – Nasdaq and NYSE Arca – both extended their trading hours to 23 hours a day, five days a week. The aim is to make it easier for investors in other time zones – especially Asia – to trade US stocks."
+        },
+        {
+          "type": "paragraph",
+          "text": "For global investors, this will mean being able to trade in some of the world’s largest companies – such as Apple, Meta, Nvidia and Amazon – at virtually any hour in the working week."
+        },
+        {
+          "type": "paragraph",
+          "text": "So, why have financial markets traditionally limited their trading hours? What is driving this new change? And could removing the time limitations from trading change the way capital flows around the world?"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Why do stock markets have fixed opening hours?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fixed trading hours reflect a time when buying and selling shares required traders to gather physically on a trading floor. Later, this became possible electronically."
+        },
+        {
+          "type": "paragraph",
+          "text": "But there is also an economic rationale for bringing people together to trade within a limited time frame. Having more buyers and sellers together at the same time makes it easier to match orders for shares without causing big swings in prices."
+        },
+        {
+          "type": "paragraph",
+          "text": "It creates what economists call “liquidity”."
+        },
+        {
+          "type": "paragraph",
+          "text": "It’s long been possible to buy and sell shares outside regular trading hours, via certain brokers, in after-hours trading. However, with low volumes, increased volatility is common."
+        },
+        {
+          "type": "paragraph",
+          "text": "Research published in 2003 found share prices incorporated information more efficiently during regular trading hours than after hours."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What’s driving the change?"
+        },
+        {
+          "type": "paragraph",
+          "text": "What is changing now is that major, regulated stock exchanges are moving towards almost continuous trading themselves."
+        },
+        {
+          "type": "paragraph",
+          "text": "Electronic trading, global investment platforms and automated financial systems have provided the technological foundation for extending trading hours. Some financial markets are already there."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cryptocurrency markets, for example, operate continuously seven days a week, while foreign exchange markets already operate almost 24 hours a day on weekdays."
+        },
+        {
+          "type": "paragraph",
+          "text": "These factors are feeding into an important economic motivation: stock exchanges are increasingly competing for the business of global investors."
+        },
+        {
+          "type": "paragraph",
+          "text": "For US stock exchanges, extending trading hours means attracting more international investors – particularly from Asia – by accommodating their working hours, instead of requiring them to adjust to the New York working day."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Could longer hours reshape markets?"
+        },
+        {
+          "type": "paragraph",
+          "text": "The implications of this move go beyond convenience. The huge financial influence of the United States has been supported by the important global role of the US dollar, the scale of its capital markets and the global reach of US corporations."
+        },
+        {
+          "type": "paragraph",
+          "text": "Extended trading hours could reinforce this influence."
+        },
+        {
+          "type": "paragraph",
+          "text": "Investors in other parts of the world, such as Australia, Japan, the UK and the European Union, now face less friction if they want to invest in US stocks rather than local companies on their own domestic exchanges during the workday."
+        },
+        {
+          "type": "paragraph",
+          "text": "In particular, small- and medium-sized investors may benefit from greater flexibility and more opportunities to diversify."
+        },
+        {
+          "type": "paragraph",
+          "text": "However, for large institutional investors who already have extensive access to overseas markets, the longer trading time won’t necessarily lead to substantial changes in their investment decisions."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Financial shocks could travel faster"
+        },
+        {
+          "type": "paragraph",
+          "text": "While extended hours offer benefits for investors and their activities, this comes with a downside. Any sudden shocks to the market could spread between markets around the world faster."
+        },
+        {
+          "type": "paragraph",
+          "text": "A major financial shock occurring during normal business hours in Asia or Europe could now be reflected almost immediately in US share prices."
+        },
+        {
+          "type": "paragraph",
+          "text": "An investor bulletin published this week by the US Securities and Exchange Commission (SEC) also warned of the potential for lower liquidity, higher price volatility and higher trading costs."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Is more trading always better?"
+        },
+        {
+          "type": "paragraph",
+          "text": "US stock markets aren’t the only ones heading in this direction. The London Stock Exchange has announced plans to introduce similar near-continuous trading hours on weekdays as soon as next year."
+        },
+        {
+          "type": "paragraph",
+          "text": "But doing so is not without substantial costs for market operators, brokers and regulators. For smaller stock markets, gradually extending hours may be a better approach than an immediate switch to continuous trading."
+        },
+        {
+          "type": "paragraph",
+          "text": "While extending trading hours provides more convenience and capital flow, it can also encourage excessive trading and expose investors to more price fluctuations in those quieter trading hours."
+        }
+      ],
+      "block_count": 31,
+      "paragraph_count": 26,
+      "heading_count": 5,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-08/03_the-conversation_2026-12-08_us-stock-markets-are-moving-towards-around-the-clock-trading-is-that-a-g.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-08/03_the-conversation_2026-12-08_us-stock-markets-are-moving-towards-around-the-clock-trading-is-that-a-g.json"
+    },
+    {
+      "title": "Who Caused the Pacific Palisades Fire?",
+      "author": "James Ross Gardner",
+      "published": "2026-12-07",
+      "source": "The New Yorker",
+      "url": "https://www.newyorker.com/news/the-lede/who-caused-the-pacific-palisades-fire",
+      "word_count": 2318,
+      "body_markdown": "On the morning of January 7, 2025, Jaimie Geller was at a friend’s birthday party when one of her three sons video-called from their home in Pacific Palisades, California. On the screen of her phone, she could see smoke rising above a nearby canyon. She rushed home, hastily packed a few suitcases, and threw them into the car. Then she and a different son sped down Palisades Drive to evacuate. (A second son evacuated later, with her husband, and a third was at school in Santa Monica.) As they reached the bottom of the hill, around 11:30 *A.M.*, the road was so crowded with evacuees that the car became gridlocked in traffic. They could see flames on both sides of the road. A palm tree burned overhead. Two cars ahead of them were on fire. Geller and her son, fearing for their lives, abandoned the car and ran toward the beach. She worried that if the fire got any closer, they would have to jump into the ocean.\n\nHours later, after Geller’s whole family had made it safely to a hotel in Santa Monica, Geller was still covered in soot and smelled like smoke. She realized that she’d arrived with everyone’s suitcase but her own. She took a shower and had to put on clothes that belonged to her ten-year-old. Geller owned a jewelry store; on a hotel television, she watched a live news broadcast that showed the shop burning down.\n\nThe fire raged for twenty-four days, consumed thirty-seven square miles, and destroyed nearly seven thousand buildings in Pacific Palisades and Malibu, including Geller’s home. Twelve people were killed as a direct result of the blaze. Stars including Anthony Hopkins, Jeff Bridges, Julia Louis-Dreyfus, Billy Crystal, Mel Gibson, and Paris Hilton all lost homes. Pacific Palisades is known as one of the wealthiest communities in Los Angeles, with a median income higher than that of Beverly Hills. But the victims of the fire also included residents with ordinary occupations: music teachers and shopkeepers, plumbers and food-truck operators.\n\nNine months after the fire, in Florida, federal agents arrested a twenty-nine-year-old man named Jonathan Rinderknecht, charged him with destruction of property and arson, and brought him back to California. The government portrayed Rinderknecht as an admirer of Luigi Mangione who wanted the rich to get their comeuppance. Prosecutors alleged that on New Year’s Eve, Rinderknecht, who had once lived in Pacific Palisades, was feeling alone and rejected by an ex-girlfriend; he was stuck driving for Uber while everyone else was celebrating. After turning off the app for the night, prosecutors said, Rinderknecht hiked up a landmark known as Hidden Buddha, movements that were corroborated by subpoenaed video footage and cellphone data. In the early hours of January 1, 2025, Rinderknecht allegedly used a grill lighter to ignite a brush fire that would later be dubbed the Lachman Fire. Firefighters extinguished it within hours, before it could spread beyond eight acres, but smoldering embers remained. Six days later, on January 7th, those embers seemingly ignited the Palisades Fire.\n\nRinderknecht’s first arson trial, held in June, 2026, ended in deadlock. Only two of twelve jurors said that they believed he was guilty. “There’s no proof” connecting the first fire with the second, a juror told reporters afterward. She called any attempt for a retrial “a waste of our American dollars.” Nonetheless, a second jury trial began in early November.\n\nOne might expect victims of the fire to side with the prosecution, and to feel relieved or vindicated that Rinderknecht was in custody. But, Geller told me, “I don’t think the right person is being blamed.” Michelle Murphy, another Pacific Palisades resident who lost her home in the fire, viewed the case as a distraction. “I don’t care that it was him or it wasn’t him,” she said. “There was absolutely no reason why this town had to burn down and lives had to be lost. People do crazy stuff every single day. That’s why we have fire departments and governments.” Sending someone to prison isn’t going to help her, Murphy added.\n\nMurphy and Geller have both joined more than three thousand others in a civil lawsuit against a long list of private and public entities, including the City of Los Angeles and the State of California. But I heard similar sentiments from locals who had not joined the suit. Carol Wallin, who lost her home of fifty-three years, believes suing the city ultimately burdens residents, since any damages will come out of tax dollars. Still, she called Rinderknecht a scapegoat. “We’ve really been failed by the system,” she said.\n\nFor several days in November, I attended Rinderknecht’s trial, at a courthouse in downtown Los Angeles. He was represented, for a second time, by Steve Haney, a Michigan-based attorney best known for representing N.B.A. players such as Magic Johnson. Haney wore light-colored suits and kept his long hair slicked back. Assistant U.S. Attorney Mark Williams, the chief of the environmental-crimes division for the Central District of California, also returned to lead the prosecution. The antipathy between the two lawyers was palpable. I sometimes heard the legal teams sighing under their breaths and replying sarcastically to one other.\n\nThe prosecutors had changed their strategy since June. They emphasized circumstantial evidence placing the defendant at the scene of the first fire, including footage and the data from cell towers, and portrayed more than twelve 911 calls—which Rinderknecht made from the area—as an attempt to deflect suspicion. The defense said that the calls instead showed him to be a concerned citizen, and proposed alternative causes for the fire. It was New Year’s, after all, and people were setting off fireworks around the neighborhood. Mentions were made of suspicious teens in hoodies.\n\nThe second prosecution focussed less on Rinderknecht’s motives and his hostility toward the wealthy. Still, Williams showed a screenshot of Rinderknecht directing ChatGPT to generate a “dystopian painting” featuring a burning forest. He had instructed the chatbot to include hundreds of thousands of people in poverty, blocked by a gate with a dollar sign on it. On the other side of that gate, Rinderknecht wrote, should be “a conglomerate of all the richest people. And they’re chilling there, watching the world burn down . . . and they’re enjoying themselves.”\n\nThe most significant change between the first trial and the second was that prosecutors had narrowed their charges and separated the two fires. Even if jurors didn’t find Rinderknecht culpable for the destruction from the Palisades Fire, they could still find him guilty of lighting the smaller Lachman brush fire. As their strategy unfolded, often in great technical detail, Rinderknecht looked straight ahead, expressionless. He seemed thin in a dark, rumpled suit, with a patchy beard and bangs that occasionally fell over his brow. His father, sitting on the bench in front of me, took meticulous notes. His brother often shook his head at the prosecution’s claims. I paid particular attention to a man on the jury whose eyes seemed to blaze with curiosity as the opposing counsels jousted and rose for objections. During the back-and-forth between attorneys and witnesses on the stand, he turned back and forth in his seat, like a spectator at a tennis match.\n\nAt the end of the twelfth day, the jury deliberated. As in the first trial, the jurors struggled to find consensus. One of them, a thirty-year-old college student named Cameron—the studiously focussed man I had observed in the courtroom—later told the press that for nearly two days he resisted convicting the defendant. At first, he was doubtful of the connection between the Lachman and Palisades Fires, but by the afternoon of November 20th he was persuaded. The jury found Rinderknecht guilty on both counts. Even then, Cameron told the press, he couldn’t be sure that Rinderknecht intended to destroy Pacific Palisades. “Only he will know, and only God will know,” Cameron said. At Rinderknecht’s sentencing, which is scheduled for March 17, 2027, he faces up to forty years in prison.\n\nWatching the trial, I was struck by the fact that the prosecutors did not focus on victims of the fire. During closing arguments, they made no mention of those who had lost their homes. But this seemed to make sense to Alexander Robertson, one of the lead attorneys working on the civil suit. He argued that the criminal case does nothing “to help residents rebuild their homes,” and “nothing to prevent the systemic failures that contributed to the devastation.” He seemed to define culpability very differently than prosecutors did. They blamed the Palisades Fire on the individual who they believe had lit the first spark. Robertson, conversely, has trained his attention on all of the institutions that could have prevented that spark from becoming an inferno. (The U.S. Attorney’s office declined to comment for this article because Rinderknecht’s sentencing was still pending.)\n\nIn Robertson’s telling, these failures began shortly after the eight-acre Lachman Fire was ostensibly extinguished. According to a deposition he filmed, a firefighter returned the next day to retrieve some hoses, and noticed an ash pit emanating heat. “I didn’t even want to use my gloved hand because it was hot,” the firefighter said. “So I just kicked it with my boot . . . and there was, like, red-hot, like, coals that was still smoldering, and I even heard crackling.” He said that when he alerted a captain about the hot spots, he was “blown off.” When I e-mailed the Los Angeles Fire Department, a representative, citing the active status of the civil case, said, “We are unable to comment at this time.”\n\nOn January 7th, at 10:29 *A.M.*, a resident reported a vegetation fire near where the firefighter had spotted the hot coals days earlier. By 11:45 *A.M.*, that blaze surrounded Palisades Drive. But one of Robertson’s clients, Jeremy Padawer, told me that when he rushed home from work, at around 1:30 *P.M.*, he saw no indication that help was on the way. “Zero police, zero emergency response, zero anything,” Padawer said. Radio transmissions indicate that firefighters were trying to save homes by 2 *P.M.* that day. But, at 6:56 *P.M.*, a crew in the Via Cresta neighborhood reported, “We have no water. There’s nothing we can do at our location.” Other crews said the same thing. For nearly a year, the nearby Santa Ynez Reservoir had been out of service, awaiting repairs; the suit alleges that, as a result, tanks that supply water to fire hydrants were not refilled. A spokesperson for the Los Angeles Department of Water and Power, which manages the reservoir, told me, citing two stated-funded reports, “The water-pressure issues during the fire were the result of unprecedented demand for water, not a lack of water supply.”\n\nWhen I spoke to Jaimie Geller, she worried that, after Rinderknecht’s conviction, the city and state government would “get away with less blame.” Already, a court has removed several defendants from the lawsuit, including Los Angeles County and a water district in the area. Robertson admitted that the criminal conviction was a blow to the case. “They need a scalp on the wall,” he said. “The layperson thinks, Oh, well, the fire was started by an arsonist. Why would the state and the city be responsible for that?” Laurie Levenson, a Loyola Law School professor and a former federal prosecutor in the Central District of California, told me that some of the entities being sued might “point back to Rinderknecht and say, ‘He’s really the person who was responsible, and they’re just going after us because we have the funds.’ ”\n\nCasey Schmitt, an environmental-communications researcher at West Chester University of Pennsylvania, has used the term “scapegoat ecology” to describe the way that individuals are often blamed for sprawling environmental disasters. It’s not that an arsonist has no responsibility for a fire, nor that they should face no consequences. But it’s difficult to make the case that the arsonist is the only relevant player. In Pacific Palisades, there are arguably even more culprits than the civil suit identifies. One study conducted in the aftermath, for instance, found that global warming contributed to the area’s exceptionally dry vegetation, which in turn fed the fire—and the legal system has seldom held any actor accountable for that. (Lawsuits have started to target fossil-fuel companies, but it’s not clear that plaintiffs in these cases will prevail.) “Being able to place the blame on a very isolated cause, and say, ‘Here’s one bad person,’ is, I think, easier than reckoning with the larger systemic factors,” Schmitt said.\n\nEmma Frances Bloomfield, a communication-studies professor at the University of Nevada, Las Vegas, saw similar patterns in the public vitriol around the 2020 El Dorado Fire, which was ignited by a young couple’s pyrotechnics at a gender-reveal party. Thirty-five square miles of forest around San Bernardino and Riverside burned; in online comments, thousands of people attacked the couple, calling for them to be punished severely. Some commenters said that the pair’s child, who had not yet been born, should be taken away from them. Bloomfield explained, “It’s this carceral logic of ‘We need to punish the wrongdoers, and then things will be O.K.—we can trust in the system again.’ ”\n\nGeller and her husband have been building a new house on the lot where their home once stood. This summer, she opened a new jewelry store. When we spoke, however, her neighborhood was beset by another threat: she was bracing for a major storm that scientists linked to El Niño, which has also been intensified by climate change. Authorities advised most L.A. residents to shelter at home, but in some areas near recent fires the city ordered mandatory evacuations, in case of mudslides. Geller and her husband covered their unfinished home with plastic as a precaution. In the end, the house was fine. But it was becoming difficult to tell where one environmental disaster ended and the next began. ♦",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "On the morning of January 7, 2025, Jaimie Geller was at a friend’s birthday party when one of her three sons video-called from their home in Pacific Palisades, California. On the screen of her phone, she could see smoke rising above a nearby canyon. She rushed home, hastily packed a few suitcases, and threw them into the car. Then she and a different son sped down Palisades Drive to evacuate. (A second son evacuated later, with her husband, and a third was at school in Santa Monica.) As they reached the bottom of the hill, around 11:30 *A.M.*, the road was so crowded with evacuees that the car became gridlocked in traffic. They could see flames on both sides of the road. A palm tree burned overhead. Two cars ahead of them were on fire. Geller and her son, fearing for their lives, abandoned the car and ran toward the beach. She worried that if the fire got any closer, they would have to jump into the ocean."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hours later, after Geller’s whole family had made it safely to a hotel in Santa Monica, Geller was still covered in soot and smelled like smoke. She realized that she’d arrived with everyone’s suitcase but her own. She took a shower and had to put on clothes that belonged to her ten-year-old. Geller owned a jewelry store; on a hotel television, she watched a live news broadcast that showed the shop burning down."
+        },
+        {
+          "type": "paragraph",
+          "text": "The fire raged for twenty-four days, consumed thirty-seven square miles, and destroyed nearly seven thousand buildings in Pacific Palisades and Malibu, including Geller’s home. Twelve people were killed as a direct result of the blaze. Stars including Anthony Hopkins, Jeff Bridges, Julia Louis-Dreyfus, Billy Crystal, Mel Gibson, and Paris Hilton all lost homes. Pacific Palisades is known as one of the wealthiest communities in Los Angeles, with a median income higher than that of Beverly Hills. But the victims of the fire also included residents with ordinary occupations: music teachers and shopkeepers, plumbers and food-truck operators."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nine months after the fire, in Florida, federal agents arrested a twenty-nine-year-old man named Jonathan Rinderknecht, charged him with destruction of property and arson, and brought him back to California. The government portrayed Rinderknecht as an admirer of Luigi Mangione who wanted the rich to get their comeuppance. Prosecutors alleged that on New Year’s Eve, Rinderknecht, who had once lived in Pacific Palisades, was feeling alone and rejected by an ex-girlfriend; he was stuck driving for Uber while everyone else was celebrating. After turning off the app for the night, prosecutors said, Rinderknecht hiked up a landmark known as Hidden Buddha, movements that were corroborated by subpoenaed video footage and cellphone data. In the early hours of January 1, 2025, Rinderknecht allegedly used a grill lighter to ignite a brush fire that would later be dubbed the Lachman Fire. Firefighters extinguished it within hours, before it could spread beyond eight acres, but smoldering embers remained. Six days later, on January 7th, those embers seemingly ignited the Palisades Fire."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rinderknecht’s first arson trial, held in June, 2026, ended in deadlock. Only two of twelve jurors said that they believed he was guilty. “There’s no proof” connecting the first fire with the second, a juror told reporters afterward. She called any attempt for a retrial “a waste of our American dollars.” Nonetheless, a second jury trial began in early November."
+        },
+        {
+          "type": "paragraph",
+          "text": "One might expect victims of the fire to side with the prosecution, and to feel relieved or vindicated that Rinderknecht was in custody. But, Geller told me, “I don’t think the right person is being blamed.” Michelle Murphy, another Pacific Palisades resident who lost her home in the fire, viewed the case as a distraction. “I don’t care that it was him or it wasn’t him,” she said. “There was absolutely no reason why this town had to burn down and lives had to be lost. People do crazy stuff every single day. That’s why we have fire departments and governments.” Sending someone to prison isn’t going to help her, Murphy added."
+        },
+        {
+          "type": "paragraph",
+          "text": "Murphy and Geller have both joined more than three thousand others in a civil lawsuit against a long list of private and public entities, including the City of Los Angeles and the State of California. But I heard similar sentiments from locals who had not joined the suit. Carol Wallin, who lost her home of fifty-three years, believes suing the city ultimately burdens residents, since any damages will come out of tax dollars. Still, she called Rinderknecht a scapegoat. “We’ve really been failed by the system,” she said."
+        },
+        {
+          "type": "paragraph",
+          "text": "For several days in November, I attended Rinderknecht’s trial, at a courthouse in downtown Los Angeles. He was represented, for a second time, by Steve Haney, a Michigan-based attorney best known for representing N.B.A. players such as Magic Johnson. Haney wore light-colored suits and kept his long hair slicked back. Assistant U.S. Attorney Mark Williams, the chief of the environmental-crimes division for the Central District of California, also returned to lead the prosecution. The antipathy between the two lawyers was palpable. I sometimes heard the legal teams sighing under their breaths and replying sarcastically to one other."
+        },
+        {
+          "type": "paragraph",
+          "text": "The prosecutors had changed their strategy since June. They emphasized circumstantial evidence placing the defendant at the scene of the first fire, including footage and the data from cell towers, and portrayed more than twelve 911 calls—which Rinderknecht made from the area—as an attempt to deflect suspicion. The defense said that the calls instead showed him to be a concerned citizen, and proposed alternative causes for the fire. It was New Year’s, after all, and people were setting off fireworks around the neighborhood. Mentions were made of suspicious teens in hoodies."
+        },
+        {
+          "type": "paragraph",
+          "text": "The second prosecution focussed less on Rinderknecht’s motives and his hostility toward the wealthy. Still, Williams showed a screenshot of Rinderknecht directing ChatGPT to generate a “dystopian painting” featuring a burning forest. He had instructed the chatbot to include hundreds of thousands of people in poverty, blocked by a gate with a dollar sign on it. On the other side of that gate, Rinderknecht wrote, should be “a conglomerate of all the richest people. And they’re chilling there, watching the world burn down . . . and they’re enjoying themselves.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "The most significant change between the first trial and the second was that prosecutors had narrowed their charges and separated the two fires. Even if jurors didn’t find Rinderknecht culpable for the destruction from the Palisades Fire, they could still find him guilty of lighting the smaller Lachman brush fire. As their strategy unfolded, often in great technical detail, Rinderknecht looked straight ahead, expressionless. He seemed thin in a dark, rumpled suit, with a patchy beard and bangs that occasionally fell over his brow. His father, sitting on the bench in front of me, took meticulous notes. His brother often shook his head at the prosecution’s claims. I paid particular attention to a man on the jury whose eyes seemed to blaze with curiosity as the opposing counsels jousted and rose for objections. During the back-and-forth between attorneys and witnesses on the stand, he turned back and forth in his seat, like a spectator at a tennis match."
+        },
+        {
+          "type": "paragraph",
+          "text": "At the end of the twelfth day, the jury deliberated. As in the first trial, the jurors struggled to find consensus. One of them, a thirty-year-old college student named Cameron—the studiously focussed man I had observed in the courtroom—later told the press that for nearly two days he resisted convicting the defendant. At first, he was doubtful of the connection between the Lachman and Palisades Fires, but by the afternoon of November 20th he was persuaded. The jury found Rinderknecht guilty on both counts. Even then, Cameron told the press, he couldn’t be sure that Rinderknecht intended to destroy Pacific Palisades. “Only he will know, and only God will know,” Cameron said. At Rinderknecht’s sentencing, which is scheduled for March 17, 2027, he faces up to forty years in prison."
+        },
+        {
+          "type": "paragraph",
+          "text": "Watching the trial, I was struck by the fact that the prosecutors did not focus on victims of the fire. During closing arguments, they made no mention of those who had lost their homes. But this seemed to make sense to Alexander Robertson, one of the lead attorneys working on the civil suit. He argued that the criminal case does nothing “to help residents rebuild their homes,” and “nothing to prevent the systemic failures that contributed to the devastation.” He seemed to define culpability very differently than prosecutors did. They blamed the Palisades Fire on the individual who they believe had lit the first spark. Robertson, conversely, has trained his attention on all of the institutions that could have prevented that spark from becoming an inferno. (The U.S. Attorney’s office declined to comment for this article because Rinderknecht’s sentencing was still pending.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "In Robertson’s telling, these failures began shortly after the eight-acre Lachman Fire was ostensibly extinguished. According to a deposition he filmed, a firefighter returned the next day to retrieve some hoses, and noticed an ash pit emanating heat. “I didn’t even want to use my gloved hand because it was hot,” the firefighter said. “So I just kicked it with my boot . . . and there was, like, red-hot, like, coals that was still smoldering, and I even heard crackling.” He said that when he alerted a captain about the hot spots, he was “blown off.” When I e-mailed the Los Angeles Fire Department, a representative, citing the active status of the civil case, said, “We are unable to comment at this time.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "On January 7th, at 10:29 *A.M.*, a resident reported a vegetation fire near where the firefighter had spotted the hot coals days earlier. By 11:45 *A.M.*, that blaze surrounded Palisades Drive. But one of Robertson’s clients, Jeremy Padawer, told me that when he rushed home from work, at around 1:30 *P.M.*, he saw no indication that help was on the way. “Zero police, zero emergency response, zero anything,” Padawer said. Radio transmissions indicate that firefighters were trying to save homes by 2 *P.M.* that day. But, at 6:56 *P.M.*, a crew in the Via Cresta neighborhood reported, “We have no water. There’s nothing we can do at our location.” Other crews said the same thing. For nearly a year, the nearby Santa Ynez Reservoir had been out of service, awaiting repairs; the suit alleges that, as a result, tanks that supply water to fire hydrants were not refilled. A spokesperson for the Los Angeles Department of Water and Power, which manages the reservoir, told me, citing two stated-funded reports, “The water-pressure issues during the fire were the result of unprecedented demand for water, not a lack of water supply.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "When I spoke to Jaimie Geller, she worried that, after Rinderknecht’s conviction, the city and state government would “get away with less blame.” Already, a court has removed several defendants from the lawsuit, including Los Angeles County and a water district in the area. Robertson admitted that the criminal conviction was a blow to the case. “They need a scalp on the wall,” he said. “The layperson thinks, Oh, well, the fire was started by an arsonist. Why would the state and the city be responsible for that?” Laurie Levenson, a Loyola Law School professor and a former federal prosecutor in the Central District of California, told me that some of the entities being sued might “point back to Rinderknecht and say, ‘He’s really the person who was responsible, and they’re just going after us because we have the funds.’ ”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Casey Schmitt, an environmental-communications researcher at West Chester University of Pennsylvania, has used the term “scapegoat ecology” to describe the way that individuals are often blamed for sprawling environmental disasters. It’s not that an arsonist has no responsibility for a fire, nor that they should face no consequences. But it’s difficult to make the case that the arsonist is the only relevant player. In Pacific Palisades, there are arguably even more culprits than the civil suit identifies. One study conducted in the aftermath, for instance, found that global warming contributed to the area’s exceptionally dry vegetation, which in turn fed the fire—and the legal system has seldom held any actor accountable for that. (Lawsuits have started to target fossil-fuel companies, but it’s not clear that plaintiffs in these cases will prevail.) “Being able to place the blame on a very isolated cause, and say, ‘Here’s one bad person,’ is, I think, easier than reckoning with the larger systemic factors,” Schmitt said."
+        },
+        {
+          "type": "paragraph",
+          "text": "Emma Frances Bloomfield, a communication-studies professor at the University of Nevada, Las Vegas, saw similar patterns in the public vitriol around the 2020 El Dorado Fire, which was ignited by a young couple’s pyrotechnics at a gender-reveal party. Thirty-five square miles of forest around San Bernardino and Riverside burned; in online comments, thousands of people attacked the couple, calling for them to be punished severely. Some commenters said that the pair’s child, who had not yet been born, should be taken away from them. Bloomfield explained, “It’s this carceral logic of ‘We need to punish the wrongdoers, and then things will be O.K.—we can trust in the system again.’ ”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Geller and her husband have been building a new house on the lot where their home once stood. This summer, she opened a new jewelry store. When we spoke, however, her neighborhood was beset by another threat: she was bracing for a major storm that scientists linked to El Niño, which has also been intensified by climate change. Authorities advised most L.A. residents to shelter at home, but in some areas near recent fires the city ordered mandatory evacuations, in case of mudslides. Geller and her husband covered their unfinished home with plastic as a precaution. In the end, the house was fine. But it was becoming difficult to tell where one environmental disaster ended and the next began. ♦"
+        }
+      ],
+      "block_count": 19,
+      "paragraph_count": 19,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-08/01_the-new-yorker_2026-12-07_who-caused-the-pacific-palisades-fire.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-08/01_the-new-yorker_2026-12-07_who-caused-the-pacific-palisades-fire.json"
     },
     {
       "title": "China’s AI Boyfriend Business Is Taking On a Life of Its Own",
