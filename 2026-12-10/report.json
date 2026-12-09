@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T04:04:55+08:00",
+  "requested": 5,
+  "selected": 5,
+  "sources": [
+    "MIT Technology Review",
+    "ProPublica",
+    "Scientific American",
+    "Smithsonian Magazine"
+  ],
+  "criteria": {
+    "requested_count": 5,
+    "full_text_only": true,
+    "exclude_paywalled_without_full_text": true,
+    "exclude_podcast_video_gallery_letters": true,
+    "exclude_sponsored_or_advertorial": true,
+    "reading_length": "英语母语者5-15分钟；按200-250词/分钟折算约1250-3000词",
+    "word_count_floor": 1250,
+    "word_count_ceiling": 3000,
+    "cross_day_dedup": true,
+    "dedup_scope": "GitHub daily-news 仓库 gh-pages 历史 + 本地历史；合计 124 个标题、124 个URL"
+  },
+  "selected_articles": [
+    {
+      "source": "MIT Technology Review",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "published": "2026-12-09",
+      "word_count": 1452,
+      "minutes_at_200_250wpm": "5.8-7.3",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "file": "01_mit-technology-review_2026-12-09_a-landmark-report-forecast-ai-doom-by-2030-we-checked-if-its-on-track"
+    },
+    {
+      "source": "ProPublica",
+      "title": "A Donald Trump Jr.-Linked Company Didn’t Meet Requirements for Government Money. It Got Paid Anyway.",
+      "published": "2026-12-04",
+      "word_count": 1340,
+      "minutes_at_200_250wpm": "5.4-6.7",
+      "url": "https://www.propublica.org/article/vulcan-elements-donald-trump-jr-government-payment",
+      "file": "02_propublica_2026-12-04_a-donald-trump-jr-linked-company-didnt-meet-requirements-for-government-money-it-got-paid-anyway"
+    },
+    {
+      "source": "Scientific American",
+      "title": "Tomb Raider’s status as an all-time classic video game owes itself to this equation",
+      "published": "2026-12-08",
+      "word_count": 1302,
+      "minutes_at_200_250wpm": "5.2-6.5",
+      "url": "https://www.scientificamerican.com/article/tomb-raiders-status-as-an-all-time-classic-video-game-owes-itself-to-this-equation/",
+      "file": "03_scientific-american_2026-12-08_tomb-raiders-status-as-an-all-time-classic-video-game-owes-itself-to-this-equation"
+    },
+    {
+      "source": "Smithsonian Magazine",
+      "title": "How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II",
+      "published": "2026-11-30",
+      "word_count": 2700,
+      "minutes_at_200_250wpm": "10.8-13.5",
+      "url": "https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/",
+      "file": "04_smithsonian-magazine_2026-11-30_how-a-german-journalist-uncovered-his-grandfathers-role-in-the-massacre-of-25-000-jews-during-world-war-ii"
+    },
+    {
+      "source": "Smithsonian Magazine",
+      "title": "The Search for a Top Dark Matter Candidate Was Losing Hope. Then Came a Potential Signal. Will It Be Enough to Energize the Struggling Field?",
+      "published": "2026-11-20",
+      "word_count": 2435,
+      "minutes_at_200_250wpm": "9.7-12.2",
+      "url": "https://www.smithsonianmag.com/science-nature/the-search-for-a-top-dark-matter-candidate-was-losing-hope-then-came-a-potential-signal-will-it-be-enough-to-energize-the-struggling-field-180989923/",
+      "file": "05_smithsonian-magazine_2026-11-20_the-search-for-a-top-dark-matter-candidate-was-losing-hope-then-came-a-potential-signal-will-it-be-enough-to-energize-the-struggling-field"
+    }
+  ],
+  "notes": [
+    "抓取时点为 2026-12-10T04:04:55+08:00（UTC+8）。",
+    "正文来自 MIT Technology Review、ProPublica、Scientific American、Smithsonian Magazine 的公开网页/EPUB 完整版，无付费墙截断。",
+    "未改写、未编造，仅清理转换空格、图注、相关阅读与页脚推广。",
+    "已剔除播客、视频、图集、读者来信、产品导购等非目标体裁。",
+    "五篇正文分别为 1452、1340、1302、2700、2435 词，按200-250词/分钟计约 5.8-7.3、5.4-6.7、5.2-6.5、10.8-13.5、9.7-12.2 分钟，均在5-15分钟区间。"
+  ],
+  "articles": [
+    {
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "source": "MIT Technology Review",
+      "published": "2026-12-09",
+      "word_count": 1452,
+      "blocks": 17,
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
+    },
+    {
+      "title": "A Donald Trump Jr.-Linked Company Didn’t Meet Requirements for Government Money. It Got Paid Anyway.",
+      "source": "ProPublica",
+      "published": "2026-12-04",
+      "word_count": 1340,
+      "blocks": 28,
+      "url": "https://www.propublica.org/article/vulcan-elements-donald-trump-jr-government-payment"
+    },
+    {
+      "title": "Tomb Raider’s status as an all-time classic video game owes itself to this equation",
+      "source": "Scientific American",
+      "published": "2026-12-08",
+      "word_count": 1302,
+      "blocks": 17,
+      "url": "https://www.scientificamerican.com/article/tomb-raiders-status-as-an-all-time-classic-video-game-owes-itself-to-this-equation/"
+    },
+    {
+      "title": "How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II",
+      "source": "Smithsonian Magazine",
+      "published": "2026-11-30",
+      "word_count": 2700,
+      "blocks": 49,
+      "url": "https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/"
+    },
+    {
+      "title": "The Search for a Top Dark Matter Candidate Was Losing Hope. Then Came a Potential Signal. Will It Be Enough to Energize the Struggling Field?",
+      "source": "Smithsonian Magazine",
+      "published": "2026-11-20",
+      "word_count": 2435,
+      "blocks": 51,
+      "url": "https://www.smithsonianmag.com/science-nature/the-search-for-a-top-dark-matter-candidate-was-losing-hope-then-came-a-potential-signal-will-it-be-enough-to-energize-the-struggling-field-180989923/"
+    }
+  ]
+}

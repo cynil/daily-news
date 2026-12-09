@@ -1,0 +1,740 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T04:04:55+08:00",
+  "count": 5,
+  "articles": [
+    {
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "author": "Amit Katwala",
+      "published": "2026-12-09",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "word_count": 1452,
+      "body_markdown": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks Like,” published in 2021, anticipated the rise of chatbots and AI agents before ChatGPT even existed.\n\n“AI 2027” is written as a narrative, centered on a fictional US frontier lab called OpenBrain—a mash-up of Anthropic, OpenAI and Google DeepMind—and its fictional Chinese rival DeepCent. It makes specific predictions about AI capabilities in coding, bioweapons, and robotics and ends, “choose your own adventure” style, with a choice between two scenarios: either a negotiated slowdown leading to a carefully managed utopia or an uncontrolled race in which a misaligned superintelligence winds up ending all human life. “In mid-2030, the AI releases a dozen quiet-spreading biological weapons in major cities, lets them silently infect almost everyone, then triggers them with a chemical spray,” reads that doomsday scenario. “Most are dead within hours; the few survivors (e.g. preppers in bunkers, sailors on submarines) are mopped up by drones.” Sorry if you had plans to watch the World Cup that summer.\n\n“AI 2027” made a big splash when it came out, with reactions ranging from shock and concern about the speed of the timeline to full-voiced criticism from those who considered it a piece of fantastical science fiction. Emily Bender, a linguist and noted AI critic who is a professor at the University of Washington, called it “Big Tech fan fiction,” while Gary Marcus—who is also outspoken in critiquing the AI sector—said it was “a work of fiction, not a work of science.”\n\nLife can sometimes imitate art, though. Is that the case with “AI 2027”? Our analysis shows that the report has been broadly correct at predicting the numbers—revenue for the leading labs, global power usage for AI, annual spending on data centers, and hacking and coding capabilities—but less good at forecasting the effects of those changes on society.\n\n“Unfortunately, it feels roughly on track,” says Kokotajlo, whom I spoke to recently for a progress check on “AI 2027” as the new year approaches. “Some things are going faster, some a bit slower.” Core AI capabilities are running ahead of schedule, he says. Horizon lengths, which assess the capabilities of AI systems by comparison to how long it would take humans to complete similar tasks, are rising—faster in some fields than others.\n\n“If you were to make a horizon length graph for mathematics, it would have basically shot toward infinity by now,” says Kokotajlo. AI models may already be better at hacking than the report predicted they would be by this point, he adds—the Hugging Face hack, for instance, wasn’t something that Kokotajlo thought would be possible until early 2027.\n\nJohannes Haus, a consultant who helps companies implement AI, has been running his own independent tracker of AI 2027’s predictions using an automated dashboard updated by a team of AI agents that search public sources every week. He has broken the scenario down into 66 testable hypotheses, and until a few weeks ago he would have said real-world progress had reached about 70% of what was set out in “AI 2027.”\n\nHaus points out that some of the predictions are much more consequential than others. Particularly significant are the ones relating to whether LLMs can automate AI research—a prerequisite for recursive self-improvement, in which an AI model makes its own smarter successor without human oversight.\n\nA recent estimate from METR, a nonprofit that evaluates AI models, suggests that with the help of AI tools, Anthropic is now improving its models about twice as fast as it was in 2024 and 2025. “It’s hard to make an exact apples-to-apples comparison, but looking at ‘AI 2027,’ that seems like five months ahead of schedule,” says Kokotajlo. “As I've been saying for years, and as we said in ‘AI 2027,’ the companies' plan is to automate AI research first and then automate the rest of the economy. This plan seems like it's on track to succeed.”\n\nThere is, however, a dearth of good data. METR’s latest analysis relied heavily on evidence supplied by Anthropic, much of it redacted from the public version of the report or based on estimates by the humans who work at Anthropic on how much AI was improving their productivity. “I would like to see a high-quality uplift study, where you have a control group and an experimental group, and you see how much progress they're able to make on their projects,” Kokotajlo says. “The problem is that this type of uplift study is expensive.”\n\nMETR has tried in the past: In early 2025, it ran a trial with experienced open-source developers, who were randomly assigned tasks to be done either with AI assistance or without. Back then, although the developers estimated that AI had made them 20% faster, analysis of their work on real coding tasks revealed that it had actually made them 19% slower. AI tools have improved a lot since then, to the extent that when METR tried to run a similar study in August of 2025, it was unable to find enough developers willing to do tasks without AI.\n\nHaus believes the technological progress predicted in “AI 2027” will be possible only if humans take themselves completely out of the loop. Noting that Anthropic’s IPO filing says the company is considering changes to its safety policy to make sure Claude can’t design and build future models without human supervision, he says he doesn’t expect that commitment to hold. “I think it would be a huge competitive disadvantage, when the race takes off, to be the one company that still has humans check every step of progress,” he says. “If we keep human oversight, there will not be an intelligence takeoff at the speed ‘AI 2027’ describes.”\n\nKokotajlo admits that while “AI 2027” has been broadly accurate in terms of predicting the capabilities of frontier models, it’s been less good at forecasting the social, economic, and regulatory response. The report underestimated just how much money the frontier labs would be making, for example: “AI 2027” gave OpenBrain $35 billion in revenue for 2026, but in reality Anthropic had almost reached that figure by October. Other predictions are similarly off. The stock market was not up 30%, even before recent turmoil, and there hasn’t been a 10,000-person anti-AI protest in Washington (although the near clean sweep for anti-data-center legislation in the midterm elections is a good proxy).\n\nJames Pethokoukis, who analyses US economic policy as a senior fellow at the American Enterprise Institute, points out that the promised productivity gains have yet to materialize either. “The thing they know about, which is the model itself—those predictions have been good,” he says. “Everything else—the entire socioeconomic impact of this technology—they’ve been wrong about. I think that would engender some humility about making predictions.”\n\nThat tallies with one of the most prominent critiques of “AI 2027”: “AI as Normal Technology,” by the Princeton computer scientists Arvind Narayanan and Sayash Kapoor, which argues that it will take a long time for AI to actually transform society because of bottlenecks like regulation and the fact it takes longer for models to incorporate feedback and learn in the real world. Haus also thinks the authors underplay the “unknown unknowns” that could slow everything down: a political backlash against AI, a burst economic bubble, or an AI-caused catastrophe that changes the public mood.\n\nThe prediction of potentially imminent doom in “AI 2027” remains an outlier. Recent work from the Forecasting Research Institute, a nonprofit that aggregates expert predictions, suggests a 26% chance of a “fast year” for AI frontier development driven by automated research and development by the end of 2027. But the FRI’s panel puts the chance that an AI-caused catastrophe will kill more than 10% of humans by 2100 at 6%. AI models themselves put the chance of an AI-related human extinction event at 3.7% by the end of the century. Then again, a super-intelligent AI with plans to kill all humans probably would say that.\n\nThe biggest unknown is whether the public will even be aware of what’s going on. Most of the pivotal moments that determine what “AI 2027” sees as our fate as a species happen behind closed doors. If models continue to become more valuable to the AI companies as tools they can use to make money than as products they can sell access to, they may simply stop releasing their best models. This might be the last time a progress check on “AI 2027” is even possible.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks Like,” published in 2021, anticipated the rise of chatbots and AI agents before ChatGPT even existed."
+        },
+        {
+          "type": "paragraph",
+          "text": "“AI 2027” is written as a narrative, centered on a fictional US frontier lab called OpenBrain—a mash-up of Anthropic, OpenAI and Google DeepMind—and its fictional Chinese rival DeepCent. It makes specific predictions about AI capabilities in coding, bioweapons, and robotics and ends, “choose your own adventure” style, with a choice between two scenarios: either a negotiated slowdown leading to a carefully managed utopia or an uncontrolled race in which a misaligned superintelligence winds up ending all human life. “In mid-2030, the AI releases a dozen quiet-spreading biological weapons in major cities, lets them silently infect almost everyone, then triggers them with a chemical spray,” reads that doomsday scenario. “Most are dead within hours; the few survivors (e.g. preppers in bunkers, sailors on submarines) are mopped up by drones.” Sorry if you had plans to watch the World Cup that summer."
+        },
+        {
+          "type": "paragraph",
+          "text": "“AI 2027” made a big splash when it came out, with reactions ranging from shock and concern about the speed of the timeline to full-voiced criticism from those who considered it a piece of fantastical science fiction. Emily Bender, a linguist and noted AI critic who is a professor at the University of Washington, called it “Big Tech fan fiction,” while Gary Marcus—who is also outspoken in critiquing the AI sector—said it was “a work of fiction, not a work of science.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Life can sometimes imitate art, though. Is that the case with “AI 2027”? Our analysis shows that the report has been broadly correct at predicting the numbers—revenue for the leading labs, global power usage for AI, annual spending on data centers, and hacking and coding capabilities—but less good at forecasting the effects of those changes on society."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Unfortunately, it feels roughly on track,” says Kokotajlo, whom I spoke to recently for a progress check on “AI 2027” as the new year approaches. “Some things are going faster, some a bit slower.” Core AI capabilities are running ahead of schedule, he says. Horizon lengths, which assess the capabilities of AI systems by comparison to how long it would take humans to complete similar tasks, are rising—faster in some fields than others."
+        },
+        {
+          "type": "paragraph",
+          "text": "“If you were to make a horizon length graph for mathematics, it would have basically shot toward infinity by now,” says Kokotajlo. AI models may already be better at hacking than the report predicted they would be by this point, he adds—the Hugging Face hack, for instance, wasn’t something that Kokotajlo thought would be possible until early 2027."
+        },
+        {
+          "type": "paragraph",
+          "text": "Johannes Haus, a consultant who helps companies implement AI, has been running his own independent tracker of AI 2027’s predictions using an automated dashboard updated by a team of AI agents that search public sources every week. He has broken the scenario down into 66 testable hypotheses, and until a few weeks ago he would have said real-world progress had reached about 70% of what was set out in “AI 2027.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Haus points out that some of the predictions are much more consequential than others. Particularly significant are the ones relating to whether LLMs can automate AI research—a prerequisite for recursive self-improvement, in which an AI model makes its own smarter successor without human oversight."
+        },
+        {
+          "type": "paragraph",
+          "text": "A recent estimate from METR, a nonprofit that evaluates AI models, suggests that with the help of AI tools, Anthropic is now improving its models about twice as fast as it was in 2024 and 2025. “It’s hard to make an exact apples-to-apples comparison, but looking at ‘AI 2027,’ that seems like five months ahead of schedule,” says Kokotajlo. “As I've been saying for years, and as we said in ‘AI 2027,’ the companies' plan is to automate AI research first and then automate the rest of the economy. This plan seems like it's on track to succeed.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "There is, however, a dearth of good data. METR’s latest analysis relied heavily on evidence supplied by Anthropic, much of it redacted from the public version of the report or based on estimates by the humans who work at Anthropic on how much AI was improving their productivity. “I would like to see a high-quality uplift study, where you have a control group and an experimental group, and you see how much progress they're able to make on their projects,” Kokotajlo says. “The problem is that this type of uplift study is expensive.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "METR has tried in the past: In early 2025, it ran a trial with experienced open-source developers, who were randomly assigned tasks to be done either with AI assistance or without. Back then, although the developers estimated that AI had made them 20% faster, analysis of their work on real coding tasks revealed that it had actually made them 19% slower. AI tools have improved a lot since then, to the extent that when METR tried to run a similar study in August of 2025, it was unable to find enough developers willing to do tasks without AI."
+        },
+        {
+          "type": "paragraph",
+          "text": "Haus believes the technological progress predicted in “AI 2027” will be possible only if humans take themselves completely out of the loop. Noting that Anthropic’s IPO filing says the company is considering changes to its safety policy to make sure Claude can’t design and build future models without human supervision, he says he doesn’t expect that commitment to hold. “I think it would be a huge competitive disadvantage, when the race takes off, to be the one company that still has humans check every step of progress,” he says. “If we keep human oversight, there will not be an intelligence takeoff at the speed ‘AI 2027’ describes.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kokotajlo admits that while “AI 2027” has been broadly accurate in terms of predicting the capabilities of frontier models, it’s been less good at forecasting the social, economic, and regulatory response. The report underestimated just how much money the frontier labs would be making, for example: “AI 2027” gave OpenBrain $35 billion in revenue for 2026, but in reality Anthropic had almost reached that figure by October. Other predictions are similarly off. The stock market was not up 30%, even before recent turmoil, and there hasn’t been a 10,000-person anti-AI protest in Washington (although the near clean sweep for anti-data-center legislation in the midterm elections is a good proxy)."
+        },
+        {
+          "type": "paragraph",
+          "text": "James Pethokoukis, who analyses US economic policy as a senior fellow at the American Enterprise Institute, points out that the promised productivity gains have yet to materialize either. “The thing they know about, which is the model itself—those predictions have been good,” he says. “Everything else—the entire socioeconomic impact of this technology—they’ve been wrong about. I think that would engender some humility about making predictions.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "That tallies with one of the most prominent critiques of “AI 2027”: “AI as Normal Technology,” by the Princeton computer scientists Arvind Narayanan and Sayash Kapoor, which argues that it will take a long time for AI to actually transform society because of bottlenecks like regulation and the fact it takes longer for models to incorporate feedback and learn in the real world. Haus also thinks the authors underplay the “unknown unknowns” that could slow everything down: a political backlash against AI, a burst economic bubble, or an AI-caused catastrophe that changes the public mood."
+        },
+        {
+          "type": "paragraph",
+          "text": "The prediction of potentially imminent doom in “AI 2027” remains an outlier. Recent work from the Forecasting Research Institute, a nonprofit that aggregates expert predictions, suggests a 26% chance of a “fast year” for AI frontier development driven by automated research and development by the end of 2027. But the FRI’s panel puts the chance that an AI-caused catastrophe will kill more than 10% of humans by 2100 at 6%. AI models themselves put the chance of an AI-related human extinction event at 3.7% by the end of the century. Then again, a super-intelligent AI with plans to kill all humans probably would say that."
+        },
+        {
+          "type": "paragraph",
+          "text": "The biggest unknown is whether the public will even be aware of what’s going on. Most of the pivotal moments that determine what “AI 2027” sees as our fate as a species happen behind closed doors. If models continue to become more valuable to the AI companies as tools they can use to make money than as products they can sell access to, they may simply stop releasing their best models. This might be the last time a progress check on “AI 2027” is even possible."
+        }
+      ],
+      "block_count": 17,
+      "paragraph_count": 17,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-10/01_mit-technology-review_2026-12-09_a-landmark-report-forecast-ai-doom-by-2030-we-checked-if-its-on-track.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-10/01_mit-technology-review_2026-12-09_a-landmark-report-forecast-ai-doom-by-2030-we-checked-if-its-on-track.json"
+    },
+    {
+      "title": "A Donald Trump Jr.-Linked Company Didn’t Meet Requirements for Government Money. It Got Paid Anyway.",
+      "author": "Robert Faturechi",
+      "published": "2026-12-04",
+      "source": "ProPublica",
+      "url": "https://www.propublica.org/article/vulcan-elements-donald-trump-jr-government-payment",
+      "word_count": 1340,
+      "body_markdown": "The Commerce Department recently gave $35 million to a startup linked to the president’s eldest son even though the company didn’t meet requirements tied to the money, according to interviews and documents reviewed by ProPublica.\n\nThe payment went to Vulcan Elements, a rare earth magnet company that has drawn congressional scrutiny for landing lucrative government awards soon after Donald Trump Jr.’s venture capital firm invested in it.\n\nLast year, the department granted Vulcan $50 million in exchange for giving the government a stake in the company. The deal was made through the Biden-era CHIPS and Science Act—a semiconductor program the Trump administration expanded to include firms that help supply rare earth minerals, which are essential to munitions and other military products. Like other CHIPS deals, the money was to be paid in tranches as Vulcan met certain milestones.\n\nTo unlock the first tranche of $35 million, Vulcan needed to spend $50 million to buy specific equipment. The company spent only about $42 million on the new equipment but received a waiver from the Commerce Department allowing it to get the full payout in September, according to the records and interviews.\n\nAn official involved in the deal, with knowledge of many other CHIPS grants, said they had never seen a company get paid in full after missing a spending requirement.\n\n“This was one of a kind,” said the official, who asked for anonymity because they were not authorized to speak to the media. They said the accommodation created concerns among some agency staff that the company was again getting special treatment.\n\nIn May, ProPublica reported that a close adviser to the president intervened to secure a $620 million Pentagon loan to Vulcan. Of the dozens of firms the Pentagon was considering funding at the time, Vulcan’s was the only deal brought forward by a top presidential aide, a defense official told ProPublica. After defense officials got the White House request, another person involved said, they asked Pentagon staff to move at an unusually rapid pace, and staff members worked late nights and with little sleep to get the loan through in a matter of weeks.\n\nCurrent and former government officials told ProPublica the recent grant payment potentially represents a departure from normal practice. Without a pressing reason to waive the requirement, the agency would typically delay payment until the milestone was met or give less money, they said. In some cases, the department may even “require partial or full repayment of funds previously disbursed,” according to a 2025 report from the Government Accountability Office.\n\nA lawyer for 1789 Capital, Trump Jr.’s venture firm, said in a statement that it is a “passive, minority investor” in Vulcan and that it “does not control Vulcan, does not manage its operations, and plays no part in its applications, negotiations, or compliance under federal awards.”\n\n“1789 Capital has had no interaction with Vulcan or with any federal official concerning the CHIPS award, its milestones, the reported waiver, or the timing or amount of any disbursement. It did not advocate for the waiver, and it had no knowledge of it,” the lawyer, Thomas A. Clare, said. “The same is true of Donald Trump Jr.”\n\nA spokesperson for Vulcan denied there was any impropriety and said it did not ask its investors to get involved with the government grant. The request for reimbursement was submitted by the company’s program manager through the Commerce Department’s portal “after regular coordination with career civil servants,” the spokesperson said.\n\nVulcan was doing important work to help the U.S. by building a commercial-scale rare earth magnet manufacturing plant in the country, the spokesperson said, and has spent hundreds of millions of dollars on manufacturing equipment and infrastructure.\n\n“The reality is that we have delivered on our agreement with the Department of Commerce under budget while securing twice the production capacity originally contemplated by the CHIPS Act award,” the spokesperson said. “We are building a capability that is absolutely critical to the United States and our allies.”\n\nA Commerce Department spokesperson said in a statement that “CHIPS is executing strictly in accordance with the contract terms and funds will only be distributed upon proof of eligible expenses per the contract.”\n\nAsked to elaborate, the spokesperson did not respond.\n\nRichard Painter, the chief White House ethics lawyer during the George W. Bush administration, said the president’s son having ties to a company seeking federal awards is problematic, even if he or his investment firm don’t interact with federal officials.\n\n“They might just give you special treatment even if you don’t ask for it. People don’t want to upset the president’s kids,” Painter said. “They fear retaliation.”\n\nDiane Sidebottom, a former federal official and expert in the type of contract the Commerce Department used to fund Vulcan, said that she has seen waivers in other parts of the government. But those are generally reserved for urgent situations, like a cash crunch or supply chain delays outside a company’s control.\n\nThe documents reviewed by ProPublica about the waiver for Vulcan did not state any pressing needs or factors outside the company’s control—only that the firm came up short on its required spending because it bought more efficient equipment for a cheaper price.\n\n“Why are we giving you money if you could achieve the goal with less resources?” the official with knowledge of the deal said in an interview.\n\nSidebottom said that waiving milestones creates risk for the government, making it harder to enforce future requirements.\n\n“It’s just bad business practice,” she said. “What’s the point of having the milestone if you’re not going to enforce it?”\n\nTrump Jr.’s connection to Vulcan dates to August 2025, when the North Carolina-based startup announced 1789 Capital invested. The president’s son joined 1789 as a partner shortly after his father was elected to a second term. Neither 1789 nor Vulcan has publicly disclosed the size of the stake.\n\nThe Pentagon and Commerce Department awards, announced that November, were a dramatic win for the company and its investors. Estimates of its valuation grew tenfold.\n\nProPublica’s reporting on the Pentagon loan was the first to show the White House intervening to secure a federal award for a company linked to the Trump family. But the Vulcan deals are part of a broader pattern of Trump administration actions that have boosted companies in which the president’s family holds stakes.\n\nSince the start of the president’s second term, firms financially tied to Trump Jr. or his younger brother Eric Trump have won billions of dollars in federal backing. ProPublica recently reported on the Trump administration awarding nearly $40 million to one company to screen for Ebola and other infectious diseases. And last week, ProPublica reported that the Pentagon is considering a historic $15 billion loan to Hadrian Automation, a California startup that announced Trump Jr.’s fund made a “major” investment during one of its recent fundraising rounds. The company said the proposed loan was for a consortium of companies.\n\nTrump Jr. and Eric Trump have described themselves as passive investors who aren’t involved in federal award decisions and said it is not a conflict for companies they hold an interest in to win government contracts. Vulcan has said it received no political favoritism. A spokesperson for 1789 previously said the venture capital firm played no role in Vulcan getting the Pentagon loan and did not learn about the deal before it was made public. A Pentagon spokesperson said at the time that outside “affiliations, investors, or political connections play absolutely no role in the Department’s funding decisions.” The White House official who intervened on behalf of Vulcan, Peter Navarro, called ProPublica’s reporting “hyperbole” and “fake news.”\n\nSince ProPublica’s reporting on the Pentagon loan, the Vulcan deal has drawn frequent criticism from Democrats, who will soon have oversight authority after retaking majorities in both chambers. A group of senators demanded answers from the White House about the loan, accusing the administration of a “staggering level of corruption and influence peddling.” And various members of the House have asked for records from Vulcan about the deal.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Commerce Department recently gave $35 million to a startup linked to the president’s eldest son even though the company didn’t meet requirements tied to the money, according to interviews and documents reviewed by ProPublica."
+        },
+        {
+          "type": "paragraph",
+          "text": "The payment went to Vulcan Elements, a rare earth magnet company that has drawn congressional scrutiny for landing lucrative government awards soon after Donald Trump Jr.’s venture capital firm invested in it."
+        },
+        {
+          "type": "paragraph",
+          "text": "Last year, the department granted Vulcan $50 million in exchange for giving the government a stake in the company. The deal was made through the Biden-era CHIPS and Science Act—a semiconductor program the Trump administration expanded to include firms that help supply rare earth minerals, which are essential to munitions and other military products. Like other CHIPS deals, the money was to be paid in tranches as Vulcan met certain milestones."
+        },
+        {
+          "type": "paragraph",
+          "text": "To unlock the first tranche of $35 million, Vulcan needed to spend $50 million to buy specific equipment. The company spent only about $42 million on the new equipment but received a waiver from the Commerce Department allowing it to get the full payout in September, according to the records and interviews."
+        },
+        {
+          "type": "paragraph",
+          "text": "An official involved in the deal, with knowledge of many other CHIPS grants, said they had never seen a company get paid in full after missing a spending requirement."
+        },
+        {
+          "type": "paragraph",
+          "text": "“This was one of a kind,” said the official, who asked for anonymity because they were not authorized to speak to the media. They said the accommodation created concerns among some agency staff that the company was again getting special treatment."
+        },
+        {
+          "type": "paragraph",
+          "text": "In May, ProPublica reported that a close adviser to the president intervened to secure a $620 million Pentagon loan to Vulcan. Of the dozens of firms the Pentagon was considering funding at the time, Vulcan’s was the only deal brought forward by a top presidential aide, a defense official told ProPublica. After defense officials got the White House request, another person involved said, they asked Pentagon staff to move at an unusually rapid pace, and staff members worked late nights and with little sleep to get the loan through in a matter of weeks."
+        },
+        {
+          "type": "paragraph",
+          "text": "Current and former government officials told ProPublica the recent grant payment potentially represents a departure from normal practice. Without a pressing reason to waive the requirement, the agency would typically delay payment until the milestone was met or give less money, they said. In some cases, the department may even “require partial or full repayment of funds previously disbursed,” according to a 2025 report from the Government Accountability Office."
+        },
+        {
+          "type": "paragraph",
+          "text": "A lawyer for 1789 Capital, Trump Jr.’s venture firm, said in a statement that it is a “passive, minority investor” in Vulcan and that it “does not control Vulcan, does not manage its operations, and plays no part in its applications, negotiations, or compliance under federal awards.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“1789 Capital has had no interaction with Vulcan or with any federal official concerning the CHIPS award, its milestones, the reported waiver, or the timing or amount of any disbursement. It did not advocate for the waiver, and it had no knowledge of it,” the lawyer, Thomas A. Clare, said. “The same is true of Donald Trump Jr.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "A spokesperson for Vulcan denied there was any impropriety and said it did not ask its investors to get involved with the government grant. The request for reimbursement was submitted by the company’s program manager through the Commerce Department’s portal “after regular coordination with career civil servants,” the spokesperson said."
+        },
+        {
+          "type": "paragraph",
+          "text": "Vulcan was doing important work to help the U.S. by building a commercial-scale rare earth magnet manufacturing plant in the country, the spokesperson said, and has spent hundreds of millions of dollars on manufacturing equipment and infrastructure."
+        },
+        {
+          "type": "paragraph",
+          "text": "“The reality is that we have delivered on our agreement with the Department of Commerce under budget while securing twice the production capacity originally contemplated by the CHIPS Act award,” the spokesperson said. “We are building a capability that is absolutely critical to the United States and our allies.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "A Commerce Department spokesperson said in a statement that “CHIPS is executing strictly in accordance with the contract terms and funds will only be distributed upon proof of eligible expenses per the contract.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Asked to elaborate, the spokesperson did not respond."
+        },
+        {
+          "type": "paragraph",
+          "text": "Richard Painter, the chief White House ethics lawyer during the George W. Bush administration, said the president’s son having ties to a company seeking federal awards is problematic, even if he or his investment firm don’t interact with federal officials."
+        },
+        {
+          "type": "paragraph",
+          "text": "“They might just give you special treatment even if you don’t ask for it. People don’t want to upset the president’s kids,” Painter said. “They fear retaliation.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Diane Sidebottom, a former federal official and expert in the type of contract the Commerce Department used to fund Vulcan, said that she has seen waivers in other parts of the government. But those are generally reserved for urgent situations, like a cash crunch or supply chain delays outside a company’s control."
+        },
+        {
+          "type": "paragraph",
+          "text": "The documents reviewed by ProPublica about the waiver for Vulcan did not state any pressing needs or factors outside the company’s control—only that the firm came up short on its required spending because it bought more efficient equipment for a cheaper price."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Why are we giving you money if you could achieve the goal with less resources?” the official with knowledge of the deal said in an interview."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sidebottom said that waiving milestones creates risk for the government, making it harder to enforce future requirements."
+        },
+        {
+          "type": "paragraph",
+          "text": "“It’s just bad business practice,” she said. “What’s the point of having the milestone if you’re not going to enforce it?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trump Jr.’s connection to Vulcan dates to August 2025, when the North Carolina-based startup announced 1789 Capital invested. The president’s son joined 1789 as a partner shortly after his father was elected to a second term. Neither 1789 nor Vulcan has publicly disclosed the size of the stake."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Pentagon and Commerce Department awards, announced that November, were a dramatic win for the company and its investors. Estimates of its valuation grew tenfold."
+        },
+        {
+          "type": "paragraph",
+          "text": "ProPublica’s reporting on the Pentagon loan was the first to show the White House intervening to secure a federal award for a company linked to the Trump family. But the Vulcan deals are part of a broader pattern of Trump administration actions that have boosted companies in which the president’s family holds stakes."
+        },
+        {
+          "type": "paragraph",
+          "text": "Since the start of the president’s second term, firms financially tied to Trump Jr. or his younger brother Eric Trump have won billions of dollars in federal backing. ProPublica recently reported on the Trump administration awarding nearly $40 million to one company to screen for Ebola and other infectious diseases. And last week, ProPublica reported that the Pentagon is considering a historic $15 billion loan to Hadrian Automation, a California startup that announced Trump Jr.’s fund made a “major” investment during one of its recent fundraising rounds. The company said the proposed loan was for a consortium of companies."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trump Jr. and Eric Trump have described themselves as passive investors who aren’t involved in federal award decisions and said it is not a conflict for companies they hold an interest in to win government contracts. Vulcan has said it received no political favoritism. A spokesperson for 1789 previously said the venture capital firm played no role in Vulcan getting the Pentagon loan and did not learn about the deal before it was made public. A Pentagon spokesperson said at the time that outside “affiliations, investors, or political connections play absolutely no role in the Department’s funding decisions.” The White House official who intervened on behalf of Vulcan, Peter Navarro, called ProPublica’s reporting “hyperbole” and “fake news.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Since ProPublica’s reporting on the Pentagon loan, the Vulcan deal has drawn frequent criticism from Democrats, who will soon have oversight authority after retaking majorities in both chambers. A group of senators demanded answers from the White House about the loan, accusing the administration of a “staggering level of corruption and influence peddling.” And various members of the House have asked for records from Vulcan about the deal."
+        }
+      ],
+      "block_count": 28,
+      "paragraph_count": 28,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-10/02_propublica_2026-12-04_a-donald-trump-jr-linked-company-didnt-meet-requirements-for-government-money-it-got-paid-anyway.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-10/02_propublica_2026-12-04_a-donald-trump-jr-linked-company-didnt-meet-requirements-for-government-money-it-got-paid-anyway.json"
+    },
+    {
+      "title": "Tomb Raider’s status as an all-time classic video game owes itself to this equation",
+      "author": "Manon Bischoff",
+      "published": "2026-12-08",
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/tomb-raiders-status-as-an-all-time-classic-video-game-owes-itself-to-this-equation/",
+      "word_count": 1302,
+      "body_markdown": "Tomb Raider was one of the first video games I played as a child. First released in 1996, the game revolves around the adventures of self-assured archaeologist Lara Croft. By today’s standards, the graphics are quite poor; objects appear pixelated, and the movements seem a bit jerky in some places.\n\nBut in the 1990s it was considered a high-end game because you could move the main character around a three-dimensional world instead of just on a flat surface. From a technological perspective, this was quite a feat: Tomb Raider was, in fact, one of the first games to include “quaternions,” which form a number system discovered by the renowned mathematician and physicist William Rowan Hamilton.\n\nHamilton was a child prodigy and a respected researcher during his lifetime. He worked as Royal Astronomer of Ireland but was passionately devoted to problems in mathematical physics. He was particularly fascinated by complex numbers, which represent a kind of extension of the ordinary number line.\n\nWe learn as children that the square of any positive or negative number is positive, so the square root operation is typically limited to positive inputs. But we can expand our number system to a new one that includes complex numbers, which allows square roots of negative numbers as well. The French scholar René Descartes described these roots of negative numbers as “imaginary” in 1637 because he considered them merely an abstract aid to calculation. A little more than 100 years later, Swiss mathematician Leonhard Euler introduced the notation √(–1) = i, which is still used today. The unit i allows a complex number, z, to be written as the sum a + ib, where a and b are real values.\n\nA real number can be represented by a point on the one-dimensional number line. But complex numbers need to be visualized in a different way, such as by a point on a two-dimensional plane. One aspect of this approach intrigued Hamilton.\n\nTo unpack it, imagine two complex values, v and w. In this case, v = a + ib and w = c + id, and we can plot them at points (a, b) and (c, d) in the two-dimensional plane. You can add them much like vectors in linear algebra: (v + w = a + c + i (b + d)), which corresponds to the point (a + c, b + d).\n\nTwo complex numbers can also be multiplied: vw = ac + i (ad + bc) + i 2 bd. Because i 2 = –1, the result is: vw = (ac – bd) + i (ad + bc). The product of the numbers thus has the coordinates (ac – bd, ad + bc). Multiplication by a complex number can be understood as a rotation and a stretching. This means that such a transformation in the plane does not have to be represented by a 2 × 2 matrix, as is usually the case; complex numbers can be used, too.\n\nThis simplification fascinated Hamilton. He wondered whether it would be possible to introduce another number, j, to represent points and rotations in three dimensions. The new number system would therefore consist of triplets: u = a + ib + jc. If c = 0, we have an ordinary complex number that describes a point in the plane. If b = 0, we are also in a plane, therefore, j must satisfy the same properties as i—that is, j 2 = –1. The new numbers can be added and subtracted as usual. But when he wanted to multiply the triplets, Hamilton encountered a problem: if you take the product of two three-dimensional numbers, u = a + ib + jc and v = d + ie + jf, you get uv = ad – be − fc + i (bd + ea) + j (cd + fa) + ijbf + jice. Hamilton could not assign values to the mixed terms ij and ji that were also compatible with the rest of the mathematical properties he wanted the numbers to satisfy.\n\nHamilton racked his brains over this for years. As he recalled, his sons asked him every morning at breakfast, “Well, Papa, can you multiply triplets?” to which he always replied, “No, I can only add and subtract them.”\n\nWhat if ij doesn’t yield the same result as ji? Hamilton realized that if ij = k and ji = – k, the problem disappeared. But what would k be?\n\nWhile strolling through Dublin with his wife in 1843, Hamilton suddenly had a crucial insight: k is another imaginary number! To represent rotations in three dimensions using complex numbers, quadruples were needed instead of triplets: u = a + bi + cj + dk. Hamilton excitedly ran to the nearest bridge—the present-day Broom Bridge—and carved the following line into it: i ² = j ² = k ² = ijk = –1. This marked the birth of quaternions. Visitors to Dublin today can see a plaque at Broom Bridge commemorating this discovery.\n\nWith this discovery, Hamilton had found a new number system in which all four basic arithmetic operations—addition, subtraction, multiplication and division—are well-defined. And it was the first such system that is not commutative—that is, ab does not always equal ba.\n\nThis property initially seemed unusual, but it makes sense if you want to use quaternions to describe rotations in three-dimensional space. In three dimensions, the order in which you rotate an object matters. Imagine looking at the cover of a book from the front. Then rotate it from bottom to top, meaning you now see the bottom edge. Then rotate it to the right and look at the spine. Now imagine you performed the rotations in a different order: You first rotate the book to the right and look at the spine. Then you rotate the book from bottom to top and look at the bottom edge, which now extends vertically. Although you performed the same two rotations in both situations, the result is different. Therefore, to describe rotations, you need a noncommutative number system.\n\nBut how do you represent a three-dimensional vector, p = (x, y, z), as a quaternion, which has four components (i, j, k and a real value)? As it turns out, you simply have to set the real component equal to zero—that is, p = xi + yj + zk. Suppose you want to rotate p along an axis (u, v, w) by the angle θ. To obtain the components of the rotated vector, p ′, you have to perform the following computation, known as conjugation:\n\nThe developers of Tomb Raider exploited precisely this property more than 150 years after Hamilton’s discovery. Although quaternions had been known for a long time, they were rarely used in ordinary geometric calculations. Instead, whenever vectors and rotation matrices played a crucial role, linear algebra was usually employed.\n\nRotation matrices in three-dimensional space have nine components, however, while quaternions depend on only four. This imaginary number system thus saves computational time. Furthermore, movements in video games must be continuous: one doesn’t want to rotate an object abruptly by a finite angle but rather wants to represent the object’s smoothest possible movement. This means performing numerous tiny rotations in succession, which can be easily implemented with quaternions. With rotation matrices, this is considerably more complicated: one has to multiply 3 × 3 matrices together each time and ensure that their product is itself a rotation matrix.\n\nThe ease of working with quaternions has made them an established tool in computer graphics. These unusual four-component numbers form the core of geometric algebra, which attempts to express geometric transformations through algebraic operations such as multiplication or addition. While it may sometimes seem more abstract, this approach offers considerable advantages. Who would have thought that so much mathematics lies behind Tomb Raider?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Tomb Raider was one of the first video games I played as a child. First released in 1996, the game revolves around the adventures of self-assured archaeologist Lara Croft. By today’s standards, the graphics are quite poor; objects appear pixelated, and the movements seem a bit jerky in some places."
+        },
+        {
+          "type": "paragraph",
+          "text": "But in the 1990s it was considered a high-end game because you could move the main character around a three-dimensional world instead of just on a flat surface. From a technological perspective, this was quite a feat: Tomb Raider was, in fact, one of the first games to include “quaternions,” which form a number system discovered by the renowned mathematician and physicist William Rowan Hamilton."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hamilton was a child prodigy and a respected researcher during his lifetime. He worked as Royal Astronomer of Ireland but was passionately devoted to problems in mathematical physics. He was particularly fascinated by complex numbers, which represent a kind of extension of the ordinary number line."
+        },
+        {
+          "type": "paragraph",
+          "text": "We learn as children that the square of any positive or negative number is positive, so the square root operation is typically limited to positive inputs. But we can expand our number system to a new one that includes complex numbers, which allows square roots of negative numbers as well. The French scholar René Descartes described these roots of negative numbers as “imaginary” in 1637 because he considered them merely an abstract aid to calculation. A little more than 100 years later, Swiss mathematician Leonhard Euler introduced the notation √(–1) = i, which is still used today. The unit i allows a complex number, z, to be written as the sum a + ib, where a and b are real values."
+        },
+        {
+          "type": "paragraph",
+          "text": "A real number can be represented by a point on the one-dimensional number line. But complex numbers need to be visualized in a different way, such as by a point on a two-dimensional plane. One aspect of this approach intrigued Hamilton."
+        },
+        {
+          "type": "paragraph",
+          "text": "To unpack it, imagine two complex values, v and w. In this case, v = a + ib and w = c + id, and we can plot them at points (a, b) and (c, d) in the two-dimensional plane. You can add them much like vectors in linear algebra: (v + w = a + c + i (b + d)), which corresponds to the point (a + c, b + d)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Two complex numbers can also be multiplied: vw = ac + i (ad + bc) + i 2 bd. Because i 2 = –1, the result is: vw = (ac – bd) + i (ad + bc). The product of the numbers thus has the coordinates (ac – bd, ad + bc). Multiplication by a complex number can be understood as a rotation and a stretching. This means that such a transformation in the plane does not have to be represented by a 2 × 2 matrix, as is usually the case; complex numbers can be used, too."
+        },
+        {
+          "type": "paragraph",
+          "text": "This simplification fascinated Hamilton. He wondered whether it would be possible to introduce another number, j, to represent points and rotations in three dimensions. The new number system would therefore consist of triplets: u = a + ib + jc. If c = 0, we have an ordinary complex number that describes a point in the plane. If b = 0, we are also in a plane, therefore, j must satisfy the same properties as i—that is, j 2 = –1. The new numbers can be added and subtracted as usual. But when he wanted to multiply the triplets, Hamilton encountered a problem: if you take the product of two three-dimensional numbers, u = a + ib + jc and v = d + ie + jf, you get uv = ad – be − fc + i (bd + ea) + j (cd + fa) + ijbf + jice. Hamilton could not assign values to the mixed terms ij and ji that were also compatible with the rest of the mathematical properties he wanted the numbers to satisfy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hamilton racked his brains over this for years. As he recalled, his sons asked him every morning at breakfast, “Well, Papa, can you multiply triplets?” to which he always replied, “No, I can only add and subtract them.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "What if ij doesn’t yield the same result as ji? Hamilton realized that if ij = k and ji = – k, the problem disappeared. But what would k be?"
+        },
+        {
+          "type": "paragraph",
+          "text": "While strolling through Dublin with his wife in 1843, Hamilton suddenly had a crucial insight: k is another imaginary number! To represent rotations in three dimensions using complex numbers, quadruples were needed instead of triplets: u = a + bi + cj + dk. Hamilton excitedly ran to the nearest bridge—the present-day Broom Bridge—and carved the following line into it: i ² = j ² = k ² = ijk = –1. This marked the birth of quaternions. Visitors to Dublin today can see a plaque at Broom Bridge commemorating this discovery."
+        },
+        {
+          "type": "paragraph",
+          "text": "With this discovery, Hamilton had found a new number system in which all four basic arithmetic operations—addition, subtraction, multiplication and division—are well-defined. And it was the first such system that is not commutative—that is, ab does not always equal ba."
+        },
+        {
+          "type": "paragraph",
+          "text": "This property initially seemed unusual, but it makes sense if you want to use quaternions to describe rotations in three-dimensional space. In three dimensions, the order in which you rotate an object matters. Imagine looking at the cover of a book from the front. Then rotate it from bottom to top, meaning you now see the bottom edge. Then rotate it to the right and look at the spine. Now imagine you performed the rotations in a different order: You first rotate the book to the right and look at the spine. Then you rotate the book from bottom to top and look at the bottom edge, which now extends vertically. Although you performed the same two rotations in both situations, the result is different. Therefore, to describe rotations, you need a noncommutative number system."
+        },
+        {
+          "type": "paragraph",
+          "text": "But how do you represent a three-dimensional vector, p = (x, y, z), as a quaternion, which has four components (i, j, k and a real value)? As it turns out, you simply have to set the real component equal to zero—that is, p = xi + yj + zk. Suppose you want to rotate p along an axis (u, v, w) by the angle θ. To obtain the components of the rotated vector, p ′, you have to perform the following computation, known as conjugation:"
+        },
+        {
+          "type": "paragraph",
+          "text": "The developers of Tomb Raider exploited precisely this property more than 150 years after Hamilton’s discovery. Although quaternions had been known for a long time, they were rarely used in ordinary geometric calculations. Instead, whenever vectors and rotation matrices played a crucial role, linear algebra was usually employed."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rotation matrices in three-dimensional space have nine components, however, while quaternions depend on only four. This imaginary number system thus saves computational time. Furthermore, movements in video games must be continuous: one doesn’t want to rotate an object abruptly by a finite angle but rather wants to represent the object’s smoothest possible movement. This means performing numerous tiny rotations in succession, which can be easily implemented with quaternions. With rotation matrices, this is considerably more complicated: one has to multiply 3 × 3 matrices together each time and ensure that their product is itself a rotation matrix."
+        },
+        {
+          "type": "paragraph",
+          "text": "The ease of working with quaternions has made them an established tool in computer graphics. These unusual four-component numbers form the core of geometric algebra, which attempts to express geometric transformations through algebraic operations such as multiplication or addition. While it may sometimes seem more abstract, this approach offers considerable advantages. Who would have thought that so much mathematics lies behind Tomb Raider?"
+        }
+      ],
+      "block_count": 17,
+      "paragraph_count": 17,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-10/03_scientific-american_2026-12-08_tomb-raiders-status-as-an-all-time-classic-video-game-owes-itself-to-this-equation.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-10/03_scientific-american_2026-12-08_tomb-raiders-status-as-an-all-time-classic-video-game-owes-itself-to-this-equation.json"
+    },
+    {
+      "title": "How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II",
+      "author": "Jaimie Seaton",
+      "published": "2026-11-30",
+      "source": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/",
+      "word_count": 2700,
+      "body_markdown": "On a cold morning in January 1969, a letter arrived at the West Germany home of Ernst Hemicker, a 72-year-old former SS officer in Adolf Hitler’s Third Reich. The missive was from the Hamburg Regional Court and stated that Ernst was under investigation for “aiding and abetting murder” in Riga, Latvia, in 1941. After reading the letter, Ernst left it on a table and drove away in his Volkswagen Beetle for his usual morning pint.\n\nSince 1965, Ernst had been questioned four separate times about the events in Riga, either as a witness or a co-defendant. Now, the investigation had shifted focus to him.\n\nErnst’s wife, Lieselotte; his son, Peter; and Peter’s wife, Ingrid, were all home when the note was delivered. Before that day, Ernst had never discussed his experiences during World War II with his family. When Ernst returned home for lunch, Peter confronted him, but the older man was undaunted. He dismissed the accusations as baseless and maintained that he had simply been a technician. Whenever the subject came up after that, Ernst remained silent and left the room.\n\nErnst was interrogated for a fifth time in March 1969, but it wasn’t until 1971 that the Hemickers received notice that the preliminary investigation had been completed and a hearing date set. Because of his failing health, Ernst was declared unfit to travel, so his lawyer and Peter attended on his behalf. After the brief hearing, Peter walked outside to a waiting Ingrid and said, “All of it is true. All of it.”\n\nIngrid later said that something inside Peter broke that day. The prosecutor had just declared that he was considering charging Ernst “for his involvement in the murder of at least 25,000 Jews from the Riga Ghetto” on November 30 and December 8, 1941. The mass killings are now known as the Rumbula Massacre.\n\nHistorians consider Rumbula a turning point. It was the second-largest single-location mass shooting of the Holocaust, and it took place shortly before the Nazis switched to using gas chambers as their primary method of murdering Jews. Yet the massacre remains little known today, largely because local authorities didn’t acknowledge the victims’ Jewish identities until the early 1990s, when Latvia regained its independence. The killings also took place in a country with a relatively small population.\n\nErnst wasn’t a top Nazi like Heinrich Himmler or Hermann Göring, but he played a critical role in the regime’s crimes against Latvian Jews during the Holocaust, says Lorenz Hemicker, Peter’s son and the managing editor of the German newspaper Frankfurter Allgemeine Zeitung.\n\nLorenz, who was born in West Germany in 1978, grew up knowing that his grandfather’s wartime actions were his father’s “inner demon.” When Lorenz was 5, his father told him that Ernst had “served with distinction”—but he said the words with a sarcastic undertone. Then Peter told his son that Ernst had been an SS officer who’d engineered the pits where Jews were killed near Riga.\n\n“My impression is that [my father] had a kind of fear that he would be blamed, that he’s a child of a perpetrator … and this was something he carried with him like a millstone through the rest of his life,” Lorenz said in a recent interview with the “Bodacious Tenacity” podcast. As an adult, Lorenz decided to find out the truth for himself, partly in hopes of relieving his father of his burden. Last year, he chronicled his efforts to uncover his family’s hidden past in My Grandfather, the Perpetrator, a German-language book that has yet to be published in English.\n\n### My Grandfather, the Perpetrator\n\nLorenz Hemicker’s German-language account of uncovering his grandfather’s role in the Rumbula Massacre\n\n## The Holocaust in Latvia\n\nIn August 1940, less than a year after Germany’s invasion of Poland kickstarted World War II, the Soviet Union annexed Latvia, making the city of Riga the capital of the newly formed Latvian Soviet Socialist Republic. About 94,000 Jews—roughly 5 percent of the population—then lived in the country, around half of them in Riga.\n\nAt the time, Ernst was a civil engineer in Germany and a low-ranking officer in the SS, which he’d voluntarily joined in 1933. By 1940, the paramilitary force had embarked on a campaign of terror in both Germany and occupied Poland, persecuting Jews, political opponents of the Nazi regime, gay men and lesbians, and people with disabilities.\n\nAlthough Germany and the Soviet Union had secretly agreed to divide Eastern Europe into separate spheres of influence, Hitler soon reneged on this pact. The Nazis invaded the Soviet Union on June 22, 1941, and marched into Riga on July 1.\n\nIļja Ļenskis, director of the Riga-based Jews in Latvia Museum, says that the Soviets had tried to recruit local Jews as supporters but were largely unsuccessful. “Nazi propaganda,” however, suggested “that the Soviet regime was mostly Jewish-based and Jewish-supported,” Ļenskis explains.\n\nGermany portrayed itself as the “defender of ‘Western’ culture against the ‘Judeo-Bolshevik threat,’” according to the United States Holocaust Memorial Museum. As a result, many Latvians welcomed the Germans as liberators.\n\nIn her 1970s memoir, I Survived Rumbuli, Holocaust survivor Frida Michelson described German soldiers marching into Varaklani, a town about 100 miles southeast of Riga. “They found no opposition,” she wrote. “On the contrary, many local Latvians were leading them around and showing them where Jews lived.”\n\nWithin days of the Germans’ arrival in Riga, Einsatzgruppen (Nazi mobile killing units) and the Arājs Kommando, a Latvian collaborationist unit rapidly assembled by former police officer Viktors Arājs, murdered several thousand Jews. On July 4, Latvian nationalists burned down the Great Choral Synagogue with an estimated 300 Jews locked inside. Those who tried to escape through the windows were shot.\n\nOver the following weeks, Latvian Jews were stripped of their rights and property. Construction of the Riga Ghetto began in August, and by late October, some 30,000 Jewish men, women and children—including Michelson—had been imprisoned behind the barbed wire.\n\nMary Fulbrook, a historian at University College London and the author of numerous books on the Holocaust, says that the German invasion of the Soviet Union marked the beginning of the Nazis’ switch from persecuting Jews through terror to a systematic campaign of extermination. “They started mass shootings of whole communities—men, women, children, sick, elderly, babies—so that is the crucial turning point where it becomes genocide,” Fulbrook says.\n\nIn mid-September 1941, the SS sent Ernst to Ukraine to join the staff of Friedrich Jeckeln, an SS officer who had developed the “Jeckeln System” of killing. Jews were forced to lie facedown in earthen pits, atop the previous group of victims, before being shot in the back of the head. Those who survived this initial onslaught found themselves buried alive, suffocating to death under the weight of the bodies above them.\n\nJeckeln’s method enabled the Nazis to murder thousands in quick succession by reducing the number of bullets used and simplifying the burial process. On September 29 and 30, the high-ranking Nazi employed his system in one of the largest mass shootings of the war: the murder of 33,771 Jews at the Babi Yar ravine in Kyiv. Although Ernst denied any involvement in the Babi Yar Massacre, Lorenz writes that “I cannot imagine that he was completely unaware of what the terrorist organization he belonged to was doing around him.”\n\n## The Rumbula Massacre\n\nIn late October 1941, SS head Himmler ordered the mass murder of Riga’s Jews to make room in the ghetto for Jews deported from Germany, Austria and Czechoslovakia. Because he was dissatisfied with how slowly the killing was going, he replaced the man in charge, Hans-Adolf Prützmann, with Jeckeln in early November. Jeckeln brought his staff, including Ernst, to Latvia.\n\nJeckeln chose the site for the mass killings personally, after spotting a small wooded area outside of Riga. In mid-November, Ernst was tasked with laying the groundwork for the massacre. He “was instructed by one of the other SS officers to plan half a dozen pits” for the executions of up to 28,000 Jews, “precisely where the trees offered the best cover,” Lorenz writes in his book.\n\nAccording to Lorenz, Ernst calculated that 5,000 to 6,000 people could fit into a pit measuring 33 feet wide, 33 feet long, and 8 to 10 feet deep. The Germans brought 300 Soviet prisoners of war to the Rumbula forest to dig the pits in the frozen earth with their bare hands. When the work was nearly finished, Ernst forced the POWs to build ramps leading into the pits.\n\nIn his postwar testimony, Ernst claimed that he’d added the ramps out of pity, so the victims could more easily walk down into the pits. But Fulbrook says his true aim was getting people into the pits faster, making Rumbula a critical “stage in increasing the efficiency of mass shooting[s].”\n\nOn November 27 and 28, inhabitants of the Riga Ghetto received notice that they would be resettled and their makeshift prison liquidated. At dawn on November 29, all the “able-bodied men” were ordered to stand outside for hours before being herded into an area known as the “small ghetto,” Michelson recalled. “Men were running to say their last goodbyes … and to try to smuggle younger boys back into the houses. Everybody thought that it was the men who would be liquidated.”\n\nThe next morning, Latvian policemen ordered around 15,000 of the ghetto’s inhabitants to stand outside in columns five abreast. From there, they were forced to march about six miles to Rumbula.\n\n“Some people knew it was the end, though [the Nazis] told them they were being relocated, and some people didn’t know, didn’t realize exactly what was going to happen,” says Mitchell Lieber, producer-director of the documentary film series “Rumbula’s Echo.” Three generations of Lieber’s family died at Rumbula.\n\nMichelson recounted watching from her window as the columns passed by. Suddenly, an SS man started shooting an automatic gun into a crowd of women with infants, old women, handicapped people and young children. Latvian policemen cracked whips while yelling “Faster!” to the crowd of terrified people.\n\nErnst supervised the killings at the first of six pits. “From there,” Lorenz writes, “he looked into the horror. One group after another walked down the ramp he had designed and into the depths. … Some of the people screamed or cried. Others prayed. Many remained apathetic.” Although Ernst didn’t personally pull the trigger, “if a shooter missed someone or accidentally skipped someone, it was [his] job to intervene.”\n\n## Surviving the massacre\n\nOn December 7, the individuals left in the ghetto learned that they would be moved that evening. At 6 p.m., Latvian police ordered everyone out into the street. Michelson and the other Jews lined up in columns before being marched away. Instead of going to the forest, they were diverted to a building where they were forced to stand all night. Before dawn the next morning, they were ordered to resume marching.\n\n“As we came near the forest, we heard shooting again,” Michelson wrote. “This was the horrible portent of our future. If I had any doubts left about the intentions of our tormentors, they were all gone now.”\n\nJust steps from the pits, the victims were ordered to drop their valuables into a box and throw their overcoats onto a pile. The shooting was getting louder, and Michelson became hysterical, screaming and tearing at her hair while the police ordered the victims to remove their clothes. She was down to her nightshirt when she fell into a pile of clothing and tried to hide in it. But a policeman ordered her to get up, undress and keep marching.\n\nSoon after, a woman approached one of the local auxiliaries, pleading that she be spared because her husband was Latvian, and a policeman “up there … knows [him] well.” Michelson took advantage of the distraction to throw herself on the ground and play dead. She lay with her face in the snow while others marched past her, tossing discarded shoes onto her body until she was completely covered. She lay there for hours, listening to the cries of the victims, the staccato of the machine guns, the striking of shovels against the earth, and the Latvians and Germans discussing their plunder.\n\nWhen it was finally quiet, Michelson crawled out from beneath the pile of shoes and ran into the forest. At first, she hid in the homes and barns of local Latvian peasants. Later, a local woman who was a member of Riga’s Seventh-day Adventist community found Michelson a series of hiding places. Only three people who arrived at the Rumbula pits are known to have survived the massacre. Michelson was one of them.\n\n## Reckoning with Rumbula\n\nAfter the killings, Ernst oversaw the sorting of the victims’ belongings. He was later transferred out of Jeckeln’s unit and tasked with running a camp for Dutch forced laborers in western Latvia. Reassigned once again, this time to Austria in 1944, he remained part of the Nazi killing machine until he was taken prisoner by American troops in 1945.\n\nErnst was released in 1947, after contracting tuberculosis—a disease that “the doctors were unable to control … while he was in captivity,” according to Lorenz. “Because he was unfit for imprisonment, he escaped the usual denazification proceedings” and was sent home, where he resumed his prewar life, even as the past started closing in.\n\nIn 1965, Ernst was called to testify for the first time. Then came that fateful day in 1971 when Peter walked into a Hamburg courtroom in his father’s place. Ernst died in 1973, without standing trial or facing a reckoning for his actions at Rumbula—but his grandson made sure that his actions would not be so easily forgotten.\n\nLorenz was on assignment in Lithuania in 2009 when he typed Ernst’s name into a search engine for the first time. He recalls, “I was sitting in the hotel in Siauliai and realized, ‘Wow, I had been sleeping in Riga [the previous night] at the location where the mass killings took place, and never, never ever thought about going to the site.” After that evening, Lorenz decided to take his father to Riga to learn more about the massacre and meet with Holocaust survivors. “I was absolutely certain about this, but I didn’t feel any urgency,” he writes in his book.\n\nThe pair’s trip to Riga was scheduled for the autumn of 2011, but Peter died of a stroke two weeks before father and son were slated to leave.\n\n“Riga was meant to be a very personal gift, a son wanting to help his father to banish the demons of the past and find his peace,” Lorenz writes. “Now he was dead, and the monsters were still there.”\n\nLorenz could no longer help his father. But he was a journalist, and he had the tools to pursue the questions surrounding his grandfather. He knew that finding answers decades after the end of World War II would be difficult. Nevertheless, he made the decision to embark on “a search for Ernst, a man who was more of a phantom than a grandfather,” he writes. “And I was determined to follow it wherever it led me.”\n\nTo launch the investigation, Lorenz contacted an array of archives. Eventually, he found Ernst’s five interrogation transcripts in the files of a Ludwigsburg-based agency tasked with investigating Nazi war crimes. The trail was hard to follow. His grandmother had burned almost all of the family’s papers from the Nazi era. His aunts knew little about their father’s past and didn’t want to learn more. Lorenz admits that he, too, put off the work, leaving the archives’ replies unopened for a time—partly in apprehension that his discoveries might become his own burden.\n\nLorenz finally made his first reporting trip to Riga in 2013. At the time, he didn’t yet have children, but standing beside the first pit at Rumbula, where his grandfather had supervised the killings 72 years earlier, he imagined his future offspring being led out to the wooded area and shot in cold blood. His sadness turned to anger, and he made a promise, both to Ernst and to himself: “I’ll find out what you did. I’ll get you.”",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "On a cold morning in January 1969, a letter arrived at the West Germany home of Ernst Hemicker, a 72-year-old former SS officer in Adolf Hitler’s Third Reich. The missive was from the Hamburg Regional Court and stated that Ernst was under investigation for “aiding and abetting murder” in Riga, Latvia, in 1941. After reading the letter, Ernst left it on a table and drove away in his Volkswagen Beetle for his usual morning pint."
+        },
+        {
+          "type": "paragraph",
+          "text": "Since 1965, Ernst had been questioned four separate times about the events in Riga, either as a witness or a co-defendant. Now, the investigation had shifted focus to him."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ernst’s wife, Lieselotte; his son, Peter; and Peter’s wife, Ingrid, were all home when the note was delivered. Before that day, Ernst had never discussed his experiences during World War II with his family. When Ernst returned home for lunch, Peter confronted him, but the older man was undaunted. He dismissed the accusations as baseless and maintained that he had simply been a technician. Whenever the subject came up after that, Ernst remained silent and left the room."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ernst was interrogated for a fifth time in March 1969, but it wasn’t until 1971 that the Hemickers received notice that the preliminary investigation had been completed and a hearing date set. Because of his failing health, Ernst was declared unfit to travel, so his lawyer and Peter attended on his behalf. After the brief hearing, Peter walked outside to a waiting Ingrid and said, “All of it is true. All of it.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ingrid later said that something inside Peter broke that day. The prosecutor had just declared that he was considering charging Ernst “for his involvement in the murder of at least 25,000 Jews from the Riga Ghetto” on November 30 and December 8, 1941. The mass killings are now known as the Rumbula Massacre."
+        },
+        {
+          "type": "paragraph",
+          "text": "Historians consider Rumbula a turning point. It was the second-largest single-location mass shooting of the Holocaust, and it took place shortly before the Nazis switched to using gas chambers as their primary method of murdering Jews. Yet the massacre remains little known today, largely because local authorities didn’t acknowledge the victims’ Jewish identities until the early 1990s, when Latvia regained its independence. The killings also took place in a country with a relatively small population."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ernst wasn’t a top Nazi like Heinrich Himmler or Hermann Göring, but he played a critical role in the regime’s crimes against Latvian Jews during the Holocaust, says Lorenz Hemicker, Peter’s son and the managing editor of the German newspaper Frankfurter Allgemeine Zeitung."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lorenz, who was born in West Germany in 1978, grew up knowing that his grandfather’s wartime actions were his father’s “inner demon.” When Lorenz was 5, his father told him that Ernst had “served with distinction”—but he said the words with a sarcastic undertone. Then Peter told his son that Ernst had been an SS officer who’d engineered the pits where Jews were killed near Riga."
+        },
+        {
+          "type": "paragraph",
+          "text": "“My impression is that [my father] had a kind of fear that he would be blamed, that he’s a child of a perpetrator … and this was something he carried with him like a millstone through the rest of his life,” Lorenz said in a recent interview with the “Bodacious Tenacity” podcast. As an adult, Lorenz decided to find out the truth for himself, partly in hopes of relieving his father of his burden. Last year, he chronicled his efforts to uncover his family’s hidden past in My Grandfather, the Perpetrator, a German-language book that has yet to be published in English."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "My Grandfather, the Perpetrator"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lorenz Hemicker’s German-language account of uncovering his grandfather’s role in the Rumbula Massacre"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The Holocaust in Latvia"
+        },
+        {
+          "type": "paragraph",
+          "text": "In August 1940, less than a year after Germany’s invasion of Poland kickstarted World War II, the Soviet Union annexed Latvia, making the city of Riga the capital of the newly formed Latvian Soviet Socialist Republic. About 94,000 Jews—roughly 5 percent of the population—then lived in the country, around half of them in Riga."
+        },
+        {
+          "type": "paragraph",
+          "text": "At the time, Ernst was a civil engineer in Germany and a low-ranking officer in the SS, which he’d voluntarily joined in 1933. By 1940, the paramilitary force had embarked on a campaign of terror in both Germany and occupied Poland, persecuting Jews, political opponents of the Nazi regime, gay men and lesbians, and people with disabilities."
+        },
+        {
+          "type": "paragraph",
+          "text": "Although Germany and the Soviet Union had secretly agreed to divide Eastern Europe into separate spheres of influence, Hitler soon reneged on this pact. The Nazis invaded the Soviet Union on June 22, 1941, and marched into Riga on July 1."
+        },
+        {
+          "type": "paragraph",
+          "text": "Iļja Ļenskis, director of the Riga-based Jews in Latvia Museum, says that the Soviets had tried to recruit local Jews as supporters but were largely unsuccessful. “Nazi propaganda,” however, suggested “that the Soviet regime was mostly Jewish-based and Jewish-supported,” Ļenskis explains."
+        },
+        {
+          "type": "paragraph",
+          "text": "Germany portrayed itself as the “defender of ‘Western’ culture against the ‘Judeo-Bolshevik threat,’” according to the United States Holocaust Memorial Museum. As a result, many Latvians welcomed the Germans as liberators."
+        },
+        {
+          "type": "paragraph",
+          "text": "In her 1970s memoir, I Survived Rumbuli, Holocaust survivor Frida Michelson described German soldiers marching into Varaklani, a town about 100 miles southeast of Riga. “They found no opposition,” she wrote. “On the contrary, many local Latvians were leading them around and showing them where Jews lived.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Within days of the Germans’ arrival in Riga, Einsatzgruppen (Nazi mobile killing units) and the Arājs Kommando, a Latvian collaborationist unit rapidly assembled by former police officer Viktors Arājs, murdered several thousand Jews. On July 4, Latvian nationalists burned down the Great Choral Synagogue with an estimated 300 Jews locked inside. Those who tried to escape through the windows were shot."
+        },
+        {
+          "type": "paragraph",
+          "text": "Over the following weeks, Latvian Jews were stripped of their rights and property. Construction of the Riga Ghetto began in August, and by late October, some 30,000 Jewish men, women and children—including Michelson—had been imprisoned behind the barbed wire."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mary Fulbrook, a historian at University College London and the author of numerous books on the Holocaust, says that the German invasion of the Soviet Union marked the beginning of the Nazis’ switch from persecuting Jews through terror to a systematic campaign of extermination. “They started mass shootings of whole communities—men, women, children, sick, elderly, babies—so that is the crucial turning point where it becomes genocide,” Fulbrook says."
+        },
+        {
+          "type": "paragraph",
+          "text": "In mid-September 1941, the SS sent Ernst to Ukraine to join the staff of Friedrich Jeckeln, an SS officer who had developed the “Jeckeln System” of killing. Jews were forced to lie facedown in earthen pits, atop the previous group of victims, before being shot in the back of the head. Those who survived this initial onslaught found themselves buried alive, suffocating to death under the weight of the bodies above them."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jeckeln’s method enabled the Nazis to murder thousands in quick succession by reducing the number of bullets used and simplifying the burial process. On September 29 and 30, the high-ranking Nazi employed his system in one of the largest mass shootings of the war: the murder of 33,771 Jews at the Babi Yar ravine in Kyiv. Although Ernst denied any involvement in the Babi Yar Massacre, Lorenz writes that “I cannot imagine that he was completely unaware of what the terrorist organization he belonged to was doing around him.”"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The Rumbula Massacre"
+        },
+        {
+          "type": "paragraph",
+          "text": "In late October 1941, SS head Himmler ordered the mass murder of Riga’s Jews to make room in the ghetto for Jews deported from Germany, Austria and Czechoslovakia. Because he was dissatisfied with how slowly the killing was going, he replaced the man in charge, Hans-Adolf Prützmann, with Jeckeln in early November. Jeckeln brought his staff, including Ernst, to Latvia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jeckeln chose the site for the mass killings personally, after spotting a small wooded area outside of Riga. In mid-November, Ernst was tasked with laying the groundwork for the massacre. He “was instructed by one of the other SS officers to plan half a dozen pits” for the executions of up to 28,000 Jews, “precisely where the trees offered the best cover,” Lorenz writes in his book."
+        },
+        {
+          "type": "paragraph",
+          "text": "According to Lorenz, Ernst calculated that 5,000 to 6,000 people could fit into a pit measuring 33 feet wide, 33 feet long, and 8 to 10 feet deep. The Germans brought 300 Soviet prisoners of war to the Rumbula forest to dig the pits in the frozen earth with their bare hands. When the work was nearly finished, Ernst forced the POWs to build ramps leading into the pits."
+        },
+        {
+          "type": "paragraph",
+          "text": "In his postwar testimony, Ernst claimed that he’d added the ramps out of pity, so the victims could more easily walk down into the pits. But Fulbrook says his true aim was getting people into the pits faster, making Rumbula a critical “stage in increasing the efficiency of mass shooting[s].”"
+        },
+        {
+          "type": "paragraph",
+          "text": "On November 27 and 28, inhabitants of the Riga Ghetto received notice that they would be resettled and their makeshift prison liquidated. At dawn on November 29, all the “able-bodied men” were ordered to stand outside for hours before being herded into an area known as the “small ghetto,” Michelson recalled. “Men were running to say their last goodbyes … and to try to smuggle younger boys back into the houses. Everybody thought that it was the men who would be liquidated.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "The next morning, Latvian policemen ordered around 15,000 of the ghetto’s inhabitants to stand outside in columns five abreast. From there, they were forced to march about six miles to Rumbula."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Some people knew it was the end, though [the Nazis] told them they were being relocated, and some people didn’t know, didn’t realize exactly what was going to happen,” says Mitchell Lieber, producer-director of the documentary film series “Rumbula’s Echo.” Three generations of Lieber’s family died at Rumbula."
+        },
+        {
+          "type": "paragraph",
+          "text": "Michelson recounted watching from her window as the columns passed by. Suddenly, an SS man started shooting an automatic gun into a crowd of women with infants, old women, handicapped people and young children. Latvian policemen cracked whips while yelling “Faster!” to the crowd of terrified people."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ernst supervised the killings at the first of six pits. “From there,” Lorenz writes, “he looked into the horror. One group after another walked down the ramp he had designed and into the depths. … Some of the people screamed or cried. Others prayed. Many remained apathetic.” Although Ernst didn’t personally pull the trigger, “if a shooter missed someone or accidentally skipped someone, it was [his] job to intervene.”"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Surviving the massacre"
+        },
+        {
+          "type": "paragraph",
+          "text": "On December 7, the individuals left in the ghetto learned that they would be moved that evening. At 6 p.m., Latvian police ordered everyone out into the street. Michelson and the other Jews lined up in columns before being marched away. Instead of going to the forest, they were diverted to a building where they were forced to stand all night. Before dawn the next morning, they were ordered to resume marching."
+        },
+        {
+          "type": "paragraph",
+          "text": "“As we came near the forest, we heard shooting again,” Michelson wrote. “This was the horrible portent of our future. If I had any doubts left about the intentions of our tormentors, they were all gone now.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Just steps from the pits, the victims were ordered to drop their valuables into a box and throw their overcoats onto a pile. The shooting was getting louder, and Michelson became hysterical, screaming and tearing at her hair while the police ordered the victims to remove their clothes. She was down to her nightshirt when she fell into a pile of clothing and tried to hide in it. But a policeman ordered her to get up, undress and keep marching."
+        },
+        {
+          "type": "paragraph",
+          "text": "Soon after, a woman approached one of the local auxiliaries, pleading that she be spared because her husband was Latvian, and a policeman “up there … knows [him] well.” Michelson took advantage of the distraction to throw herself on the ground and play dead. She lay with her face in the snow while others marched past her, tossing discarded shoes onto her body until she was completely covered. She lay there for hours, listening to the cries of the victims, the staccato of the machine guns, the striking of shovels against the earth, and the Latvians and Germans discussing their plunder."
+        },
+        {
+          "type": "paragraph",
+          "text": "When it was finally quiet, Michelson crawled out from beneath the pile of shoes and ran into the forest. At first, she hid in the homes and barns of local Latvian peasants. Later, a local woman who was a member of Riga’s Seventh-day Adventist community found Michelson a series of hiding places. Only three people who arrived at the Rumbula pits are known to have survived the massacre. Michelson was one of them."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Reckoning with Rumbula"
+        },
+        {
+          "type": "paragraph",
+          "text": "After the killings, Ernst oversaw the sorting of the victims’ belongings. He was later transferred out of Jeckeln’s unit and tasked with running a camp for Dutch forced laborers in western Latvia. Reassigned once again, this time to Austria in 1944, he remained part of the Nazi killing machine until he was taken prisoner by American troops in 1945."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ernst was released in 1947, after contracting tuberculosis—a disease that “the doctors were unable to control … while he was in captivity,” according to Lorenz. “Because he was unfit for imprisonment, he escaped the usual denazification proceedings” and was sent home, where he resumed his prewar life, even as the past started closing in."
+        },
+        {
+          "type": "paragraph",
+          "text": "In 1965, Ernst was called to testify for the first time. Then came that fateful day in 1971 when Peter walked into a Hamburg courtroom in his father’s place. Ernst died in 1973, without standing trial or facing a reckoning for his actions at Rumbula—but his grandson made sure that his actions would not be so easily forgotten."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lorenz was on assignment in Lithuania in 2009 when he typed Ernst’s name into a search engine for the first time. He recalls, “I was sitting in the hotel in Siauliai and realized, ‘Wow, I had been sleeping in Riga [the previous night] at the location where the mass killings took place, and never, never ever thought about going to the site.” After that evening, Lorenz decided to take his father to Riga to learn more about the massacre and meet with Holocaust survivors. “I was absolutely certain about this, but I didn’t feel any urgency,” he writes in his book."
+        },
+        {
+          "type": "paragraph",
+          "text": "The pair’s trip to Riga was scheduled for the autumn of 2011, but Peter died of a stroke two weeks before father and son were slated to leave."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Riga was meant to be a very personal gift, a son wanting to help his father to banish the demons of the past and find his peace,” Lorenz writes. “Now he was dead, and the monsters were still there.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lorenz could no longer help his father. But he was a journalist, and he had the tools to pursue the questions surrounding his grandfather. He knew that finding answers decades after the end of World War II would be difficult. Nevertheless, he made the decision to embark on “a search for Ernst, a man who was more of a phantom than a grandfather,” he writes. “And I was determined to follow it wherever it led me.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "To launch the investigation, Lorenz contacted an array of archives. Eventually, he found Ernst’s five interrogation transcripts in the files of a Ludwigsburg-based agency tasked with investigating Nazi war crimes. The trail was hard to follow. His grandmother had burned almost all of the family’s papers from the Nazi era. His aunts knew little about their father’s past and didn’t want to learn more. Lorenz admits that he, too, put off the work, leaving the archives’ replies unopened for a time—partly in apprehension that his discoveries might become his own burden."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lorenz finally made his first reporting trip to Riga in 2013. At the time, he didn’t yet have children, but standing beside the first pit at Rumbula, where his grandfather had supervised the killings 72 years earlier, he imagined his future offspring being led out to the wooded area and shot in cold blood. His sadness turned to anger, and he made a promise, both to Ernst and to himself: “I’ll find out what you did. I’ll get you.”"
+        }
+      ],
+      "block_count": 49,
+      "paragraph_count": 44,
+      "heading_count": 5,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-10/04_smithsonian-magazine_2026-11-30_how-a-german-journalist-uncovered-his-grandfathers-role-in-the-massacre-of-25-000-jews-during-world-war-ii.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-10/04_smithsonian-magazine_2026-11-30_how-a-german-journalist-uncovered-his-grandfathers-role-in-the-massacre-of-25-000-jews-during-world-war-ii.json"
+    },
+    {
+      "title": "The Search for a Top Dark Matter Candidate Was Losing Hope. Then Came a Potential Signal. Will It Be Enough to Energize the Struggling Field?",
+      "author": "Georgia Michelman",
+      "published": "2026-11-20",
+      "source": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/science-nature/the-search-for-a-top-dark-matter-candidate-was-losing-hope-then-came-a-potential-signal-will-it-be-enough-to-energize-the-struggling-field-180989923/",
+      "word_count": 2435,
+      "body_markdown": "Italy’s Gran Sasso National Laboratory is not a bad place to fret over the state of your career. The lab’s panoramic views of white-capped mountains and endless greenery are nearly inescapable. Physicists fuel their work with sharp espressos, rather than the watery coffee many Americans accept.\n\nThe lab also descends into the Gran Sasso mountain, forming one of the world’s largest underground research centers. Nestled beneath 4,600 feet of rock is an array of particle detectors. Thanks to the mountain’s thick skin, these instruments are shielded from cosmic rays, the high-energy particles produced by black holes, exploding stars and even our own sun. In the quiet depths of this laboratory, physicists hope to pick up on much more elusive particles—including dark matter.\n\nFor the past few decades, scientists have been hunting for dark matter, the invisible substance that makes up 85 percent of the matter in our universe. One primary target has been weakly interacting massive particles, or WIMPs—a hypothesized candidate for dark matter that passes through normal matter with barely a trace. Massive underground detectors like those at Gran Sasso are leading the search.\n\nBut no one has definitively found a WIMP, so no one is sure that they exist—and challenges to spotting them are building. As detectors get more sensitive, new background signals are beginning to cloud them, reducing the odds of catching WIMPs. Funding is growing more precarious, leaving many wondering how many years this endeavor has left.\n\nWhen I visited the lab in May, the mood among some of these physicists was muted. “Of course, we were a bit more depressed,” reflects physicist Paolo Salomone, laughing. Despite his clear enthusiasm for the dark matter hunt, Salomone, a strikingly blue-eyed University of Chicago postdoctoral scholar, knew he was entering a field some might diagnose as terminal.\n\nThen, in September, a pinprick of hope emerged. An American lab also searching for WIMPs released a preprint paper detailing a single—but intriguing—data point, rising above the expected background signals. Maybe, just maybe, it was dark matter.\n\nSalomone was on vacation in Corsica when his phone started blowing up. Text notifications from physicist friends streamed in, asking him if he’d seen the news. “I was there on the beach trying to look at my phone, trying to zoom in on the plot,” he says. Watching the faraway excitement, he says, “I felt like I was missing out a lot.”\n\nThe finding was not a definite dark matter detection—one data point isn’t nearly enough to count as a discovery. Still, the result spawned headlines across the globe, a torrent of preprint papers and newfound hope for many physicists in search of WIMPs.\n\nThe question, now, is what’s next. Will this life raft be enough to overcome the field’s growing challenges? And will the few other detectors with similar sensitivity—most notably, one at Gran Sasso—be able to replicate the signal?\n\nNearly a century ago, Swiss astronomer Fritz Zwicky noticed a group of galaxies with some moving so quickly that they should have escaped the cluster’s gravity and flown apart. He theorized that some invisible material was gluing them together. Since then, scientists have accrued more evidence for this dark matter: stars speeding precipitously fast around a galaxy’s rim; unexpectedly strong gravitational lensing, in which distant light is bent by extreme gravity.\n\nTo explain it all, astrophysicists dreamed up WIMPs in the 1980s. As far as subatomic particles go, these would be relatively massive. In theory, they glide through space, on occasion lightly interacting with matter. Physicists have a pretty good sense of the density of dark matter scattered throughout our universe, but not much more about it. “It opens the possibility of having a lot of light particles or very few heavy particles,” says Salomone.\n\nDirectly detecting WIMPs, then, could clue us into the mass of individual dark matter particles and the number of them floating around, as well as how strongly these particles interact with normal matter. But finding them has been a challenge. Not only are physicists searching through a vast plain of possibilities, but they’re also looking for incredibly rare interactions that require extreme care in detection.\n\nThe smallest impurities can anger a detector. To illustrate the point, Marcello Messina, the technical coordinator for Gran Sasso’s XENONnT experiment, brought up the humble banana. While we don’t tend to think of a banana as radioactive, the fruits are rich in potassium, leading to a tiny shower of particle decays. “A banana can completely destroy our data table,” he said.\n\nMessina was my guide for the day at Gran Sasso, driving me six miles through one of Italy’s longest tunnels and into the mossy interior of the mountain. He led me through the lab’s sterile halls, ending up at his even more sterile detector.\n\nMessina’s XENONnT experiment is a hulking cylinder that holds a chamber of nearly 9.5 tons of xenon—mostly liquid—inside. The hope is that when a WIMP flies into the detector, it jostles one of the large and stable xenon atoms, which would in turn shoot out electrons and a light ray, alerting sensors to the strange particle’s presence.\n\nXENONnT, which has been collecting data for around six years, is the strapping great-grandchild of the team’s original 2006 prototype. “XENON, for almost all its life, provided the most sensitive results,” Messina told me. “It was definitely leading the field.” Today, a few more rivals—like the American detector—have emerged.\n\nWe walked past another device that looked like a gigantic red Lego: a new detector Salomone is helping to build, DarkSide-20k, which will use a chamber of around 55 tons of argon instead of xenon. This enormous detector will reach a similar sensitivity to XENONnT and is set to begin collecting data in 2028.\n\nDespite their materials’ purity, physicists expect some level of background fuzz—mainly radioactive decay products—and predict what that will look like. Sometimes, though, this “background” can behave in unexpected ways, so physicists must have a high bar for what anomalies in their data to take seriously.\n\nMessina showed me a kind of memento mori for physicists: the latest generation of the DAMA experiment, which made a claim of dark matter detection that has been dismissed by most of the community.\n\nIn 1997, DAMA, which is made up of sodium iodide crystals, detected a signal that varied yearly, swooping in every summer—just as dark matter was expected to do. But while the team has continued to stand by their results, other experiments later ruled this out.\n\nAfter DAMA’s false alarm, “I think people are just very cautious now,” says Ina Sarcevic, a physicist at the University of Arizona.\n\nDespite the fear of more detector-cried-wolf scenarios, many physicists quickly pulled together theories to explain September’s announcement of a possible detection, Sarcevic says. The signal came out of South Dakota’s LUX-ZEPLIN (LZ) experiment, which is currently the world’s largest WIMP detector.\n\nPhysicist Richard Gaitskell, LZ’s spokesperson, has been searching for dark matter for nearly 40 years, starting with a detector “barely bigger than the top of my thumb,” he says. LZ, on the other hand, is a nine-foot-tall cylinder containing around 11 tons of xenon, packed within a 20-foot-tall outer structure.\n\nTo take advantage of LZ’s whopping size and sensitivity, Gaitskell says, the team “decided to really aggressively push” beyond the usual search parameters.\n\nThe longstanding assumption in these experiments has been that WIMPs swoop in at relatively low energies and bounce off the xenon like billiard balls. In this case, when a WIMP collides with a xenon nucleus, it scatters the atom’s protons and neutrons in what’s called a “coherent” manner, where their resulting energies add up, amplifying the signal. But if WIMPs were to barrel in at higher energies, the particles would scatter in a trickier way to track.\n\nIt was the switch to searching for these higher-energy collisions that led to LZ’s unusual detection. The signal also hinted that particles of dark matter would be quite heavy and collide with matter in a different way than many expected. Rather than rebounding like billiard balls, the WIMP may lose some energy (and mass) in the crash, exiting as a different, slimmer form of dark matter.\n\nNotably, this detection couldn’t be explained by known forms of background events, like stray neutrons. The signal, then, could be dark matter, but it may also be a previously unknown type of background.\n\nIn announcing this event, Gaitskell says, the team was looking for input from the wider community, as they continue to pore through their own data. And input he did receive.\n\nAmid the excitement and wave of preprint papers, though, many have retained a sense of caution. Messina says he was initially skeptical of the single data point. “The immediate reaction was, ‘Come on, one event?’” he says. But he recognized XENONnT’s potentially crucial role in the next step toward discovery.\n\nGiven their detector’s comparable sensitivity, the team is now rushing to replicate the finding, looking through the past two years of their own data for signals that chime with the American detection. Or they could find nothing.\n\nEither way, Messina would like to let the team’s data analysis do the talking, rather than get too excited now. They hope to release a paper in the next few months. “Data matters,” Messina says. “All the rest is fake.”\n\nWhen Messina led me around in the spring, he wasn’t optimistic about the future of his field. He was continuing to support the search for dark matter with XENONnT, but he had also been devoting time to detecting neutrinos, another kind of subatomic particle generated by stars, radioactive decay and the Big Bang. “Many people like me are thinking, ‘You know what, I want to investigate different fields,’” he said.\n\nSome WIMP proponents point out that even though the detectors haven’t found one of these fabled particles, they have made a less obvious kind of progress over the decades. In their searches, scientists have ruled out many potential WIMP masses and densities, ticking away at the options and possibly making it easier to zero in on their true properties in the future.\n\nBut to many onlookers—including the funding bodies that control cash flow—the lack of clear progress in particle physics has been disappointing. “It’s quite hard to convince politicians to support you if you have a significant discovery each 30 years,” Messina said.\n\nOn top of the current fragile science funding ecosystem in the United States, he wasn’t sure how much more time WIMP detection had. He doubted the proposed next-generation detector, XLZD—which would dwarf LZ and XENON and merge the collaborations—would move forward.\n\nAfter LZ’s finding, though, Messina’s tune has changed. While he still stresses the uncertainty that this signal will lead to a discovery, he believes it has imparted “some momentum” back into WIMPs.\n\nMany physicists still see more promise in other dark matter models—the hypothetical WIMPs might not be the best (or only) explanation.\n\nBen Safdi, a theoretical physicist at the University of California, Berkeley, says that LZ’s detection may well be dark matter, but his initial excitement has waned. At first, the signal seemed to match an existing theory for WIMP behavior, but several preprint papers—including one of his—challenged this idea. “My personal belief that it is dark matter has gone down,” he says.\n\nSafdi divides his research between WIMPs and a different dark matter candidate called axions. These theorized particles would move in a “continuous, almost fluid” wave through the universe, he says. Individually, axions would be super light—much less massive than WIMPs—but together, they could account for the missing mass of dark matter.\n\nAttention to axions has surged as people have grown tired of WIMPs. While Safdi still thinks the WIMP hunt is worth continuing, “my heart is in axions,” he says.\n\nEven if interest in WIMP detection is revitalized, technological challenges remain. One specter still haunting the field is a fog of neutrinos that’s threatening to descend on the instruments.\n\nWith increased sensitivity, the detectors are starting to pick up the constant swarm of neutrinos. These tiny particles don’t interact much with matter—trillions move through your body every second—but they can clutter data taken by detectors that are precise enough to notice them. As this neutrino fog wafts in, potential WIMP signals could get lost in the haze. XENONnT reported its first glimpses of the fog in 2024.\n\nThis isn’t a huge problem for the detectors yet, and not everyone agrees it will be soon. But once neutrinos start meaningfully gumming up the signal, scientists don’t know what they’ll do.\n\nRonald Walsworth’s group is experimenting with a workaround: tracing the direction of incoming particles. WIMPs are expected to flood in like a “headwind” against the solar system’s path through the galaxy, he says. On the other hand, a lot of neutrinos emanate from the direction of the sun, produced by the churn of fusion.\n\nA sea of liquid xenon functions “like an antenna,” says Daniel Ang, a quantum scientist in Walsworth’s group. The flash of light only clues scientists into a particle’s collision—not the direction it rode in. So to trace a signal’s source, physicists might have to take a whole new approach.\n\nWalsworth decided to try this by using a more glamorous substance: diamonds. From his previous work, he knew that when particles cut through diamond crystals, they leave behind a finely detailed track—so their incoming direction is clear. “That’s the grandiose idea we had,” says Walsworth, a quantum physicist at the University of Maryland.\n\nBut the team has only tested their blinged-out detector on a small scale, and getting the funds to go bigger will be a challenge—especially given the “sagging of enthusiasm” for WIMPs, Walsworth says.\n\nOnce Salomone, the postdoc, got back from vacation, his excitement about LZ’s signal was slightly tempered by his boss, he says. “He was, of course, more skeptical and less enthusiastic than me.”\n\nBut even among Salomone’s liquid argon detector community, scientists are paying serious attention to the result. His collaboration has a regular meeting, which only one or two dozen people usually show up to. But at a recent one, some 100 people attended. Even people who never participated were interjecting with ideas, he says.\n\nSalomone’s workdays are much like before, continuing to help build the DarkSide-20k detector, placing orders for special screws and popping over to the café for an espresso. But he feels a renewed excitement about the theory behind his daily tasks.\n\n“You’re still doing what you were doing before but with a different mind-set,” he says. “Spending more time trying to read papers, spending more time trying to be even a better physicist, so that’s what I’m really happy about.”",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Italy’s Gran Sasso National Laboratory is not a bad place to fret over the state of your career. The lab’s panoramic views of white-capped mountains and endless greenery are nearly inescapable. Physicists fuel their work with sharp espressos, rather than the watery coffee many Americans accept."
+        },
+        {
+          "type": "paragraph",
+          "text": "The lab also descends into the Gran Sasso mountain, forming one of the world’s largest underground research centers. Nestled beneath 4,600 feet of rock is an array of particle detectors. Thanks to the mountain’s thick skin, these instruments are shielded from cosmic rays, the high-energy particles produced by black holes, exploding stars and even our own sun. In the quiet depths of this laboratory, physicists hope to pick up on much more elusive particles—including dark matter."
+        },
+        {
+          "type": "paragraph",
+          "text": "For the past few decades, scientists have been hunting for dark matter, the invisible substance that makes up 85 percent of the matter in our universe. One primary target has been weakly interacting massive particles, or WIMPs—a hypothesized candidate for dark matter that passes through normal matter with barely a trace. Massive underground detectors like those at Gran Sasso are leading the search."
+        },
+        {
+          "type": "paragraph",
+          "text": "But no one has definitively found a WIMP, so no one is sure that they exist—and challenges to spotting them are building. As detectors get more sensitive, new background signals are beginning to cloud them, reducing the odds of catching WIMPs. Funding is growing more precarious, leaving many wondering how many years this endeavor has left."
+        },
+        {
+          "type": "paragraph",
+          "text": "When I visited the lab in May, the mood among some of these physicists was muted. “Of course, we were a bit more depressed,” reflects physicist Paolo Salomone, laughing. Despite his clear enthusiasm for the dark matter hunt, Salomone, a strikingly blue-eyed University of Chicago postdoctoral scholar, knew he was entering a field some might diagnose as terminal."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then, in September, a pinprick of hope emerged. An American lab also searching for WIMPs released a preprint paper detailing a single—but intriguing—data point, rising above the expected background signals. Maybe, just maybe, it was dark matter."
+        },
+        {
+          "type": "paragraph",
+          "text": "Salomone was on vacation in Corsica when his phone started blowing up. Text notifications from physicist friends streamed in, asking him if he’d seen the news. “I was there on the beach trying to look at my phone, trying to zoom in on the plot,” he says. Watching the faraway excitement, he says, “I felt like I was missing out a lot.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "The finding was not a definite dark matter detection—one data point isn’t nearly enough to count as a discovery. Still, the result spawned headlines across the globe, a torrent of preprint papers and newfound hope for many physicists in search of WIMPs."
+        },
+        {
+          "type": "paragraph",
+          "text": "The question, now, is what’s next. Will this life raft be enough to overcome the field’s growing challenges? And will the few other detectors with similar sensitivity—most notably, one at Gran Sasso—be able to replicate the signal?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nearly a century ago, Swiss astronomer Fritz Zwicky noticed a group of galaxies with some moving so quickly that they should have escaped the cluster’s gravity and flown apart. He theorized that some invisible material was gluing them together. Since then, scientists have accrued more evidence for this dark matter: stars speeding precipitously fast around a galaxy’s rim; unexpectedly strong gravitational lensing, in which distant light is bent by extreme gravity."
+        },
+        {
+          "type": "paragraph",
+          "text": "To explain it all, astrophysicists dreamed up WIMPs in the 1980s. As far as subatomic particles go, these would be relatively massive. In theory, they glide through space, on occasion lightly interacting with matter. Physicists have a pretty good sense of the density of dark matter scattered throughout our universe, but not much more about it. “It opens the possibility of having a lot of light particles or very few heavy particles,” says Salomone."
+        },
+        {
+          "type": "paragraph",
+          "text": "Directly detecting WIMPs, then, could clue us into the mass of individual dark matter particles and the number of them floating around, as well as how strongly these particles interact with normal matter. But finding them has been a challenge. Not only are physicists searching through a vast plain of possibilities, but they’re also looking for incredibly rare interactions that require extreme care in detection."
+        },
+        {
+          "type": "paragraph",
+          "text": "The smallest impurities can anger a detector. To illustrate the point, Marcello Messina, the technical coordinator for Gran Sasso’s XENONnT experiment, brought up the humble banana. While we don’t tend to think of a banana as radioactive, the fruits are rich in potassium, leading to a tiny shower of particle decays. “A banana can completely destroy our data table,” he said."
+        },
+        {
+          "type": "paragraph",
+          "text": "Messina was my guide for the day at Gran Sasso, driving me six miles through one of Italy’s longest tunnels and into the mossy interior of the mountain. He led me through the lab’s sterile halls, ending up at his even more sterile detector."
+        },
+        {
+          "type": "paragraph",
+          "text": "Messina’s XENONnT experiment is a hulking cylinder that holds a chamber of nearly 9.5 tons of xenon—mostly liquid—inside. The hope is that when a WIMP flies into the detector, it jostles one of the large and stable xenon atoms, which would in turn shoot out electrons and a light ray, alerting sensors to the strange particle’s presence."
+        },
+        {
+          "type": "paragraph",
+          "text": "XENONnT, which has been collecting data for around six years, is the strapping great-grandchild of the team’s original 2006 prototype. “XENON, for almost all its life, provided the most sensitive results,” Messina told me. “It was definitely leading the field.” Today, a few more rivals—like the American detector—have emerged."
+        },
+        {
+          "type": "paragraph",
+          "text": "We walked past another device that looked like a gigantic red Lego: a new detector Salomone is helping to build, DarkSide-20k, which will use a chamber of around 55 tons of argon instead of xenon. This enormous detector will reach a similar sensitivity to XENONnT and is set to begin collecting data in 2028."
+        },
+        {
+          "type": "paragraph",
+          "text": "Despite their materials’ purity, physicists expect some level of background fuzz—mainly radioactive decay products—and predict what that will look like. Sometimes, though, this “background” can behave in unexpected ways, so physicists must have a high bar for what anomalies in their data to take seriously."
+        },
+        {
+          "type": "paragraph",
+          "text": "Messina showed me a kind of memento mori for physicists: the latest generation of the DAMA experiment, which made a claim of dark matter detection that has been dismissed by most of the community."
+        },
+        {
+          "type": "paragraph",
+          "text": "In 1997, DAMA, which is made up of sodium iodide crystals, detected a signal that varied yearly, swooping in every summer—just as dark matter was expected to do. But while the team has continued to stand by their results, other experiments later ruled this out."
+        },
+        {
+          "type": "paragraph",
+          "text": "After DAMA’s false alarm, “I think people are just very cautious now,” says Ina Sarcevic, a physicist at the University of Arizona."
+        },
+        {
+          "type": "paragraph",
+          "text": "Despite the fear of more detector-cried-wolf scenarios, many physicists quickly pulled together theories to explain September’s announcement of a possible detection, Sarcevic says. The signal came out of South Dakota’s LUX-ZEPLIN (LZ) experiment, which is currently the world’s largest WIMP detector."
+        },
+        {
+          "type": "paragraph",
+          "text": "Physicist Richard Gaitskell, LZ’s spokesperson, has been searching for dark matter for nearly 40 years, starting with a detector “barely bigger than the top of my thumb,” he says. LZ, on the other hand, is a nine-foot-tall cylinder containing around 11 tons of xenon, packed within a 20-foot-tall outer structure."
+        },
+        {
+          "type": "paragraph",
+          "text": "To take advantage of LZ’s whopping size and sensitivity, Gaitskell says, the team “decided to really aggressively push” beyond the usual search parameters."
+        },
+        {
+          "type": "paragraph",
+          "text": "The longstanding assumption in these experiments has been that WIMPs swoop in at relatively low energies and bounce off the xenon like billiard balls. In this case, when a WIMP collides with a xenon nucleus, it scatters the atom’s protons and neutrons in what’s called a “coherent” manner, where their resulting energies add up, amplifying the signal. But if WIMPs were to barrel in at higher energies, the particles would scatter in a trickier way to track."
+        },
+        {
+          "type": "paragraph",
+          "text": "It was the switch to searching for these higher-energy collisions that led to LZ’s unusual detection. The signal also hinted that particles of dark matter would be quite heavy and collide with matter in a different way than many expected. Rather than rebounding like billiard balls, the WIMP may lose some energy (and mass) in the crash, exiting as a different, slimmer form of dark matter."
+        },
+        {
+          "type": "paragraph",
+          "text": "Notably, this detection couldn’t be explained by known forms of background events, like stray neutrons. The signal, then, could be dark matter, but it may also be a previously unknown type of background."
+        },
+        {
+          "type": "paragraph",
+          "text": "In announcing this event, Gaitskell says, the team was looking for input from the wider community, as they continue to pore through their own data. And input he did receive."
+        },
+        {
+          "type": "paragraph",
+          "text": "Amid the excitement and wave of preprint papers, though, many have retained a sense of caution. Messina says he was initially skeptical of the single data point. “The immediate reaction was, ‘Come on, one event?’” he says. But he recognized XENONnT’s potentially crucial role in the next step toward discovery."
+        },
+        {
+          "type": "paragraph",
+          "text": "Given their detector’s comparable sensitivity, the team is now rushing to replicate the finding, looking through the past two years of their own data for signals that chime with the American detection. Or they could find nothing."
+        },
+        {
+          "type": "paragraph",
+          "text": "Either way, Messina would like to let the team’s data analysis do the talking, rather than get too excited now. They hope to release a paper in the next few months. “Data matters,” Messina says. “All the rest is fake.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "When Messina led me around in the spring, he wasn’t optimistic about the future of his field. He was continuing to support the search for dark matter with XENONnT, but he had also been devoting time to detecting neutrinos, another kind of subatomic particle generated by stars, radioactive decay and the Big Bang. “Many people like me are thinking, ‘You know what, I want to investigate different fields,’” he said."
+        },
+        {
+          "type": "paragraph",
+          "text": "Some WIMP proponents point out that even though the detectors haven’t found one of these fabled particles, they have made a less obvious kind of progress over the decades. In their searches, scientists have ruled out many potential WIMP masses and densities, ticking away at the options and possibly making it easier to zero in on their true properties in the future."
+        },
+        {
+          "type": "paragraph",
+          "text": "But to many onlookers—including the funding bodies that control cash flow—the lack of clear progress in particle physics has been disappointing. “It’s quite hard to convince politicians to support you if you have a significant discovery each 30 years,” Messina said."
+        },
+        {
+          "type": "paragraph",
+          "text": "On top of the current fragile science funding ecosystem in the United States, he wasn’t sure how much more time WIMP detection had. He doubted the proposed next-generation detector, XLZD—which would dwarf LZ and XENON and merge the collaborations—would move forward."
+        },
+        {
+          "type": "paragraph",
+          "text": "After LZ’s finding, though, Messina’s tune has changed. While he still stresses the uncertainty that this signal will lead to a discovery, he believes it has imparted “some momentum” back into WIMPs."
+        },
+        {
+          "type": "paragraph",
+          "text": "Many physicists still see more promise in other dark matter models—the hypothetical WIMPs might not be the best (or only) explanation."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ben Safdi, a theoretical physicist at the University of California, Berkeley, says that LZ’s detection may well be dark matter, but his initial excitement has waned. At first, the signal seemed to match an existing theory for WIMP behavior, but several preprint papers—including one of his—challenged this idea. “My personal belief that it is dark matter has gone down,” he says."
+        },
+        {
+          "type": "paragraph",
+          "text": "Safdi divides his research between WIMPs and a different dark matter candidate called axions. These theorized particles would move in a “continuous, almost fluid” wave through the universe, he says. Individually, axions would be super light—much less massive than WIMPs—but together, they could account for the missing mass of dark matter."
+        },
+        {
+          "type": "paragraph",
+          "text": "Attention to axions has surged as people have grown tired of WIMPs. While Safdi still thinks the WIMP hunt is worth continuing, “my heart is in axions,” he says."
+        },
+        {
+          "type": "paragraph",
+          "text": "Even if interest in WIMP detection is revitalized, technological challenges remain. One specter still haunting the field is a fog of neutrinos that’s threatening to descend on the instruments."
+        },
+        {
+          "type": "paragraph",
+          "text": "With increased sensitivity, the detectors are starting to pick up the constant swarm of neutrinos. These tiny particles don’t interact much with matter—trillions move through your body every second—but they can clutter data taken by detectors that are precise enough to notice them. As this neutrino fog wafts in, potential WIMP signals could get lost in the haze. XENONnT reported its first glimpses of the fog in 2024."
+        },
+        {
+          "type": "paragraph",
+          "text": "This isn’t a huge problem for the detectors yet, and not everyone agrees it will be soon. But once neutrinos start meaningfully gumming up the signal, scientists don’t know what they’ll do."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ronald Walsworth’s group is experimenting with a workaround: tracing the direction of incoming particles. WIMPs are expected to flood in like a “headwind” against the solar system’s path through the galaxy, he says. On the other hand, a lot of neutrinos emanate from the direction of the sun, produced by the churn of fusion."
+        },
+        {
+          "type": "paragraph",
+          "text": "A sea of liquid xenon functions “like an antenna,” says Daniel Ang, a quantum scientist in Walsworth’s group. The flash of light only clues scientists into a particle’s collision—not the direction it rode in. So to trace a signal’s source, physicists might have to take a whole new approach."
+        },
+        {
+          "type": "paragraph",
+          "text": "Walsworth decided to try this by using a more glamorous substance: diamonds. From his previous work, he knew that when particles cut through diamond crystals, they leave behind a finely detailed track—so their incoming direction is clear. “That’s the grandiose idea we had,” says Walsworth, a quantum physicist at the University of Maryland."
+        },
+        {
+          "type": "paragraph",
+          "text": "But the team has only tested their blinged-out detector on a small scale, and getting the funds to go bigger will be a challenge—especially given the “sagging of enthusiasm” for WIMPs, Walsworth says."
+        },
+        {
+          "type": "paragraph",
+          "text": "Once Salomone, the postdoc, got back from vacation, his excitement about LZ’s signal was slightly tempered by his boss, he says. “He was, of course, more skeptical and less enthusiastic than me.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "But even among Salomone’s liquid argon detector community, scientists are paying serious attention to the result. His collaboration has a regular meeting, which only one or two dozen people usually show up to. But at a recent one, some 100 people attended. Even people who never participated were interjecting with ideas, he says."
+        },
+        {
+          "type": "paragraph",
+          "text": "Salomone’s workdays are much like before, continuing to help build the DarkSide-20k detector, placing orders for special screws and popping over to the café for an espresso. But he feels a renewed excitement about the theory behind his daily tasks."
+        },
+        {
+          "type": "paragraph",
+          "text": "“You’re still doing what you were doing before but with a different mind-set,” he says. “Spending more time trying to read papers, spending more time trying to be even a better physicist, so that’s what I’m really happy about.”"
+        }
+      ],
+      "block_count": 51,
+      "paragraph_count": 51,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-10/05_smithsonian-magazine_2026-11-20_the-search-for-a-top-dark-matter-candidate-was-losing-hope-then-came-a-potential-signal-will-it-be-enough-to-energize-the-struggling-field.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-10/05_smithsonian-magazine_2026-11-20_the-search-for-a-top-dark-matter-candidate-was-losing-hope-then-came-a-potential-signal-will-it-be-enough-to-energize-the-struggling-field.json"
+    }
+  ]
+}
