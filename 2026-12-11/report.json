@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T04:04:12+08:00",
+  "requested": 5,
+  "selected": 5,
+  "sources": [
+    "MIT Technology Review",
+    "ProPublica",
+    "Scientific American",
+    "Smithsonian Magazine"
+  ],
+  "criteria": {
+    "requested_count": 5,
+    "full_text_only": true,
+    "exclude_paywalled_without_full_text": true,
+    "exclude_podcast_video_gallery_letters": true,
+    "exclude_sponsored_or_advertorial": true,
+    "reading_length": "英语母语者5-15分钟；按200-250词/分钟折算约1250-3000词",
+    "word_count_floor": 1250,
+    "word_count_ceiling": 3000,
+    "cross_day_dedup": true,
+    "dedup_scope": "GitHub daily-news 仓库 gh-pages 历史 + 本地历史；合计 129 个标题、129 个URL"
+  },
+  "selected_articles": [
+    {
+      "source": "MIT Technology Review",
+      "title": "AI is straining America’s open records systems",
+      "published": "2026-11-25",
+      "word_count": 2005,
+      "minutes_at_200_250wpm": "8.0-10.0",
+      "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
+      "file": "01_mit-technology-review_2026-11-25_ai-is-straining-americas-open-records-systems"
+    },
+    {
+      "source": "ProPublica",
+      "title": "13 Stillbirths: Standard Medical Care Could’ve Saved These Babies. Their Parents Prayed Instead.",
+      "published": "2026-12-10",
+      "word_count": 2103,
+      "minutes_at_200_250wpm": "8.4-10.5",
+      "url": "https://www.propublica.org/article/stillbirths-idaho-faith-healing-sect",
+      "file": "02_propublica_2026-12-10_13-stillbirths-standard-medical-care-couldve-saved-these-babies-their-parents-prayed-instead"
+    },
+    {
+      "source": "ProPublica",
+      "title": "A Federal Ban May Shut Down the “Wild West” of Colorado’s Lucrative Hemp Industry",
+      "published": "2026-12-10",
+      "word_count": 2182,
+      "minutes_at_200_250wpm": "8.7-10.9",
+      "url": "https://www.propublica.org/article/colorado-marijuana-hemp-worker-safety-federal-ban",
+      "file": "03_propublica_2026-12-10_a-federal-ban-may-shut-down-the-wild-west-of-colorados-lucrative-hemp-industry"
+    },
+    {
+      "source": "Scientific American",
+      "title": "Last big question in topology solved by AI through infinite hordes of exotic spheres",
+      "published": "2026-12-10",
+      "word_count": 1557,
+      "minutes_at_200_250wpm": "6.2-7.8",
+      "url": "https://www.scientificamerican.com/article/last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-spheres/",
+      "file": "04_scientific-american_2026-12-10_last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-spheres"
+    },
+    {
+      "source": "Smithsonian Magazine",
+      "title": "Earth's Biggest Migration Happens in the Ocean's Twilight Zone. But These Vertical Movements of Plankton, Shrimp and Fish Are in Peril, With the Whole Ecosystem at Stake",
+      "published": "2026-12-10",
+      "word_count": 1311,
+      "minutes_at_200_250wpm": "5.2-6.6",
+      "url": "https://www.smithsonianmag.com/science-nature/earths-biggest-migration-happens-in-the-oceans-twilight-zone-but-these-vertical-movements-of-plankton-shrimp-and-fish-are-in-peril-with-the-whole-ecosystem-at-stake-180989983/",
+      "file": "05_smithsonian-magazine_2026-12-10_earths-biggest-migration-happens-in-the-oceans-twilight-zone-but-these-vertical-movements-of-plankton-shrimp-and-fish-are-in-peril-with-the-whole-ecosystem-at-stake"
+    }
+  ],
+  "notes": [
+    "抓取时点为 2026-12-11T04:04:12+08:00（UTC+8）。",
+    "正文来自 MIT Technology Review、ProPublica、Scientific American、Smithsonian Magazine 的公开网页/EPUB 完整版，无付费墙截断。",
+    "未改写、未编造，仅清理转换空格、图注、相关阅读与页脚推广。",
+    "已剔除播客、视频、图集、读者来信、产品导购等非目标体裁。",
+    "五篇正文分别为 2005、2103、2182、1557、1311 词，按200-250词/分钟计约 8.0-10.0、8.4-10.5、8.7-10.9、6.2-7.8、5.2-6.6 分钟，均在5-15分钟区间。"
+  ],
+  "articles": [
+    {
+      "title": "AI is straining America’s open records systems",
+      "source": "MIT Technology Review",
+      "published": "2026-11-25",
+      "word_count": 2005,
+      "blocks": 28,
+      "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/"
+    },
+    {
+      "title": "13 Stillbirths: Standard Medical Care Could’ve Saved These Babies. Their Parents Prayed Instead.",
+      "source": "ProPublica",
+      "published": "2026-12-10",
+      "word_count": 2103,
+      "blocks": 48,
+      "url": "https://www.propublica.org/article/stillbirths-idaho-faith-healing-sect"
+    },
+    {
+      "title": "A Federal Ban May Shut Down the “Wild West” of Colorado’s Lucrative Hemp Industry",
+      "source": "ProPublica",
+      "published": "2026-12-10",
+      "word_count": 2182,
+      "blocks": 44,
+      "url": "https://www.propublica.org/article/colorado-marijuana-hemp-worker-safety-federal-ban"
+    },
+    {
+      "title": "Last big question in topology solved by AI through infinite hordes of exotic spheres",
+      "source": "Scientific American",
+      "published": "2026-12-10",
+      "word_count": 1557,
+      "blocks": 25,
+      "url": "https://www.scientificamerican.com/article/last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-spheres/"
+    },
+    {
+      "title": "Earth's Biggest Migration Happens in the Ocean's Twilight Zone. But These Vertical Movements of Plankton, Shrimp and Fish Are in Peril, With the Whole Ecosystem at Stake",
+      "source": "Smithsonian Magazine",
+      "published": "2026-12-10",
+      "word_count": 1311,
+      "blocks": 20,
+      "url": "https://www.smithsonianmag.com/science-nature/earths-biggest-migration-happens-in-the-oceans-twilight-zone-but-these-vertical-movements-of-plankton-shrimp-and-fish-are-in-peril-with-the-whole-ecosystem-at-stake-180989983/"
+    }
+  ]
+}

@@ -1,0 +1,750 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T04:04:12+08:00",
+  "count": 5,
+  "articles": [
+    {
+      "title": "AI is straining America’s open records systems",
+      "author": "Matthew King",
+      "published": "2026-11-25",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
+      "word_count": 2005,
+      "body_markdown": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town hall—a wood-frame structure built as a church in 1858—he also fielded public records requests. Recently, he got rather busy.\n\nPanton used to get a request every year or so from a company called SmartProcure for “all purchasing records,” covering everything from road salt to computers to toilet paper. Last year, those requests started coming quarterly. Then different companies began making more specific requests, like records of every purchase related to emergency road flares. These targeted inquiries started coming monthly or more. “I’m happy to answer public records requests from people,” says Rowe, who recently moved into a position at a nearby town. “But answering it for these purposes—it feels like I’m doing unpaid opposition research on the taxpayers’ time.”\n\nRowe’s experiences are being repeated across the US. While data brokers have mined public records for decades, AI has intensified investors’ interest. Over the last few years, venture-backed startups have raised upwards of $100 million to collect data from thousands of agencies and turn it into AI-powered “signals” that help businesses sell to governments.\n\nAt the same time, AI tools have made it easier for individuals to draft public records requests. Many places have seen double-digit annual increases in recent years. While more activity is good for democracy, AI-drafted requests tend to be longer, and broader in scope—and the offices answering them haven’t always grown in head count or budget.\n\nAs agencies struggle to tell whether they’re dealing with a citizen, a chatbot, or a sales pipeline, some states are passing legislation that makes it easier to deny requests, possibly making public offices less transparent.\n\n### Transparency, monetized\n\nThe US Freedom of Information Act (FOIA) of 1966 established citizens’ right to know what their government is doing, and by now every state has written its own version into law. Greater transparency has led to cleaner drinking water, lower taxes, and better schools. But the system is far from perfect: Many requests linger for months, the process is often frustratingly bureaucratic, and rules and guidelines vary by state, county, and even town.\n\nThis is why businesses, with the time and resources to navigate this labyrinth, have often dominated FOIA since its early days. Margaret Kwoka, a law professor at Ohio State University and a recent member of the FOIA Advisory Committee, documented the trend in her 2016 study “FOIA, Inc.”\n\nHer analysis found that commercial requesters of all kinds—regulated companies, government contractors, information resellers—have accounted for 79% to 96% of public records requests at federal agencies like the Environmental Protection Agency and the Food and Drug Administration. What Kwoka once described as a cottage industry of small shops reselling public records has become a lucrative market for “much more sophisticated and integrated database products,” she says.\n\nSmartProcure (which does business as GovSpend) pioneered the model 15 years ago, with a standardized approach for collecting government purchasing data. Its requests are “handled by real people with long-standing relationships,” says Trip Colden, GovSpend’s chief operating officer, and the company has preferential pricing for agencies.\n\nThe newer AI startups promise to make selling to government faster and fairer. Starbridge has raised $52 million, including a Series A led by Craft Ventures (the firm of David Sacks, the former White House AI and crypto czar), to build the equivalent of a “Bloomberg Terminal for public sector data,” a reference to the pricey data consoles that are a fixture on Wall Street trading desks. The company describes its mission as getting “the best technology into the hands of public leaders,” with public records as one input that helps match agencies with vendors. Pursuit, backed by investors including Bill Gurley and Jack Altman, has raised $25.5 million to help companies identify likely government buyers, drawing on board minutes, budgets, and what it calls “an industrial-scale FOIA operation.” CEO and cofounder Mike Vichich says Pursuit’s data will benefit the public, noting that many towns are seeing costs rise faster than revenues and “competition is what saves taxpayers money.”\n\nWhile incumbents employ account teams to build a rapport with agencies, several clerks and county attorneys say newer startups often send many requests as they scramble to catch up on historical data. For example, PinPoint Analytics, which analyzes construction bid data, sent as many as 2,000 requests per day while building its dataset before settling closer to 500 today, says chief operating officer Mark Zurada. That mirrors the activity of SmartProcure and Pursuit, which send roughly 180,000 requests per year, according to their websites.\n\nBut the numbers can be much higher. NationGraph, which serves midsize vendors such as janitorial service providers, claims to send about 10,000 requests per day on behalf of clients; the company did not respond to requests for comment. The requests that companies send are typically written with templates, not AI. But AI helps standardize what comes back—spreadsheets, PDFs, mailed packets—and analyze it all to create branded sales “signals,” or benchmarks to help the business clients set their prices.\n\nIn small towns, this activity can be an annoyance; in cities and counties, which get many times the volume, handling it is becoming a full-time job. Chautauqua County, New York, hired a paralegal this summer after seeing requests double—an increase its county attorney blamed on people using ChatGPT to generate requests and on others seeking records to resell.\n\nIn Ann Arbor, Michigan, chief deputy clerk Sarah Alanis has seen the number of requests climb from 581 in 2021 to 937 last year—“our new normal is high,” she says. A growing share comes from requesters harvesting data at scale, sometimes asking for purchases from “vendors that don’t have much to do with one another,” or ones the city has never used. FOIA used to take a few hours of her week; now it’s often half her day, she told the Michigan Advance earlier this year.\n\n### The AI detection problem\n\nIt’s not just sales tech—AI tools have made it easy for anyone to fire off requests. Federal agencies received a record 1.7 million last year, which a New York Times report attributed partly to AI, as well as to mass filings by the Heritage Foundation and a rise in the number of immigrants seeking their own records for legal protection. David Cuillier, director of the Brechner Freedom of Information Project at the University of Florida, ran the US Department of Education’s July request log through an AI detector and concluded that at least 29% of requests had been written at least partly by AI, up from almost none before 2025. The AI-written requests were twice as long, and 83% asked for long lists of records.\n\nIn Pennsylvania, AI-driven activity is “breaking records every month,” says Liz Wagenseller, executive director of the Office of Open Records, which fields appeals for denied requests. Volumes had surged before—during the covid years, at the height of the 2020 election fight, or amid battles over school curricula. But Wagenseller says this wave isn’t driven by a hot-button issue, and appeals keep rising—from about 3,000 in 2021 and just under 4,000 in 2025 to a projected 6,000 this year.\n\nWhile more activity signals stronger civic engagement, AI is straining an already fragile infrastructure with often poorly drafted requests. Wagenseller notes that when it comes to appealing a denial, chatbots “always give [people] encouragement to try,” even when it has no chance. Filings that used to take a paragraph now run pages. Some contain hallucinated legal citations, and one even included the user’s prompt to Claude.\n\nOn the other side of the records requests, resource-strapped offices are using tech to manage it all. One-fifth of federal agencies report using AI or machine learning to help search for records. The Washington Post reported that the Department of Homeland Security is using AI to speed redactions, which transparency advocates worry could lock in agencies’ long habit of withholding more than the law requires. Local governments are catching up, with many still migrating from email to centralized request portals. The software vendor CivicPlus says its NextRequest platform handles more than a million requests a year and uses captchas to screen out bots. That stops automated agents, says chief marketing officer Jane Snyder, but it “doesn’t determine whether a person used AI to help draft a request.”\n\nAs volumes rise, legislatures are responding. CivicPlus counts more than 20 state and federal measures in play this year, several of which give agencies new ways to say no. California’s, signed in September, declares that AI systems are not “members of the public,” though people may still use AI “at an ordinary human volume and frequency.” A stalled Pennsylvania bill would let agencies deny requests they “reasonably suspect” were generated by a script or AI. Wagenseller doesn’t think that’s the answer. The real choice, she says, is funding agencies to keep up or making the system less free, fast, and open—“and you’re giving up something for both.”\n\n### Everything’s on the table\n\nArguably the most aggressive action yet has been in Indiana, where Allen County officials described a growing trend in “suspiciously non-human” requests for years of purchase orders, eating up to 20 hours a week of staff time, as reported by the Journal Gazette. A state law that passed without a single dissenting vote and took effect July 1 lets agencies charge out-of-state requesters, prioritize residents, and deny requests they suspect are aimed at data scraping or phishing.\n\nNeighboring Adams County went further. In March, it banned commercial use of its records, including resale. The county still hands over the documents, though; a notice of the ban is attached, but there are few means to enforce it. Requests had jumped from about one a week to as many as 10, often in a single burst; since the state law took effect, they’ve settled at one to five. County attorney Clayton Lengerich says the new rules don’t affect “any individual requester’s ability to keep their local municipality accountable,” only requests that “someone’s going to throw into an AI generator for some sales analysis.”\n\nFielding FOIA requests is expensive, and someone has to pay. Congress tried to put the responsibility on business in 1986, amending FOIA to let agencies charge commercial requesters more, but the rules were so riddled with exceptions that this rarely happens. “It costs more for the agencies to collect the fees than it’s worth in fees, and so they just don’t,” says Kwoka, the Ohio State law professor. She estimates that agencies recoup less than 5% of their costs from commercial requesters; at the FDA in one year she studied, it was $328,000 against $33.6 million spent.\n\nKwoka has long argued for “affirmative disclosure,” or proactively posting the information that gets asked for most. She points to the EPA, which put property contamination records online after commercial buyers had requested them one address at a time for years. A handful of states have adopted portals, such as California’s Open FI$Cal, that regularly publish high-level spending data. But this doesn’t include the full contracts that sales-tech firms often request, which reveal expiration dates, termination clauses, and service commitments.\n\nStartups like Pursuit and Starbridge say they’d welcome this approach, and they seem confident their business model could survive if the data became freely available. “The best request is one that no one has to file because the data is already out there,” says Vichich. But publishing isn’t free, and commercial requesters also aren’t raising their hands to fund the fix.\n\nAs states negotiate reforms, the biggest risk is that rules built to limit bulk AI requests or sales-tech crawlers will land on everyone else: out-of-state reporters, academic researchers, immigration lawyers. Meanwhile, the requests keep increasing. “It’s something we’re going to have to hold our nose and continue doing,” says Rowe, the small-town Vermont clerk. “The alternative sets a dangerous precedent for a person being able to hold government accountable.”",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town hall—a wood-frame structure built as a church in 1858—he also fielded public records requests. Recently, he got rather busy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Panton used to get a request every year or so from a company called SmartProcure for “all purchasing records,” covering everything from road salt to computers to toilet paper. Last year, those requests started coming quarterly. Then different companies began making more specific requests, like records of every purchase related to emergency road flares. These targeted inquiries started coming monthly or more. “I’m happy to answer public records requests from people,” says Rowe, who recently moved into a position at a nearby town. “But answering it for these purposes—it feels like I’m doing unpaid opposition research on the taxpayers’ time.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Rowe’s experiences are being repeated across the US. While data brokers have mined public records for decades, AI has intensified investors’ interest. Over the last few years, venture-backed startups have raised upwards of $100 million to collect data from thousands of agencies and turn it into AI-powered “signals” that help businesses sell to governments."
+        },
+        {
+          "type": "paragraph",
+          "text": "At the same time, AI tools have made it easier for individuals to draft public records requests. Many places have seen double-digit annual increases in recent years. While more activity is good for democracy, AI-drafted requests tend to be longer, and broader in scope—and the offices answering them haven’t always grown in head count or budget."
+        },
+        {
+          "type": "paragraph",
+          "text": "As agencies struggle to tell whether they’re dealing with a citizen, a chatbot, or a sales pipeline, some states are passing legislation that makes it easier to deny requests, possibly making public offices less transparent."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Transparency, monetized"
+        },
+        {
+          "type": "paragraph",
+          "text": "The US Freedom of Information Act (FOIA) of 1966 established citizens’ right to know what their government is doing, and by now every state has written its own version into law. Greater transparency has led to cleaner drinking water, lower taxes, and better schools. But the system is far from perfect: Many requests linger for months, the process is often frustratingly bureaucratic, and rules and guidelines vary by state, county, and even town."
+        },
+        {
+          "type": "paragraph",
+          "text": "This is why businesses, with the time and resources to navigate this labyrinth, have often dominated FOIA since its early days. Margaret Kwoka, a law professor at Ohio State University and a recent member of the FOIA Advisory Committee, documented the trend in her 2016 study “FOIA, Inc.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Her analysis found that commercial requesters of all kinds—regulated companies, government contractors, information resellers—have accounted for 79% to 96% of public records requests at federal agencies like the Environmental Protection Agency and the Food and Drug Administration. What Kwoka once described as a cottage industry of small shops reselling public records has become a lucrative market for “much more sophisticated and integrated database products,” she says."
+        },
+        {
+          "type": "paragraph",
+          "text": "SmartProcure (which does business as GovSpend) pioneered the model 15 years ago, with a standardized approach for collecting government purchasing data. Its requests are “handled by real people with long-standing relationships,” says Trip Colden, GovSpend’s chief operating officer, and the company has preferential pricing for agencies."
+        },
+        {
+          "type": "paragraph",
+          "text": "The newer AI startups promise to make selling to government faster and fairer. Starbridge has raised $52 million, including a Series A led by Craft Ventures (the firm of David Sacks, the former White House AI and crypto czar), to build the equivalent of a “Bloomberg Terminal for public sector data,” a reference to the pricey data consoles that are a fixture on Wall Street trading desks. The company describes its mission as getting “the best technology into the hands of public leaders,” with public records as one input that helps match agencies with vendors. Pursuit, backed by investors including Bill Gurley and Jack Altman, has raised $25.5 million to help companies identify likely government buyers, drawing on board minutes, budgets, and what it calls “an industrial-scale FOIA operation.” CEO and cofounder Mike Vichich says Pursuit’s data will benefit the public, noting that many towns are seeing costs rise faster than revenues and “competition is what saves taxpayers money.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "While incumbents employ account teams to build a rapport with agencies, several clerks and county attorneys say newer startups often send many requests as they scramble to catch up on historical data. For example, PinPoint Analytics, which analyzes construction bid data, sent as many as 2,000 requests per day while building its dataset before settling closer to 500 today, says chief operating officer Mark Zurada. That mirrors the activity of SmartProcure and Pursuit, which send roughly 180,000 requests per year, according to their websites."
+        },
+        {
+          "type": "paragraph",
+          "text": "But the numbers can be much higher. NationGraph, which serves midsize vendors such as janitorial service providers, claims to send about 10,000 requests per day on behalf of clients; the company did not respond to requests for comment. The requests that companies send are typically written with templates, not AI. But AI helps standardize what comes back—spreadsheets, PDFs, mailed packets—and analyze it all to create branded sales “signals,” or benchmarks to help the business clients set their prices."
+        },
+        {
+          "type": "paragraph",
+          "text": "In small towns, this activity can be an annoyance; in cities and counties, which get many times the volume, handling it is becoming a full-time job. Chautauqua County, New York, hired a paralegal this summer after seeing requests double—an increase its county attorney blamed on people using ChatGPT to generate requests and on others seeking records to resell."
+        },
+        {
+          "type": "paragraph",
+          "text": "In Ann Arbor, Michigan, chief deputy clerk Sarah Alanis has seen the number of requests climb from 581 in 2021 to 937 last year—“our new normal is high,” she says. A growing share comes from requesters harvesting data at scale, sometimes asking for purchases from “vendors that don’t have much to do with one another,” or ones the city has never used. FOIA used to take a few hours of her week; now it’s often half her day, she told the Michigan Advance earlier this year."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "The AI detection problem"
+        },
+        {
+          "type": "paragraph",
+          "text": "It’s not just sales tech—AI tools have made it easy for anyone to fire off requests. Federal agencies received a record 1.7 million last year, which a New York Times report attributed partly to AI, as well as to mass filings by the Heritage Foundation and a rise in the number of immigrants seeking their own records for legal protection. David Cuillier, director of the Brechner Freedom of Information Project at the University of Florida, ran the US Department of Education’s July request log through an AI detector and concluded that at least 29% of requests had been written at least partly by AI, up from almost none before 2025. The AI-written requests were twice as long, and 83% asked for long lists of records."
+        },
+        {
+          "type": "paragraph",
+          "text": "In Pennsylvania, AI-driven activity is “breaking records every month,” says Liz Wagenseller, executive director of the Office of Open Records, which fields appeals for denied requests. Volumes had surged before—during the covid years, at the height of the 2020 election fight, or amid battles over school curricula. But Wagenseller says this wave isn’t driven by a hot-button issue, and appeals keep rising—from about 3,000 in 2021 and just under 4,000 in 2025 to a projected 6,000 this year."
+        },
+        {
+          "type": "paragraph",
+          "text": "While more activity signals stronger civic engagement, AI is straining an already fragile infrastructure with often poorly drafted requests. Wagenseller notes that when it comes to appealing a denial, chatbots “always give [people] encouragement to try,” even when it has no chance. Filings that used to take a paragraph now run pages. Some contain hallucinated legal citations, and one even included the user’s prompt to Claude."
+        },
+        {
+          "type": "paragraph",
+          "text": "On the other side of the records requests, resource-strapped offices are using tech to manage it all. One-fifth of federal agencies report using AI or machine learning to help search for records. The Washington Post reported that the Department of Homeland Security is using AI to speed redactions, which transparency advocates worry could lock in agencies’ long habit of withholding more than the law requires. Local governments are catching up, with many still migrating from email to centralized request portals. The software vendor CivicPlus says its NextRequest platform handles more than a million requests a year and uses captchas to screen out bots. That stops automated agents, says chief marketing officer Jane Snyder, but it “doesn’t determine whether a person used AI to help draft a request.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "As volumes rise, legislatures are responding. CivicPlus counts more than 20 state and federal measures in play this year, several of which give agencies new ways to say no. California’s, signed in September, declares that AI systems are not “members of the public,” though people may still use AI “at an ordinary human volume and frequency.” A stalled Pennsylvania bill would let agencies deny requests they “reasonably suspect” were generated by a script or AI. Wagenseller doesn’t think that’s the answer. The real choice, she says, is funding agencies to keep up or making the system less free, fast, and open—“and you’re giving up something for both.”"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Everything’s on the table"
+        },
+        {
+          "type": "paragraph",
+          "text": "Arguably the most aggressive action yet has been in Indiana, where Allen County officials described a growing trend in “suspiciously non-human” requests for years of purchase orders, eating up to 20 hours a week of staff time, as reported by the Journal Gazette. A state law that passed without a single dissenting vote and took effect July 1 lets agencies charge out-of-state requesters, prioritize residents, and deny requests they suspect are aimed at data scraping or phishing."
+        },
+        {
+          "type": "paragraph",
+          "text": "Neighboring Adams County went further. In March, it banned commercial use of its records, including resale. The county still hands over the documents, though; a notice of the ban is attached, but there are few means to enforce it. Requests had jumped from about one a week to as many as 10, often in a single burst; since the state law took effect, they’ve settled at one to five. County attorney Clayton Lengerich says the new rules don’t affect “any individual requester’s ability to keep their local municipality accountable,” only requests that “someone’s going to throw into an AI generator for some sales analysis.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fielding FOIA requests is expensive, and someone has to pay. Congress tried to put the responsibility on business in 1986, amending FOIA to let agencies charge commercial requesters more, but the rules were so riddled with exceptions that this rarely happens. “It costs more for the agencies to collect the fees than it’s worth in fees, and so they just don’t,” says Kwoka, the Ohio State law professor. She estimates that agencies recoup less than 5% of their costs from commercial requesters; at the FDA in one year she studied, it was $328,000 against $33.6 million spent."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kwoka has long argued for “affirmative disclosure,” or proactively posting the information that gets asked for most. She points to the EPA, which put property contamination records online after commercial buyers had requested them one address at a time for years. A handful of states have adopted portals, such as California’s Open FI$Cal, that regularly publish high-level spending data. But this doesn’t include the full contracts that sales-tech firms often request, which reveal expiration dates, termination clauses, and service commitments."
+        },
+        {
+          "type": "paragraph",
+          "text": "Startups like Pursuit and Starbridge say they’d welcome this approach, and they seem confident their business model could survive if the data became freely available. “The best request is one that no one has to file because the data is already out there,” says Vichich. But publishing isn’t free, and commercial requesters also aren’t raising their hands to fund the fix."
+        },
+        {
+          "type": "paragraph",
+          "text": "As states negotiate reforms, the biggest risk is that rules built to limit bulk AI requests or sales-tech crawlers will land on everyone else: out-of-state reporters, academic researchers, immigration lawyers. Meanwhile, the requests keep increasing. “It’s something we’re going to have to hold our nose and continue doing,” says Rowe, the small-town Vermont clerk. “The alternative sets a dangerous precedent for a person being able to hold government accountable.”"
+        }
+      ],
+      "block_count": 28,
+      "paragraph_count": 25,
+      "heading_count": 3,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-11/01_mit-technology-review_2026-11-25_ai-is-straining-americas-open-records-systems.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-11/01_mit-technology-review_2026-11-25_ai-is-straining-americas-open-records-systems.json"
+    },
+    {
+      "title": "13 Stillbirths: Standard Medical Care Could’ve Saved These Babies. Their Parents Prayed Instead.",
+      "author": "Audrey Dutton",
+      "published": "2026-12-10",
+      "source": "ProPublica",
+      "url": "https://www.propublica.org/article/stillbirths-idaho-faith-healing-sect",
+      "word_count": 2103,
+      "body_markdown": "By the time coroners arrived, the parents of stillborn babies were in various states of devastation. One woman wept as she cradled her son’s body. Another mother was “upset and ill” as she lay in bed near her baby, a coroner’s report said. One father of a stillborn girl paused to vomit into a plastic container as deputies talked with the couple and weighed their daughter’s body.\n\nIn all, ProPublica found 10 full-grown babies were lost during birth or in the womb in Idaho’s largest faith-healing community, the Followers of Christ, between 2015 and 2025. Another three were stillborn earlier in the third trimester but well within the period when premature babies can survive.\n\nIdaho’s failure to address this heavy toll stands out in a state where anti-abortion lawmakers have made protecting “lives of the preborn” a central tenet of public policy. It also raises new questions about Idaho’s decision to allow people to choose prayer over medical treatment without legal repercussions when it causes harm.\n\nEvery one of those losses among the Followers during the final trimester could have been prevented, according to doctors, midwives, and a labor and delivery nurse who reviewed coroner and police records at ProPublica’s request. The babies could have been born alive under the care of a healthcare provider such as an obstetrician or a licensed midwife, the experts said.\n\nThese 13 stillbirths are in addition to the 15 children and infants who ProPublica previously reported died of treatable conditions after birth since 2015. The parents’ failure to get medical care for those children is not considered neglect under religious exemptions in Idaho’s child abuse laws.\n\n“I think something needs to change,” said Beth Hartman, former chair of Idaho’s midwifery board and a practicing midwife who assisted in ProPublica’s review of both stillbirths and deaths of newborns.\n\nHartman said she can’t say what that change should be. Maybe it’s legislation, maybe a concerted effort at outreach to the community or maybe both, she said.\n\nProPublica reached out to the parents of the 13 stillborn. One father responded to say the couple wasn’t interested in talking. The others did not respond to texts and letters. (ProPublica is choosing not to identify them out of respect for their privacy.) Church midwives who were present for multiple stillbirths did not respond to texts, voicemails or mailed letters.\n\nIdaho law since 2002 has included the killing of a fetus in its definition of involuntary manslaughter. Idaho has one of the nation’s strictest abortion bans, which voters recently affirmed.\n\nBut preventable stillbirths have scarcely entered the discussion about Idaho’s legal treatment of faith-healing. They have not been a significant part of news coverage on the topic or become a focus during efforts to repeal Idaho’s faith-healing exemptions in past legislative sessions.\n\nStillbirths happen far less frequently outside of the faith-healing community. In the counties where most Followers of Christ families live, those families’ stillbirths identified by ProPublica accounted for 8% of all stillbirths recorded by the state, despite the sect representing well under 1% of the population.\n\nThe common factor: The women did not seek medical care, under the teachings of their religion, and the church midwives and family members didn’t do what a licensed midwife would to prevent stillbirths.\n\nHartman said the sect’s failure to seek professional care for women with high-risk pregnancies and deeply problematic deliveries would be “absolutely illegal” for a licensed midwife.\n\n“People should be able to choose” the kind of birth experience they want, Hartman said. “But if it’s the same people choosing over and over again to have a bad outcome, then where does it cross the line?”\n\nMost of the couples who lost babies had friends, cousins, siblings, parents or fellow church members who had endured stillbirths in similar circumstances, according to public records. At least two couples also had their own prior stillbirths.\n\nBut in the Followers of Christ, soon-to-be parents are taught to pray and trust God to bring a new life into the world for them to cherish. They give birth at home with older women acting as midwives—one of few roles in the Followers where women have authority, former members said. The mothers get no blood pressure checks or other elements of prenatal care that can reduce the risk of stillbirth; only two told the coroner they’d taken prenatal vitamins.\n\nWhen “the pains” begin, the term church midwives use for labor, the expectant parents have faith. After all, most deliveries aren’t fatal. That is evident from the large size of Followers families, which often have 10 or more children.\n\nBut stillbirths are a common occurrence, sometimes three or four in a year.\n\nOne stillborn baby’s mother felt him moving in the minutes before delivery began, but he was stuck in the birth canal for an hour in a position that threatened his oxygen supply. One mother started pushing at 8 a.m. on a Wednesday and felt her daughter moving over the next day as she labored; the breech delivery ended on Thursday afternoon with a stillborn baby girl. A pair of twin boys made it to full term, but the second twin took four hours to deliver; a coroner’s report said he died from a compressed umbilical cord “due to the length of time the baby was feet first outside of the vagina.” A licensed midwife attending a home birth would have been required to try to get the mother to a hospital when any of these problems arose.\n\nOne expectant mother’s labor started on a Tuesday, her water broke on a Friday, and it wasn’t until the following Tuesday that midwives delivered the full-grown baby’s body, which by then was in early stages of decomposition. In another stillbirth, the midwife reported that this mother, too, had gone into labor almost a week prior; the coroner report attributed the demise to “post term pregnancy as she was well past her due date.” A healthcare provider would have taken steps to speed up the birth and, if that didn’t work, would have tried to safely deliver the baby, the maternity care experts said.\n\nThese deliveries were risky not only for the babies, but also for the women carrying them.\n\nA mother who’d suffered weeks of dizziness, severe swelling, fainting and convulsions delivered a stillborn girl in May 2021, in a recliner at her home. Minutes later, the mother took a couple of short breaths and died. The maternity experts who reviewed her records believe she died from a form of preeclampsia, a pregnancy complication that causes high blood pressure and can damage the kidneys, liver and heart. It also can make the placenta detach during pregnancy, leaving the fetus without enough life support, as an autopsy found had happened in the stillbirth of this baby.\n\nCoroner’s reports often do not name the people who acted as midwives. But in cases where midwives are identified, ProPublica found two who oversaw two preventable stillbirths each.\n\nBirth emergencies like the ones experienced among the Followers are what prompted Idaho lawmakers in 2009 to make midwifery a licensed profession, seeking to ensure safe births.\n\nLay midwives couldn’t legally do things like administer drugs to keep a woman from bleeding to death after birth. Trained midwives and doctors alike were frustrated by the lack of uniform standards for people who called themselves midwives. And home births were making a big comeback.\n\nThe new law set guardrails for licensed midwives to follow, delineating which patients and scenarios were too high-risk for them to oversee independently and the kinds of medical emergencies that would require a transfer to a hospital.\n\nIn the 17 years since it passed, more than a dozen licensed midwives in Idaho have been disciplined under the law. They’ve been fined, ordered to get more training and education, or had their licenses placed on probation or even revoked.\n\n“I was at the most vulnerable point of my life … and all I was being told was, ‘You better pray.’” Molly Anderson, a former member of the Followers of Christ in Idaho who gave birth at home with unlicensed midwives\n\nThose licensed midwives’ disciplinary records describe events that are eerily similar to those in faith-healing stillbirth records: not sending patients to the hospital in a life-threatening crisis, not referring patients with diabetes or high blood pressure to a doctor, ignoring signs of fetal distress.\n\nThe midwifery law exempts faith healers and family members from licensing, and Idaho’s child abuse laws exempt faith healers from prosecution when their children die for lack of medical care. There is no explicit faith-healing exemption in the statute defining involuntary manslaughter to include any “lawful act which might produce death” of a fetus or embryo, if undertaken without “due caution and circumspection.” (The mother is exempt under the fetal manslaughter provision.)\n\nNone of the church midwives in records reviewed by ProPublica have been charged with crimes related to stillbirths they oversaw.\n\nExperts who reviewed stillbirth records at ProPublica’s request included midwives who said expectant parents should have the right to choose their own path through pregnancy and birth—as long as they’re making that choice with full awareness of the risks and options. But many questioned whether the young parents in an isolated, interdependent community like the Followers were truly making their own choices when it came to rejecting medical care.\n\nThat’s also what stood out for Dana Sussman of the nonprofit Pregnancy Justice, which defends pregnant people against criminalization for their choices and opposes forced medical interventions. The group’s position puts it squarely in support of allowing a mother to refuse care, assuming she is making the decision for herself.\n\n“Do we actually know what the pregnant person’s wishes are here?” Sussman said.\n\n“The community is telling them one thing,” she said. “Does she even have a voice? Does she even have autonomy here?”\n\nMolly Anderson, a former member of the Followers of Christ in Idaho, gave birth at home with unlicensed midwives about two decades ago. She said it wasn’t a conscious decision to do so; she believed it was her only option.\n\nThe birth of Anderson’s baby girl, who survived and is now an adult, was overseen by Anderson’s aunt and her husband’s aunt. When the baby’s head emerged, it became clear that she was stuck and tightly wrapped in the umbilical cord. Anderson could tell from the midwives’ faces that something was wrong.\n\n“I was at the most vulnerable point of my life,” she said. “I had this child hanging halfway out of me, I couldn’t move, I was in so much pain and all I was being told was, ‘You better pray.’”\n\nAnderson said she believed even if she had asked for an ambulance or to go to the hospital, the aunts would have talked her out of it. A woman among the Followers who dies in childbirth has “gained her crown” and a ticket to heaven, she said.\n\n“You received a huge miracle,” Anderson recalled the untrained birth attendants telling her. “You don’t know how many women that we’ve seen in that situation lose the baby, or lose the baby and die themselves.”\n\nTwenty years after Anderson’s panicked delivery, police body cameras captured the aftermath of another Followers of Christ delivery gone wrong. This time, the baby did not survive.\n\nThe mother was giving birth for the first time, in the crowded bedroom of a house in Caldwell that belonged to her parents. She was 43 weeks pregnant, well past her due date, when the risk of stillbirth skyrockets.\n\nTwo grandmothers-to-be were tending to the birth, and the mother pushed for nine hours until the baby girl she planned to name Vienna arrived, lifeless. Her head and umbilical cord showed telltale signs of complications from such a long pregnancy and labor.\n\nOne expectant grandmother, who served as a midwife and answered officers’ questions, didn’t respond to a letter or a message on a phone number associated with her. The expectant great-grandfather, who identified himself to police as a minister, didn’t respond to detailed voicemails.\n\nA police body camera video made after the stillbirth shows an officer radioing for a medic to evaluate Vienna’s mom and “make sure there’s not anything internal” going on with her.\n\nThe great-grandfather interrupts the officer’s call with a forceful “no.”\n\nNobody asks the mother what she wants. In the background, she lies on her back in a bed, pale and covered by a comforter, with her feet sticking out. Her husband and one of the midwives give her water and hold a fan to her face.\n\nThen, more quietly this time, the great-grandfather tells the officer: “We try to live by faith.”",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "By the time coroners arrived, the parents of stillborn babies were in various states of devastation. One woman wept as she cradled her son’s body. Another mother was “upset and ill” as she lay in bed near her baby, a coroner’s report said. One father of a stillborn girl paused to vomit into a plastic container as deputies talked with the couple and weighed their daughter’s body."
+        },
+        {
+          "type": "paragraph",
+          "text": "In all, ProPublica found 10 full-grown babies were lost during birth or in the womb in Idaho’s largest faith-healing community, the Followers of Christ, between 2015 and 2025. Another three were stillborn earlier in the third trimester but well within the period when premature babies can survive."
+        },
+        {
+          "type": "paragraph",
+          "text": "Idaho’s failure to address this heavy toll stands out in a state where anti-abortion lawmakers have made protecting “lives of the preborn” a central tenet of public policy. It also raises new questions about Idaho’s decision to allow people to choose prayer over medical treatment without legal repercussions when it causes harm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Every one of those losses among the Followers during the final trimester could have been prevented, according to doctors, midwives, and a labor and delivery nurse who reviewed coroner and police records at ProPublica’s request. The babies could have been born alive under the care of a healthcare provider such as an obstetrician or a licensed midwife, the experts said."
+        },
+        {
+          "type": "paragraph",
+          "text": "These 13 stillbirths are in addition to the 15 children and infants who ProPublica previously reported died of treatable conditions after birth since 2015. The parents’ failure to get medical care for those children is not considered neglect under religious exemptions in Idaho’s child abuse laws."
+        },
+        {
+          "type": "paragraph",
+          "text": "“I think something needs to change,” said Beth Hartman, former chair of Idaho’s midwifery board and a practicing midwife who assisted in ProPublica’s review of both stillbirths and deaths of newborns."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hartman said she can’t say what that change should be. Maybe it’s legislation, maybe a concerted effort at outreach to the community or maybe both, she said."
+        },
+        {
+          "type": "paragraph",
+          "text": "ProPublica reached out to the parents of the 13 stillborn. One father responded to say the couple wasn’t interested in talking. The others did not respond to texts and letters. (ProPublica is choosing not to identify them out of respect for their privacy.) Church midwives who were present for multiple stillbirths did not respond to texts, voicemails or mailed letters."
+        },
+        {
+          "type": "paragraph",
+          "text": "Idaho law since 2002 has included the killing of a fetus in its definition of involuntary manslaughter. Idaho has one of the nation’s strictest abortion bans, which voters recently affirmed."
+        },
+        {
+          "type": "paragraph",
+          "text": "But preventable stillbirths have scarcely entered the discussion about Idaho’s legal treatment of faith-healing. They have not been a significant part of news coverage on the topic or become a focus during efforts to repeal Idaho’s faith-healing exemptions in past legislative sessions."
+        },
+        {
+          "type": "paragraph",
+          "text": "Stillbirths happen far less frequently outside of the faith-healing community. In the counties where most Followers of Christ families live, those families’ stillbirths identified by ProPublica accounted for 8% of all stillbirths recorded by the state, despite the sect representing well under 1% of the population."
+        },
+        {
+          "type": "paragraph",
+          "text": "The common factor: The women did not seek medical care, under the teachings of their religion, and the church midwives and family members didn’t do what a licensed midwife would to prevent stillbirths."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hartman said the sect’s failure to seek professional care for women with high-risk pregnancies and deeply problematic deliveries would be “absolutely illegal” for a licensed midwife."
+        },
+        {
+          "type": "paragraph",
+          "text": "“People should be able to choose” the kind of birth experience they want, Hartman said. “But if it’s the same people choosing over and over again to have a bad outcome, then where does it cross the line?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Most of the couples who lost babies had friends, cousins, siblings, parents or fellow church members who had endured stillbirths in similar circumstances, according to public records. At least two couples also had their own prior stillbirths."
+        },
+        {
+          "type": "paragraph",
+          "text": "But in the Followers of Christ, soon-to-be parents are taught to pray and trust God to bring a new life into the world for them to cherish. They give birth at home with older women acting as midwives—one of few roles in the Followers where women have authority, former members said. The mothers get no blood pressure checks or other elements of prenatal care that can reduce the risk of stillbirth; only two told the coroner they’d taken prenatal vitamins."
+        },
+        {
+          "type": "paragraph",
+          "text": "When “the pains” begin, the term church midwives use for labor, the expectant parents have faith. After all, most deliveries aren’t fatal. That is evident from the large size of Followers families, which often have 10 or more children."
+        },
+        {
+          "type": "paragraph",
+          "text": "But stillbirths are a common occurrence, sometimes three or four in a year."
+        },
+        {
+          "type": "paragraph",
+          "text": "One stillborn baby’s mother felt him moving in the minutes before delivery began, but he was stuck in the birth canal for an hour in a position that threatened his oxygen supply. One mother started pushing at 8 a.m. on a Wednesday and felt her daughter moving over the next day as she labored; the breech delivery ended on Thursday afternoon with a stillborn baby girl. A pair of twin boys made it to full term, but the second twin took four hours to deliver; a coroner’s report said he died from a compressed umbilical cord “due to the length of time the baby was feet first outside of the vagina.” A licensed midwife attending a home birth would have been required to try to get the mother to a hospital when any of these problems arose."
+        },
+        {
+          "type": "paragraph",
+          "text": "One expectant mother’s labor started on a Tuesday, her water broke on a Friday, and it wasn’t until the following Tuesday that midwives delivered the full-grown baby’s body, which by then was in early stages of decomposition. In another stillbirth, the midwife reported that this mother, too, had gone into labor almost a week prior; the coroner report attributed the demise to “post term pregnancy as she was well past her due date.” A healthcare provider would have taken steps to speed up the birth and, if that didn’t work, would have tried to safely deliver the baby, the maternity care experts said."
+        },
+        {
+          "type": "paragraph",
+          "text": "These deliveries were risky not only for the babies, but also for the women carrying them."
+        },
+        {
+          "type": "paragraph",
+          "text": "A mother who’d suffered weeks of dizziness, severe swelling, fainting and convulsions delivered a stillborn girl in May 2021, in a recliner at her home. Minutes later, the mother took a couple of short breaths and died. The maternity experts who reviewed her records believe she died from a form of preeclampsia, a pregnancy complication that causes high blood pressure and can damage the kidneys, liver and heart. It also can make the placenta detach during pregnancy, leaving the fetus without enough life support, as an autopsy found had happened in the stillbirth of this baby."
+        },
+        {
+          "type": "paragraph",
+          "text": "Coroner’s reports often do not name the people who acted as midwives. But in cases where midwives are identified, ProPublica found two who oversaw two preventable stillbirths each."
+        },
+        {
+          "type": "paragraph",
+          "text": "Birth emergencies like the ones experienced among the Followers are what prompted Idaho lawmakers in 2009 to make midwifery a licensed profession, seeking to ensure safe births."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lay midwives couldn’t legally do things like administer drugs to keep a woman from bleeding to death after birth. Trained midwives and doctors alike were frustrated by the lack of uniform standards for people who called themselves midwives. And home births were making a big comeback."
+        },
+        {
+          "type": "paragraph",
+          "text": "The new law set guardrails for licensed midwives to follow, delineating which patients and scenarios were too high-risk for them to oversee independently and the kinds of medical emergencies that would require a transfer to a hospital."
+        },
+        {
+          "type": "paragraph",
+          "text": "In the 17 years since it passed, more than a dozen licensed midwives in Idaho have been disciplined under the law. They’ve been fined, ordered to get more training and education, or had their licenses placed on probation or even revoked."
+        },
+        {
+          "type": "quote",
+          "text": "“I was at the most vulnerable point of my life … and all I was being told was, ‘You better pray.’” Molly Anderson, a former member of the Followers of Christ in Idaho who gave birth at home with unlicensed midwives"
+        },
+        {
+          "type": "paragraph",
+          "text": "Those licensed midwives’ disciplinary records describe events that are eerily similar to those in faith-healing stillbirth records: not sending patients to the hospital in a life-threatening crisis, not referring patients with diabetes or high blood pressure to a doctor, ignoring signs of fetal distress."
+        },
+        {
+          "type": "paragraph",
+          "text": "The midwifery law exempts faith healers and family members from licensing, and Idaho’s child abuse laws exempt faith healers from prosecution when their children die for lack of medical care. There is no explicit faith-healing exemption in the statute defining involuntary manslaughter to include any “lawful act which might produce death” of a fetus or embryo, if undertaken without “due caution and circumspection.” (The mother is exempt under the fetal manslaughter provision.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "None of the church midwives in records reviewed by ProPublica have been charged with crimes related to stillbirths they oversaw."
+        },
+        {
+          "type": "paragraph",
+          "text": "Experts who reviewed stillbirth records at ProPublica’s request included midwives who said expectant parents should have the right to choose their own path through pregnancy and birth—as long as they’re making that choice with full awareness of the risks and options. But many questioned whether the young parents in an isolated, interdependent community like the Followers were truly making their own choices when it came to rejecting medical care."
+        },
+        {
+          "type": "paragraph",
+          "text": "That’s also what stood out for Dana Sussman of the nonprofit Pregnancy Justice, which defends pregnant people against criminalization for their choices and opposes forced medical interventions. The group’s position puts it squarely in support of allowing a mother to refuse care, assuming she is making the decision for herself."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Do we actually know what the pregnant person’s wishes are here?” Sussman said."
+        },
+        {
+          "type": "paragraph",
+          "text": "“The community is telling them one thing,” she said. “Does she even have a voice? Does she even have autonomy here?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Molly Anderson, a former member of the Followers of Christ in Idaho, gave birth at home with unlicensed midwives about two decades ago. She said it wasn’t a conscious decision to do so; she believed it was her only option."
+        },
+        {
+          "type": "paragraph",
+          "text": "The birth of Anderson’s baby girl, who survived and is now an adult, was overseen by Anderson’s aunt and her husband’s aunt. When the baby’s head emerged, it became clear that she was stuck and tightly wrapped in the umbilical cord. Anderson could tell from the midwives’ faces that something was wrong."
+        },
+        {
+          "type": "paragraph",
+          "text": "“I was at the most vulnerable point of my life,” she said. “I had this child hanging halfway out of me, I couldn’t move, I was in so much pain and all I was being told was, ‘You better pray.’”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Anderson said she believed even if she had asked for an ambulance or to go to the hospital, the aunts would have talked her out of it. A woman among the Followers who dies in childbirth has “gained her crown” and a ticket to heaven, she said."
+        },
+        {
+          "type": "paragraph",
+          "text": "“You received a huge miracle,” Anderson recalled the untrained birth attendants telling her. “You don’t know how many women that we’ve seen in that situation lose the baby, or lose the baby and die themselves.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Twenty years after Anderson’s panicked delivery, police body cameras captured the aftermath of another Followers of Christ delivery gone wrong. This time, the baby did not survive."
+        },
+        {
+          "type": "paragraph",
+          "text": "The mother was giving birth for the first time, in the crowded bedroom of a house in Caldwell that belonged to her parents. She was 43 weeks pregnant, well past her due date, when the risk of stillbirth skyrockets."
+        },
+        {
+          "type": "paragraph",
+          "text": "Two grandmothers-to-be were tending to the birth, and the mother pushed for nine hours until the baby girl she planned to name Vienna arrived, lifeless. Her head and umbilical cord showed telltale signs of complications from such a long pregnancy and labor."
+        },
+        {
+          "type": "paragraph",
+          "text": "One expectant grandmother, who served as a midwife and answered officers’ questions, didn’t respond to a letter or a message on a phone number associated with her. The expectant great-grandfather, who identified himself to police as a minister, didn’t respond to detailed voicemails."
+        },
+        {
+          "type": "paragraph",
+          "text": "A police body camera video made after the stillbirth shows an officer radioing for a medic to evaluate Vienna’s mom and “make sure there’s not anything internal” going on with her."
+        },
+        {
+          "type": "paragraph",
+          "text": "The great-grandfather interrupts the officer’s call with a forceful “no.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nobody asks the mother what she wants. In the background, she lies on her back in a bed, pale and covered by a comforter, with her feet sticking out. Her husband and one of the midwives give her water and hold a fan to her face."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then, more quietly this time, the great-grandfather tells the officer: “We try to live by faith.”"
+        }
+      ],
+      "block_count": 48,
+      "paragraph_count": 47,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-11/02_propublica_2026-12-10_13-stillbirths-standard-medical-care-couldve-saved-these-babies-their-parents-prayed-instead.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-11/02_propublica_2026-12-10_13-stillbirths-standard-medical-care-couldve-saved-these-babies-their-parents-prayed-instead.json"
+    },
+    {
+      "title": "A Federal Ban May Shut Down the “Wild West” of Colorado’s Lucrative Hemp Industry",
+      "author": "Christopher Osher",
+      "published": "2026-12-10",
+      "source": "ProPublica",
+      "url": "https://www.propublica.org/article/colorado-marijuana-hemp-worker-safety-federal-ban",
+      "word_count": 2182,
+      "body_markdown": "This March, highly flammable chemicals caught fire in a hemp manufacturing plant in Colorado Springs, Colorado. The flames engulfed a worker’s clothes, face and body, according to federal safety records, and spread along the floor to nearby open drums of chemicals. The worker had to be hospitalized with extensive burns over the face, neck, hands, arms and legs.\n\nIn 2024, unsafe levels of a different chemical, the toxic solvent methylene chloride, permeated a northeast Denver hemp manufacturing plant that has a history of explosive fires, another federal investigation determined.\n\nThat same year, federal authorities cited yet another hemp manufacturer in Aurora, Colorado, for exposing its workers to methylene chloride, which the Environmental Protection Agency has tried to ban because it can cause cancer.\n\nIn each instance, hemp manufacturers relied on loopholes in federal law and in Colorado statutes to use toxic chemicals for synthesizing hemp and turning it into THC, a compound that gets people high.\n\nA congressional ban on the manufacturing of intoxicating hemp was supposed to go into effect last month, but the Trump administration persuaded Congress to enact a delay, arguing, among other things, that the ban was too broad. The ban is now scheduled to take effect Friday, though some federal lawmakers are pushing for another delay.\n\nA federal ban would shut down an industry in Colorado, where manufacturers are allowed to synthesize hemp into intoxicating products as long as they only sell it out of state. The Denver Gazette and ProPublica reported earlier this year that some marijuana manufacturers were illegally selling hemp derivatives as marijuana products in Colorado dispensaries.\n\nNew reporting by the publications has found that companies making intoxicating hemp in Colorado have racked up an array of workplace safety and hazardous waste violations as well as fire code issues, according to state investigations, fire department records and federal workplace safety citations.\n\nIn 2024, the federal Occupational Safety and Health Administration offices in Denver and Englewood said the cannabis and hemp industries were so dangerous that the agency was launching an educational and enforcement program to address manufacturing practices that “are causing or likely to cause serious health or physical injury or death.”\n\nSince the start of that year, OSHA has issued 10 fines totalling $223,000 against at least seven Colorado hemp manufacturing companies for workplace safety issues, mostly for exposing workers to unsafe levels of methylene chloride.\n\nThree of those companies are repeat OSHA offenders, including Hemp Depot, the Colorado Springs manufacturer where the worker was hospitalized for burns in March. OSHA said that that employee and others were vulnerable because the company hadn’t provided them with fire-retardant clothing or eliminated the risk of static charges that could ignite flammable chemicals. Earlier in 2025, OSHA cited Hemp Depot for not ensuring respirators fit its workers and were stored properly, clean and disinfected.\n\nAndrew Rodosevich, the former owner and chief executive officer of Hemp Depot, told The Denver Gazette and ProPublica that the burned employee was “100% at fault” and declined to discuss the OSHA fines issued in the past two years, citing pending litigation. The newsrooms could find no record of litigation, and Rodosevich did not clarify further when asked about it.\n\nState regulators also have cited dozens of intoxicating hemp companies for hazardous waste violations, issuing fines that totalled more than $651,000 since the start of 2022. Companies have poured toxic solvents down drains and at times abandoned the hazardous waste at shuttered labs, records show.\n\nThe news organizations spoke with 10 current or former hemp industry workers who discussed hazards in the industry or said they feared their health had been endangered. They worried about harm to their lungs, potential cancer risks and catching on fire. One worker said his eyesight was temporarily damaged when equipment containing methylene chloride exploded in his face.\n\nAnother worker, a former lab technician, said he experienced two fires at his previous employer, Hau Processing in Denver. Both were caused by static charges igniting highly flammable solvents that can cause lung damage. The fires came dangerously close to burning workers and igniting nearby toxic chemicals, the worker, Jesse Rokosz, said. After the second fire, which security video shows sent flames rushing toward his face, Rokosz said he cursed and shouted: “I quit this place.”\n\nFire department records confirmed both fires. OSHA has fined the company twice for a total of nearly $73,000 for 2024 and 2026 for worker safety violations, including exposing workers to unsafe levels of methylene chloride. During the first OSHA investigation in 2024, inspectors found “the likelihood of illness is judged to be high due to employee exposure” to those solvents. Company officials said they had discontinued the use of methylene chloride. Still, in 2026, OSHA found ongoing fire hazards at the facility.\n\nRokosz, now 43, said that he worries about people still working at Hau.\n\n“If these people end up with some sort of, like, weird cancer that pops out of nowhere, I don’t think they should be surprised,” he said, adding, “The whole reason I left is because I couldn’t guarantee that I was going to not leave in a body bag.”\n\nThe owner, Thanh Hau, did not respond to requests for comment, and his lawyer did not respond to an email detailing the findings in this article.\n\nIn 2024, the state issued a $270,000 fine against another intoxicating hemp company in Denver, Kind Spectrum, for improper hazardous waste management. Records show the company let nearly 70 55-gallon drums and a 250-gallon receptacle of hazardous waste stack up, including a leaking drum of methylene chloride waste.\n\n“They didn’t care about the safety of us, and we cared enough about our bills being paid that we showed up to work,” Jonathan “J.P.” Nelson, then 27, a former lab technician at Kind Spectrum, testified during a Colorado Department of Public Health and Environment hearing in 2023. Nelson has since died in an unrelated homicide.\n\nNelson was one of two workers who testified at that hearing that they felt unsafe at the company. The other, another Kind Spectrum lab technician, Talon Lacewell, said no one wanted to go near the barrels “and everyone completely disagreed with what was happening there.” He added that employees weren’t trained on hazardous waste management or on fire safety methods.\n\nThe company is now closed. Kind Spectrum’s former owner, Ken Luna, acknowledged he should have disposed of the hazardous waste, but said he didn’t think it was a health threat because it was mixed with water. Luna also said he believed regulators unfairly held him responsible for what a state inspection report showed was the trash hauler’s failure to get proper credentials for hazardous waste disposal.\n\nColorado regulators were first put on notice about the potential hazards of manufacturing intoxicating hemp products in 2021. That year, a Denver fire department hazmat analysis of toxic chemicals used by one hemp manufacturer found that if just one of its 55-gallon drums of methylene chloride exploded, up to 2 miles of residential neighborhoods would be exposed to mustard gas, the same weapon used in World War I.\n\nState regulators responded by banning the chemical processing of hemp to make THC. State lawmakers the next year debated whether to make the ban part of state law but instead created a task force.\n\nBy then, intoxicating hemp manufacturers in Colorado were generating more than $527 million in annual sales, according to an estimate from Portland, Oregon-based Whitney Economics, which reviewed Colorado hemp manufacturing records.\n\nState investigations repeatedly found manufacturers defying the regulatory ban.\n\nIn 2022, state regulators fined one Arvada hemp manufacturer, Alchemy Processing, $40,207 for improper hazardous waste management tied to chemical processing. OSHA fined the company another $31,251 one year later for a host of worker safety violations, among them potential fire hazards in a building where workers used methylene chloride without an adequate fire extinguishing system.\n\nJames Potvin, now 33, a former production chemist at Alchemy, provided The Denver Gazette and ProPublica with two audio recordings he made of arguments over the handling of dangerous chemicals with a person he identified as his employer, Alchemy owner Grania Garnighian. One captured her telling him to pour waste mixed with water down the drain. She relented after he told her it contained methylene chloride, according to the recording, but she said he should be able to filter future waste because her waste management costs had hit half a million dollars in 2021 and 2022.\n\nAnother recording he provided captures him arguing with her about a chemical processing technique so dangerous he moved it outside. The process resulted in multiple explosions, which he said “would have killed everybody in the building seven times over” had they occurred inside. In the recording, Garnighian agreed to halt that processing technique, adding, “I don’t want to have the Hiroshima bomb here, so that’s the end of it.”\n\nAfter another complaint in May 2024, state regulators returned and found Alchemy’s manufacturing plant abandoned with more than 180 55-gallon drums of hazardous waste, including methylene chloride, left on-site, which regulators deemed “a high flammability hazard.” In February, state regulators confirmed Alchemy’s former landlord, Jeff Warkentin, had removed and disposed of the hazardous waste.\n\nWarkentin told The Denver Gazette and ProPublica that it took him a year to dispose of the waste and cost him more than $300,000. “Those guys really burned me badly,” he said. “It very easily could have tanked my whole family.”\n\nGarnighian said the operations at Alchemy were safe for workers and the environment and said she did not recall the discussions on the recordings. “I moved on, and I’m not even in the industry.” She did not respond to questions about the hazardous waste that regulators and her former landlord said her company left behind.\n\nIn 2023, state regulators issued a report on chemical synthesis of hemp that described unsanitary conditions in Colorado hemp manufacturing facilities, the use of dangerous solvents exceeding fire codes, the use of organic compounds not even derived from hemp bought in bulk from foreign countries, instances of air pollution so severe that dead birds had been found near facilities, and other cases of toxic solvents poured down drains.\n\nMore than five months later, Colorado lawmakers banned the manufacture of intoxicating hemp, but added the exemption for out-of-state sales.\n\n“We managed to sneak out some favorable legislation and barely escape by the hair of our chinny chin chin,” said Kyle Ray, former president of Sunflower Wellness, a manufacturer with facilities in Hudson and Golden, which is now closed.\n\nLawmakers put the Colorado Department of Public Health and Environment in charge of regulating hemp manufacturers instead of the Colorado Marijuana Enforcement Division, which oversees the nation’s first regulated recreational marijuana market. The regulations the health department uses to guide hemp manufacturing and the sale of hemp products are 22 pages long. In contrast, the regulations guiding the cultivation, manufacturing and sale of marijuana stretch past 800 pages.\n\nThe state health department requires intoxicating hemp manufacturers to register with the state. Manufacturers must obtain an inspection but can choose their own auditor. They must also sign a form attesting that they will abide by the state’s hemp rules.\n\nGabi Johnston, a spokesperson for the state health department, said the agency works “to help regulated businesses understand what the law requires” and acts forcefully when required. The agency has addressed reported hazardous waste violations by the hemp industry “beyond what it typically does with other industries,” including by conducting more frequent inspections, she said.\n\nThe combination of the federal legalization of hemp and the Colorado carve-out for out-of-state sales allowed individual companies to make tens of millions of dollars while racking up repeat violations, The Denver Gazette and ProPublica found.\n\nSunflower Wellness, one of the larger companies that manufactured intoxicating hemp and other products, was generating nearly $43 million each quarter in 2026 before it shut down, according to a pending lawsuit unrelated to health and safety issues. Another individual who formerly worked for the company independently told the news organizations that Sunflower was bringing in $16 million monthly.\n\nSunflower’s owner, Mark Willis, ran at least two now-closed businesses. Between the two, state and federal regulators fined him nearly $175,000 and forced him to destroy an estimated $900,000 worth of finished and unfinished intoxicating hemp products. Fire officials, records show, issued stop-work orders at both businesses, citing hazardous conditions.\n\nWillis said the state had improperly seized his products, denying that there was ever any safety risk or that he did anything improper at his companies. He said he didn’t remember being fined.\n\nRay, Sunflower’s former president, declined to discuss state and federal investigations into Sunflower’s practices, saying he was no longer affiliated with the company or its owner.\n\nThe intoxicating hemp industry, Ray said, relies on “obviously very dangerous, potentially hazardous chemicals that are bad for people, bad for the environment, bad for products.” The industry, he said, “is riddled with bad actors” unwilling to make costly but necessary safety upgrades in an uncertain regulatory landscape. “Without a final framework,” he said, “the Wild West will kind of do what the Wild West will do.”",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This March, highly flammable chemicals caught fire in a hemp manufacturing plant in Colorado Springs, Colorado. The flames engulfed a worker’s clothes, face and body, according to federal safety records, and spread along the floor to nearby open drums of chemicals. The worker had to be hospitalized with extensive burns over the face, neck, hands, arms and legs."
+        },
+        {
+          "type": "paragraph",
+          "text": "In 2024, unsafe levels of a different chemical, the toxic solvent methylene chloride, permeated a northeast Denver hemp manufacturing plant that has a history of explosive fires, another federal investigation determined."
+        },
+        {
+          "type": "paragraph",
+          "text": "That same year, federal authorities cited yet another hemp manufacturer in Aurora, Colorado, for exposing its workers to methylene chloride, which the Environmental Protection Agency has tried to ban because it can cause cancer."
+        },
+        {
+          "type": "paragraph",
+          "text": "In each instance, hemp manufacturers relied on loopholes in federal law and in Colorado statutes to use toxic chemicals for synthesizing hemp and turning it into THC, a compound that gets people high."
+        },
+        {
+          "type": "paragraph",
+          "text": "A congressional ban on the manufacturing of intoxicating hemp was supposed to go into effect last month, but the Trump administration persuaded Congress to enact a delay, arguing, among other things, that the ban was too broad. The ban is now scheduled to take effect Friday, though some federal lawmakers are pushing for another delay."
+        },
+        {
+          "type": "paragraph",
+          "text": "A federal ban would shut down an industry in Colorado, where manufacturers are allowed to synthesize hemp into intoxicating products as long as they only sell it out of state. The Denver Gazette and ProPublica reported earlier this year that some marijuana manufacturers were illegally selling hemp derivatives as marijuana products in Colorado dispensaries."
+        },
+        {
+          "type": "paragraph",
+          "text": "New reporting by the publications has found that companies making intoxicating hemp in Colorado have racked up an array of workplace safety and hazardous waste violations as well as fire code issues, according to state investigations, fire department records and federal workplace safety citations."
+        },
+        {
+          "type": "paragraph",
+          "text": "In 2024, the federal Occupational Safety and Health Administration offices in Denver and Englewood said the cannabis and hemp industries were so dangerous that the agency was launching an educational and enforcement program to address manufacturing practices that “are causing or likely to cause serious health or physical injury or death.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Since the start of that year, OSHA has issued 10 fines totalling $223,000 against at least seven Colorado hemp manufacturing companies for workplace safety issues, mostly for exposing workers to unsafe levels of methylene chloride."
+        },
+        {
+          "type": "paragraph",
+          "text": "Three of those companies are repeat OSHA offenders, including Hemp Depot, the Colorado Springs manufacturer where the worker was hospitalized for burns in March. OSHA said that that employee and others were vulnerable because the company hadn’t provided them with fire-retardant clothing or eliminated the risk of static charges that could ignite flammable chemicals. Earlier in 2025, OSHA cited Hemp Depot for not ensuring respirators fit its workers and were stored properly, clean and disinfected."
+        },
+        {
+          "type": "paragraph",
+          "text": "Andrew Rodosevich, the former owner and chief executive officer of Hemp Depot, told The Denver Gazette and ProPublica that the burned employee was “100% at fault” and declined to discuss the OSHA fines issued in the past two years, citing pending litigation. The newsrooms could find no record of litigation, and Rodosevich did not clarify further when asked about it."
+        },
+        {
+          "type": "paragraph",
+          "text": "State regulators also have cited dozens of intoxicating hemp companies for hazardous waste violations, issuing fines that totalled more than $651,000 since the start of 2022. Companies have poured toxic solvents down drains and at times abandoned the hazardous waste at shuttered labs, records show."
+        },
+        {
+          "type": "paragraph",
+          "text": "The news organizations spoke with 10 current or former hemp industry workers who discussed hazards in the industry or said they feared their health had been endangered. They worried about harm to their lungs, potential cancer risks and catching on fire. One worker said his eyesight was temporarily damaged when equipment containing methylene chloride exploded in his face."
+        },
+        {
+          "type": "paragraph",
+          "text": "Another worker, a former lab technician, said he experienced two fires at his previous employer, Hau Processing in Denver. Both were caused by static charges igniting highly flammable solvents that can cause lung damage. The fires came dangerously close to burning workers and igniting nearby toxic chemicals, the worker, Jesse Rokosz, said. After the second fire, which security video shows sent flames rushing toward his face, Rokosz said he cursed and shouted: “I quit this place.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fire department records confirmed both fires. OSHA has fined the company twice for a total of nearly $73,000 for 2024 and 2026 for worker safety violations, including exposing workers to unsafe levels of methylene chloride. During the first OSHA investigation in 2024, inspectors found “the likelihood of illness is judged to be high due to employee exposure” to those solvents. Company officials said they had discontinued the use of methylene chloride. Still, in 2026, OSHA found ongoing fire hazards at the facility."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rokosz, now 43, said that he worries about people still working at Hau."
+        },
+        {
+          "type": "paragraph",
+          "text": "“If these people end up with some sort of, like, weird cancer that pops out of nowhere, I don’t think they should be surprised,” he said, adding, “The whole reason I left is because I couldn’t guarantee that I was going to not leave in a body bag.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "The owner, Thanh Hau, did not respond to requests for comment, and his lawyer did not respond to an email detailing the findings in this article."
+        },
+        {
+          "type": "paragraph",
+          "text": "In 2024, the state issued a $270,000 fine against another intoxicating hemp company in Denver, Kind Spectrum, for improper hazardous waste management. Records show the company let nearly 70 55-gallon drums and a 250-gallon receptacle of hazardous waste stack up, including a leaking drum of methylene chloride waste."
+        },
+        {
+          "type": "paragraph",
+          "text": "“They didn’t care about the safety of us, and we cared enough about our bills being paid that we showed up to work,” Jonathan “J.P.” Nelson, then 27, a former lab technician at Kind Spectrum, testified during a Colorado Department of Public Health and Environment hearing in 2023. Nelson has since died in an unrelated homicide."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nelson was one of two workers who testified at that hearing that they felt unsafe at the company. The other, another Kind Spectrum lab technician, Talon Lacewell, said no one wanted to go near the barrels “and everyone completely disagreed with what was happening there.” He added that employees weren’t trained on hazardous waste management or on fire safety methods."
+        },
+        {
+          "type": "paragraph",
+          "text": "The company is now closed. Kind Spectrum’s former owner, Ken Luna, acknowledged he should have disposed of the hazardous waste, but said he didn’t think it was a health threat because it was mixed with water. Luna also said he believed regulators unfairly held him responsible for what a state inspection report showed was the trash hauler’s failure to get proper credentials for hazardous waste disposal."
+        },
+        {
+          "type": "paragraph",
+          "text": "Colorado regulators were first put on notice about the potential hazards of manufacturing intoxicating hemp products in 2021. That year, a Denver fire department hazmat analysis of toxic chemicals used by one hemp manufacturer found that if just one of its 55-gallon drums of methylene chloride exploded, up to 2 miles of residential neighborhoods would be exposed to mustard gas, the same weapon used in World War I."
+        },
+        {
+          "type": "paragraph",
+          "text": "State regulators responded by banning the chemical processing of hemp to make THC. State lawmakers the next year debated whether to make the ban part of state law but instead created a task force."
+        },
+        {
+          "type": "paragraph",
+          "text": "By then, intoxicating hemp manufacturers in Colorado were generating more than $527 million in annual sales, according to an estimate from Portland, Oregon-based Whitney Economics, which reviewed Colorado hemp manufacturing records."
+        },
+        {
+          "type": "paragraph",
+          "text": "State investigations repeatedly found manufacturers defying the regulatory ban."
+        },
+        {
+          "type": "paragraph",
+          "text": "In 2022, state regulators fined one Arvada hemp manufacturer, Alchemy Processing, $40,207 for improper hazardous waste management tied to chemical processing. OSHA fined the company another $31,251 one year later for a host of worker safety violations, among them potential fire hazards in a building where workers used methylene chloride without an adequate fire extinguishing system."
+        },
+        {
+          "type": "paragraph",
+          "text": "James Potvin, now 33, a former production chemist at Alchemy, provided The Denver Gazette and ProPublica with two audio recordings he made of arguments over the handling of dangerous chemicals with a person he identified as his employer, Alchemy owner Grania Garnighian. One captured her telling him to pour waste mixed with water down the drain. She relented after he told her it contained methylene chloride, according to the recording, but she said he should be able to filter future waste because her waste management costs had hit half a million dollars in 2021 and 2022."
+        },
+        {
+          "type": "paragraph",
+          "text": "Another recording he provided captures him arguing with her about a chemical processing technique so dangerous he moved it outside. The process resulted in multiple explosions, which he said “would have killed everybody in the building seven times over” had they occurred inside. In the recording, Garnighian agreed to halt that processing technique, adding, “I don’t want to have the Hiroshima bomb here, so that’s the end of it.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "After another complaint in May 2024, state regulators returned and found Alchemy’s manufacturing plant abandoned with more than 180 55-gallon drums of hazardous waste, including methylene chloride, left on-site, which regulators deemed “a high flammability hazard.” In February, state regulators confirmed Alchemy’s former landlord, Jeff Warkentin, had removed and disposed of the hazardous waste."
+        },
+        {
+          "type": "paragraph",
+          "text": "Warkentin told The Denver Gazette and ProPublica that it took him a year to dispose of the waste and cost him more than $300,000. “Those guys really burned me badly,” he said. “It very easily could have tanked my whole family.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Garnighian said the operations at Alchemy were safe for workers and the environment and said she did not recall the discussions on the recordings. “I moved on, and I’m not even in the industry.” She did not respond to questions about the hazardous waste that regulators and her former landlord said her company left behind."
+        },
+        {
+          "type": "paragraph",
+          "text": "In 2023, state regulators issued a report on chemical synthesis of hemp that described unsanitary conditions in Colorado hemp manufacturing facilities, the use of dangerous solvents exceeding fire codes, the use of organic compounds not even derived from hemp bought in bulk from foreign countries, instances of air pollution so severe that dead birds had been found near facilities, and other cases of toxic solvents poured down drains."
+        },
+        {
+          "type": "paragraph",
+          "text": "More than five months later, Colorado lawmakers banned the manufacture of intoxicating hemp, but added the exemption for out-of-state sales."
+        },
+        {
+          "type": "paragraph",
+          "text": "“We managed to sneak out some favorable legislation and barely escape by the hair of our chinny chin chin,” said Kyle Ray, former president of Sunflower Wellness, a manufacturer with facilities in Hudson and Golden, which is now closed."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lawmakers put the Colorado Department of Public Health and Environment in charge of regulating hemp manufacturers instead of the Colorado Marijuana Enforcement Division, which oversees the nation’s first regulated recreational marijuana market. The regulations the health department uses to guide hemp manufacturing and the sale of hemp products are 22 pages long. In contrast, the regulations guiding the cultivation, manufacturing and sale of marijuana stretch past 800 pages."
+        },
+        {
+          "type": "paragraph",
+          "text": "The state health department requires intoxicating hemp manufacturers to register with the state. Manufacturers must obtain an inspection but can choose their own auditor. They must also sign a form attesting that they will abide by the state’s hemp rules."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gabi Johnston, a spokesperson for the state health department, said the agency works “to help regulated businesses understand what the law requires” and acts forcefully when required. The agency has addressed reported hazardous waste violations by the hemp industry “beyond what it typically does with other industries,” including by conducting more frequent inspections, she said."
+        },
+        {
+          "type": "paragraph",
+          "text": "The combination of the federal legalization of hemp and the Colorado carve-out for out-of-state sales allowed individual companies to make tens of millions of dollars while racking up repeat violations, The Denver Gazette and ProPublica found."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sunflower Wellness, one of the larger companies that manufactured intoxicating hemp and other products, was generating nearly $43 million each quarter in 2026 before it shut down, according to a pending lawsuit unrelated to health and safety issues. Another individual who formerly worked for the company independently told the news organizations that Sunflower was bringing in $16 million monthly."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sunflower’s owner, Mark Willis, ran at least two now-closed businesses. Between the two, state and federal regulators fined him nearly $175,000 and forced him to destroy an estimated $900,000 worth of finished and unfinished intoxicating hemp products. Fire officials, records show, issued stop-work orders at both businesses, citing hazardous conditions."
+        },
+        {
+          "type": "paragraph",
+          "text": "Willis said the state had improperly seized his products, denying that there was ever any safety risk or that he did anything improper at his companies. He said he didn’t remember being fined."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ray, Sunflower’s former president, declined to discuss state and federal investigations into Sunflower’s practices, saying he was no longer affiliated with the company or its owner."
+        },
+        {
+          "type": "paragraph",
+          "text": "The intoxicating hemp industry, Ray said, relies on “obviously very dangerous, potentially hazardous chemicals that are bad for people, bad for the environment, bad for products.” The industry, he said, “is riddled with bad actors” unwilling to make costly but necessary safety upgrades in an uncertain regulatory landscape. “Without a final framework,” he said, “the Wild West will kind of do what the Wild West will do.”"
+        }
+      ],
+      "block_count": 44,
+      "paragraph_count": 44,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-11/03_propublica_2026-12-10_a-federal-ban-may-shut-down-the-wild-west-of-colorados-lucrative-hemp-industry.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-11/03_propublica_2026-12-10_a-federal-ban-may-shut-down-the-wild-west-of-colorados-lucrative-hemp-industry.json"
+    },
+    {
+      "title": "Last big question in topology solved by AI through infinite hordes of exotic spheres",
+      "author": "Lyndie Chiou",
+      "published": "2026-12-10",
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-spheres/",
+      "word_count": 1557,
+      "body_markdown": "In the early 1900s Henri Poincaré was renowned as a first-rate mathematician, physicist and a career civil servant. While juggling these roles, he also helped lay the foundations for a new field: topology, sometimes humorously called “rubber sheet geometry.” It’s the study of the properties of shapes that, like a child’s squishy toy, survive stretching and bending but not cutting or gluing.\n\nPoincaré needed a way to tell shapes apart for a variety of topics he was working on, such as celestial mechanics. To do so, he invented a test. If he could lay down a loop and pull it tight into a point without it catching on edges or holes, then, regardless of its original form, that shape could be squished into a sphere (in other words, the two were topologically equivalent). In 1904 Poincaré asked whether that test alone was enough to recognize a sphere. Later mathematicians extended his question to every dimension and to stricter standards of what counts as the same shape.\n\nDoes Poincaré’s test work? The answer is yes and no, depending on the dimension and the standard, but one case remained undecided for decades. It became a famous, difficult and oft-attempted problem. On December 4 OpenAI posted a set of papers claiming that for this last unknown case, the test fails spectacularly for a surprising reason: an infinite number of exotic spheres live in this space, something never seen before. Anthropic mathematician Levent Alpöge quickly followed the announcement with his own construction of an exotic “4-sphere.”\n\nA quick note: The surface of an ordinary three-dimensional ball is called a 2-sphere because the surface itself has two dimensions. The same terminology holds for any number of dimensions, so the surface of a four-dimensional ball is called a “3-sphere.”\n\nThe stunning results shocked mathematicians. “It’s the end of an era,” says University of California, Berkeley, mathematician Ian Agol. “This is the biggest open question in topology, one could argue, at least in low-dimensional topology.”\n\nPoincaré raised the question in the final supplement to “Analysis Situs,” his field-defining 1895 paper on topology. The problem is easier to visualize for the 2-sphere, the surface of an ordinary beach ball. Lay a loop on the surface of the ball, then pull it tight. Can it slip around the ball without catching on anything to close into a point? The answer is always “yes.” But for a doughnut shape, the answer is “not always.” One can lay a loop in a ring around the doughnut that, when pulled tight, gets stuck. In Poincaré’s time, it was already known that the 2-sphere was the only finite surface without edges where in which every loop would tighten into a point, taking care of the lower dimensions.\n\nPoincaré wanted to know whether the same was true one dimension up. If every loop inside some finite, smooth three-dimensional shape could be pulled to a point, would that shape be equivalent to a 3-sphere? He couldn’t answer the question, and it was later included in the Clay Mathematics Institute’s list of Millennium Prize Problems, each of which comes with a $1-million prize.\n\nIn higher dimensions, shrinking loops isn’t enough. A new test was developed that places spheres of every dimension on the surface of the shape, which must all shrink to a point. So, for instance, inside a 4-sphere, loops must tighten to a point, as they must do for 2-spheres and 3-spheres.\n\nBut the question of whether a shape is equivalent to a sphere can mean two things. Under the looser standard, two shapes are the same if one can be stretched and bent into the other, with creases allowed—a definition that comes with a huge downside. Under this definition, two shapes that are equivalent can carry different solutions to equations, even though no amount of stretching tells them apart. But under a stricter “smooth” standard, the match can’t be creased or kinked. Now solutions in one shape match those in another.\n\nWith these standards in place, Poincaré’s conjecture in many different dimensions was settled over the next few decades.\n\nIn 1956 Princeton University mathematician John Milnor discovered multiple seven-dimensional spheres. These extra spheres are called “exotic” and are smooth, but they can’t be matched between themselves without introducing a kink. The looser standard of Poincaré’s test doesn’t see them as separate spheres, so they pass with flying colors. But the stricter smooth version of the conjecture does, so they fail. Milnor won the Fields Medal in 1962 for this work.\n\nThe finding opened up, for the first time, the possibility that the smooth version of Poincaré’s conjecture can fail, which it does for dimensions with exotic spheres. But work by numerous mathematicians showed that the looser stretch-and-bend version of the conjecture would still hold in these dimensions. Several of these mathematicians earned Fields Medals for their work.\n\nBy 1961 the conjecture was completely settled for five dimensions and higher; the looser conjecture for the case of four dimensions was settled 11 years later. Then, in 2003, the reclusive Russian mathematician Grigori Perelman proved Poincaré’s original conjecture worked for 3-spheres. Perelman declined both a Fields Medal in 2006 and Clay’s $1-million Millennium Prize in 2010 and instead retreated from public view.\n\nBut there was still one case left standing: the smooth form of the conjecture for 4-spheres. No one even knew if exotic spheres existed in four dimensions (although there were many unsuccessful attempts to construct one).\n\nA few days before December 4 Agol got wind of a rumor that one of the big artificial intelligence companies had confirmed Poincaré’s conjecture was true for the 4-sphere. That would imply that there were no exotic 4-spheres. As sometimes happens with rumors, it was wrong. Not realizing his intel was muddled, Agol immediately began sharing it. “I told my adviser [Fields Medal winner Michael Freedman] because he’s the world's expert on the four-dimensional Poincaré conjecture,” Agol says. “And I told a few other people.” He went on to spread the news in an e-mail to a colleague, who, it turned out, had just seen an official announcement from OpenAI and e-mailed him back. “I was immediately surprised because it was contradictory to the rumors,” Agol says.\n\nOpenAI had posted six manuscripts, one of which showed a construction for an exotic 4-sphere, the first known, which would mean the smooth conjecture must fail in four dimensions. But in another manuscript, the work went further, claiming there wasn’t just one but infinitely many 4-spheres—a conclusion few, if anyone, had imagined.\n\nThe original rumor turned out to be a garbled version of Alpöge’s own computer-checked disproof of the conjecture, and that same Friday he sent Agol the code.\n\nAndrew Sutherland, a mathematician at the Massachusetts Institute of Technology, independently rebuilt and checked OpenAI’s and Anthropic’s single exotic 4-spheres, and both passed muster. So Poincaré’s conjecture has been independently confirmed to fail there. But as of this writing, the infinite family has not been fully checked.\n\nAs mathematicians have continued to process the proofs, they’ve come across new, fascinating finds.\n\nA decisive tool in one of the OpenAI papers originated in physics. In the 1990s physicists devised topological tools to study a set of equations that are relatives of the magnetic monopole (hypothetical particles that have only one pole, either north or south). “People didn’t realize that they might distinguish the 4-sphere, which is what AI has discovered,” Agol says. “So that’s pretty surprising to us.”\n\nAnother perk lay buried in the code that Agol only learned of days after it was posted. To certify that the new shape was a sphere by the looser stretch-and-bend standard, OpenAI’s proof had to lean on a complicated 1982 theorem from Freedman that some mathematicians had reservations about. But because the AI model also didn’t trust the theorem, it checked the pieces it needed using Lean, a mathematical algorithm that checks the logic of proofs. The results mean that those pieces of Freedman’s theorem must also be true. “It’s quite nice to have that formalized,” Agol says.\n\nAnd the way that OpenAI’s algorithm combines spheres shows how the infinitude arises.\n\nTake, for instance, the 7-spheres that Milnor found, which number 28 in all. “You cut out a ball from one, you cut out a ball from the other, and then you glue them together,” Agol says, and the result is a plain 7-sphere. In other words, the process cancels out, and you don’t generate new spheres. But for 4-spheres, OpenAI claims that this process never cancels out. You can keep constructing new spheres forever.\n\nAnd Agol is particularly charmed to learn that one of the manuscripts has computed an exact constant, a type of invariant that records how positively curved a shape can be fashioned. For the ordinary 4-sphere, it is positive. For one of the new spheres, however, it is negative, which means no geometry can make that sphere positively curved all over the way that a round sphere is. “I appreciate theorems like that,” he says, “where you get some kind of sharp constant, and there has to be some reason for that.” The construction makes the reason visible, he adds, “so that seemed kind of beautiful to me.”\n\nMathematicians are still mining this one proof, which is opening a new squishy sphere of ideas. But in the meantime, Anthropic’s Alpöge has already announced another trove of proofs.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In the early 1900s Henri Poincaré was renowned as a first-rate mathematician, physicist and a career civil servant. While juggling these roles, he also helped lay the foundations for a new field: topology, sometimes humorously called “rubber sheet geometry.” It’s the study of the properties of shapes that, like a child’s squishy toy, survive stretching and bending but not cutting or gluing."
+        },
+        {
+          "type": "paragraph",
+          "text": "Poincaré needed a way to tell shapes apart for a variety of topics he was working on, such as celestial mechanics. To do so, he invented a test. If he could lay down a loop and pull it tight into a point without it catching on edges or holes, then, regardless of its original form, that shape could be squished into a sphere (in other words, the two were topologically equivalent). In 1904 Poincaré asked whether that test alone was enough to recognize a sphere. Later mathematicians extended his question to every dimension and to stricter standards of what counts as the same shape."
+        },
+        {
+          "type": "paragraph",
+          "text": "Does Poincaré’s test work? The answer is yes and no, depending on the dimension and the standard, but one case remained undecided for decades. It became a famous, difficult and oft-attempted problem. On December 4 OpenAI posted a set of papers claiming that for this last unknown case, the test fails spectacularly for a surprising reason: an infinite number of exotic spheres live in this space, something never seen before. Anthropic mathematician Levent Alpöge quickly followed the announcement with his own construction of an exotic “4-sphere.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "A quick note: The surface of an ordinary three-dimensional ball is called a 2-sphere because the surface itself has two dimensions. The same terminology holds for any number of dimensions, so the surface of a four-dimensional ball is called a “3-sphere.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "The stunning results shocked mathematicians. “It’s the end of an era,” says University of California, Berkeley, mathematician Ian Agol. “This is the biggest open question in topology, one could argue, at least in low-dimensional topology.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Poincaré raised the question in the final supplement to “Analysis Situs,” his field-defining 1895 paper on topology. The problem is easier to visualize for the 2-sphere, the surface of an ordinary beach ball. Lay a loop on the surface of the ball, then pull it tight. Can it slip around the ball without catching on anything to close into a point? The answer is always “yes.” But for a doughnut shape, the answer is “not always.” One can lay a loop in a ring around the doughnut that, when pulled tight, gets stuck. In Poincaré’s time, it was already known that the 2-sphere was the only finite surface without edges where in which every loop would tighten into a point, taking care of the lower dimensions."
+        },
+        {
+          "type": "paragraph",
+          "text": "Poincaré wanted to know whether the same was true one dimension up. If every loop inside some finite, smooth three-dimensional shape could be pulled to a point, would that shape be equivalent to a 3-sphere? He couldn’t answer the question, and it was later included in the Clay Mathematics Institute’s list of Millennium Prize Problems, each of which comes with a $1-million prize."
+        },
+        {
+          "type": "paragraph",
+          "text": "In higher dimensions, shrinking loops isn’t enough. A new test was developed that places spheres of every dimension on the surface of the shape, which must all shrink to a point. So, for instance, inside a 4-sphere, loops must tighten to a point, as they must do for 2-spheres and 3-spheres."
+        },
+        {
+          "type": "paragraph",
+          "text": "But the question of whether a shape is equivalent to a sphere can mean two things. Under the looser standard, two shapes are the same if one can be stretched and bent into the other, with creases allowed—a definition that comes with a huge downside. Under this definition, two shapes that are equivalent can carry different solutions to equations, even though no amount of stretching tells them apart. But under a stricter “smooth” standard, the match can’t be creased or kinked. Now solutions in one shape match those in another."
+        },
+        {
+          "type": "paragraph",
+          "text": "With these standards in place, Poincaré’s conjecture in many different dimensions was settled over the next few decades."
+        },
+        {
+          "type": "paragraph",
+          "text": "In 1956 Princeton University mathematician John Milnor discovered multiple seven-dimensional spheres. These extra spheres are called “exotic” and are smooth, but they can’t be matched between themselves without introducing a kink. The looser standard of Poincaré’s test doesn’t see them as separate spheres, so they pass with flying colors. But the stricter smooth version of the conjecture does, so they fail. Milnor won the Fields Medal in 1962 for this work."
+        },
+        {
+          "type": "paragraph",
+          "text": "The finding opened up, for the first time, the possibility that the smooth version of Poincaré’s conjecture can fail, which it does for dimensions with exotic spheres. But work by numerous mathematicians showed that the looser stretch-and-bend version of the conjecture would still hold in these dimensions. Several of these mathematicians earned Fields Medals for their work."
+        },
+        {
+          "type": "paragraph",
+          "text": "By 1961 the conjecture was completely settled for five dimensions and higher; the looser conjecture for the case of four dimensions was settled 11 years later. Then, in 2003, the reclusive Russian mathematician Grigori Perelman proved Poincaré’s original conjecture worked for 3-spheres. Perelman declined both a Fields Medal in 2006 and Clay’s $1-million Millennium Prize in 2010 and instead retreated from public view."
+        },
+        {
+          "type": "paragraph",
+          "text": "But there was still one case left standing: the smooth form of the conjecture for 4-spheres. No one even knew if exotic spheres existed in four dimensions (although there were many unsuccessful attempts to construct one)."
+        },
+        {
+          "type": "paragraph",
+          "text": "A few days before December 4 Agol got wind of a rumor that one of the big artificial intelligence companies had confirmed Poincaré’s conjecture was true for the 4-sphere. That would imply that there were no exotic 4-spheres. As sometimes happens with rumors, it was wrong. Not realizing his intel was muddled, Agol immediately began sharing it. “I told my adviser [Fields Medal winner Michael Freedman] because he’s the world's expert on the four-dimensional Poincaré conjecture,” Agol says. “And I told a few other people.” He went on to spread the news in an e-mail to a colleague, who, it turned out, had just seen an official announcement from OpenAI and e-mailed him back. “I was immediately surprised because it was contradictory to the rumors,” Agol says."
+        },
+        {
+          "type": "paragraph",
+          "text": "OpenAI had posted six manuscripts, one of which showed a construction for an exotic 4-sphere, the first known, which would mean the smooth conjecture must fail in four dimensions. But in another manuscript, the work went further, claiming there wasn’t just one but infinitely many 4-spheres—a conclusion few, if anyone, had imagined."
+        },
+        {
+          "type": "paragraph",
+          "text": "The original rumor turned out to be a garbled version of Alpöge’s own computer-checked disproof of the conjecture, and that same Friday he sent Agol the code."
+        },
+        {
+          "type": "paragraph",
+          "text": "Andrew Sutherland, a mathematician at the Massachusetts Institute of Technology, independently rebuilt and checked OpenAI’s and Anthropic’s single exotic 4-spheres, and both passed muster. So Poincaré’s conjecture has been independently confirmed to fail there. But as of this writing, the infinite family has not been fully checked."
+        },
+        {
+          "type": "paragraph",
+          "text": "As mathematicians have continued to process the proofs, they’ve come across new, fascinating finds."
+        },
+        {
+          "type": "paragraph",
+          "text": "A decisive tool in one of the OpenAI papers originated in physics. In the 1990s physicists devised topological tools to study a set of equations that are relatives of the magnetic monopole (hypothetical particles that have only one pole, either north or south). “People didn’t realize that they might distinguish the 4-sphere, which is what AI has discovered,” Agol says. “So that’s pretty surprising to us.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Another perk lay buried in the code that Agol only learned of days after it was posted. To certify that the new shape was a sphere by the looser stretch-and-bend standard, OpenAI’s proof had to lean on a complicated 1982 theorem from Freedman that some mathematicians had reservations about. But because the AI model also didn’t trust the theorem, it checked the pieces it needed using Lean, a mathematical algorithm that checks the logic of proofs. The results mean that those pieces of Freedman’s theorem must also be true. “It’s quite nice to have that formalized,” Agol says."
+        },
+        {
+          "type": "paragraph",
+          "text": "And the way that OpenAI’s algorithm combines spheres shows how the infinitude arises."
+        },
+        {
+          "type": "paragraph",
+          "text": "Take, for instance, the 7-spheres that Milnor found, which number 28 in all. “You cut out a ball from one, you cut out a ball from the other, and then you glue them together,” Agol says, and the result is a plain 7-sphere. In other words, the process cancels out, and you don’t generate new spheres. But for 4-spheres, OpenAI claims that this process never cancels out. You can keep constructing new spheres forever."
+        },
+        {
+          "type": "paragraph",
+          "text": "And Agol is particularly charmed to learn that one of the manuscripts has computed an exact constant, a type of invariant that records how positively curved a shape can be fashioned. For the ordinary 4-sphere, it is positive. For one of the new spheres, however, it is negative, which means no geometry can make that sphere positively curved all over the way that a round sphere is. “I appreciate theorems like that,” he says, “where you get some kind of sharp constant, and there has to be some reason for that.” The construction makes the reason visible, he adds, “so that seemed kind of beautiful to me.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mathematicians are still mining this one proof, which is opening a new squishy sphere of ideas. But in the meantime, Anthropic’s Alpöge has already announced another trove of proofs."
+        }
+      ],
+      "block_count": 25,
+      "paragraph_count": 25,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-11/04_scientific-american_2026-12-10_last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-spheres.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-11/04_scientific-american_2026-12-10_last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-spheres.json"
+    },
+    {
+      "title": "Earth's Biggest Migration Happens in the Ocean's Twilight Zone. But These Vertical Movements of Plankton, Shrimp and Fish Are in Peril, With the Whole Ecosystem at Stake",
+      "author": "Manuela Callari",
+      "published": "2026-12-10",
+      "source": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/science-nature/earths-biggest-migration-happens-in-the-oceans-twilight-zone-but-these-vertical-movements-of-plankton-shrimp-and-fish-are-in-peril-with-the-whole-ecosystem-at-stake-180989983/",
+      "word_count": 1311,
+      "body_markdown": "Fabio Campanella is fond of a fish with headlights. Called Diaphus, this tiny lanternfish is dotted with rows of luminous organs—and, in many species, larger structures near its eyes resemble miniature torches. In the ocean’s twilight zone, where sunlight barely penetrates, these built-in lamps can help the fish communicate, find food and avoid becoming someone else’s dinner.\n\nThis vast, dimly lit world of Diaphus, between roughly 700 and 3,000 feet deep, is also called the mesopelagic zone. Diverse creatures—such as tube-like bristlemouth fish and transparent krill—spend their days here to hide from predators, then ascend toward the surface at night to feed before retreating into the darkness at dawn. Their vertical movements, which happen worldwide, are considered the largest synchronous migration on Earth, measured by the total number of animals.\n\nThe twilight zone hosts between 2 billion and 16 billion tons of animal biomass, offering food for tuna, swordfish, mammals and seabirds. Its migratory creatures help transport carbon from the ocean’s surface to its floor, where some of it gets stored, isolated from the atmosphere, for decades or longer.\n\n“The mesopelagic community is of fundamental importance for both carbon storage and sustaining the entire food web,” says Campanella, a marine biologist at the Italian National Research Council (CNR). “Without it, the whole ecosystem would collapse.”\n\nMuch of this hidden world depends on movements in the water above it. Ocean currents and swirling eddies draw nutrient-rich water toward the surface, where microscopic algae use it to photosynthesize, pulling carbon from the atmosphere and storing it in their bodies. The resulting algal blooms nourish zooplankton, which in turn feed fish and other predators. Migrating mesopelagic species consume this food and carry some of its carbon downward, releasing it through respiration and excretion.\n\nBut the conditions sustaining this delicate balance are changing, putting the twilight zone’s creatures—and their role in the carbon cycle, which regulates the Earth’s temperature and climate—at risk. This past summer, Campanella led a research expedition to the western Mediterranean to survey mesopelagic migrators amid shifting environmental conditions.\n\nWith climate change, these animals that connect the ocean’s surface to its depths may find their daily vertical journeys increasingly difficult. The problem, explains Amy Maas, a comparative ecophysiologist at the Bermuda Institute of Ocean Sciences at Arizona State University, is that their dark refuge is becoming less hospitable.\n\nAs the ocean warms, its upper waters become more clearly separated from the colder, denser layers below. This process, called stratification, can restrict the natural mixing that replenishes oxygen in the deep.\n\nFor creatures that migrate hundreds to thousands of feet every day, this creates a physiological trap. They still need to descend far enough to escape predators, but deeper waters may no longer contain enough oxygen to sustain them. A 2025 study of the California Current along the western shore of North America projected that, under a high-emissions scenario, the vertical extent of habitable mesopelagic waters could shrink by nearly 40 percent by the end of the century—largely because oxygen-poor waters are expected to extend upward.\n\nAs these zones expand or intensify, some species that have spent thousands of years adapting to oxygen-poor environments may gain habitat, while less tolerant species are pushed out. “The result isn’t necessarily the disappearance of every migrating animal, but a reshuffling of entire communities,” Maas says.\n\nWarmer conditions can favor smaller species. Higher temperatures generally speed up metabolism and development in cold-blooded animals, meaning many creatures mature more quickly and reach a smaller size. And the stratification of ocean layers can limit the upward movement of nutrients that supports marine food webs. This, too, could give tinier organisms an advantage, because they generally require fewer resources to survive. Larger, slow-growing species may shift toward higher latitudes as smaller creatures become more prevalent.\n\n“It’s like the expansion of deserts,” Maas says, “except for it’s not a desert. It’s just a place with lots of small things.”\n\nIf smaller species replace larger vertical migrators, less carbon may be carried into the deepest waters. Smaller creatures store less carbon in their bodies, and their excrement, which sends carbon sinking to the ocean floor, is smaller, too, leading to less carbon storage in the depths. What’s more, “if you’re a big honking two-centimeter zooplankton,” Maas explains, “you have to travel very deep to be invisible [to predators],” while a tinier creature may need to descend only a short distance to escape. Those shorter migrations transport carbon to shallower areas, where it is more likely to be recycled back into the food web rather than stored for long periods.\n\nDespite their global importance—and their precarious future—vertical migrations are hard for scientists to measure. But if researchers hope to understand how these communities are shifting and what those changes mean for the future, they need to know which creatures inhabit the twilight zone, where they gather and how far they travel.\n\nCampanella’s summer expedition, called Meso-Med, was meant to do just that. He and his team climbed aboard Gaia Blu, a CNR research vessel, to study the zone between Italy’s Sardinia and Spain’s Balearic Islands. There, two water masses converge along the North Balearic Front in a shifting boundary, creating the nutrient-dense, upward-moving water that supports mesopelagic migrators. They collected data on the species, size and age of twilight zone animals, hoping to map how the environment influences their distribution.\n\nWhen I visited the ship’s laboratory, Campanella was observing brightly colored bands that stretched across the monitors of a multifrequency echosounder. The instrument sends pulses of sound through the water and records the echoes that bounce back from the creatures below. The time it takes for an echo to return reveals an animal’s depth. The strength of the signal offers clues about the abundance and characteristics of the organisms scattering the sound. Fish with gas-filled swim bladders, for example, can produce particularly strong echoes, while crustaceans reflect sound differently. Using several acoustic frequencies helps researchers distinguish broad groups of animals. Over the course of the night, the colored bands move across the screens, tracing the rise and fall of the migrating community.\n\nBut the echosounder cannot reliably identify every species. To get a clearer picture, researchers are combining acoustic observations with biological samples and molecular techniques. Andrea Miccoli, a marine ecologist at CNR who participated in the research campaign, is studying environmental DNA, the genetic traces organisms leave behind in seawater and sediments. “It’s very, very powerful,” he says, because it allows scientists to investigate which organisms have recently inhabited an area “without having to physically catch them.” By comparing these molecular clues with animals collected in nets, researchers hope to identify species that might otherwise escape detection.\n\nThe research marks the first survey of its kind around the North Balearic Front, taking an inventory that “will give us a baseline to understand how the underwater ecosystem will change in five or ten years,” says Federico Calì, a marine biologist at CNR Ancona onboard Gaia Blu. “It could also help us predict how rapidly changing sea conditions due to the climate crisis might impact this ecosystem.”\n\nScientists also hope to reveal how much carbon gets transported throughout those moving layers of life in the future. To do so, they need to gather measurements of how much oxygen the animals consume; how much carbon they release through respiration and waste; and how these processes change with depth, temperature and oxygen availability. A 2026 scientific review, of which Maas is a co-author, found that researchers have calculated and modeled the active carbon transport performed by migrating species, but direct measurements of the flux remain elusive.\n\nFor Miccoli, understanding how species are affected by the environment they live in is a prerequisite for protecting them. Studying the ecosystem, he explains, “isn’t simply about describing what is down there.” It’s about identifying which habitats and species may need protection or more careful management in a changing world.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Fabio Campanella is fond of a fish with headlights. Called Diaphus, this tiny lanternfish is dotted with rows of luminous organs—and, in many species, larger structures near its eyes resemble miniature torches. In the ocean’s twilight zone, where sunlight barely penetrates, these built-in lamps can help the fish communicate, find food and avoid becoming someone else’s dinner."
+        },
+        {
+          "type": "paragraph",
+          "text": "This vast, dimly lit world of Diaphus, between roughly 700 and 3,000 feet deep, is also called the mesopelagic zone. Diverse creatures—such as tube-like bristlemouth fish and transparent krill—spend their days here to hide from predators, then ascend toward the surface at night to feed before retreating into the darkness at dawn. Their vertical movements, which happen worldwide, are considered the largest synchronous migration on Earth, measured by the total number of animals."
+        },
+        {
+          "type": "paragraph",
+          "text": "The twilight zone hosts between 2 billion and 16 billion tons of animal biomass, offering food for tuna, swordfish, mammals and seabirds. Its migratory creatures help transport carbon from the ocean’s surface to its floor, where some of it gets stored, isolated from the atmosphere, for decades or longer."
+        },
+        {
+          "type": "paragraph",
+          "text": "“The mesopelagic community is of fundamental importance for both carbon storage and sustaining the entire food web,” says Campanella, a marine biologist at the Italian National Research Council (CNR). “Without it, the whole ecosystem would collapse.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Much of this hidden world depends on movements in the water above it. Ocean currents and swirling eddies draw nutrient-rich water toward the surface, where microscopic algae use it to photosynthesize, pulling carbon from the atmosphere and storing it in their bodies. The resulting algal blooms nourish zooplankton, which in turn feed fish and other predators. Migrating mesopelagic species consume this food and carry some of its carbon downward, releasing it through respiration and excretion."
+        },
+        {
+          "type": "paragraph",
+          "text": "But the conditions sustaining this delicate balance are changing, putting the twilight zone’s creatures—and their role in the carbon cycle, which regulates the Earth’s temperature and climate—at risk. This past summer, Campanella led a research expedition to the western Mediterranean to survey mesopelagic migrators amid shifting environmental conditions."
+        },
+        {
+          "type": "paragraph",
+          "text": "With climate change, these animals that connect the ocean’s surface to its depths may find their daily vertical journeys increasingly difficult. The problem, explains Amy Maas, a comparative ecophysiologist at the Bermuda Institute of Ocean Sciences at Arizona State University, is that their dark refuge is becoming less hospitable."
+        },
+        {
+          "type": "paragraph",
+          "text": "As the ocean warms, its upper waters become more clearly separated from the colder, denser layers below. This process, called stratification, can restrict the natural mixing that replenishes oxygen in the deep."
+        },
+        {
+          "type": "paragraph",
+          "text": "For creatures that migrate hundreds to thousands of feet every day, this creates a physiological trap. They still need to descend far enough to escape predators, but deeper waters may no longer contain enough oxygen to sustain them. A 2025 study of the California Current along the western shore of North America projected that, under a high-emissions scenario, the vertical extent of habitable mesopelagic waters could shrink by nearly 40 percent by the end of the century—largely because oxygen-poor waters are expected to extend upward."
+        },
+        {
+          "type": "paragraph",
+          "text": "As these zones expand or intensify, some species that have spent thousands of years adapting to oxygen-poor environments may gain habitat, while less tolerant species are pushed out. “The result isn’t necessarily the disappearance of every migrating animal, but a reshuffling of entire communities,” Maas says."
+        },
+        {
+          "type": "paragraph",
+          "text": "Warmer conditions can favor smaller species. Higher temperatures generally speed up metabolism and development in cold-blooded animals, meaning many creatures mature more quickly and reach a smaller size. And the stratification of ocean layers can limit the upward movement of nutrients that supports marine food webs. This, too, could give tinier organisms an advantage, because they generally require fewer resources to survive. Larger, slow-growing species may shift toward higher latitudes as smaller creatures become more prevalent."
+        },
+        {
+          "type": "paragraph",
+          "text": "“It’s like the expansion of deserts,” Maas says, “except for it’s not a desert. It’s just a place with lots of small things.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "If smaller species replace larger vertical migrators, less carbon may be carried into the deepest waters. Smaller creatures store less carbon in their bodies, and their excrement, which sends carbon sinking to the ocean floor, is smaller, too, leading to less carbon storage in the depths. What’s more, “if you’re a big honking two-centimeter zooplankton,” Maas explains, “you have to travel very deep to be invisible [to predators],” while a tinier creature may need to descend only a short distance to escape. Those shorter migrations transport carbon to shallower areas, where it is more likely to be recycled back into the food web rather than stored for long periods."
+        },
+        {
+          "type": "paragraph",
+          "text": "Despite their global importance—and their precarious future—vertical migrations are hard for scientists to measure. But if researchers hope to understand how these communities are shifting and what those changes mean for the future, they need to know which creatures inhabit the twilight zone, where they gather and how far they travel."
+        },
+        {
+          "type": "paragraph",
+          "text": "Campanella’s summer expedition, called Meso-Med, was meant to do just that. He and his team climbed aboard Gaia Blu, a CNR research vessel, to study the zone between Italy’s Sardinia and Spain’s Balearic Islands. There, two water masses converge along the North Balearic Front in a shifting boundary, creating the nutrient-dense, upward-moving water that supports mesopelagic migrators. They collected data on the species, size and age of twilight zone animals, hoping to map how the environment influences their distribution."
+        },
+        {
+          "type": "paragraph",
+          "text": "When I visited the ship’s laboratory, Campanella was observing brightly colored bands that stretched across the monitors of a multifrequency echosounder. The instrument sends pulses of sound through the water and records the echoes that bounce back from the creatures below. The time it takes for an echo to return reveals an animal’s depth. The strength of the signal offers clues about the abundance and characteristics of the organisms scattering the sound. Fish with gas-filled swim bladders, for example, can produce particularly strong echoes, while crustaceans reflect sound differently. Using several acoustic frequencies helps researchers distinguish broad groups of animals. Over the course of the night, the colored bands move across the screens, tracing the rise and fall of the migrating community."
+        },
+        {
+          "type": "paragraph",
+          "text": "But the echosounder cannot reliably identify every species. To get a clearer picture, researchers are combining acoustic observations with biological samples and molecular techniques. Andrea Miccoli, a marine ecologist at CNR who participated in the research campaign, is studying environmental DNA, the genetic traces organisms leave behind in seawater and sediments. “It’s very, very powerful,” he says, because it allows scientists to investigate which organisms have recently inhabited an area “without having to physically catch them.” By comparing these molecular clues with animals collected in nets, researchers hope to identify species that might otherwise escape detection."
+        },
+        {
+          "type": "paragraph",
+          "text": "The research marks the first survey of its kind around the North Balearic Front, taking an inventory that “will give us a baseline to understand how the underwater ecosystem will change in five or ten years,” says Federico Calì, a marine biologist at CNR Ancona onboard Gaia Blu. “It could also help us predict how rapidly changing sea conditions due to the climate crisis might impact this ecosystem.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Scientists also hope to reveal how much carbon gets transported throughout those moving layers of life in the future. To do so, they need to gather measurements of how much oxygen the animals consume; how much carbon they release through respiration and waste; and how these processes change with depth, temperature and oxygen availability. A 2026 scientific review, of which Maas is a co-author, found that researchers have calculated and modeled the active carbon transport performed by migrating species, but direct measurements of the flux remain elusive."
+        },
+        {
+          "type": "paragraph",
+          "text": "For Miccoli, understanding how species are affected by the environment they live in is a prerequisite for protecting them. Studying the ecosystem, he explains, “isn’t simply about describing what is down there.” It’s about identifying which habitats and species may need protection or more careful management in a changing world."
+        }
+      ],
+      "block_count": 20,
+      "paragraph_count": 20,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-11/05_smithsonian-magazine_2026-12-10_earths-biggest-migration-happens-in-the-oceans-twilight-zone-but-these-vertical-movements-of-plankton-shrimp-and-fish-are-in-peril-with-the-whole-ecosystem-at-stake.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-11/05_smithsonian-magazine_2026-12-10_earths-biggest-migration-happens-in-the-oceans-twilight-zone-but-these-vertical-movements-of-plankton-shrimp-and-fish-are-in-peril-with-the-whole-ecosystem-at-stake.json"
+    }
+  ]
+}
