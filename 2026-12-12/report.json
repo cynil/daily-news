@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T04:12:07+08:00",
+  "requested": 5,
+  "selected": 5,
+  "sources": [
+    "MIT Technology Review",
+    "Nautilus",
+    "ProPublica",
+    "Wired",
+    "Yale Environment 360"
+  ],
+  "criteria": {
+    "requested_count": 5,
+    "full_text_only": true,
+    "exclude_paywalled_without_full_text": true,
+    "exclude_podcast_video_gallery_letters": true,
+    "exclude_sponsored_or_advertorial": true,
+    "reading_length": "英语母语者5-15分钟；按200-250词/分钟折算约1250-3000词",
+    "word_count_floor": 1250,
+    "word_count_ceiling": 3000,
+    "cross_day_dedup": true,
+    "dedup_scope": "GitHub daily-news 仓库 gh-pages 历史 + 本地历史；合计 137 个标题、137 个URL"
+  },
+  "selected_articles": [
+    {
+      "source": "MIT Technology Review",
+      "title": "I watched a humanoid robot clean my apartment. It felt like a taste of the future.",
+      "published": "2026-11-06",
+      "word_count": 1291,
+      "minutes_at_200_250wpm": "5.2-6.5",
+      "url": "https://www.technologyreview.com/2026/11/06/1148090/i-watched-a-humanoid-robot-clean-my-apartment-it-felt-like-a-taste-of-the-future/",
+      "file": "01_mit-technology-review_2026-11-06_i-watched-a-humanoid-robot-clean-my-apartment-it-felt-like-a-taste-of-the-future"
+    },
+    {
+      "source": "Nautilus",
+      "title": "Heat Can Kill. It Can Also Heal",
+      "published": "2026-11-28",
+      "word_count": 2894,
+      "minutes_at_200_250wpm": "11.6-14.5",
+      "url": "https://nautil.us/heat-can-kill-it-can-also-heal-1287047/",
+      "file": "02_nautilus_2026-11-28_heat-can-kill-it-can-also-heal"
+    },
+    {
+      "source": "ProPublica",
+      "title": "They Were Freed From ICE Detention. Then They Faced a Choice: Fight to Stay, or Leave?",
+      "published": "2026-12-11",
+      "word_count": 2236,
+      "minutes_at_200_250wpm": "8.9-11.2",
+      "url": "https://www.propublica.org/article/they-were-freed-from-ice-detention-then-they-faced-a-choice-fight-to-stay-or-leave",
+      "file": "03_propublica_2026-12-11_they-were-freed-from-ice-detention-then-they-faced-a-choice-fight-to-stay-or-leave"
+    },
+    {
+      "source": "Wired",
+      "title": "The UK Plans to Arm Police With £120 Million Worth of Weapons",
+      "published": "2026-12-09",
+      "word_count": 1755,
+      "minutes_at_200_250wpm": "7.0-8.8",
+      "url": "https://www.wired.com/story/the-uk-plans-to-arm-police-with-120-million-pounds-worth-of-weapons/",
+      "file": "04_wired_2026-12-09_the-uk-plans-to-arm-police-with-120-million-worth-of-weapons"
+    },
+    {
+      "source": "Yale Environment 360",
+      "title": "Why Fears Are Growing Over the Fate of a Key Atlantic Current",
+      "published": "2026-05-07",
+      "word_count": 2056,
+      "minutes_at_200_250wpm": "8.2-10.3",
+      "url": "https://e360.yale.edu/features/amoc-climate-change",
+      "file": "05_yale-environment-360_2026-05-07_why-fears-are-growing-over-the-fate-of-a-key-atlantic-current"
+    }
+  ],
+  "notes": [
+    "抓取时点为 2026-12-12T04:12:07+08:00（UTC+8）。",
+    "正文来自 MIT Technology Review、Nautilus、ProPublica、Wired、Yale Environment 360 的公开网页/EPUB 完整版，无付费墙截断。",
+    "未改写、未编造，仅清理转换空格、图注、相关阅读与页脚推广。",
+    "已剔除播客、视频、图集、读者来信、产品导购等非目标体裁。",
+    "共 5 篇正文，分别为 1291、2894、2236、1755、2056 词，按200-250词/分钟计约 5.2-6.5、11.6-14.5、8.9-11.2、7.0-8.8、8.2-10.3 分钟。",
+    "筛除记录：MIT Tech 的 OpenAI 首席科学家专访因 2026-12-08 已收录而判重；Quanta 两篇（508/536 词）、MIT Tech 的 IVF 报道（1124 词）及多篇 Wired 快讯（<1250 词）因篇幅不足 5 分钟未选；Aeon、Hakai 等长文（>3000 词）因超过 15 分钟未选；付费墙截断、播客、视频、图集与导购稿均未纳入。"
+  ],
+  "articles": [
+    {
+      "title": "I watched a humanoid robot clean my apartment. It felt like a taste of the future.",
+      "source": "MIT Technology Review",
+      "published": "2026-11-06",
+      "word_count": 1291,
+      "blocks": 15,
+      "url": "https://www.technologyreview.com/2026/11/06/1148090/i-watched-a-humanoid-robot-clean-my-apartment-it-felt-like-a-taste-of-the-future/"
+    },
+    {
+      "title": "Heat Can Kill. It Can Also Heal",
+      "source": "Nautilus",
+      "published": "2026-11-28",
+      "word_count": 2894,
+      "blocks": 32,
+      "url": "https://nautil.us/heat-can-kill-it-can-also-heal-1287047/"
+    },
+    {
+      "title": "They Were Freed From ICE Detention. Then They Faced a Choice: Fight to Stay, or Leave?",
+      "source": "ProPublica",
+      "published": "2026-12-11",
+      "word_count": 2236,
+      "blocks": 62,
+      "url": "https://www.propublica.org/article/they-were-freed-from-ice-detention-then-they-faced-a-choice-fight-to-stay-or-leave"
+    },
+    {
+      "title": "The UK Plans to Arm Police With £120 Million Worth of Weapons",
+      "source": "Wired",
+      "published": "2026-12-09",
+      "word_count": 1755,
+      "blocks": 28,
+      "url": "https://www.wired.com/story/the-uk-plans-to-arm-police-with-120-million-pounds-worth-of-weapons/"
+    },
+    {
+      "title": "Why Fears Are Growing Over the Fate of a Key Atlantic Current",
+      "source": "Yale Environment 360",
+      "published": "2026-05-07",
+      "word_count": 2056,
+      "blocks": 28,
+      "url": "https://e360.yale.edu/features/amoc-climate-change"
+    }
+  ]
+}

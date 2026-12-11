@@ -1,0 +1,750 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T04:12:07+08:00",
+  "count": 5,
+  "articles": [
+    {
+      "title": "I watched a humanoid robot clean my apartment. It felt like a taste of the future.",
+      "author": "Grace Huckins",
+      "published": "2026-11-06",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/11/06/1148090/i-watched-a-humanoid-robot-clean-my-apartment-it-felt-like-a-taste-of-the-future/",
+      "word_count": 1291,
+      "body_markdown": "I’m not the sort of person who typically pays for a house cleaner. I’m too frugal, and I kind of enjoy putting on a podcast and going to town on my tub with a Magic Eraser. But when I saw an X post about a new humanoid-robot cleaning service in San Francisco, I immediately signed up for the waitlist. I wanted my apartment to feel like The Jetsons, even if just for an hour.\n\nI was also motivated by journalistic interest. In order to ensure an authentic experience, I didn’t tell Tau Robotics, the startup behind the X post, that I was a journalist—though I did use my real name, so it’s possible someone looked me up. Tau’s long-term goal is to make autonomous cleaning robots a reality, but they’re not quite there yet: For now, the robots are piloted remotely by humans, who watch what’s going on via cameras mounted in the robots’ heads and wrists. As the robots clean, they collect data that Tau will use to train up their more independent descendants. Every counter successfully wiped and T-shirt successfully folded will help the models that power the robots learn to do better on the next go-round.\n\nBecause this data is so valuable to Tau, the company charges less for cleaning than one might expect for such a cutting-edge product. At the time I booked, Tau was offering $30 for an hourlong cleaning with a single robot; now the charge is $60 per weekly cleaning with two robots, or $100 for a one-time visit. But even at the cheaper rate of $30 per hour, Tau’s robots aren’t a great bargain. They are thorough but slow, so if you, like me, are tempted to stand around watching them for their entire visit, it would probably be a better use of your time to just take care of the cleaning yourself.\n\nBut the robots are physically capable of cleaning, and they’re undeniably cute. Tau has armed each four-and-a-half-foot-tall robot with a 3D-printed “head” with antennae that allow it to communicate with Tau’s headquarters, as well as two 3D-printed claw “hands” (the more humanlike alternatives apparently aren’t durable enough, and claws do surprisingly well for most cleaning tasks). Mine was wearing a Tau Robotics shirt, and grippy socks so that it didn’t scratch hardwood floors.\n\nWith all the human support they need, the robots are closer to radio-controlled cars than Waymos. Many tasks, such as making the bed and folding laundry, require what’s called kinematic guidance: The human pilot performs the necessary motions, and sensors transmit those movements to the robot, which copies them. These kinematically guided tasks produce especially valuable training data. Tau’s AI models might not have solved laundry folding yet, but learning from the examples of robots that have completed the task in the real world is how they’ll get there.\n\nBut according to Tau cofounder Cornelia Weinzierl, to whom I came clean as a journalist a few weeks after the cleaning, the robot can already complete some other tasks—such as vacuuming and mopping—without any human help. If Tau succeeds in using all the data it is collecting to train truly autonomous cleaning robots, they could even become San Francisco’s newest tech tourist attraction as Waymos become more commonplace countrywide.\n\nThe cleaning robot that came to my building last month was already a bit of a spectacle. It arrived in a blue minivan, out of which it was helped by Weinzierl and another Tau employee. That’s when the robot encountered its first obstacle: the eight stairs leading up to the building’s front door. I’d come down to greet Weinzierl and the robot, so I had a front-row seat to its struggles with my steps. It climbed as if it were drunk. Each successful step was as likely as not to be followed by a stumbling backward stagger that erased all its progress—though, impressively, it never entirely lost its footing.\n\nWhen I later discussed my experience with Weinzierl, she explained that the robot sometimes walks strangely because it is operated remotely from Tau’s headquarters, and the short signal transmission delay can affect its coordination. “The amount of work and time that we spend just optimizing, for example, timings and connectivity is crazy,” she said.\n\nInside, the carpeted staircase leading up to my apartment defeated the robot entirely, and Weinzierl had to lug it up the last few steps. This, it turned out, was not typical. As the robot cleaned, it repeatedly stalled out, something Weinzierl attributed to it overheating in the unseasonably hot weather—until she heard from one of her colleagues that the heat had shut down not the robot but the equipment that its human controller was using to watch its progress through my apartment. Without remote assistance, the robot couldn’t clean, and so it, and Weinzierl, departed before my booked hour was up. (Back in September, Weinzierl or another Tau representative remained with the robot throughout its visit, but she says that’s no longer necessary.)\n\nYou can’t fault Tau on customer service, though. Weinzierl quickly emailed me to apologize, comp the visit, and offer me another on the house (minus whatever price I assign to my data privacy)—and that was all before I told her I was a journalist. I scheduled the next cleaning for about a month later, after a couple of trips out of town, and it went much more smoothly—the robot got up my stairs without much assistance, though still with the drunken stagger.\n\nIn the hour it was there, it did a creditable job of cleaning my kitchen (though it didn’t brave the stove) and even saved me my most dreaded cleaning task, the toilet. That was its most impressive performance: Three times the head fell off its toilet cleaning wand, and three times it managed to reattach it by poking around with the handle until it made contact at just the right angle.\n\nThe robot is still rough around the edges, which is to be expected for a product in beta. It repeatedly left my taps dripping, it knocked over a (closed) bottle of olive oil, and it couldn’t manage to right an air purifier that it had toppled. But I easily forgave all those missteps because of how charming it was. As I watched it wipe down my countertops, I felt the same fond gratitude that I feel when a Waymo delivers me safely home after a night out.\n\nStill, it’s not all slapstick and whimsy. If Tau Robotics or its competitors succeeds in training robots to clean autonomously and inexpensively, people could lose their livelihoods, and the United States is a long way away from implementing policies to take care of those left unemployed by AI.\n\nBut Weinzierl maintains that someday turning over cleaning work to robots could make a lot of sense. “Cleaning is not a job that a lot of people really actively want to be doing—there’s high turnover, there’s a high risk of injury,” she said when we spoke after the cleanings. “We need people, and we don’t have them, and no one wants to do it.” She said that the company is also starting to consider someday deploying the robots for other dangerous or physically challenging jobs, such as mold remediation and home health care.\n\nTau Robotics still has a long way to go: The amount of data needed to train robots to do the varied and complicated tasks of apartment cleaning is probably enormous, and the company has completed only a couple hundred cleanings so far. But it’s remarkable that there are now humanoid robots able to clean your toilets and mop your floors, even if they need quite a bit of human help to do so. The Jetsons no longer feels quite so far away.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "I’m not the sort of person who typically pays for a house cleaner. I’m too frugal, and I kind of enjoy putting on a podcast and going to town on my tub with a Magic Eraser. But when I saw an X post about a new humanoid-robot cleaning service in San Francisco, I immediately signed up for the waitlist. I wanted my apartment to feel like The Jetsons, even if just for an hour."
+        },
+        {
+          "type": "paragraph",
+          "text": "I was also motivated by journalistic interest. In order to ensure an authentic experience, I didn’t tell Tau Robotics, the startup behind the X post, that I was a journalist—though I did use my real name, so it’s possible someone looked me up. Tau’s long-term goal is to make autonomous cleaning robots a reality, but they’re not quite there yet: For now, the robots are piloted remotely by humans, who watch what’s going on via cameras mounted in the robots’ heads and wrists. As the robots clean, they collect data that Tau will use to train up their more independent descendants. Every counter successfully wiped and T-shirt successfully folded will help the models that power the robots learn to do better on the next go-round."
+        },
+        {
+          "type": "paragraph",
+          "text": "Because this data is so valuable to Tau, the company charges less for cleaning than one might expect for such a cutting-edge product. At the time I booked, Tau was offering $30 for an hourlong cleaning with a single robot; now the charge is $60 per weekly cleaning with two robots, or $100 for a one-time visit. But even at the cheaper rate of $30 per hour, Tau’s robots aren’t a great bargain. They are thorough but slow, so if you, like me, are tempted to stand around watching them for their entire visit, it would probably be a better use of your time to just take care of the cleaning yourself."
+        },
+        {
+          "type": "paragraph",
+          "text": "But the robots are physically capable of cleaning, and they’re undeniably cute. Tau has armed each four-and-a-half-foot-tall robot with a 3D-printed “head” with antennae that allow it to communicate with Tau’s headquarters, as well as two 3D-printed claw “hands” (the more humanlike alternatives apparently aren’t durable enough, and claws do surprisingly well for most cleaning tasks). Mine was wearing a Tau Robotics shirt, and grippy socks so that it didn’t scratch hardwood floors."
+        },
+        {
+          "type": "paragraph",
+          "text": "With all the human support they need, the robots are closer to radio-controlled cars than Waymos. Many tasks, such as making the bed and folding laundry, require what’s called kinematic guidance: The human pilot performs the necessary motions, and sensors transmit those movements to the robot, which copies them. These kinematically guided tasks produce especially valuable training data. Tau’s AI models might not have solved laundry folding yet, but learning from the examples of robots that have completed the task in the real world is how they’ll get there."
+        },
+        {
+          "type": "paragraph",
+          "text": "But according to Tau cofounder Cornelia Weinzierl, to whom I came clean as a journalist a few weeks after the cleaning, the robot can already complete some other tasks—such as vacuuming and mopping—without any human help. If Tau succeeds in using all the data it is collecting to train truly autonomous cleaning robots, they could even become San Francisco’s newest tech tourist attraction as Waymos become more commonplace countrywide."
+        },
+        {
+          "type": "paragraph",
+          "text": "The cleaning robot that came to my building last month was already a bit of a spectacle. It arrived in a blue minivan, out of which it was helped by Weinzierl and another Tau employee. That’s when the robot encountered its first obstacle: the eight stairs leading up to the building’s front door. I’d come down to greet Weinzierl and the robot, so I had a front-row seat to its struggles with my steps. It climbed as if it were drunk. Each successful step was as likely as not to be followed by a stumbling backward stagger that erased all its progress—though, impressively, it never entirely lost its footing."
+        },
+        {
+          "type": "paragraph",
+          "text": "When I later discussed my experience with Weinzierl, she explained that the robot sometimes walks strangely because it is operated remotely from Tau’s headquarters, and the short signal transmission delay can affect its coordination. “The amount of work and time that we spend just optimizing, for example, timings and connectivity is crazy,” she said."
+        },
+        {
+          "type": "paragraph",
+          "text": "Inside, the carpeted staircase leading up to my apartment defeated the robot entirely, and Weinzierl had to lug it up the last few steps. This, it turned out, was not typical. As the robot cleaned, it repeatedly stalled out, something Weinzierl attributed to it overheating in the unseasonably hot weather—until she heard from one of her colleagues that the heat had shut down not the robot but the equipment that its human controller was using to watch its progress through my apartment. Without remote assistance, the robot couldn’t clean, and so it, and Weinzierl, departed before my booked hour was up. (Back in September, Weinzierl or another Tau representative remained with the robot throughout its visit, but she says that’s no longer necessary.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "You can’t fault Tau on customer service, though. Weinzierl quickly emailed me to apologize, comp the visit, and offer me another on the house (minus whatever price I assign to my data privacy)—and that was all before I told her I was a journalist. I scheduled the next cleaning for about a month later, after a couple of trips out of town, and it went much more smoothly—the robot got up my stairs without much assistance, though still with the drunken stagger."
+        },
+        {
+          "type": "paragraph",
+          "text": "In the hour it was there, it did a creditable job of cleaning my kitchen (though it didn’t brave the stove) and even saved me my most dreaded cleaning task, the toilet. That was its most impressive performance: Three times the head fell off its toilet cleaning wand, and three times it managed to reattach it by poking around with the handle until it made contact at just the right angle."
+        },
+        {
+          "type": "paragraph",
+          "text": "The robot is still rough around the edges, which is to be expected for a product in beta. It repeatedly left my taps dripping, it knocked over a (closed) bottle of olive oil, and it couldn’t manage to right an air purifier that it had toppled. But I easily forgave all those missteps because of how charming it was. As I watched it wipe down my countertops, I felt the same fond gratitude that I feel when a Waymo delivers me safely home after a night out."
+        },
+        {
+          "type": "paragraph",
+          "text": "Still, it’s not all slapstick and whimsy. If Tau Robotics or its competitors succeeds in training robots to clean autonomously and inexpensively, people could lose their livelihoods, and the United States is a long way away from implementing policies to take care of those left unemployed by AI."
+        },
+        {
+          "type": "paragraph",
+          "text": "But Weinzierl maintains that someday turning over cleaning work to robots could make a lot of sense. “Cleaning is not a job that a lot of people really actively want to be doing—there’s high turnover, there’s a high risk of injury,” she said when we spoke after the cleanings. “We need people, and we don’t have them, and no one wants to do it.” She said that the company is also starting to consider someday deploying the robots for other dangerous or physically challenging jobs, such as mold remediation and home health care."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tau Robotics still has a long way to go: The amount of data needed to train robots to do the varied and complicated tasks of apartment cleaning is probably enormous, and the company has completed only a couple hundred cleanings so far. But it’s remarkable that there are now humanoid robots able to clean your toilets and mop your floors, even if they need quite a bit of human help to do so. The Jetsons no longer feels quite so far away."
+        }
+      ],
+      "block_count": 15,
+      "paragraph_count": 15,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-12/01_mit-technology-review_2026-11-06_i-watched-a-humanoid-robot-clean-my-apartment-it-felt-like-a-taste-of-the-future.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-12/01_mit-technology-review_2026-11-06_i-watched-a-humanoid-robot-clean-my-apartment-it-felt-like-a-taste-of-the-future.json"
+    },
+    {
+      "title": "Heat Can Kill. It Can Also Heal",
+      "author": "Lina Zeldovich",
+      "published": "2026-11-28",
+      "source": "Nautilus",
+      "url": "https://nautil.us/heat-can-kill-it-can-also-heal-1287047/",
+      "word_count": 2894,
+      "body_markdown": "Human beings don’t like heat. Particularly intense, extreme, prolonged heat. This year the European heat wave ruined vacations for thousands of travelers when temperatures exceeding 104 degrees Fahrenheit made it impossible to be outside. It also caused about 10,650 excess deaths over the course of one week in June, according to the World Health Organization. Before this summer, a 2024 paper published in the Journal of the American Medical Association estimated that the number of heat-related deaths in the United States more than doubled between 1999 and 2023—rising from 1,069 to 2,325.\n\nExternal heat kills by dehydration and heart overload. To cool down, the brain widens blood vessels near the skin, which forces the heart to beat faster. Heavy sweating drains the body of water and salt. Blood volume drops and so does blood pressure, starving organs of oxygen and causing the kidneys to shut down. The intestines can lose their own blood flow, which loosens the tight linkage between gut cells. Gut lining starts to leak harmful bacteria into the bloodstream, triggering systemic inflammation and shock. Overall, extreme heat kills more people than any other extreme weather events. Researchers in 2019 found that more people take their own lives during hot weather, too.\n\nHumans don’t like fevers, heat emanating from inside, either. Known by the technical term “hyperpyrexia,” fevers above 106.7 degrees F can kill you. At that temperature, you literally begin to cook. Cellular and structural proteins start to unfold, or in scientific terms, denature. Enzymes, proteins that drive chemical reactions in the body, also lose their shape. Cells can’t perform their normal metabolic activities, so they die en masse, leading to tissue breakdown and organ collapse. Whether external or internal, overheating a human body can be a dangerous endeavor.\n\nAnd yet, emerging research finds that periodically and strategically subjecting humans to intense, but controlled heat offers a plethora of benefits. In modern medical contexts, extreme hypothermia has been used and studied for more than 50 years to treat certain types of cancer. And researchers have studied gentler versions of hyperthermia for about a decade in the treatment of depression. Even more surprisingly, scientists recently found that systematic, temporary exposure to high heat may protect against Alzheimer’s disease, likely by altering the function of proteins involved in brain glucose metabolism. Milder sweltering of human bodies—by way of saunas or hot baths—results in cardiovascular and immune benefits; it also might reduce inflammation and maybe even contribute to longevity. Moreover, some experts believe that regular exposure to intense heat can help humans develop a better cooling ability, which on a rapidly warming planet would go a long way.\n\nAs a young cardiologist in Finland who loved running and skiing, Jari Laukkanen often enjoyed a post-exercise sauna. “I had always such good feeling after this session, combining exercise and sauna, and then I started to think whether it would be possible to study if there’s some real effect on your body, mind, and cardiovascular system.” Sauna is a staple of Finnish culture, so Laukkanen had easy access to study subjects. He has been studying the beneficial effects of sauna for more than 15 years and is currently writing a book on the subject.\n\nThe most obvious benefits of sauna are cardiovascular. As heat increases blood flow to the skin, the heart beats faster and blood vessels dilate—causing a drop in blood pressure. Other forms of periodic heat, whether infrared, sauna, or hot baths, seem to have similar healthful effects. Rebekah Lucas, a researcher at the University of Birmingham, who published a 2025 review of more than 50 papers on the effect of various heat therapies on cardiovascular function, found that the source of heat is almost agnostic to its benefits.\n\nBoth Lucas and Laukkanen found that regular heat immersion may also reduce arterial stiffness and improve the function of the inner linings of blood vessels, leading to lowered blood pressure over time—in part because increased body temperature mimics to some extent what happens during exercise. That’s not to say that sauna is a replacement for exercise, cautioned Laukkanen. “Sauna does not involve the same skeletal muscle activity or energy expenditure.”\n\nLaukkanen has also found that heat stimulates the immune system. In a study published in March, he measured immune responses in people after a 30-minute sauna session, and observed increased activity in leukocytes, the white blood cells that protect your body from infections. In another study, he found that regular sauna use reduced levels of C-reactive protein (CRP), a marker of systemic inflammation in the body. “These findings suggest that heat can influence immune system activity,” he said, “although this does not establish that sauna bathing directly lowers CRP or reverses inflammation.” It’s likely a complex interplay of various biological processes.\n\nBecause targeted heat can alter immune function and inflammation, anecdotal evidence points to a potential benefit of hyperthermia therapy combined with antibiotics to treat the symptoms of Lyme disease. Some private clinics and hospitals in the U.S. and abroad offer hyperthermia in the treatment of “chronic Lyme,” a controversial diagnosis in and of itself. Some Lyme disease sufferers report experiencing symptoms of the infection for years after their initial tick bites. While proponents of chronic Lyme hold that these lingering symptoms result from recalcitrant pockets of Borrelia burgdorferi, the bacterium that causes Lyme disease, more-mainstream scientists contend that these symptoms are caused by the inflammatory havoc wrought by the pathogen.\n\nEither way, the parents of Gregory Kotlyarsky heard of St. George Hospital in Bad Aibling, a city in southern Germany, in 2023 and decided that using hyperthermia could help their son, who they believed was suffering from chronic Lyme.\n\nKotlyarsky was first diagnosed with Lyme as a teenager in New York State, where he grew up. “I was bitten by a tick,” he recalled, but his symptoms weren’t terrible—a skin rash and headaches. A course of antibiotics seemed to help, and he forgot all about it. As a young man, he was healthy enough to serve in the National Guard for two years. He was thinking about going to college too.\n\nIt was during his National Guard training that Kotlyarsky’s symptoms came back, even though he was sure he wasn’t bitten again. “I was so paranoid about ticks that I always checked myself,” he said.\n\nGregory did another blood test, but while he waited for the results, he felt better, so he missed the message from his doctor’s office telling him he tested positive for Lyme again—and went without treatments for a while.\n\nEventually, his headaches returned, now accompanied by extreme anxieties. He left the National Guard. Blood work suggested he still had Lyme. When it became clear that antibiotics weren’t helping his symptoms, Kotlyarsky’s parents looked for alternatives—and found the German clinic through word of mouth and internet search. Both parents had engineering degrees, so the science made sense to them too. B. burgdorferi, like most organisms, is sensitive to heat. It starts to die at 104.9 degrees F, but to kill it entirely, it must be heated to 107.2 degrees F, the clinic’s doctors explained. “We go a little higher to 41.8 degrees C [107.2 degrees F], because the higher you go, the more aggressive the heat is on the biological level,” said Martin Rößner, the clinic’s chief physician. “We also combine it with antibiotics, and due to the heat, the responsiveness to the antibiotics is increased.”\n\nThe high temperature increases blood circulation, and also causes the breakdown of bacterial biofilms—microbial communities that clump together under normal conditions, making them harder to kill. To date, the clinic has treated 12,000 patients for chronic Lyme, according to its website. Assured that the procedure was done under intensive care unit-like conditions, the Kotlyarsky family felt it was worth trying. “I was mostly hoping that I would wake up and feel better right away,” Gregory Kotlyarsky said—even though doctors had told him he would likely notice the difference a few months later. He wasn’t scared of the dangerous temperatures to which he would be subjected for several hours. “I wasn’t afraid,” he said. “I just wanted to be treated and move on.”\n\nSo in January of 2024 he fell asleep, sedated, underneath an array of infrared lamps, hooked up to an IV that pumped antibiotics into his veins, envisioning waking up with the Lyme bacteria dying off inside him.\n\nOutside the contentious use of hyperthermia in Lyme treatment, researchers have shown that heat can offer mental health benefits. Charles Raison, professor of human ecology and psychiatry at the University of Wisconsin-Madison, reported in a 2016 paper treating patients with major depressive disorder using a milder form of hyperthermia, heating them only to only 101.3 degrees F during a single session that could run from less than an hour and a half to more than two hours. The study had two cohorts, subjects that actually received the hyperthermia treatment and a sham one, in which participants were heated only slightly, but they believed they were getting full exposure. Many participants in the hyperthermia group noticed the effects quickly. “A lot of people felt better, less depressed, within a day or two,” said Raison. Some felt better for two or three weeks. “And there were a couple of people that went into remission, meaning people who had failed antidepressants, who months later still felt better.”\n\nExactly how hyperthermia might alleviate depression is somewhat of a mystery, but Raison hypothesized that heat-sensitive nerves in our skin send messages to the brain’s mood-regulating circuits. “There are pathways from the skin to the brain that activate and go up into a serotonin area of the brain called the dorsal raphe nuclei,” he said, making the brain produce more serotonin, the “happiness hormone.”\n\nLaukkanen’s lab has also reported a surprising finding involving heat therapy and mental health. In 2017, Laukkanen published a study that found that men who used a sauna four to seven times a week had more than 60 percent lower incidence of Alzheimer’s disease over 20 years compared to those who used it only once a week. Three years later, a study done by different Finnish researchers on men and women suggested that regardless of sex, frequent sauna-goers enjoy a lower risk of dementia.\n\nMolecular biology supports the relationship between heat and dementia protection. Researchers studying Alzheimer’s at Washington University in St. Louis, Missouri, were surprised to learn that one of their participants, Doug Whitney, who carried a genetic mutation that predisposed him to developing Alzheimer’s in midlife, somehow dodged the bullet. Whitney was over 60 and had no symptoms, unlike most of his family members. The cause of that miracle may have been his unusual workplace. For decades, Whitney worked in the engine rooms of Navy ships, where temperatures can reach 122 degrees F. When researchers examined his blood, they found that he had extremely high levels of heat shock proteins—compounds that act like molecular chaperones to other proteins. They help proteins fold correctly and can even unfold misfolded ones. In Alzheimer’s, misfolded tau proteins underlie the disease, so researchers hypothesized that unusually high levels of heat shock proteins may have wielded a protective effect.\n\nDoctors at St. George Hospital stumbled upon treating Lyme disease with heat by accident. And that chance discovery occurred at the intersection of the more-established use of heat therapy in treating cancer and its more controversial use in infectious disease.\n\nIn the 1990s, the clinic developed an integrative cancer treatment approach, in which conventional cancer therapies were combined with hyperthermia. Tumors are typically hypoxic, or starved of oxygen, overcrowded by their own rapidly dividing cells, and also acidic, all of which makes them more vulnerable to heat. On the contrary, healthy cells, which receive more oxygen and a richer nutrient supply, are better equipped to withstand such stressors. The combo of chemotherapy and heat produced better results than conventional treatments alone, and patients flocked to the clinic from all over the world.\n\nThen in the early 2000s, the clinic had two patients with advanced breast cancer, one from the U.S. and one from Canada, who also suffered from recalcitrant Lyme disease. After undergoing hyperthermia for cancer, their Lyme symptoms disappeared, and their doctors took note.\n\nThe molecular dynamics underlying the potential benefit of heat may be similar between dementia and Lyme. Omar Morales, a doctor in Mexico who battled chronic Lyme and treated himself with hyperthermia, which he learned from the founders of the German hospital, explained that hyperthermia activates the heat shock proteins. “The heat causes the release of heat shock proteins that allow cells to mobilize,” Morales said, “and activate the adaptive immune system response, which is important for chronic conditions.” Heat also mobilizes T cells, immune cells that help the body fight infections.\n\nJake Scott, an infectious disease specialist at Stanford University School of Medicine, has been a vocal opponent of the chronic Lyme concept and the use of non-mainstream treatments, such as hyperthermia, to treat lingering Lyme symptoms. “The term ‘chronic Lyme disease’ isn’t supported by current medical evidence,” Scott said in a statement last year. “When patients tell me about ongoing fatigue, pain, and cognitive difficulties, I believe them completely. These symptoms are real and debilitating. But the science shows us these aren’t caused by persistent Lyme bacteria, so we need to look for other treatable causes.” Despite a lack of support from Western medical professionals, established Lyme and infectious disease societies, and the Centers for Disease Control and Prevention, several clinics continue to offer hyperthermia in the treatment of long-term Lyme symptoms. However, there may be some emerging evidence too: At a 2026 medical conference in Florida, a team of U.S. doctors reported successfully treating a case of Lyme using extracorporeal hyperthermia, in which the patient’s blood was channeled into a machine that heated it before circulating it back into the patient.\n\nMost Lyme disease patients respond not immediately after heat therapy, but in a few months, Rößner said, because the body takes time to heal after Lyme’s damage. “Most of our patients, I would say, achieve 90 to 98 percent of recovery, going to the gym, returning to college, being able to have social life again, marry, have kids,” he said. “People who were completely out of life are going back to their life.”\n\nKotlyarsky had two hyperthermia sessions over two weeks, a standard course for the treatment. When he opened his eyes after the first session, he looked like he’d just gotten over a long illness, his parents recalled. “The first time I woke up hours after the procedure ended, I felt like somebody had knocked me out with a baseball bat,” Kotlyarsky said. “After the second one, I woke up right after the procedure, and I didn’t feel nearly as sick.” He said that he felt a significant improvement a few months later. His headaches eased and so did his anxieties. And although he still sometimes feels anxious, he is now able to take college courses, enjoy time with friends, and travel between New York City and New Hampshire, where his parents live.\n\nWhy don’t people die from hyperthermia therapies the same way they succumb to high fevers and overheating? Fevers or heat waves “don’t have an off switch,” Morales explained. If a person battling a dangerous fever arrives at a hospital, they likely won’t die. If a person experiencing a heat wave can shelter in an air-conditioned space, they won’t die either. But if they don’t have these options, their bodies will eventually break down. On the contrary, hyperthermia is done under medical supervision with patients’ vitals continuously monitored.\n\nIf periodic heat therapies offer so many benefits, are we missing out by not breaking a sweat? Should we be cranking up the heat on ourselves? Some experts think so, because being hot sets off an adaptive response. “It’s that idea of hormesis,” Raison said—the biological phenomenon that means what doesn’t kill you makes you stronger. Chronic stressors can destroy you, but stressors limited in time and intensity can paradoxically strengthen one’s system.\n\nCan subjecting ourselves to reasonable heat stressors help us deal with heat waves on a rapidly warming planet? Raison said he believes it can. “If you want to help people tolerate heat, the way to do it is not to give them an ice pack. The way to do it is to put them in a very hot place,” he said—and regularly. The time-limited exposure to intense heat causes the body to recalibrate. “It allows the body to shed heat more easily. It enhances thermoregulatory cooling capacity,” he explained. That’s how the military trains soldiers to be deployed in hot climates, Raison added. In that vein, periodic heating would help bolster our own “thermoregulatory cooling resilience,” as he called it.\n\nBut can immersive heat extend our lifespans? “Aging involves gradual changes in vascular function, metabolic regulation, inflammation, cellular maintenance, and the body’s ability to respond to physiological stress,” said Laukkanen. “Repeated, appropriately controlled heat exposure may influence several of these processes” in a beneficial way.\n\nSo even while heat as a medical treatment continues to be studied and debated, it might pay to heat up and break a sweat. It may or may not make you live longer, but at least it could help build up your own thermoregulatory cooling resilience. And regular, controlled heat exposure just might make you more able to enjoy your summer vacation in Europe again.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Human beings don’t like heat. Particularly intense, extreme, prolonged heat. This year the European heat wave ruined vacations for thousands of travelers when temperatures exceeding 104 degrees Fahrenheit made it impossible to be outside. It also caused about 10,650 excess deaths over the course of one week in June, according to the World Health Organization. Before this summer, a 2024 paper published in the Journal of the American Medical Association estimated that the number of heat-related deaths in the United States more than doubled between 1999 and 2023—rising from 1,069 to 2,325."
+        },
+        {
+          "type": "paragraph",
+          "text": "External heat kills by dehydration and heart overload. To cool down, the brain widens blood vessels near the skin, which forces the heart to beat faster. Heavy sweating drains the body of water and salt. Blood volume drops and so does blood pressure, starving organs of oxygen and causing the kidneys to shut down. The intestines can lose their own blood flow, which loosens the tight linkage between gut cells. Gut lining starts to leak harmful bacteria into the bloodstream, triggering systemic inflammation and shock. Overall, extreme heat kills more people than any other extreme weather events. Researchers in 2019 found that more people take their own lives during hot weather, too."
+        },
+        {
+          "type": "paragraph",
+          "text": "Humans don’t like fevers, heat emanating from inside, either. Known by the technical term “hyperpyrexia,” fevers above 106.7 degrees F can kill you. At that temperature, you literally begin to cook. Cellular and structural proteins start to unfold, or in scientific terms, denature. Enzymes, proteins that drive chemical reactions in the body, also lose their shape. Cells can’t perform their normal metabolic activities, so they die en masse, leading to tissue breakdown and organ collapse. Whether external or internal, overheating a human body can be a dangerous endeavor."
+        },
+        {
+          "type": "paragraph",
+          "text": "And yet, emerging research finds that periodically and strategically subjecting humans to intense, but controlled heat offers a plethora of benefits. In modern medical contexts, extreme hypothermia has been used and studied for more than 50 years to treat certain types of cancer. And researchers have studied gentler versions of hyperthermia for about a decade in the treatment of depression. Even more surprisingly, scientists recently found that systematic, temporary exposure to high heat may protect against Alzheimer’s disease, likely by altering the function of proteins involved in brain glucose metabolism. Milder sweltering of human bodies—by way of saunas or hot baths—results in cardiovascular and immune benefits; it also might reduce inflammation and maybe even contribute to longevity. Moreover, some experts believe that regular exposure to intense heat can help humans develop a better cooling ability, which on a rapidly warming planet would go a long way."
+        },
+        {
+          "type": "paragraph",
+          "text": "As a young cardiologist in Finland who loved running and skiing, Jari Laukkanen often enjoyed a post-exercise sauna. “I had always such good feeling after this session, combining exercise and sauna, and then I started to think whether it would be possible to study if there’s some real effect on your body, mind, and cardiovascular system.” Sauna is a staple of Finnish culture, so Laukkanen had easy access to study subjects. He has been studying the beneficial effects of sauna for more than 15 years and is currently writing a book on the subject."
+        },
+        {
+          "type": "paragraph",
+          "text": "The most obvious benefits of sauna are cardiovascular. As heat increases blood flow to the skin, the heart beats faster and blood vessels dilate—causing a drop in blood pressure. Other forms of periodic heat, whether infrared, sauna, or hot baths, seem to have similar healthful effects. Rebekah Lucas, a researcher at the University of Birmingham, who published a 2025 review of more than 50 papers on the effect of various heat therapies on cardiovascular function, found that the source of heat is almost agnostic to its benefits."
+        },
+        {
+          "type": "paragraph",
+          "text": "Both Lucas and Laukkanen found that regular heat immersion may also reduce arterial stiffness and improve the function of the inner linings of blood vessels, leading to lowered blood pressure over time—in part because increased body temperature mimics to some extent what happens during exercise. That’s not to say that sauna is a replacement for exercise, cautioned Laukkanen. “Sauna does not involve the same skeletal muscle activity or energy expenditure.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Laukkanen has also found that heat stimulates the immune system. In a study published in March, he measured immune responses in people after a 30-minute sauna session, and observed increased activity in leukocytes, the white blood cells that protect your body from infections. In another study, he found that regular sauna use reduced levels of C-reactive protein (CRP), a marker of systemic inflammation in the body. “These findings suggest that heat can influence immune system activity,” he said, “although this does not establish that sauna bathing directly lowers CRP or reverses inflammation.” It’s likely a complex interplay of various biological processes."
+        },
+        {
+          "type": "paragraph",
+          "text": "Because targeted heat can alter immune function and inflammation, anecdotal evidence points to a potential benefit of hyperthermia therapy combined with antibiotics to treat the symptoms of Lyme disease. Some private clinics and hospitals in the U.S. and abroad offer hyperthermia in the treatment of “chronic Lyme,” a controversial diagnosis in and of itself. Some Lyme disease sufferers report experiencing symptoms of the infection for years after their initial tick bites. While proponents of chronic Lyme hold that these lingering symptoms result from recalcitrant pockets of Borrelia burgdorferi, the bacterium that causes Lyme disease, more-mainstream scientists contend that these symptoms are caused by the inflammatory havoc wrought by the pathogen."
+        },
+        {
+          "type": "paragraph",
+          "text": "Either way, the parents of Gregory Kotlyarsky heard of St. George Hospital in Bad Aibling, a city in southern Germany, in 2023 and decided that using hyperthermia could help their son, who they believed was suffering from chronic Lyme."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kotlyarsky was first diagnosed with Lyme as a teenager in New York State, where he grew up. “I was bitten by a tick,” he recalled, but his symptoms weren’t terrible—a skin rash and headaches. A course of antibiotics seemed to help, and he forgot all about it. As a young man, he was healthy enough to serve in the National Guard for two years. He was thinking about going to college too."
+        },
+        {
+          "type": "paragraph",
+          "text": "It was during his National Guard training that Kotlyarsky’s symptoms came back, even though he was sure he wasn’t bitten again. “I was so paranoid about ticks that I always checked myself,” he said."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gregory did another blood test, but while he waited for the results, he felt better, so he missed the message from his doctor’s office telling him he tested positive for Lyme again—and went without treatments for a while."
+        },
+        {
+          "type": "paragraph",
+          "text": "Eventually, his headaches returned, now accompanied by extreme anxieties. He left the National Guard. Blood work suggested he still had Lyme. When it became clear that antibiotics weren’t helping his symptoms, Kotlyarsky’s parents looked for alternatives—and found the German clinic through word of mouth and internet search. Both parents had engineering degrees, so the science made sense to them too. B. burgdorferi, like most organisms, is sensitive to heat. It starts to die at 104.9 degrees F, but to kill it entirely, it must be heated to 107.2 degrees F, the clinic’s doctors explained. “We go a little higher to 41.8 degrees C [107.2 degrees F], because the higher you go, the more aggressive the heat is on the biological level,” said Martin Rößner, the clinic’s chief physician. “We also combine it with antibiotics, and due to the heat, the responsiveness to the antibiotics is increased.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "The high temperature increases blood circulation, and also causes the breakdown of bacterial biofilms—microbial communities that clump together under normal conditions, making them harder to kill. To date, the clinic has treated 12,000 patients for chronic Lyme, according to its website. Assured that the procedure was done under intensive care unit-like conditions, the Kotlyarsky family felt it was worth trying. “I was mostly hoping that I would wake up and feel better right away,” Gregory Kotlyarsky said—even though doctors had told him he would likely notice the difference a few months later. He wasn’t scared of the dangerous temperatures to which he would be subjected for several hours. “I wasn’t afraid,” he said. “I just wanted to be treated and move on.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "So in January of 2024 he fell asleep, sedated, underneath an array of infrared lamps, hooked up to an IV that pumped antibiotics into his veins, envisioning waking up with the Lyme bacteria dying off inside him."
+        },
+        {
+          "type": "paragraph",
+          "text": "Outside the contentious use of hyperthermia in Lyme treatment, researchers have shown that heat can offer mental health benefits. Charles Raison, professor of human ecology and psychiatry at the University of Wisconsin-Madison, reported in a 2016 paper treating patients with major depressive disorder using a milder form of hyperthermia, heating them only to only 101.3 degrees F during a single session that could run from less than an hour and a half to more than two hours. The study had two cohorts, subjects that actually received the hyperthermia treatment and a sham one, in which participants were heated only slightly, but they believed they were getting full exposure. Many participants in the hyperthermia group noticed the effects quickly. “A lot of people felt better, less depressed, within a day or two,” said Raison. Some felt better for two or three weeks. “And there were a couple of people that went into remission, meaning people who had failed antidepressants, who months later still felt better.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Exactly how hyperthermia might alleviate depression is somewhat of a mystery, but Raison hypothesized that heat-sensitive nerves in our skin send messages to the brain’s mood-regulating circuits. “There are pathways from the skin to the brain that activate and go up into a serotonin area of the brain called the dorsal raphe nuclei,” he said, making the brain produce more serotonin, the “happiness hormone.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Laukkanen’s lab has also reported a surprising finding involving heat therapy and mental health. In 2017, Laukkanen published a study that found that men who used a sauna four to seven times a week had more than 60 percent lower incidence of Alzheimer’s disease over 20 years compared to those who used it only once a week. Three years later, a study done by different Finnish researchers on men and women suggested that regardless of sex, frequent sauna-goers enjoy a lower risk of dementia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Molecular biology supports the relationship between heat and dementia protection. Researchers studying Alzheimer’s at Washington University in St. Louis, Missouri, were surprised to learn that one of their participants, Doug Whitney, who carried a genetic mutation that predisposed him to developing Alzheimer’s in midlife, somehow dodged the bullet. Whitney was over 60 and had no symptoms, unlike most of his family members. The cause of that miracle may have been his unusual workplace. For decades, Whitney worked in the engine rooms of Navy ships, where temperatures can reach 122 degrees F. When researchers examined his blood, they found that he had extremely high levels of heat shock proteins—compounds that act like molecular chaperones to other proteins. They help proteins fold correctly and can even unfold misfolded ones. In Alzheimer’s, misfolded tau proteins underlie the disease, so researchers hypothesized that unusually high levels of heat shock proteins may have wielded a protective effect."
+        },
+        {
+          "type": "paragraph",
+          "text": "Doctors at St. George Hospital stumbled upon treating Lyme disease with heat by accident. And that chance discovery occurred at the intersection of the more-established use of heat therapy in treating cancer and its more controversial use in infectious disease."
+        },
+        {
+          "type": "paragraph",
+          "text": "In the 1990s, the clinic developed an integrative cancer treatment approach, in which conventional cancer therapies were combined with hyperthermia. Tumors are typically hypoxic, or starved of oxygen, overcrowded by their own rapidly dividing cells, and also acidic, all of which makes them more vulnerable to heat. On the contrary, healthy cells, which receive more oxygen and a richer nutrient supply, are better equipped to withstand such stressors. The combo of chemotherapy and heat produced better results than conventional treatments alone, and patients flocked to the clinic from all over the world."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then in the early 2000s, the clinic had two patients with advanced breast cancer, one from the U.S. and one from Canada, who also suffered from recalcitrant Lyme disease. After undergoing hyperthermia for cancer, their Lyme symptoms disappeared, and their doctors took note."
+        },
+        {
+          "type": "paragraph",
+          "text": "The molecular dynamics underlying the potential benefit of heat may be similar between dementia and Lyme. Omar Morales, a doctor in Mexico who battled chronic Lyme and treated himself with hyperthermia, which he learned from the founders of the German hospital, explained that hyperthermia activates the heat shock proteins. “The heat causes the release of heat shock proteins that allow cells to mobilize,” Morales said, “and activate the adaptive immune system response, which is important for chronic conditions.” Heat also mobilizes T cells, immune cells that help the body fight infections."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jake Scott, an infectious disease specialist at Stanford University School of Medicine, has been a vocal opponent of the chronic Lyme concept and the use of non-mainstream treatments, such as hyperthermia, to treat lingering Lyme symptoms. “The term ‘chronic Lyme disease’ isn’t supported by current medical evidence,” Scott said in a statement last year. “When patients tell me about ongoing fatigue, pain, and cognitive difficulties, I believe them completely. These symptoms are real and debilitating. But the science shows us these aren’t caused by persistent Lyme bacteria, so we need to look for other treatable causes.” Despite a lack of support from Western medical professionals, established Lyme and infectious disease societies, and the Centers for Disease Control and Prevention, several clinics continue to offer hyperthermia in the treatment of long-term Lyme symptoms. However, there may be some emerging evidence too: At a 2026 medical conference in Florida, a team of U.S. doctors reported successfully treating a case of Lyme using extracorporeal hyperthermia, in which the patient’s blood was channeled into a machine that heated it before circulating it back into the patient."
+        },
+        {
+          "type": "paragraph",
+          "text": "Most Lyme disease patients respond not immediately after heat therapy, but in a few months, Rößner said, because the body takes time to heal after Lyme’s damage. “Most of our patients, I would say, achieve 90 to 98 percent of recovery, going to the gym, returning to college, being able to have social life again, marry, have kids,” he said. “People who were completely out of life are going back to their life.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kotlyarsky had two hyperthermia sessions over two weeks, a standard course for the treatment. When he opened his eyes after the first session, he looked like he’d just gotten over a long illness, his parents recalled. “The first time I woke up hours after the procedure ended, I felt like somebody had knocked me out with a baseball bat,” Kotlyarsky said. “After the second one, I woke up right after the procedure, and I didn’t feel nearly as sick.” He said that he felt a significant improvement a few months later. His headaches eased and so did his anxieties. And although he still sometimes feels anxious, he is now able to take college courses, enjoy time with friends, and travel between New York City and New Hampshire, where his parents live."
+        },
+        {
+          "type": "paragraph",
+          "text": "Why don’t people die from hyperthermia therapies the same way they succumb to high fevers and overheating? Fevers or heat waves “don’t have an off switch,” Morales explained. If a person battling a dangerous fever arrives at a hospital, they likely won’t die. If a person experiencing a heat wave can shelter in an air-conditioned space, they won’t die either. But if they don’t have these options, their bodies will eventually break down. On the contrary, hyperthermia is done under medical supervision with patients’ vitals continuously monitored."
+        },
+        {
+          "type": "paragraph",
+          "text": "If periodic heat therapies offer so many benefits, are we missing out by not breaking a sweat? Should we be cranking up the heat on ourselves? Some experts think so, because being hot sets off an adaptive response. “It’s that idea of hormesis,” Raison said—the biological phenomenon that means what doesn’t kill you makes you stronger. Chronic stressors can destroy you, but stressors limited in time and intensity can paradoxically strengthen one’s system."
+        },
+        {
+          "type": "paragraph",
+          "text": "Can subjecting ourselves to reasonable heat stressors help us deal with heat waves on a rapidly warming planet? Raison said he believes it can. “If you want to help people tolerate heat, the way to do it is not to give them an ice pack. The way to do it is to put them in a very hot place,” he said—and regularly. The time-limited exposure to intense heat causes the body to recalibrate. “It allows the body to shed heat more easily. It enhances thermoregulatory cooling capacity,” he explained. That’s how the military trains soldiers to be deployed in hot climates, Raison added. In that vein, periodic heating would help bolster our own “thermoregulatory cooling resilience,” as he called it."
+        },
+        {
+          "type": "paragraph",
+          "text": "But can immersive heat extend our lifespans? “Aging involves gradual changes in vascular function, metabolic regulation, inflammation, cellular maintenance, and the body’s ability to respond to physiological stress,” said Laukkanen. “Repeated, appropriately controlled heat exposure may influence several of these processes” in a beneficial way."
+        },
+        {
+          "type": "paragraph",
+          "text": "So even while heat as a medical treatment continues to be studied and debated, it might pay to heat up and break a sweat. It may or may not make you live longer, but at least it could help build up your own thermoregulatory cooling resilience. And regular, controlled heat exposure just might make you more able to enjoy your summer vacation in Europe again."
+        }
+      ],
+      "block_count": 32,
+      "paragraph_count": 32,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-12/02_nautilus_2026-11-28_heat-can-kill-it-can-also-heal.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-12/02_nautilus_2026-11-28_heat-can-kill-it-can-also-heal.json"
+    },
+    {
+      "title": "They Were Freed From ICE Detention. Then They Faced a Choice: Fight to Stay, or Leave?",
+      "author": "Susan Du and Andrew Hazzard",
+      "published": "2026-12-11",
+      "source": "ProPublica",
+      "url": "https://www.propublica.org/article/they-were-freed-from-ice-detention-then-they-faced-a-choice-fight-to-stay-or-leave",
+      "word_count": 2236,
+      "body_markdown": "Raul Sermeño and Norma Ases were arrested by immigration agents within 24 hours and 20 miles of each other in January, and, like thousands of other immigrants during Operation Metro Surge, they were quickly sent to detention camps thousands of miles away.\n\nThen, within weeks, they were released and joyfully reunited with their spouses and children.\n\nBut the lives they returned to were immeasurably different. For them and hundreds of other immigrants in Minnesota, their arrests and releases came at a high cost, including lost jobs, unpaid rent, tens of thousands of dollars in legal bills and, most crucially, uncertainty about the future as the Trump administration continues to press for their deportation.\n\nFederal immigration authorities removed nearly two-thirds of the immigrants detained during Operation Metro Surge, according to a collaborative reporting project by the Minnesota Star Tribune, The Marshall Project, Sahan Journal, ProPublica and MPR News.\n\nAses and Sermeño were among those who won release through the federal courts. Months later, they each faced a choice: fight to stay in the U.S. or leave and avoid the risk of being swallowed up again in the Trump administration’s deportation machine.\n\n### Sermeño: Out of Options\n\nSermeño, a 52-year-old Salvadoran contractor, said he had just bought a new pair of work gloves when masked federal agents, their rifles pointed at him, swarmed his car in a Home Depot parking lot in Blaine.\n\nHe cracked open his window and showed them his work permit. The officers didn’t seem to care.\n\n“They grabbed me and threw me into the car like I was a sack,” he said.\n\nSermeño spent a week in El Paso, Texas, before being flown to Missouri, then bused, he said, to a county jail in Oklahoma, where he was told he was being deported.\n\nBack home, his wife, Yolanda, hired an immigration lawyer to sue in federal court in Minnesota for his release. When they spoke on the phone, Yolanda warned him not to agree to voluntarily self-deport.\n\nSermeño had done so once before, in 2009, two years after Border Patrol agents arrested him during a traffic stop outside a job site in North Dakota.\n\nLike thousands of other Salvadorans who fled the civil war, he moved to the United States in the early 1990s. He said he later obtained temporary protected status and then lost it before agreeing to a voluntary departure. He intended to stay in El Salvador after he returned to his home country, but he said he was attacked by gunmen after he reported the misuse of public funds in 2015, prompting him to flee again. He returned to the U.S. and applied for asylum.\n\nAn immigration judge ordered Sermeño’s removal in 2016 but simultaneously ruled that he could not be sent back to El Salvador because of the risks he faced there, a form of relief known as withholding of removal.\n\nIn January, before a judge could rule on Sermeño’s wrongful detainment case, the government acknowledged in court filings that Immigration and Customs Enforcement shouldn’t have detained him. Sermeño learned of his release when an agent at the jail called his name and said someone was waiting outside. He said he was left in an open-air courtyard in the January cold without the coat he’d been wearing when he was arrested. He jogged circles around the parking lot to keep warm.\n\nWhen two ICE agents arrived about an hour later, they told him he was free as they cuffed him for the car ride, he said. The journey back to Minnesota took about 24 hours, with a relay of officers handing him off every couple of hours. Some were mean and told him to stay quiet, he said. Others were kind. One bought him McDonald’s, which they ate together in the restaurant.\n\nSermeño was relieved to be reunited with his family in St. Paul. But he estimates the detention cost them roughly $90,000, including legal fees, unpaid bills and lost wages from a large construction job he was starting at Northtown Mall in Blaine. He let his business insurance lapse and has been able to work only as a subcontractor since.\n\nAt the same time, the government continued its efforts to deport him.\n\nHis ICE check-ins increased to every three months. The government couldn’t send Sermeño to El Salvador, but the outstanding removal order meant ICE could try to send him to another country. Third-country deportations, rare during President Donald Trump’s first term, had become much more common. Through August, the administration has deported about 28,000 people to places other than their country of origin since Trump retook office, most of them to Mexico, according to Human Rights Watch.\n\nIn September, Sermeño said, immigration officers threatened to send him to Mexico or Turks and Caicos, a British territory he’s never visited that doesn’t have an official removal agreement with the U.S.\n\n“They told me, ‘We’re going to take you to Mexico or send you to an island far away from here.’ And I got mad,” Sermeño said. “I told him he was being abusive. I said, ‘You’re not a judge; you’re just an immigration official. I have rights, and you need to respect them.’”\n\nThe Department of Homeland Security declined to explain why it is continuing efforts to deport Sermeño.\n\n“If an illegal alien receives a final order of removal from an immigration judge, he or she must be removed,” the agency said in a statement. “The Trump Administration is utilizing all lawful options to carry out the largest deportation operation in history, just as President Trump promised.”\n\nFacing removal one way or another, Sermeño had a series of difficult conversations with Yolanda. They could spend thousands more fighting in immigration court, where his chances for relief are slim, or they could split up the family of four. He offered to return to El Salvador alone, leaving Yolanda and the children to explore their chances of remaining in the U.S. Their 16-year-old son isn’t a citizen, but their 9-year-old daughter is.\n\n“She said, ‘No, if you go, we all go together,’” Sermeño said.\n\n### Ases: “I’m Always a Little Afraid Now”\n\nOn the morning of Jan. 7, multiple SUVs came to a stop in front of a Spanish-language daycare in south Minneapolis. Masked agents emerged and questioned two employees arriving at work.\n\nThe first, a U.S. citizen of Mexican descent, showed agents identification and was released. The second, Ases, a 39-year-old from Ecuador who cooked meals for the children at the daycare, showed her government-issued work authorization card. The agents cuffed her and quickly hauled her away as parents dropped off their children and onlookers blew whistles to warn neighbors.\n\nAses, her husband and their first child had entered the U.S. in 2019, during Trump’s first term, and applied for asylum. They came to Minnesota, where they had a friend from home.\n\nShe and her husband were issued work permits, got jobs, paid taxes and built a community through their church.\n\nNone of that seemed to matter in January, when Ases was one of 880 immigrants swept up during the busiest week of Operation Metro Surge. ICE put her on a plane to Texas. She spent more than two weeks at Camp East Montana, the mega tent detention center that opened in August 2025 and quickly became notorious for code violations and in-custody deaths, which the Trump administration has disputed.\n\nAses didn’t know it at the time, but she was newly pregnant.\n\nAgents encouraged detainees to accept voluntary departure, and many did, according to a review of immigration records. But a lawyer with a child at Ases’ daycare filed a suit in federal court in Minnesota, noting her pending asylum case, work permit and Social Security number, and that her 3-year-old daughter was refusing to eat.\n\nU.S. District Judge John Tunheim ordered her returned to Minnesota. “Respondents’ arrest of petitioner—as children, and their parents dropping them off at daycare, looked on—was unlawful,” he wrote.\n\nThat finding was common. A Star Tribune review of wrongful detainment cases filed for nearly 1,200 people detained during the surge found judges ruled the detentions unlawful or unnecessary most of the time.\n\nBut for many immigrants, victory in federal court proved fleeting. “A lot of those people who have won, say, back in January and February? They’re gone now,” said Sermeño’s immigration attorney, David Wilson.\n\nThere are no public records that show how many people released after Metro Surge have since been deported.\n\nThe DHS didn’t address questions about why it detained people like Sermeño and Ases, documented immigrants who were either awaiting the outcome of pending immigration cases or routinely checking in with authorities. In a statement, the agency pushed back on the findings of most Metro Surge habeas cases, saying its operations are “highly targeted.”\n\n“We know who we are targeting ahead of time,” a DHS spokesperson said.\n\nAses was flown back to Minnesota in shackles and held in a county jail until her release on Jan. 30. When she finally got home after more than three weeks of detention, she wept for joy.\n\nHer 3-year-old cried for months afterward whenever anyone had to leave the house.\n\n“She would say, ‘No, we can’t go out, Mommy. ICE is going to take Mommy,’” Ases said.\n\nThe government appealed her release, arguing her case should have been heard in Texas, where she was detained, instead of in Minnesota. For five months, the threat of another detention loomed over her.\n\nThe government dropped the appeal in July. In a statement, the DHS said Ases was released by a “Clinton-appointed activist judge” but that “she will continue to receive due process pending her removal proceedings.”\n\nAses’ chances of being granted asylum were slim. More than 8,700 Ecuadorians have pending cases in Minnesota’s immigration court, double any other nationality, according to the Transactional Records Access Clearinghouse, which collects and analyzes federal data. Minnesota’s immigration judges are denying a high rate of asylum cases in Trump’s second term.\n\nThe family has another application pending: a special visa for crime victims who cooperate with law enforcement, which they sought after her husband was violently carjacked in Minneapolis in 2023. But those visas are exceedingly difficult to obtain. There’s a waiting list of 400,000, and only 10,000 are approved each year.\n\nAses said the lingering fear from her detention contributed to a difficult start to her pregnancy, even after her release. She felt ill and anxious and was afraid every time she had to leave the house for medical appointments.\n\nIn September, she gave birth to her third daughter. Her two youngest are citizens; the rest of the family has only pending status.\n\nShe has seriously considered going back to Ecuador, a country experiencing rising gang violence and extortion, rather than always looking over her shoulder for ICE agents in America. But her kids are growing up in the U.S., and the eldest daughter has yet to finish high school.\n\n“She has already adapted to life here,” Ases said. “She says it would be very difficult to return to Ecuador.”\n\nAbsent a removal order, the family has decided to stay, even if day-to-day life feels less secure.\n\n“There’s always some fear about going somewhere,” Ases said. “I’m always a little afraid now.”\n\n### “We All Go Together”\n\nAt the end of November, he loaded his truck and trailer with belongings and drove to El Salvador. His wife and kids plan to fly there early next year.\n\nHis son, Angel, has only vague memories of the country where he was born; he was 5 when his family fled. He’s excited to see his grandparents again, but he’s grieving the life he has to leave behind, including school and his girlfriend. A junior in St. Paul Public Schools, Angel expected to graduate in 2028. Now, he won’t get his diploma.\n\n“It’s hard for him to understand,” Yolanda said.\n\nYolanda had her own immigration check-in on Nov. 11 and couldn’t sleep for two nights beforehand. When she arrived, the facility was closed for Veterans Day. She called ICE offices without success, waited until morning and went back as soon as the building opened. She feared she’d be taken. Instead, an agent signed her check-in paperwork and gave her a new appointment in May 2027.\n\n“How can we be deported if we go see them every six months?” she asked.\n\nOn a Sunday afternoon in October, Sermeño stood in the front row at the Pentecostal church in St. Paul he joined in 1999, raising his hands to the heavens as he sang with his congregation. The family relied on their faith to guide their decision to leave together, but they’re dreading being away from their church. During an October service, a fellow congregant held Yolanda during a hymn, and both women wept as they prayed.\n\nThere is much to resolve in their final weeks in the country. They need to find a new home for their beloved dog, Kira. The kids need to say goodbye to their friends.\n\nLife in Minnesota has left its mark on Sermeño. In the 1990s, he lost the top of his right middle finger in a Long Prairie meatpacking plant. He has two plates in his leg where it was nearly severed after he fell off a roof at a job site in 2021. But he doesn’t hold any grudges about his time in the country.\n\n“I am trusting in God that he can give us an answer,” Sermeño said.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Raul Sermeño and Norma Ases were arrested by immigration agents within 24 hours and 20 miles of each other in January, and, like thousands of other immigrants during Operation Metro Surge, they were quickly sent to detention camps thousands of miles away."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then, within weeks, they were released and joyfully reunited with their spouses and children."
+        },
+        {
+          "type": "paragraph",
+          "text": "But the lives they returned to were immeasurably different. For them and hundreds of other immigrants in Minnesota, their arrests and releases came at a high cost, including lost jobs, unpaid rent, tens of thousands of dollars in legal bills and, most crucially, uncertainty about the future as the Trump administration continues to press for their deportation."
+        },
+        {
+          "type": "paragraph",
+          "text": "Federal immigration authorities removed nearly two-thirds of the immigrants detained during Operation Metro Surge, according to a collaborative reporting project by the Minnesota Star Tribune, The Marshall Project, Sahan Journal, ProPublica and MPR News."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ases and Sermeño were among those who won release through the federal courts. Months later, they each faced a choice: fight to stay in the U.S. or leave and avoid the risk of being swallowed up again in the Trump administration’s deportation machine."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Sermeño: Out of Options"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sermeño, a 52-year-old Salvadoran contractor, said he had just bought a new pair of work gloves when masked federal agents, their rifles pointed at him, swarmed his car in a Home Depot parking lot in Blaine."
+        },
+        {
+          "type": "paragraph",
+          "text": "He cracked open his window and showed them his work permit. The officers didn’t seem to care."
+        },
+        {
+          "type": "paragraph",
+          "text": "“They grabbed me and threw me into the car like I was a sack,” he said."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sermeño spent a week in El Paso, Texas, before being flown to Missouri, then bused, he said, to a county jail in Oklahoma, where he was told he was being deported."
+        },
+        {
+          "type": "paragraph",
+          "text": "Back home, his wife, Yolanda, hired an immigration lawyer to sue in federal court in Minnesota for his release. When they spoke on the phone, Yolanda warned him not to agree to voluntarily self-deport."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sermeño had done so once before, in 2009, two years after Border Patrol agents arrested him during a traffic stop outside a job site in North Dakota."
+        },
+        {
+          "type": "paragraph",
+          "text": "Like thousands of other Salvadorans who fled the civil war, he moved to the United States in the early 1990s. He said he later obtained temporary protected status and then lost it before agreeing to a voluntary departure. He intended to stay in El Salvador after he returned to his home country, but he said he was attacked by gunmen after he reported the misuse of public funds in 2015, prompting him to flee again. He returned to the U.S. and applied for asylum."
+        },
+        {
+          "type": "paragraph",
+          "text": "An immigration judge ordered Sermeño’s removal in 2016 but simultaneously ruled that he could not be sent back to El Salvador because of the risks he faced there, a form of relief known as withholding of removal."
+        },
+        {
+          "type": "paragraph",
+          "text": "In January, before a judge could rule on Sermeño’s wrongful detainment case, the government acknowledged in court filings that Immigration and Customs Enforcement shouldn’t have detained him. Sermeño learned of his release when an agent at the jail called his name and said someone was waiting outside. He said he was left in an open-air courtyard in the January cold without the coat he’d been wearing when he was arrested. He jogged circles around the parking lot to keep warm."
+        },
+        {
+          "type": "paragraph",
+          "text": "When two ICE agents arrived about an hour later, they told him he was free as they cuffed him for the car ride, he said. The journey back to Minnesota took about 24 hours, with a relay of officers handing him off every couple of hours. Some were mean and told him to stay quiet, he said. Others were kind. One bought him McDonald’s, which they ate together in the restaurant."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sermeño was relieved to be reunited with his family in St. Paul. But he estimates the detention cost them roughly $90,000, including legal fees, unpaid bills and lost wages from a large construction job he was starting at Northtown Mall in Blaine. He let his business insurance lapse and has been able to work only as a subcontractor since."
+        },
+        {
+          "type": "paragraph",
+          "text": "At the same time, the government continued its efforts to deport him."
+        },
+        {
+          "type": "paragraph",
+          "text": "His ICE check-ins increased to every three months. The government couldn’t send Sermeño to El Salvador, but the outstanding removal order meant ICE could try to send him to another country. Third-country deportations, rare during President Donald Trump’s first term, had become much more common. Through August, the administration has deported about 28,000 people to places other than their country of origin since Trump retook office, most of them to Mexico, according to Human Rights Watch."
+        },
+        {
+          "type": "paragraph",
+          "text": "In September, Sermeño said, immigration officers threatened to send him to Mexico or Turks and Caicos, a British territory he’s never visited that doesn’t have an official removal agreement with the U.S."
+        },
+        {
+          "type": "paragraph",
+          "text": "“They told me, ‘We’re going to take you to Mexico or send you to an island far away from here.’ And I got mad,” Sermeño said. “I told him he was being abusive. I said, ‘You’re not a judge; you’re just an immigration official. I have rights, and you need to respect them.’”"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Department of Homeland Security declined to explain why it is continuing efforts to deport Sermeño."
+        },
+        {
+          "type": "paragraph",
+          "text": "“If an illegal alien receives a final order of removal from an immigration judge, he or she must be removed,” the agency said in a statement. “The Trump Administration is utilizing all lawful options to carry out the largest deportation operation in history, just as President Trump promised.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Facing removal one way or another, Sermeño had a series of difficult conversations with Yolanda. They could spend thousands more fighting in immigration court, where his chances for relief are slim, or they could split up the family of four. He offered to return to El Salvador alone, leaving Yolanda and the children to explore their chances of remaining in the U.S. Their 16-year-old son isn’t a citizen, but their 9-year-old daughter is."
+        },
+        {
+          "type": "paragraph",
+          "text": "“She said, ‘No, if you go, we all go together,’” Sermeño said."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Ases: “I’m Always a Little Afraid Now”"
+        },
+        {
+          "type": "paragraph",
+          "text": "On the morning of Jan. 7, multiple SUVs came to a stop in front of a Spanish-language daycare in south Minneapolis. Masked agents emerged and questioned two employees arriving at work."
+        },
+        {
+          "type": "paragraph",
+          "text": "The first, a U.S. citizen of Mexican descent, showed agents identification and was released. The second, Ases, a 39-year-old from Ecuador who cooked meals for the children at the daycare, showed her government-issued work authorization card. The agents cuffed her and quickly hauled her away as parents dropped off their children and onlookers blew whistles to warn neighbors."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ases, her husband and their first child had entered the U.S. in 2019, during Trump’s first term, and applied for asylum. They came to Minnesota, where they had a friend from home."
+        },
+        {
+          "type": "paragraph",
+          "text": "She and her husband were issued work permits, got jobs, paid taxes and built a community through their church."
+        },
+        {
+          "type": "paragraph",
+          "text": "None of that seemed to matter in January, when Ases was one of 880 immigrants swept up during the busiest week of Operation Metro Surge. ICE put her on a plane to Texas. She spent more than two weeks at Camp East Montana, the mega tent detention center that opened in August 2025 and quickly became notorious for code violations and in-custody deaths, which the Trump administration has disputed."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ases didn’t know it at the time, but she was newly pregnant."
+        },
+        {
+          "type": "paragraph",
+          "text": "Agents encouraged detainees to accept voluntary departure, and many did, according to a review of immigration records. But a lawyer with a child at Ases’ daycare filed a suit in federal court in Minnesota, noting her pending asylum case, work permit and Social Security number, and that her 3-year-old daughter was refusing to eat."
+        },
+        {
+          "type": "paragraph",
+          "text": "U.S. District Judge John Tunheim ordered her returned to Minnesota. “Respondents’ arrest of petitioner—as children, and their parents dropping them off at daycare, looked on—was unlawful,” he wrote."
+        },
+        {
+          "type": "paragraph",
+          "text": "That finding was common. A Star Tribune review of wrongful detainment cases filed for nearly 1,200 people detained during the surge found judges ruled the detentions unlawful or unnecessary most of the time."
+        },
+        {
+          "type": "paragraph",
+          "text": "But for many immigrants, victory in federal court proved fleeting. “A lot of those people who have won, say, back in January and February? They’re gone now,” said Sermeño’s immigration attorney, David Wilson."
+        },
+        {
+          "type": "paragraph",
+          "text": "There are no public records that show how many people released after Metro Surge have since been deported."
+        },
+        {
+          "type": "paragraph",
+          "text": "The DHS didn’t address questions about why it detained people like Sermeño and Ases, documented immigrants who were either awaiting the outcome of pending immigration cases or routinely checking in with authorities. In a statement, the agency pushed back on the findings of most Metro Surge habeas cases, saying its operations are “highly targeted.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“We know who we are targeting ahead of time,” a DHS spokesperson said."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ases was flown back to Minnesota in shackles and held in a county jail until her release on Jan. 30. When she finally got home after more than three weeks of detention, she wept for joy."
+        },
+        {
+          "type": "paragraph",
+          "text": "Her 3-year-old cried for months afterward whenever anyone had to leave the house."
+        },
+        {
+          "type": "paragraph",
+          "text": "“She would say, ‘No, we can’t go out, Mommy. ICE is going to take Mommy,’” Ases said."
+        },
+        {
+          "type": "paragraph",
+          "text": "The government appealed her release, arguing her case should have been heard in Texas, where she was detained, instead of in Minnesota. For five months, the threat of another detention loomed over her."
+        },
+        {
+          "type": "paragraph",
+          "text": "The government dropped the appeal in July. In a statement, the DHS said Ases was released by a “Clinton-appointed activist judge” but that “she will continue to receive due process pending her removal proceedings.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ases’ chances of being granted asylum were slim. More than 8,700 Ecuadorians have pending cases in Minnesota’s immigration court, double any other nationality, according to the Transactional Records Access Clearinghouse, which collects and analyzes federal data. Minnesota’s immigration judges are denying a high rate of asylum cases in Trump’s second term."
+        },
+        {
+          "type": "paragraph",
+          "text": "The family has another application pending: a special visa for crime victims who cooperate with law enforcement, which they sought after her husband was violently carjacked in Minneapolis in 2023. But those visas are exceedingly difficult to obtain. There’s a waiting list of 400,000, and only 10,000 are approved each year."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ases said the lingering fear from her detention contributed to a difficult start to her pregnancy, even after her release. She felt ill and anxious and was afraid every time she had to leave the house for medical appointments."
+        },
+        {
+          "type": "paragraph",
+          "text": "In September, she gave birth to her third daughter. Her two youngest are citizens; the rest of the family has only pending status."
+        },
+        {
+          "type": "paragraph",
+          "text": "She has seriously considered going back to Ecuador, a country experiencing rising gang violence and extortion, rather than always looking over her shoulder for ICE agents in America. But her kids are growing up in the U.S., and the eldest daughter has yet to finish high school."
+        },
+        {
+          "type": "paragraph",
+          "text": "“She has already adapted to life here,” Ases said. “She says it would be very difficult to return to Ecuador.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Absent a removal order, the family has decided to stay, even if day-to-day life feels less secure."
+        },
+        {
+          "type": "paragraph",
+          "text": "“There’s always some fear about going somewhere,” Ases said. “I’m always a little afraid now.”"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "“We All Go Together”"
+        },
+        {
+          "type": "paragraph",
+          "text": "At the end of November, he loaded his truck and trailer with belongings and drove to El Salvador. His wife and kids plan to fly there early next year."
+        },
+        {
+          "type": "paragraph",
+          "text": "His son, Angel, has only vague memories of the country where he was born; he was 5 when his family fled. He’s excited to see his grandparents again, but he’s grieving the life he has to leave behind, including school and his girlfriend. A junior in St. Paul Public Schools, Angel expected to graduate in 2028. Now, he won’t get his diploma."
+        },
+        {
+          "type": "paragraph",
+          "text": "“It’s hard for him to understand,” Yolanda said."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yolanda had her own immigration check-in on Nov. 11 and couldn’t sleep for two nights beforehand. When she arrived, the facility was closed for Veterans Day. She called ICE offices without success, waited until morning and went back as soon as the building opened. She feared she’d be taken. Instead, an agent signed her check-in paperwork and gave her a new appointment in May 2027."
+        },
+        {
+          "type": "paragraph",
+          "text": "“How can we be deported if we go see them every six months?” she asked."
+        },
+        {
+          "type": "paragraph",
+          "text": "On a Sunday afternoon in October, Sermeño stood in the front row at the Pentecostal church in St. Paul he joined in 1999, raising his hands to the heavens as he sang with his congregation. The family relied on their faith to guide their decision to leave together, but they’re dreading being away from their church. During an October service, a fellow congregant held Yolanda during a hymn, and both women wept as they prayed."
+        },
+        {
+          "type": "paragraph",
+          "text": "There is much to resolve in their final weeks in the country. They need to find a new home for their beloved dog, Kira. The kids need to say goodbye to their friends."
+        },
+        {
+          "type": "paragraph",
+          "text": "Life in Minnesota has left its mark on Sermeño. In the 1990s, he lost the top of his right middle finger in a Long Prairie meatpacking plant. He has two plates in his leg where it was nearly severed after he fell off a roof at a job site in 2021. But he doesn’t hold any grudges about his time in the country."
+        },
+        {
+          "type": "paragraph",
+          "text": "“I am trusting in God that he can give us an answer,” Sermeño said."
+        }
+      ],
+      "block_count": 62,
+      "paragraph_count": 59,
+      "heading_count": 3,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-12/03_propublica_2026-12-11_they-were-freed-from-ice-detention-then-they-faced-a-choice-fight-to-stay-or-leave.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-12/03_propublica_2026-12-11_they-were-freed-from-ice-detention-then-they-faced-a-choice-fight-to-stay-or-leave.json"
+    },
+    {
+      "title": "The UK Plans to Arm Police With £120 Million Worth of Weapons",
+      "author": "Hannah Lucinda Smith",
+      "published": "2026-12-09",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/the-uk-plans-to-arm-police-with-120-million-pounds-worth-of-weapons/",
+      "word_count": 1755,
+      "body_markdown": "The UK government is rolling out plans to arm police forces across the country with £120 million worth of weapons for crowd control, some of which have never been used on the British public before, a WIRED investigation found.\n\nThe new weapons, which could be deployed within months, include firearms known as small calibre impact launcher systems (SCILs) that fire ammunition such as pellets and pepper balls. The government’s tender specifies they must be up to.68 calibre, meaning they will fire ammunition up to 18mm in diameter, and are effective at a distance of up to 50 meters.\n\nThe other weapons being commissioned are kinetic impact projectiles, more commonly known as rubber and plastic bullets. The first tranche is due to be deployed in March 2027 despite there having been no public discussion or consultation over their use.\n\nPolice in the UK mainland currently use tactics such as kettling to contain large crowds, and are equipped with batons and Pava spray, an irritant. The new weapons mark a significant change in how protests will be policed, introducing projectiles of a type commonly used against demonstrators by US Immigration and Customs Enforcement agents, and riot police in Turkey and Colombia.\n\nProjectile weapons like SCILs can cause serious injury and even kill when they are deployed against protesters. Amnesty International has documented how the rising availability of these weapons is leading to greater use of police force against protestors, and scores of injuries and deaths around the world.\n\n“The prospect of a significant expansion in the range of weaponry available to UK police forces raises serious human rights concerns,” said Oliver Feeley-Sprague, Amnesty’s military, security and police lead.\n\nCrowd control weapons of this kind are sometimes referred to as “less lethal weapons,” to distinguish them from firearms. But United Nations special rapporteurs said in February that “less lethal weapons should not be used in situations of crowd control, especially in situations involving the exercise of the right to peaceful assembly.”\n\n“Less lethal weapons can be lethal: in many countries they have taken lives, especially when misused,” Gina Romero, the UN special rapporteur on the rights to freedom of peaceful assembly, tells WIRED. “But in some cases these weapons are used in the proper way, and still they harm people. I have countless cases of people with lungs perforated, or permanent damage in one or both eyes, people with burns in their bodies.”\n\nThis most recent weapons procurement dwarfs previous purchases of police weaponry in the UK. In the early 2010s, the government was spending just over £1 million per year on renewing stocks of plastic bullets, which were mainly intended for training and for detaining violent suspects, and have never been used for crowd control on the British mainland, although they are used for that purpose in Northern Ireland.\n\nA £10 million order for those same plastic bullets was issued in 2022, and was already an increase on spending in previous years. The first plan for spending on SCILs came in a £40 million contract and was announced in October 2025. A revised plan, which was issued last week, is worth £120 million and includes the previous £40 million tender.\n\nOther weapons currently being considered for deployment include taser drones—drones mounted with the stun weapons which can incapacitate suspects without a police officer being present—according to heavily redacted documents released by the National Police Chiefs’ Council.\n\nSales of crowd control weapons are rising around the world, and Europe in particular is a key market, forecast to grow from its current value of $2.7 billion annually to $5.1 billion over the next decade, according to one market-research estimate. The UK, France, and Germany are the biggest buyers in Europe, with demand driven by rising civil unrest and border crackdowns on illegal migration. Crowd control weapons were deployed during this autumn’s protests in France, maiming at least four children, including one 15-year-old boy whose hand was blown off by a stun grenade, and another who was blinded in one eye by a rubber bullet.\n\nIn February, the UN special rapporteurs warned the Republic of Ireland that the Gardaí’s recent expansion of its less-lethal weapons arsenal poses serious human rights risks. Double-strength pepper spray was already used by the Gardaí against protestors in Dublin in 2025, and conductive energy devices, which deliver electric shocks, are currently being trialled. The rapporteurs concluded: “Less lethal weapons should not be used in situations of crowd control.”\n\nWIRED has spent months trying to obtain further information on the weapons that could soon be deployed on British streets, and the circumstances in which they might be authorized for use, but requests have been repeatedly denied despite the clear public interest. In several cases, authorities cited the Section 24 exemption to the Freedom of Information Act (FOIA), which is intended to prevent the release of information that could jeopardize national security.\n\nFOI requests to police forces to find out what weaponry is already held in the arsenals, how many officers are authorized to use them, and in what circumstances were wholly rejected by all but five of the 43 police forces in England and Wales. Those that provided partial information revealed only that plastic bullets had never been authorized for use in the past 20 years. Sussex Police also revealed that 220 of its officers are authorized to fire plastic bullets. WIRED appealed against those refusals on the grounds of public interest. The appeals were also rejected.\n\nA separate FOI request submitted to the National Police Chiefs’ Council revealed that a memo relating to our investigation was sent out to all forces by its Central Referral Unit, a body that coordinates responses on sensitive topics and has been previously criticized for blocking the release of information on surveillance software. The CRU provided the forces with a template for rejecting our requests. That template was copy-pasted in almost all forces’ responses to us. Only one force ignored the NPCC advice and provided us with the full information we requested. That was the City of London Police, which does not deal with any public order events.\n\n“Often the way that policing developments happen is a kind of salami slicing,” says Richard Garside, director of the Centre for Crime and Justice Studies, a nonprofit that conducts research and advocates for greater accountability in the police and justice system. “Laws change and technologies change and policing changes almost without our noticing because it happens so slowly.”\n\nBut the procurement of SCILs represents a sudden and fundamental change to the way that protest is potentially policed on the UK mainland—and it is happening almost entirely behind closed doors.\n\n“The Home Office should not be hiding behind national security exemptions to avoid legitimate public scrutiny,” said Oliver Feeley-Sprague, Amnesty’s military, security and police lead. “The public has a right to know how their money is being spent, what risks these weapons pose, and under what circumstances they might eventually be used, including at protests. There must be transparency and meaningful public scrutiny before any decision is taken to introduce these weapons into UK policing.”\n\nIn recent years, they have come close to doing so, however. A FOI release from 2023 revealed that the Metropolitan Police made plastic bullets available as a tactical option for crowd control at the annual Notting Hill Carnival and during the 2020 Black Lives Matter protests, though the weapons were not used in either case.\n\nIn the summer of 2024, violent anti-migrant protests broke out across the UK following the fatal stabbing of three little girls at a dance class in Southport, Merseyside. The protestors believed, mistakenly, that a recently arrived asylum seeker had committed the murders. More than 300 police officers were injured, 54 of them seriously enough that they were hospitalized, as they battled to stop rioters torching asylum hotels and attacking mosques. An official review into the 2024 Southport disorder revealed that police commanders also considered authorizing the use of plastic bullets against violent crowds that were trying to torch and break into asylum hotels but ultimately decided not to do so.\n\nThe Home Affairs Committee conducted an inquiry into the Southport riots. In its report it restated the recommendations made by the policing body His Majesty’s Inspectorate of Constabulary and Fire and Rescue Services (HMICFRS) to “improve the capacity and capability of forces to respond to serious public order incidents,” including making drones available to all police forces. The £40 million tender was issued six months later.\n\nApart from the public tender documents, and some limited information that has been released under FOI, there is a total lack of transparency about the weapons that are being developed, and how and when they might be deployed. But within months, anyone attending a lawful protest in the UK could find them being used against them.\n\nCrowd control by its nature is an imprecise science. “You’re relying on the judgement of an individual commander on the site. Another commander might make another decision,” Garside says. “The question is, what’s the legislative framework for those decisions? What’s the governance framework? What’s the accountability of police officers?”\n\nThe College of Policing’s own guidance states that the weapons intended to be used against “individual aggressors” are “not designed for use as a crowd control tool.” The use of less lethal weapons “may have a profound impact on crowd dynamics, with implications for public safety and order,” their guidance states.\n\nTo date, protests on the British mainland have always been policed without the use of projectile weapons. But there is one part of the UK where, for decades, plastic bullets have been used against civilians. At least 16 people were killed by rubber and plastic bullets during The Troubles in Northern Ireland, eight of them children. Scores more were seriously injured, including several who were permanently blinded.\n\n28 years on from the Good Friday Agreement, plastic bullets are still used to police civil unrest in Northern Ireland, although the political dynamics have changed. Across three nights this summer, Belfast was rocked by some of the worst violence it has seen since The Troubles. A video of an alleged attack by a Sudanese asylum seeker on a local man circulated on social media, and within hours anti-migrant protestors were massing. The demonstrations quickly became pogroms, as rioters torched a bus, cars, and then the homes of foreigners. The police discharged water cannons and fired at least 20 plastic bullets into the crowds as they battled to bring the situation under control.\n\nThe Home Office did not respond to WIRED’s request for comment.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The UK government is rolling out plans to arm police forces across the country with £120 million worth of weapons for crowd control, some of which have never been used on the British public before, a WIRED investigation found."
+        },
+        {
+          "type": "paragraph",
+          "text": "The new weapons, which could be deployed within months, include firearms known as small calibre impact launcher systems (SCILs) that fire ammunition such as pellets and pepper balls. The government’s tender specifies they must be up to.68 calibre, meaning they will fire ammunition up to 18mm in diameter, and are effective at a distance of up to 50 meters."
+        },
+        {
+          "type": "paragraph",
+          "text": "The other weapons being commissioned are kinetic impact projectiles, more commonly known as rubber and plastic bullets. The first tranche is due to be deployed in March 2027 despite there having been no public discussion or consultation over their use."
+        },
+        {
+          "type": "paragraph",
+          "text": "Police in the UK mainland currently use tactics such as kettling to contain large crowds, and are equipped with batons and Pava spray, an irritant. The new weapons mark a significant change in how protests will be policed, introducing projectiles of a type commonly used against demonstrators by US Immigration and Customs Enforcement agents, and riot police in Turkey and Colombia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Projectile weapons like SCILs can cause serious injury and even kill when they are deployed against protesters. Amnesty International has documented how the rising availability of these weapons is leading to greater use of police force against protestors, and scores of injuries and deaths around the world."
+        },
+        {
+          "type": "paragraph",
+          "text": "“The prospect of a significant expansion in the range of weaponry available to UK police forces raises serious human rights concerns,” said Oliver Feeley-Sprague, Amnesty’s military, security and police lead."
+        },
+        {
+          "type": "paragraph",
+          "text": "Crowd control weapons of this kind are sometimes referred to as “less lethal weapons,” to distinguish them from firearms. But United Nations special rapporteurs said in February that “less lethal weapons should not be used in situations of crowd control, especially in situations involving the exercise of the right to peaceful assembly.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Less lethal weapons can be lethal: in many countries they have taken lives, especially when misused,” Gina Romero, the UN special rapporteur on the rights to freedom of peaceful assembly, tells WIRED. “But in some cases these weapons are used in the proper way, and still they harm people. I have countless cases of people with lungs perforated, or permanent damage in one or both eyes, people with burns in their bodies.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "This most recent weapons procurement dwarfs previous purchases of police weaponry in the UK. In the early 2010s, the government was spending just over £1 million per year on renewing stocks of plastic bullets, which were mainly intended for training and for detaining violent suspects, and have never been used for crowd control on the British mainland, although they are used for that purpose in Northern Ireland."
+        },
+        {
+          "type": "paragraph",
+          "text": "A £10 million order for those same plastic bullets was issued in 2022, and was already an increase on spending in previous years. The first plan for spending on SCILs came in a £40 million contract and was announced in October 2025. A revised plan, which was issued last week, is worth £120 million and includes the previous £40 million tender."
+        },
+        {
+          "type": "paragraph",
+          "text": "Other weapons currently being considered for deployment include taser drones—drones mounted with the stun weapons which can incapacitate suspects without a police officer being present—according to heavily redacted documents released by the National Police Chiefs’ Council."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sales of crowd control weapons are rising around the world, and Europe in particular is a key market, forecast to grow from its current value of $2.7 billion annually to $5.1 billion over the next decade, according to one market-research estimate. The UK, France, and Germany are the biggest buyers in Europe, with demand driven by rising civil unrest and border crackdowns on illegal migration. Crowd control weapons were deployed during this autumn’s protests in France, maiming at least four children, including one 15-year-old boy whose hand was blown off by a stun grenade, and another who was blinded in one eye by a rubber bullet."
+        },
+        {
+          "type": "paragraph",
+          "text": "In February, the UN special rapporteurs warned the Republic of Ireland that the Gardaí’s recent expansion of its less-lethal weapons arsenal poses serious human rights risks. Double-strength pepper spray was already used by the Gardaí against protestors in Dublin in 2025, and conductive energy devices, which deliver electric shocks, are currently being trialled. The rapporteurs concluded: “Less lethal weapons should not be used in situations of crowd control.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "WIRED has spent months trying to obtain further information on the weapons that could soon be deployed on British streets, and the circumstances in which they might be authorized for use, but requests have been repeatedly denied despite the clear public interest. In several cases, authorities cited the Section 24 exemption to the Freedom of Information Act (FOIA), which is intended to prevent the release of information that could jeopardize national security."
+        },
+        {
+          "type": "paragraph",
+          "text": "FOI requests to police forces to find out what weaponry is already held in the arsenals, how many officers are authorized to use them, and in what circumstances were wholly rejected by all but five of the 43 police forces in England and Wales. Those that provided partial information revealed only that plastic bullets had never been authorized for use in the past 20 years. Sussex Police also revealed that 220 of its officers are authorized to fire plastic bullets. WIRED appealed against those refusals on the grounds of public interest. The appeals were also rejected."
+        },
+        {
+          "type": "paragraph",
+          "text": "A separate FOI request submitted to the National Police Chiefs’ Council revealed that a memo relating to our investigation was sent out to all forces by its Central Referral Unit, a body that coordinates responses on sensitive topics and has been previously criticized for blocking the release of information on surveillance software. The CRU provided the forces with a template for rejecting our requests. That template was copy-pasted in almost all forces’ responses to us. Only one force ignored the NPCC advice and provided us with the full information we requested. That was the City of London Police, which does not deal with any public order events."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Often the way that policing developments happen is a kind of salami slicing,” says Richard Garside, director of the Centre for Crime and Justice Studies, a nonprofit that conducts research and advocates for greater accountability in the police and justice system. “Laws change and technologies change and policing changes almost without our noticing because it happens so slowly.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "But the procurement of SCILs represents a sudden and fundamental change to the way that protest is potentially policed on the UK mainland—and it is happening almost entirely behind closed doors."
+        },
+        {
+          "type": "paragraph",
+          "text": "“The Home Office should not be hiding behind national security exemptions to avoid legitimate public scrutiny,” said Oliver Feeley-Sprague, Amnesty’s military, security and police lead. “The public has a right to know how their money is being spent, what risks these weapons pose, and under what circumstances they might eventually be used, including at protests. There must be transparency and meaningful public scrutiny before any decision is taken to introduce these weapons into UK policing.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "In recent years, they have come close to doing so, however. A FOI release from 2023 revealed that the Metropolitan Police made plastic bullets available as a tactical option for crowd control at the annual Notting Hill Carnival and during the 2020 Black Lives Matter protests, though the weapons were not used in either case."
+        },
+        {
+          "type": "paragraph",
+          "text": "In the summer of 2024, violent anti-migrant protests broke out across the UK following the fatal stabbing of three little girls at a dance class in Southport, Merseyside. The protestors believed, mistakenly, that a recently arrived asylum seeker had committed the murders. More than 300 police officers were injured, 54 of them seriously enough that they were hospitalized, as they battled to stop rioters torching asylum hotels and attacking mosques. An official review into the 2024 Southport disorder revealed that police commanders also considered authorizing the use of plastic bullets against violent crowds that were trying to torch and break into asylum hotels but ultimately decided not to do so."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Home Affairs Committee conducted an inquiry into the Southport riots. In its report it restated the recommendations made by the policing body His Majesty’s Inspectorate of Constabulary and Fire and Rescue Services (HMICFRS) to “improve the capacity and capability of forces to respond to serious public order incidents,” including making drones available to all police forces. The £40 million tender was issued six months later."
+        },
+        {
+          "type": "paragraph",
+          "text": "Apart from the public tender documents, and some limited information that has been released under FOI, there is a total lack of transparency about the weapons that are being developed, and how and when they might be deployed. But within months, anyone attending a lawful protest in the UK could find them being used against them."
+        },
+        {
+          "type": "paragraph",
+          "text": "Crowd control by its nature is an imprecise science. “You’re relying on the judgement of an individual commander on the site. Another commander might make another decision,” Garside says. “The question is, what’s the legislative framework for those decisions? What’s the governance framework? What’s the accountability of police officers?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "The College of Policing’s own guidance states that the weapons intended to be used against “individual aggressors” are “not designed for use as a crowd control tool.” The use of less lethal weapons “may have a profound impact on crowd dynamics, with implications for public safety and order,” their guidance states."
+        },
+        {
+          "type": "paragraph",
+          "text": "To date, protests on the British mainland have always been policed without the use of projectile weapons. But there is one part of the UK where, for decades, plastic bullets have been used against civilians. At least 16 people were killed by rubber and plastic bullets during The Troubles in Northern Ireland, eight of them children. Scores more were seriously injured, including several who were permanently blinded."
+        },
+        {
+          "type": "paragraph",
+          "text": "28 years on from the Good Friday Agreement, plastic bullets are still used to police civil unrest in Northern Ireland, although the political dynamics have changed. Across three nights this summer, Belfast was rocked by some of the worst violence it has seen since The Troubles. A video of an alleged attack by a Sudanese asylum seeker on a local man circulated on social media, and within hours anti-migrant protestors were massing. The demonstrations quickly became pogroms, as rioters torched a bus, cars, and then the homes of foreigners. The police discharged water cannons and fired at least 20 plastic bullets into the crowds as they battled to bring the situation under control."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Home Office did not respond to WIRED’s request for comment."
+        }
+      ],
+      "block_count": 28,
+      "paragraph_count": 28,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-12/04_wired_2026-12-09_the-uk-plans-to-arm-police-with-120-million-worth-of-weapons.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-12/04_wired_2026-12-09_the-uk-plans-to-arm-police-with-120-million-worth-of-weapons.json"
+    },
+    {
+      "title": "Why Fears Are Growing Over the Fate of a Key Atlantic Current",
+      "author": "Nicola Jones",
+      "published": "2026-05-07",
+      "source": "Yale Environment 360",
+      "url": "https://e360.yale.edu/features/amoc-climate-change",
+      "word_count": 2056,
+      "body_markdown": "As the world careens past our hoped-for target of 1.5 degrees Celsius warming, scientists are growing increasingly alarmed that we may be nearing a dramatic, long-feared “tipping point”—a moment when the main ocean current in the Atlantic Ocean becomes destined to shut down, clamping off the primary source of warmth for northern Europe and playing havoc with the global climate.\n\nSuch a scenario has been a concern for many decades, but the issue is now heating up. “I have personally researched this for 35 years,” says Stefan Rahmstorf, a physical oceanographer at the Potsdam Institute for Climate Impact Research in Germany. “For the first 30 years we considered this a low likelihood event—I would have said a 5 percent chance of occurring. “It’s more like 50/50 now. I would even say more likely than not.”\n\nThe main ocean current in the Atlantic—the Atlantic Meridional Overturning Circulation—is one of the most powerful drivers of heat around the globe. The AMOC is the reason that northern Europe is so temperate, a couple of degrees warmer than it ought to be given its latitude.\n\nIn November, Iceland made the unusual move of designating the risk of an AMOC shutdown a national security threat.\n\nIf the AMOC shuts down, its flow slowing to a near halt, the modeled consequences are catastrophic: Europe dries out, affecting agriculture and wildfires; the temperature difference between northern and southern Europe jacks up by a whopping 7 degrees F (4 degrees C), supercharging storms; the vital African and Asian monsoons weaken; and more. An AMOC collapse is also predicted to stir up the Southern Ocean, which could spew out more of its deep carbon into the air, further warming the globe.\n\nBack in 2021, when the Intergovernmental Panel on Climate Change (IPCC) released its most recent assessment of climate science, experts concluded that the AMOC will “very likely” slow down, but that the current’s future wasn’t likely to involve an abrupt collapse before 2100. But more recently several studies have hinted that researchers have been overcautious. “Two or three high-impact papers have come out since then warning that we’re approaching a tipping point and approaching a collapse,” says physical oceanographer Neil Fraser of the Scottish Association for Marine Science in Oban. One of them, published last month, predicts that the AMOC will slow to half of its current flow by the end of the century.\n\nThe new worries come from multiple lines of evidence. Researchers have now amassed two decades of solid data on ocean flow, just enough to show a hint of a trend, which suggests the AMOC has begun to slow. To predict the current’s future, researchers turn to models: While there hasn’t been a dramatic improvement in the ability of models to simulate the AMOC, studies focusing on models that best match the real-world data, or that look further into the future, put a pessimistic spin on results.\n\nThe science is still far from certain, with a lot hanging on still-limited data and models that disagree with each other wildly. That leaves many scientists unwilling to bet whether we’re close to a tipping point or not. “I absolutely take seriously the existential threat of an AMOC shutdown, and it’s not outside the realm of possibility in the next century,” says Fraser. “I couldn’t pin it down more than that.”\n\nIn October 2024, more than 40 researchers, including Rahmstorf, issued an open letter to the Nordic council of ministers drawing their attention to the “serious risk” of AMOC collapse. Some politicians are sitting up and paying attention. In November 2025, Iceland’s government made the unusual move of designating the risk of an AMOC shutdown a national security threat. “There are some now waking up to the threat,” says Rahmstorf.\n\nThe two decades of ocean data that researchers have now amassed is just enough to begin to spot possible trends.\n\nThe AMOC is driven by the formation of deep water near Greenland: Cold, salty water sinks for the simple reason that cold water is more dense than warm water, and salty water is more dense than fresh. This sinking pulls surface waters toward northern Europe from the east coast of the Americas and further south, powering a massive global conveyor belt of water that extends all the way down to the southern tip of Africa. But as the north warms thanks to climate change, its waters become less dense and therefore less inclined to sink. The current slows. This pulls less salty water up from Africa, making the water in the north even less dense, and even less inclined to sink. The current slows more. Melting ice from Greenland freshens the waters further, exacerbating the problem. Eventually, this feedback loop shuts the current down.\n\nSomething similar has happened before: An AMOC shutdown played havoc with the planet 12,000 years ago, when the end of the last ice age dumped huge amounts of fresh water into the northern ocean. This plunged Europe back into ice-age-like conditions, with Greenland, for example, cooling by a stunning 18 degrees F (10 degrees C). “The effects are amongst the most drastic we have seen in the paleorecord,” says Rahmstorf. “We really don’t want this to happen.”\n\nAdd enough fresh water, and at some point, researchers expect the system to pass a “tipping point” after which collapse becomes inevitable, though it might still take decades to a century to play out. Once the AMOC collapses, the current doesn’t just spontaneously start up again if planetary warming reverses. Instead, the Atlantic gets locked into a new stable “off” state for centuries.\n\nResearchers have been on the hunt for signs of a slowing or weakening AMOC for a long time, tracking ocean temperatures, pressure, salinity, and the speed of flow. It has been tricky: The ocean’s properties vary so much from year to year that it makes long-term trends hard to spot.\n\nA consistent dataset from an array of moored buoys looking at the AMOC only dates back as far as 2004 (coincidentally the same year the Hollywood blockbuster “The Day After Tomorrow” threw the North Atlantic current into the spotlight). The two decades’ worth of data that researchers have now amassed is just enough to begin to spot possible trends. It shows plenty of wiggles, including roughly a decade where the current strengthened rather than weakening. “AMOC is much more variable than we had previously realized. There’s lots of ups and downs,” says Fraser.\n\nClimate models that predict a shutdown disagree wildly with each other about when it might happen.\n\nIn the subtropics, where the data is firmest,a 2025 paper reported that the AMOC has slowed at an average rate of about 1 Sverdrup per decade (a Sverdrup is the flow of a million cubic meters of water per second). Further north, though, a slowdown isn’t apparent, says Fraser. Researchers aren’t sure if the present slowdown will persist or spread: It’s not clear yet if it’s just a wobble in natural variability, or a symptom of climate change.\n\nOne way to check is to look for distinctive “fingerprint” patterns in sea surface temperatures, for which we have a longer record. In 2018, Rahmstorf and others showed that an unusual “cold blob” of water in the North Atlantic is consistent with climate models that feature an AMOC that has slowed from about 20 Sverdrups in 1950 down to around 17 Sverdrups in the 2000s. These fingerprint methods are powerful, says Fraser, but not perfect. “None of this stuff is controversial, but it’s all debated,” he says.\n\nThe next, more important questions are how much more the AMOC will slow, and if and when it will hit a tipping point and eventually collapse, reaching a sluggish flow of less than 6 Sverdrups.\n\nOne approach to this question is to look for mathematical signs of tipping. All systems that have two stable states, from economics to the environment, exhibit the same sorts of statistical behaviors when they are close to their tipping point, such as wild swings in the data. Researchers including brother-and-sister team Peter and Susanne Ditlevsen at the Niels Bohr Institute in Copenhagen went hunting for such statistical “early warning signs” of tipping in more than a century of Atlantic sea surface temperatures. In 2023, the Ditlevsens used this method to predict that, if global emissions continue to grow, the AMOC will hit its tipping point between 2037 and 2109. The result corresponds to a slowdown of about 5 Sverdrups per decade, which matches the rate of decline seen over the last several years. Plenty of researchers caution, though, that these statistical methods have a lot of uncertainty.\n\nA complementary approach is to try to whittle down the best of the climate models. Not all global climate models support the idea that the AMOC is close to a tipping point. Some don’t show a collapse no matter how much fresh water is poured into the north; instead, the flow slows a bit but persists in its “on” state. The ones that do predict a shutdown disagree wildly with each other about how much fresh water is needed to trigger the switch, or when it might happen.\n\n“Even without a collapse, a weakening of the AMOC could have serious climate impacts,” says a scientist.\n\nRahmstorf and others argue that these disagreements reveal flaws in the models. First, says Rahmstorf, it’s hard to model the AMOC because it relies on subtle changes in water density, which requires modeling tricky things such as ice melt, precipitation, and clouds. “It’s a tough problem to get this right,” he says.\n\nOn top of that, Rahmstorf contends, there has been a one-way bias in correcting these models. Models that initially showed that an AMOC collapse should have already happened would have been tweaked to fix this obvious error. On the other hand, models that show that an AMOC collapse lies far, far in the future (or never) aren’t flagged for correction.\n\nSome of the models that show the AMOC recovering from huge amounts of freshwater inflow, says Rahmstorf, just haven’t been run far enough into the future. Last summer, Rahmstorf and colleagues looked specifically at the few models that have been run all the way out to 2300 or later. From this subset, they estimate the chance of an AMOC collapse to be startlingly high: from 25 percent likely under low-emissions scenarios, to 70 percent under high-emissions scenarios, with the collapse happening most often in the early 2200s. “That was quite a shock to me when I saw those results,” says Rahmstorf.\n\nIn April, another paper was published with even more worrying numbers. All the IPCC models used in the 2021 report together predict a reduction in AMOC strength by about 30 percent below the preindustrial average by 2100; but when climatologist Valentin Portmann at the University of Bordeaux in France and colleagues constrained the models using real-world Atlantic Ocean temperature and salinity data, the models tightened to show an AMOC weakening of 50 percent by 2100. “Our work says: Warning, the AMOC decline may be stronger than expected,” says Portmann. This study didn’t try to pin down how close this puts us to a tipping point, but Rahmstorf says that a 50 percent decline would “very likely” put us past it.\n\nThere’s a lot left to pin down—including the situation at the other end of the globe. Warming of the South Pole and the melt of Antarctic ice is similarly expected to muddle with the formation of deep waters there, which will also disrupt ocean currents. On the other hand, says Jonathan Baker of the U.K. Met Office, persistent winds around the Antarctic seem to be helping the AMOC to resist collapse. Regardless, everyone agrees: Whether the chances are 5 percent or 50 percent or 70 percent, the serious consequences of an AMOC shutdown means the risk is another, urgent reason to cut our greenhouse gas emissions as quickly as possible.\n\nThe IPCC’s estimate that a collapse won’t happen before 2100 could still well hold true. But that isn’t necessarily reassuring. “Even without a collapse, a weakening of the AMOC could have serious climate impacts,” says Baker. And even if a shutdown comes later, in the 2200s or 2300s, says Rahmstorf, the “tipping point” beyond which this becomes inevitable could come very soon, possibly within decades. The future may not be as far away as we think.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "As the world careens past our hoped-for target of 1.5 degrees Celsius warming, scientists are growing increasingly alarmed that we may be nearing a dramatic, long-feared “tipping point”—a moment when the main ocean current in the Atlantic Ocean becomes destined to shut down, clamping off the primary source of warmth for northern Europe and playing havoc with the global climate."
+        },
+        {
+          "type": "paragraph",
+          "text": "Such a scenario has been a concern for many decades, but the issue is now heating up. “I have personally researched this for 35 years,” says Stefan Rahmstorf, a physical oceanographer at the Potsdam Institute for Climate Impact Research in Germany. “For the first 30 years we considered this a low likelihood event—I would have said a 5 percent chance of occurring. “It’s more like 50/50 now. I would even say more likely than not.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "The main ocean current in the Atlantic—the Atlantic Meridional Overturning Circulation—is one of the most powerful drivers of heat around the globe. The AMOC is the reason that northern Europe is so temperate, a couple of degrees warmer than it ought to be given its latitude."
+        },
+        {
+          "type": "quote",
+          "text": "In November, Iceland made the unusual move of designating the risk of an AMOC shutdown a national security threat."
+        },
+        {
+          "type": "paragraph",
+          "text": "If the AMOC shuts down, its flow slowing to a near halt, the modeled consequences are catastrophic: Europe dries out, affecting agriculture and wildfires; the temperature difference between northern and southern Europe jacks up by a whopping 7 degrees F (4 degrees C), supercharging storms; the vital African and Asian monsoons weaken; and more. An AMOC collapse is also predicted to stir up the Southern Ocean, which could spew out more of its deep carbon into the air, further warming the globe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Back in 2021, when the Intergovernmental Panel on Climate Change (IPCC) released its most recent assessment of climate science, experts concluded that the AMOC will “very likely” slow down, but that the current’s future wasn’t likely to involve an abrupt collapse before 2100. But more recently several studies have hinted that researchers have been overcautious. “Two or three high-impact papers have come out since then warning that we’re approaching a tipping point and approaching a collapse,” says physical oceanographer Neil Fraser of the Scottish Association for Marine Science in Oban. One of them, published last month, predicts that the AMOC will slow to half of its current flow by the end of the century."
+        },
+        {
+          "type": "paragraph",
+          "text": "The new worries come from multiple lines of evidence. Researchers have now amassed two decades of solid data on ocean flow, just enough to show a hint of a trend, which suggests the AMOC has begun to slow. To predict the current’s future, researchers turn to models: While there hasn’t been a dramatic improvement in the ability of models to simulate the AMOC, studies focusing on models that best match the real-world data, or that look further into the future, put a pessimistic spin on results."
+        },
+        {
+          "type": "paragraph",
+          "text": "The science is still far from certain, with a lot hanging on still-limited data and models that disagree with each other wildly. That leaves many scientists unwilling to bet whether we’re close to a tipping point or not. “I absolutely take seriously the existential threat of an AMOC shutdown, and it’s not outside the realm of possibility in the next century,” says Fraser. “I couldn’t pin it down more than that.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "In October 2024, more than 40 researchers, including Rahmstorf, issued an open letter to the Nordic council of ministers drawing their attention to the “serious risk” of AMOC collapse. Some politicians are sitting up and paying attention. In November 2025, Iceland’s government made the unusual move of designating the risk of an AMOC shutdown a national security threat. “There are some now waking up to the threat,” says Rahmstorf."
+        },
+        {
+          "type": "quote",
+          "text": "The two decades of ocean data that researchers have now amassed is just enough to begin to spot possible trends."
+        },
+        {
+          "type": "paragraph",
+          "text": "The AMOC is driven by the formation of deep water near Greenland: Cold, salty water sinks for the simple reason that cold water is more dense than warm water, and salty water is more dense than fresh. This sinking pulls surface waters toward northern Europe from the east coast of the Americas and further south, powering a massive global conveyor belt of water that extends all the way down to the southern tip of Africa. But as the north warms thanks to climate change, its waters become less dense and therefore less inclined to sink. The current slows. This pulls less salty water up from Africa, making the water in the north even less dense, and even less inclined to sink. The current slows more. Melting ice from Greenland freshens the waters further, exacerbating the problem. Eventually, this feedback loop shuts the current down."
+        },
+        {
+          "type": "paragraph",
+          "text": "Something similar has happened before: An AMOC shutdown played havoc with the planet 12,000 years ago, when the end of the last ice age dumped huge amounts of fresh water into the northern ocean. This plunged Europe back into ice-age-like conditions, with Greenland, for example, cooling by a stunning 18 degrees F (10 degrees C). “The effects are amongst the most drastic we have seen in the paleorecord,” says Rahmstorf. “We really don’t want this to happen.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Add enough fresh water, and at some point, researchers expect the system to pass a “tipping point” after which collapse becomes inevitable, though it might still take decades to a century to play out. Once the AMOC collapses, the current doesn’t just spontaneously start up again if planetary warming reverses. Instead, the Atlantic gets locked into a new stable “off” state for centuries."
+        },
+        {
+          "type": "paragraph",
+          "text": "Researchers have been on the hunt for signs of a slowing or weakening AMOC for a long time, tracking ocean temperatures, pressure, salinity, and the speed of flow. It has been tricky: The ocean’s properties vary so much from year to year that it makes long-term trends hard to spot."
+        },
+        {
+          "type": "paragraph",
+          "text": "A consistent dataset from an array of moored buoys looking at the AMOC only dates back as far as 2004 (coincidentally the same year the Hollywood blockbuster “The Day After Tomorrow” threw the North Atlantic current into the spotlight). The two decades’ worth of data that researchers have now amassed is just enough to begin to spot possible trends. It shows plenty of wiggles, including roughly a decade where the current strengthened rather than weakening. “AMOC is much more variable than we had previously realized. There’s lots of ups and downs,” says Fraser."
+        },
+        {
+          "type": "quote",
+          "text": "Climate models that predict a shutdown disagree wildly with each other about when it might happen."
+        },
+        {
+          "type": "paragraph",
+          "text": "In the subtropics, where the data is firmest,a 2025 paper reported that the AMOC has slowed at an average rate of about 1 Sverdrup per decade (a Sverdrup is the flow of a million cubic meters of water per second). Further north, though, a slowdown isn’t apparent, says Fraser. Researchers aren’t sure if the present slowdown will persist or spread: It’s not clear yet if it’s just a wobble in natural variability, or a symptom of climate change."
+        },
+        {
+          "type": "paragraph",
+          "text": "One way to check is to look for distinctive “fingerprint” patterns in sea surface temperatures, for which we have a longer record. In 2018, Rahmstorf and others showed that an unusual “cold blob” of water in the North Atlantic is consistent with climate models that feature an AMOC that has slowed from about 20 Sverdrups in 1950 down to around 17 Sverdrups in the 2000s. These fingerprint methods are powerful, says Fraser, but not perfect. “None of this stuff is controversial, but it’s all debated,” he says."
+        },
+        {
+          "type": "paragraph",
+          "text": "The next, more important questions are how much more the AMOC will slow, and if and when it will hit a tipping point and eventually collapse, reaching a sluggish flow of less than 6 Sverdrups."
+        },
+        {
+          "type": "paragraph",
+          "text": "One approach to this question is to look for mathematical signs of tipping. All systems that have two stable states, from economics to the environment, exhibit the same sorts of statistical behaviors when they are close to their tipping point, such as wild swings in the data. Researchers including brother-and-sister team Peter and Susanne Ditlevsen at the Niels Bohr Institute in Copenhagen went hunting for such statistical “early warning signs” of tipping in more than a century of Atlantic sea surface temperatures. In 2023, the Ditlevsens used this method to predict that, if global emissions continue to grow, the AMOC will hit its tipping point between 2037 and 2109. The result corresponds to a slowdown of about 5 Sverdrups per decade, which matches the rate of decline seen over the last several years. Plenty of researchers caution, though, that these statistical methods have a lot of uncertainty."
+        },
+        {
+          "type": "paragraph",
+          "text": "A complementary approach is to try to whittle down the best of the climate models. Not all global climate models support the idea that the AMOC is close to a tipping point. Some don’t show a collapse no matter how much fresh water is poured into the north; instead, the flow slows a bit but persists in its “on” state. The ones that do predict a shutdown disagree wildly with each other about how much fresh water is needed to trigger the switch, or when it might happen."
+        },
+        {
+          "type": "quote",
+          "text": "“Even without a collapse, a weakening of the AMOC could have serious climate impacts,” says a scientist."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rahmstorf and others argue that these disagreements reveal flaws in the models. First, says Rahmstorf, it’s hard to model the AMOC because it relies on subtle changes in water density, which requires modeling tricky things such as ice melt, precipitation, and clouds. “It’s a tough problem to get this right,” he says."
+        },
+        {
+          "type": "paragraph",
+          "text": "On top of that, Rahmstorf contends, there has been a one-way bias in correcting these models. Models that initially showed that an AMOC collapse should have already happened would have been tweaked to fix this obvious error. On the other hand, models that show that an AMOC collapse lies far, far in the future (or never) aren’t flagged for correction."
+        },
+        {
+          "type": "paragraph",
+          "text": "Some of the models that show the AMOC recovering from huge amounts of freshwater inflow, says Rahmstorf, just haven’t been run far enough into the future. Last summer, Rahmstorf and colleagues looked specifically at the few models that have been run all the way out to 2300 or later. From this subset, they estimate the chance of an AMOC collapse to be startlingly high: from 25 percent likely under low-emissions scenarios, to 70 percent under high-emissions scenarios, with the collapse happening most often in the early 2200s. “That was quite a shock to me when I saw those results,” says Rahmstorf."
+        },
+        {
+          "type": "paragraph",
+          "text": "In April, another paper was published with even more worrying numbers. All the IPCC models used in the 2021 report together predict a reduction in AMOC strength by about 30 percent below the preindustrial average by 2100; but when climatologist Valentin Portmann at the University of Bordeaux in France and colleagues constrained the models using real-world Atlantic Ocean temperature and salinity data, the models tightened to show an AMOC weakening of 50 percent by 2100. “Our work says: Warning, the AMOC decline may be stronger than expected,” says Portmann. This study didn’t try to pin down how close this puts us to a tipping point, but Rahmstorf says that a 50 percent decline would “very likely” put us past it."
+        },
+        {
+          "type": "paragraph",
+          "text": "There’s a lot left to pin down—including the situation at the other end of the globe. Warming of the South Pole and the melt of Antarctic ice is similarly expected to muddle with the formation of deep waters there, which will also disrupt ocean currents. On the other hand, says Jonathan Baker of the U.K. Met Office, persistent winds around the Antarctic seem to be helping the AMOC to resist collapse. Regardless, everyone agrees: Whether the chances are 5 percent or 50 percent or 70 percent, the serious consequences of an AMOC shutdown means the risk is another, urgent reason to cut our greenhouse gas emissions as quickly as possible."
+        },
+        {
+          "type": "paragraph",
+          "text": "The IPCC’s estimate that a collapse won’t happen before 2100 could still well hold true. But that isn’t necessarily reassuring. “Even without a collapse, a weakening of the AMOC could have serious climate impacts,” says Baker. And even if a shutdown comes later, in the 2200s or 2300s, says Rahmstorf, the “tipping point” beyond which this becomes inevitable could come very soon, possibly within decades. The future may not be as far away as we think."
+        }
+      ],
+      "block_count": 28,
+      "paragraph_count": 24,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-12/05_yale-environment-360_2026-05-07_why-fears-are-growing-over-the-fate-of-a-key-atlantic-current.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-12/05_yale-environment-360_2026-05-07_why-fears-are-growing-over-the-fate-of-a-key-atlantic-current.json"
+    }
+  ]
+}
