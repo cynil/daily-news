@@ -1,23 +1,24 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T04:04:12+08:00",
-  "requested": 5,
-  "selected": 5,
+  "generated_at": "2026-12-11T10:02:00+08:00",
+  "requested": 8,
+  "selected": 8,
   "sources": [
     "MIT Technology Review",
     "ProPublica",
     "Scientific American",
-    "Smithsonian Magazine"
+    "Smithsonian Magazine",
+    "The Economist"
   ],
   "criteria": {
-    "requested_count": 5,
+    "requested_count": 8,
     "full_text_only": true,
     "exclude_paywalled_without_full_text": true,
     "exclude_podcast_video_gallery_letters": true,
     "exclude_sponsored_or_advertorial": true,
-    "reading_length": "英语母语者5-15分钟；按200-250词/分钟折算约1250-3000词",
-    "word_count_floor": 1250,
-    "word_count_ceiling": 3000,
+    "reading_length": "本次按任务要求忽略 1250-3000 词阅读时长限制，仅保留 Schema 的 400 词下限",
+    "word_count_floor": 400,
+    "word_count_ceiling": null,
     "cross_day_dedup": true,
     "dedup_scope": "GitHub daily-news 仓库 gh-pages 历史 + 本地历史；合计 129 个标题、129 个URL"
   },
@@ -66,14 +67,42 @@
       "minutes_at_200_250wpm": "5.2-6.6",
       "url": "https://www.smithsonianmag.com/science-nature/earths-biggest-migration-happens-in-the-oceans-twilight-zone-but-these-vertical-movements-of-plankton-shrimp-and-fish-are-in-peril-with-the-whole-ecosystem-at-stake-180989983/",
       "file": "05_smithsonian-magazine_2026-12-10_earths-biggest-migration-happens-in-the-oceans-twilight-zone-but-these-vertical-movements-of-plankton-shrimp-and-fish-are-in-peril-with-the-whole-ecosystem-at-stake"
+    },
+    {
+      "source": "The Economist",
+      "title": "Can the AI boom make enough money to sustain itself?",
+      "published": "2026-11-12",
+      "word_count": 2825,
+      "minutes_at_200_250wpm": "11.3-14.1",
+      "url": "https://www.economist.com/briefing/2026/11/12/can-the-ai-boom-make-enough-money-to-sustain-itself",
+      "file": "06_the-economist_2026-11-12_can-the-ai-boom-make-enough-money-to-sustain-itself"
+    },
+    {
+      "source": "The Economist",
+      "title": "Plague, gruel and bad teeth: why do people idealise the olden days?",
+      "published": "2026-11-12",
+      "word_count": 1120,
+      "minutes_at_200_250wpm": "4.5-5.6",
+      "url": "https://www.economist.com/culture/2026/11/12/plague-gruel-and-bad-teeth-why-do-people-idealise-the-olden-days",
+      "file": "07_the-economist_2026-11-12_plague-gruel-and-bad-teeth-why-do-people-idealise-the-olden-days"
+    },
+    {
+      "source": "The Economist",
+      "title": "Welcome to Africa’s treason belt",
+      "published": "2026-11-12",
+      "word_count": 1121,
+      "minutes_at_200_250wpm": "4.5-5.6",
+      "url": "https://www.economist.com/middle-east-and-africa/2026/11/12/welcome-to-africas-treason-belt",
+      "file": "08_the-economist_2026-11-12_welcome-to-africas-treason-belt"
     }
   ],
   "notes": [
-    "抓取时点为 2026-12-11T04:04:12+08:00（UTC+8）。",
-    "正文来自 MIT Technology Review、ProPublica、Scientific American、Smithsonian Magazine 的公开网页/EPUB 完整版，无付费墙截断。",
+    "抓取时点为 2026-12-11T10:02:00+08:00（UTC+8）。",
+    "正文来自 MIT Technology Review、ProPublica、Scientific American、Smithsonian Magazine、The Economist 的公开网页/EPUB 完整版，无付费墙截断。",
     "未改写、未编造，仅清理转换空格、图注、相关阅读与页脚推广。",
     "已剔除播客、视频、图集、读者来信、产品导购等非目标体裁。",
-    "五篇正文分别为 2005、2103、2182、1557、1311 词，按200-250词/分钟计约 8.0-10.0、8.4-10.5、8.7-10.9、6.2-7.8、5.2-6.6 分钟，均在5-15分钟区间。"
+    "共 8 篇正文，分别为 2005、2103、2182、1557、1311、2825、1120、1121 词，按200-250词/分钟计约 8.0-10.0、8.4-10.5、8.7-10.9、6.2-7.8、5.2-6.6、11.3-14.1、4.5-5.6、4.5-5.6 分钟。",
+    "其中 2 篇不在 1250-3000 词区间（任务明确忽略词数限制）：Plague, gruel and bad teeth: why do people idealise the olden days?（1120词）、Welcome to Africa’s treason belt（1121词）。"
   ],
   "articles": [
     {
@@ -115,6 +144,30 @@
       "word_count": 1311,
       "blocks": 20,
       "url": "https://www.smithsonianmag.com/science-nature/earths-biggest-migration-happens-in-the-oceans-twilight-zone-but-these-vertical-movements-of-plankton-shrimp-and-fish-are-in-peril-with-the-whole-ecosystem-at-stake-180989983/"
+    },
+    {
+      "title": "Can the AI boom make enough money to sustain itself?",
+      "source": "The Economist",
+      "published": "2026-11-12",
+      "word_count": 2825,
+      "blocks": 34,
+      "url": "https://www.economist.com/briefing/2026/11/12/can-the-ai-boom-make-enough-money-to-sustain-itself"
+    },
+    {
+      "title": "Plague, gruel and bad teeth: why do people idealise the olden days?",
+      "source": "The Economist",
+      "published": "2026-11-12",
+      "word_count": 1120,
+      "blocks": 13,
+      "url": "https://www.economist.com/culture/2026/11/12/plague-gruel-and-bad-teeth-why-do-people-idealise-the-olden-days"
+    },
+    {
+      "title": "Welcome to Africa’s treason belt",
+      "source": "The Economist",
+      "published": "2026-11-12",
+      "word_count": 1121,
+      "blocks": 12,
+      "url": "https://www.economist.com/middle-east-and-africa/2026/11/12/welcome-to-africas-treason-belt"
     }
   ]
 }
