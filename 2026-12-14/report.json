@@ -46,7 +46,7 @@
       "published": "2026-12-14",
       "word_count": 1536,
       "minutes_at_200_250wpm": "6.1-7.7",
-      "url": "https://www.newyorker.com/magazine/2026/12/14/julianne-moore-embraces-method-madness-in-the-debut",
+      "url": "https://www.newyorker.com/magazine/2026/12/14/the-debut-movie-review",
       "file": "02_the-new-yorker_2026-12-14_julianne-moore-embraces-method-madness-in-the-debut"
     },
     {
@@ -85,10 +85,10 @@
       "reason": "产品导购/软广，按规则剔除"
     },
     {
-      "title": "Wired User Behavior Q&A columns (3 篇)",
+      "title": "Wired User Behavior / profile interviews (4 篇：Taylor Lorenz、IShowSpeed、Demi Adejuyigbe、EJAE)",
       "source": "Wired",
       "word_count": 1930,
-      "reason": "编辑过的问答访谈，非报道体；同长度下优先选 e360 报道"
+      "reason": "编辑过的问答/人物访谈，非报道体；同长度下优先选 e360 报道"
     },
     {
       "title": "The Economist 2026.12.12 在 1250-3000 词区间的 4 篇",
@@ -108,7 +108,8 @@
     "The New Yorker 两篇来自 2026.12.14 期 EPUB 完整正文；Yale Environment 360 一篇来自其公开网页全文。",
     "未改写、未编造、未截断；仅清理转换空格、图注、相关阅读、页脚推广与文末信函征集。",
     "已剔除播客、视频、图集、读者来信、产品导购等非目标体裁。",
-    "共 3 篇正文，分别为 1307、1536、1460 词，按200-250词/分钟计约 5.2-6.5、6.1-7.7、5.8-7.3 分钟。"
+    "共 3 篇正文，分别为 1307、1536、1460 词，按200-250词/分钟计约 5.2-6.5、6.1-7.7、5.8-7.3 分钟。",
+    "The New Yorker 影评原文链接已按站内 canonical 路径校正为 .../2026/12/14/the-debut-movie-review。"
   ],
   "articles": [
     {
@@ -125,7 +126,7 @@
       "published": "2026-12-14",
       "word_count": 1536,
       "blocks": 10,
-      "url": "https://www.newyorker.com/magazine/2026/12/14/julianne-moore-embraces-method-madness-in-the-debut"
+      "url": "https://www.newyorker.com/magazine/2026/12/14/the-debut-movie-review"
     },
     {
       "title": "A Home Battery Revolution Is Reshaping the Power Grid",
