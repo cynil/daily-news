@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T04:03:59+08:00",
+  "requested": 3,
+  "selected": 3,
+  "sources": [
+    "The New Yorker",
+    "Yale Environment 360"
+  ],
+  "criteria": {
+    "requested_count": 3,
+    "full_text_only": true,
+    "exclude_paywalled_without_full_text": true,
+    "exclude_podcast_video_gallery_letters": true,
+    "exclude_sponsored_or_advertorial": true,
+    "reading_length": "英语母语者5-15分钟；按200-250词/分钟折算约1000-3750词，本次采用1250-3000词保守区间",
+    "word_count_floor": 1250,
+    "word_count_ceiling": 3000,
+    "cross_day_dedup": true,
+    "dedup_scope": "GitHub daily-news gh-pages 历史 + 本地历史；合计 145 个标题、145 个URL"
+  },
+  "source_priority": {
+    "primary": "awesome-english-ebooks 本地已下载期号",
+    "issues_checked": [
+      "The Economist 2026.12.12",
+      "The New Yorker 2026.12.14",
+      "The Atlantic 2026.09.02",
+      "Wired 2026.12.02"
+    ],
+    "fallback": "公开互联网（Yale Environment 360，非付费墙全文）",
+    "reason_for_fallback": "上述期号中符合 1250-3000 词且未跨天使用的非软广、非播客/图集/读者来信文章不足 3 篇"
+  },
+  "selected_articles": [
+    {
+      "source": "The New Yorker",
+      "title": "A Rising Generation of Musicians Reimagines the Baroque",
+      "published": "2026-12-14",
+      "word_count": 1307,
+      "minutes_at_200_250wpm": "5.2-6.5",
+      "url": "https://www.newyorker.com/magazine/2026/12/14/a-rising-generation-of-musicians-reimagines-the-baroque",
+      "file": "01_the-new-yorker_2026-12-14_a-rising-generation-of-musicians-reimagines-the-baroque"
+    },
+    {
+      "source": "The New Yorker",
+      "title": "Julianne Moore Embraces Method Madness in “The Debut”",
+      "published": "2026-12-14",
+      "word_count": 1536,
+      "minutes_at_200_250wpm": "6.1-7.7",
+      "url": "https://www.newyorker.com/magazine/2026/12/14/julianne-moore-embraces-method-madness-in-the-debut",
+      "file": "02_the-new-yorker_2026-12-14_julianne-moore-embraces-method-madness-in-the-debut"
+    },
+    {
+      "source": "Yale Environment 360",
+      "title": "A Home Battery Revolution Is Reshaping the Power Grid",
+      "published": "2026-07-01",
+      "word_count": 1460,
+      "minutes_at_200_250wpm": "5.8-7.3",
+      "url": "https://e360.yale.edu/features/home-battery-vpps",
+      "file": "03_yale-environment-360_2026-07-01_a-home-battery-revolution-is-reshaping-the-power-grid"
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "title": "The Strange Intimacy of Grand Theft Auto VI",
+      "source": "The New Yorker",
+      "word_count": 3129,
+      "reason": "超过 3000 词上限，按 200 词/分钟约 15.6 分钟"
+    },
+    {
+      "title": "How Short Can a Story Get?",
+      "source": "The New Yorker",
+      "word_count": 3300,
+      "reason": "超过 3000 词上限"
+    },
+    {
+      "title": "Goings On newsletter",
+      "source": "The New Yorker",
+      "word_count": 1430,
+      "reason": "多作者文化活动清单/通讯，不是单篇连贯文章"
+    },
+    {
+      "title": "Wired gear roundups (5 篇)",
+      "source": "Wired",
+      "word_count": 1484,
+      "reason": "产品导购/软广，按规则剔除"
+    },
+    {
+      "title": "Wired User Behavior Q&A columns (3 篇)",
+      "source": "Wired",
+      "word_count": 1930,
+      "reason": "编辑过的问答访谈，非报道体；同长度下优先选 e360 报道"
+    },
+    {
+      "title": "The Economist 2026.12.12 在 1250-3000 词区间的 4 篇",
+      "source": "The Economist",
+      "word_count": 2434,
+      "reason": "标题/URL 已在历史中使用（跨天去重）"
+    },
+    {
+      "title": "The Atlantic 2026.09.02 在区间的候选",
+      "source": "The Atlantic",
+      "word_count": 1220,
+      "reason": "唯一未用候选为读者来信（Letters），按体裁剔除；其余已在历史中使用"
+    }
+  ],
+  "notes": [
+    "抓取时点为 2026-12-14T04:03:59+08:00（UTC+8）。",
+    "The New Yorker 两篇来自 2026.12.14 期 EPUB 完整正文；Yale Environment 360 一篇来自其公开网页全文。",
+    "未改写、未编造、未截断；仅清理转换空格、图注、相关阅读、页脚推广与文末信函征集。",
+    "已剔除播客、视频、图集、读者来信、产品导购等非目标体裁。",
+    "共 3 篇正文，分别为 1307、1536、1460 词，按200-250词/分钟计约 5.2-6.5、6.1-7.7、5.8-7.3 分钟。"
+  ],
+  "articles": [
+    {
+      "title": "A Rising Generation of Musicians Reimagines the Baroque",
+      "source": "The New Yorker",
+      "published": "2026-12-14",
+      "word_count": 1307,
+      "blocks": 9,
+      "url": "https://www.newyorker.com/magazine/2026/12/14/a-rising-generation-of-musicians-reimagines-the-baroque"
+    },
+    {
+      "title": "Julianne Moore Embraces Method Madness in “The Debut”",
+      "source": "The New Yorker",
+      "published": "2026-12-14",
+      "word_count": 1536,
+      "blocks": 10,
+      "url": "https://www.newyorker.com/magazine/2026/12/14/julianne-moore-embraces-method-madness-in-the-debut"
+    },
+    {
+      "title": "A Home Battery Revolution Is Reshaping the Power Grid",
+      "source": "Yale Environment 360",
+      "published": "2026-07-01",
+      "word_count": 1460,
+      "blocks": 17,
+      "url": "https://e360.yale.edu/features/home-battery-vpps"
+    }
+  ]
+}
