@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T14:22:51+08:00",
+  "generated_at": "2026-12-14T14:24:50+08:00",
   "requested": 5,
   "selected": 5,
   "sources": [
@@ -14,6 +14,7 @@
     "exclude_paywalled_without_full_text": true,
     "exclude_podcast_video_gallery_letters": true,
     "exclude_sponsored_or_advertorial": true,
+    "exclude_interview": false,
     "reading_length": "英语母语者5-15分钟；按200-250词/分钟折算约1000-3750词，本次采用1250-3000词保守区间",
     "word_count_floor": 1250,
     "word_count_ceiling": 3000,
@@ -22,7 +23,7 @@
   },
   "candidate_pool": {
     "total": 158,
-    "available_before": 155,
+    "available_before": 153,
     "selected": 5,
     "rejected": 150,
     "rejected_by_reason": {
@@ -55,6 +56,7 @@
       }
     },
     "fallback_used": true,
+    "allow_interview": true,
     "preferred": {
       "date": "2026-12-14",
       "ids": [
@@ -72,7 +74,7 @@
       "05_wired/2026.12.02"
     ],
     "fallback": "公开互联网（Yale Environment 360）",
-    "reason_for_fallback": "候选池中 1250-3000 词、非软广/访谈/通讯/读者来信且未跨天使用的文章不足 3 篇"
+    "reason_for_fallback": "目标 5 篇；候选池中 1250-3000 词、非软广/通讯/读者来信且未跨天使用的报道体不足，先补公开网页 1 篇，再从 Wired 全文补充 2 篇（其中 1 篇为编辑访谈）"
   },
   "selected_articles": [
     {
@@ -244,10 +246,11 @@
     }
   ],
   "notes": [
-    "抓取时点为 2026-12-14T14:22:51+08:00（UTC+8）。",
+    "抓取时点为 2026-12-14T14:24:50+08:00（UTC+8）。",
+    "本轮目标 5 篇：保留当天已用文章，按 preferred.json 从候选池补充 2 篇 Wired 全文，其中 1 篇为编辑访谈。",
     "候选池由 scripts/01a_ingest_issues.py 按整期 EPUB 全量清洗生成；不足部分由 scripts/01b_ingest_fallback.py 从公开网页补充。",
     "未改写、未编造、未截断；仅清理转换空格、图注、相关阅读、页脚推广与文末信函征集。",
-    "已剔除播客、视频、图集、读者来信、产品导购、问答访谈等非目标体裁。",
+    "已剔除播客、视频、图集、读者来信、产品导购；本轮按追加要求保留 1 篇 Wired 编辑访谈。",
     "共 5 篇正文，分别为 1307、1536、2023、2991、1460 词，按200-250词/分钟计约 5.2-6.5、6.1-7.7、8.1-10.1、12.0-15.0、5.8-7.3 分钟。"
   ],
   "articles": [
