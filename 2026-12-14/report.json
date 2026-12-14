@@ -1,14 +1,15 @@
 {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T09:31:43+08:00",
-  "requested": 3,
-  "selected": 3,
+  "generated_at": "2026-12-14T14:22:51+08:00",
+  "requested": 5,
+  "selected": 5,
   "sources": [
     "The New Yorker",
+    "Wired",
     "Yale Environment 360"
   ],
   "criteria": {
-    "requested_count": 3,
+    "requested_count": 5,
     "full_text_only": true,
     "exclude_paywalled_without_full_text": true,
     "exclude_podcast_video_gallery_letters": true,
@@ -21,16 +22,15 @@
   },
   "candidate_pool": {
     "total": 158,
-    "available_before": 158,
-    "selected": 3,
-    "rejected": 154,
+    "available_before": 155,
+    "selected": 5,
+    "rejected": 150,
     "rejected_by_reason": {
-      "跨天重复": 24,
+      "跨天重复": 27,
       "非全文/付费墙": 5,
-      "篇幅不符": 106,
+      "篇幅不符": 111,
       "体裁:poem": 1,
-      "软广/导购": 6,
-      "体裁:interview": 12
+      "软广/导购": 6
     },
     "issues": {
       "01_economist/te_2026.12.12": {
@@ -54,7 +54,14 @@
         "extracted": 55
       }
     },
-    "fallback_used": true
+    "fallback_used": true,
+    "preferred": {
+      "date": "2026-12-14",
+      "ids": [
+        "wired-2026-12-02-why-ai-breaks-bad",
+        "wired-2026-12-02-streamer-ishowspeed-is-gen-zs-espn"
+      ]
+    }
   },
   "source_priority": {
     "primary": "awesome-english-ebooks 最新期 EPUB",
@@ -87,13 +94,31 @@
       "file": "02_the-new-yorker_2026-12-14_julianne-moore-embraces-method-madness-in-the-debut"
     },
     {
+      "source": "Wired",
+      "title": "Streamer IShowSpeed Is Gen Z’s ESPN",
+      "published": "2026-06-16",
+      "word_count": 2023,
+      "minutes_at_200_250wpm": "8.1-10.1",
+      "url": "https://www.wired.com/story/big-interview-ishowspeed-world-cup/",
+      "file": "03_wired_2026-06-16_streamer-ishowspeed-is-gen-zs-espn"
+    },
+    {
+      "source": "Wired",
+      "title": "Why AI Breaks Bad",
+      "published": "2025-10-27",
+      "word_count": 2991,
+      "minutes_at_200_250wpm": "12.0-15.0",
+      "url": "https://www.wired.com/story/ai-black-box-interpretability-problem/",
+      "file": "04_wired_2025-10-27_why-ai-breaks-bad"
+    },
+    {
       "source": "Yale Environment 360",
       "title": "A Home Battery Revolution Is Reshaping the Power Grid",
       "published": "2026-07-01",
       "word_count": 1460,
       "minutes_at_200_250wpm": "5.8-7.3",
       "url": "https://e360.yale.edu/features/home-battery-vpps",
-      "file": "03_yale-environment-360_2026-07-01_a-home-battery-revolution-is-reshaping-the-power-grid"
+      "file": "05_yale-environment-360_2026-07-01_a-home-battery-revolution-is-reshaping-the-power-grid"
     }
   ],
   "rejected_examples": [
@@ -219,11 +244,11 @@
     }
   ],
   "notes": [
-    "抓取时点为 2026-12-14T09:31:43+08:00（UTC+8）。",
+    "抓取时点为 2026-12-14T14:22:51+08:00（UTC+8）。",
     "候选池由 scripts/01a_ingest_issues.py 按整期 EPUB 全量清洗生成；不足部分由 scripts/01b_ingest_fallback.py 从公开网页补充。",
     "未改写、未编造、未截断；仅清理转换空格、图注、相关阅读、页脚推广与文末信函征集。",
     "已剔除播客、视频、图集、读者来信、产品导购、问答访谈等非目标体裁。",
-    "共 3 篇正文，分别为 1307、1536、1460 词，按200-250词/分钟计约 5.2-6.5、6.1-7.7、5.8-7.3 分钟。"
+    "共 5 篇正文，分别为 1307、1536、2023、2991、1460 词，按200-250词/分钟计约 5.2-6.5、6.1-7.7、8.1-10.1、12.0-15.0、5.8-7.3 分钟。"
   ],
   "articles": [
     {
@@ -241,6 +266,22 @@
       "word_count": 1536,
       "blocks": 10,
       "url": "https://www.newyorker.com/magazine/2026/12/14/the-debut-movie-review"
+    },
+    {
+      "title": "Streamer IShowSpeed Is Gen Z’s ESPN",
+      "source": "Wired",
+      "published": "2026-06-16",
+      "word_count": 2023,
+      "blocks": 50,
+      "url": "https://www.wired.com/story/big-interview-ishowspeed-world-cup/"
+    },
+    {
+      "title": "Why AI Breaks Bad",
+      "source": "Wired",
+      "published": "2025-10-27",
+      "word_count": 2991,
+      "blocks": 42,
+      "url": "https://www.wired.com/story/ai-black-box-interpretability-problem/"
     },
     {
       "title": "A Home Battery Revolution Is Reshaping the Power Grid",
