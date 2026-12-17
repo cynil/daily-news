@@ -1,0 +1,415 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T04:04:22+08:00",
+  "count": 3,
+  "articles": [
+    {
+      "title": "DraftKings Dismissed Our Investigation as a One-Off. It Wasn’t. Most VIPs in Our Data Showed At-Risk Betting Behavior.",
+      "author": "Ellis Simani, Beatrix Lockwood, and Chris Alcantara",
+      "published": "2026-12-17",
+      "source": "ProPublica",
+      "url": "https://www.propublica.org/article/draftkings-fanduel-vip-data-analysis",
+      "word_count": 1749,
+      "body_markdown": "When a ProPublica reporter was quickly ushered into DraftKings’ VIP program after he deliberately bet like a problem gambler, company officials downplayed his experience. “I just don’t think we should be drawing broad conclusions from, you know, your single account, what you did,” the company’s chief responsible gaming officer told our colleague Jake Pearson earlier this year.\n\nAs it turns out, we’d been making plans to ask bettors across the country to share their data with us.\n\nProPublica crowdsourced bet-by-bet data from more than 80 customers of the two major U.S. sportsbooks, DraftKings and FanDuel, including two dozen people who said they, too, had been given VIP status.\n\nWe wanted to better understand how these companies are managing a seemingly paradoxical business model: getting people to bet more and more without encouraging—or profiting off of—addiction. Could we find other VIPs who exhibited signs of problem gambling? Would they be rewarded, like Pearson was?\n\nOur analysis found that Pearson was not the only VIP whose betting behavior demonstrated signs of problem gambling. VIPs were the biggest losers in our sample—gambling away more than $2 million cumulatively—and were also the only users who regularly showed some of the signs that regulators have identified as indications of potential problem gambling. The activity often occurred during periods of heavy losses. FanDuel sent promotions to at least three users even as they showed at-risk behavior.\n\nOur approach has its limitations—a point both companies underscored in their responses to our findings. The sample is a sliver of the sportsbooks’ millions of customers, and it isn’t random: We accepted records from any DraftKings or FanDuel user, but we also sought out people who had struggled with gambling. Users self-identified as VIPs, though we were able to verify many of them through their data or by reviewing company correspondence they shared. The data does not show us how often or when customers received “responsible gaming” messages like those that remind users they can set budgets, nor does it include every special promotion a customer was offered. Only the companies track that.\n\n“It’s not possible to draw any definitive conclusions from an arbitrary data set made up of a small self-selecting sample,” a FanDuel spokesperson said. The results, they said, are “purely anecdotal.”\n\nBut what we collected does provide a rare glimpse into the vast troves of data the companies themselves generate about their customers to identify behaviors and trends. To get it, we developed a tool that let customers download their betting histories from the apps. The effort, however limited, offers a clearer picture of how users gamble.\n\nTo date, researchers and academics have mostly relied on datasets with far less detail, such as banking records. A handful of states require sportsbooks to share anonymized player data, but only some researchers get access to that.\n\n“It makes my space much harder because we are unable to make effective interventions and programs for people who have made the choice to gamble legally and who are either at risk or experiencing extreme harm from gambling,” said Marlene Warner, CEO of the Massachusetts Council on Gaming and Health.\n\nIn fact, VIPs were more likely than non-VIPs to take actions, such as frequently making large deposits into their accounts, that sportsbooks say they use to flag potential problem gamblers. Regulators in New Jersey developed a series of thresholds for betting, including deposits, that, when crossed, can indicate potential problem gambling. The state requires online gambling operators to monitor New Jersey bettors for them and intervene with support when the triggers are met. DraftKings said it uses these thresholds to monitor potential problem gamblers nationwide. FanDuel said that it uses them in New Jersey and uses “custom responsible gaming tools” in other states.\n\nThe findings come as VIP programs face increased public scrutiny. Regulators in Massachusetts have been examining VIP programs in the commonwealth and are expected to discuss those efforts during a public meeting Thursday. Representatives from DraftKings and FanDuel are slated to present. The gaming commission’s event follows a report earlier this month by ProPublica that profiled a Massachusetts gambler who enjoyed VIP perks on DraftKings even as he repeatedly hit problem gambling thresholds and descended into debt and homelessness. (The company said it sent him nearly 300 responsible gaming messages.)\n\nThis past summer, news reports revealed that FanDuel sent a personalized video featuring MLB star Bryce Harper to a customer who had lost $1.5 million on the app. The bettor later filed a lawsuit against FanDuel, DraftKings and others, accusing them of profiting from his gambling addiction. Both companies denied the allegation and sought to dismiss the suit. The case is ongoing. Sen. Richard Blumenthal, a Democrat from Connecticut, and Rep. Paul Tonko, a Democrat from New York, have introduced legislation that would prohibit VIP programs entirely.\n\nNew Jersey’s gambling regulation also requires operators to track additional metrics, including self-imposed exclusions from betting and time spent on the app, that did not appear in the data ProPublica gathered.\n\nWhile the majority of VIPs in our data showed some signs of at-risk behavior, experts told ProPublica that it can be difficult to diagnose gambling addiction using only data because there is no agreed-upon definition of which behaviors indicate someone is experiencing harm. In part, that’s because the data doesn’t include other important factors, like their financial situation.\n\nIndicators like those developed by leading regulators in New Jersey are helpful and provide a baseline for flagging concerning behavior, said Kasra Ghaharian, director of research at the University of Nevada, Las Vegas International Gaming Institute.\n\n“It is a starting point,” he said in an interview with ProPublica. “At least the community is trying to come up with a standard set of markers that operators should be cognizant of and start to track.”\n\nDraftKings and FanDuel say that their VIP programs serve only a small portion of their millions of users and are about keeping their customers loyal, not targeting problem gamblers. The companies disputed the value of ProPublica’s analysis, citing the limitations of our methodology. In statements, each said it takes problem gaming seriously and pointed to millions of dollars in investments to promote safe play.\n\n“The results should be considered purely anecdotal,” a FanDuel spokesperson said in a statement.\n\nDraftKings also pushed back against the statistical validity of ProPublica’s findings. It said that the company uses evidence-based indicators to intervene when customers show at-risk behavior and that it doesn’t assess which users are problem gamblers.\n\n“DraftKings employees are not in a position to make a medical diagnosis of gambling disorders or to predict which customers might develop compulsive behaviors,” the company said in a statement to ProPublica.\n\nA defining trait of the VIPs in our sample is that their gambling typically intensified over time, while non-VIPs stayed more consistent. VIPs were more likely to deposit money into their accounts several times a day, and their deposits grew as they used the apps longer. The typical VIP in our sample had spent about five and a half years on the platforms and went from depositing about $300 a month in their first year to $8,000 in their most recent.\n\nTake, for example, one user’s records, which span nearly eight years. Their losses mounted gradually at first. But in the years after they were invited into a VIP trial period, the losses sped up, and the bettor lost more than $250,000 in less than three years. In all, the bettor lost more than $300,000.\n\nFor some VIPs, it’s not just how they put money into their accounts, but also how they took it out. At least three bettors appear to have repeatedly canceled their withdrawals, putting money they sought to cash out back into their accounts so they could keep betting. One VIP’s records suggest that they canceled their withdrawals and placed a new bet minutes later on more than 100 occasions.\n\n“For bigger withdrawals, sometimes it takes, like, a couple days [for it to process],” the bettor told ProPublica. They asked to remain anonymous to protect their reputation and family relationships. “So I would click withdraw, but then lose everything that’s still available in my account, and then go back and cancel the withdrawal, and then withdraw less so that I still had some money to gamble with until the withdrawal was processed,” they said.\n\nRegulators have flagged withdrawal cancellations as a key warning sign of problem gambling. Since 2021, the U.K. has prohibited all online gambling operators from letting customers cancel a withdrawal request. The U.K. Gambling Commission wrote that reverse withdrawals had been “widely recognised as an indicator of harm for many years.” The practice is still allowed under New Jersey’s rules, but as of October, the state treats three or more canceled withdrawals within 10 days as a sign of possible problem gambling. This bettor met that standard repeatedly.\n\nThe bettor said that they received both responsible gaming notices and promotions after risky betting behavior, and that they sometimes used tools that would prevent them from betting after they had lost a preset amount. Recently, they realized their gambling has become a problem and are trying to change their habits, but most of the time, they said, they dismissed responsible gaming notices when they appeared.\n\nDraftKings said in a statement that it monitors withdrawal activity as part of its responsible gaming measures. It said that nearly 97% of withdrawals are processed in five minutes or less and that only 0.12% of customer-initiated withdrawal requests were canceled in November. FanDuel did not respond to questions about its withdrawal policies.\n\nOur data also turned up examples of FanDuel sending promotions to bettors who show signs of at-risk behavior. (New rules in New Jersey prohibit the sportsbooks from offering special deals to bettors the apps determine to be most at risk.) Three FanDuel VIPs in our sample received more than 40 bonuses in total, worth about $20,000, from FanDuel employees within a week of their deposits crossing New Jersey’s problem gambling thresholds.\n\nThe bettor who canceled withdrawals more than 100 times also received VIP bonuses week after week for months, even as their deposits stayed above the three-month trigger. The other two received bonuses on a handful of separate occasions, including within days of depositing more than $10,000 in a single day. FanDuel did not comment on the promotions but said it “takes problematic gambling very seriously” and is “confident that we’ve developed a comprehensive framework to proactively identify problem play.”\n\nThe description of each of those bonuses mentioned the VIP program.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When a ProPublica reporter was quickly ushered into DraftKings’ VIP program after he deliberately bet like a problem gambler, company officials downplayed his experience. “I just don’t think we should be drawing broad conclusions from, you know, your single account, what you did,” the company’s chief responsible gaming officer told our colleague Jake Pearson earlier this year."
+        },
+        {
+          "type": "paragraph",
+          "text": "As it turns out, we’d been making plans to ask bettors across the country to share their data with us."
+        },
+        {
+          "type": "paragraph",
+          "text": "ProPublica crowdsourced bet-by-bet data from more than 80 customers of the two major U.S. sportsbooks, DraftKings and FanDuel, including two dozen people who said they, too, had been given VIP status."
+        },
+        {
+          "type": "paragraph",
+          "text": "We wanted to better understand how these companies are managing a seemingly paradoxical business model: getting people to bet more and more without encouraging—or profiting off of—addiction. Could we find other VIPs who exhibited signs of problem gambling? Would they be rewarded, like Pearson was?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Our analysis found that Pearson was not the only VIP whose betting behavior demonstrated signs of problem gambling. VIPs were the biggest losers in our sample—gambling away more than $2 million cumulatively—and were also the only users who regularly showed some of the signs that regulators have identified as indications of potential problem gambling. The activity often occurred during periods of heavy losses. FanDuel sent promotions to at least three users even as they showed at-risk behavior."
+        },
+        {
+          "type": "paragraph",
+          "text": "Our approach has its limitations—a point both companies underscored in their responses to our findings. The sample is a sliver of the sportsbooks’ millions of customers, and it isn’t random: We accepted records from any DraftKings or FanDuel user, but we also sought out people who had struggled with gambling. Users self-identified as VIPs, though we were able to verify many of them through their data or by reviewing company correspondence they shared. The data does not show us how often or when customers received “responsible gaming” messages like those that remind users they can set budgets, nor does it include every special promotion a customer was offered. Only the companies track that."
+        },
+        {
+          "type": "paragraph",
+          "text": "“It’s not possible to draw any definitive conclusions from an arbitrary data set made up of a small self-selecting sample,” a FanDuel spokesperson said. The results, they said, are “purely anecdotal.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "But what we collected does provide a rare glimpse into the vast troves of data the companies themselves generate about their customers to identify behaviors and trends. To get it, we developed a tool that let customers download their betting histories from the apps. The effort, however limited, offers a clearer picture of how users gamble."
+        },
+        {
+          "type": "paragraph",
+          "text": "To date, researchers and academics have mostly relied on datasets with far less detail, such as banking records. A handful of states require sportsbooks to share anonymized player data, but only some researchers get access to that."
+        },
+        {
+          "type": "paragraph",
+          "text": "“It makes my space much harder because we are unable to make effective interventions and programs for people who have made the choice to gamble legally and who are either at risk or experiencing extreme harm from gambling,” said Marlene Warner, CEO of the Massachusetts Council on Gaming and Health."
+        },
+        {
+          "type": "paragraph",
+          "text": "In fact, VIPs were more likely than non-VIPs to take actions, such as frequently making large deposits into their accounts, that sportsbooks say they use to flag potential problem gamblers. Regulators in New Jersey developed a series of thresholds for betting, including deposits, that, when crossed, can indicate potential problem gambling. The state requires online gambling operators to monitor New Jersey bettors for them and intervene with support when the triggers are met. DraftKings said it uses these thresholds to monitor potential problem gamblers nationwide. FanDuel said that it uses them in New Jersey and uses “custom responsible gaming tools” in other states."
+        },
+        {
+          "type": "paragraph",
+          "text": "The findings come as VIP programs face increased public scrutiny. Regulators in Massachusetts have been examining VIP programs in the commonwealth and are expected to discuss those efforts during a public meeting Thursday. Representatives from DraftKings and FanDuel are slated to present. The gaming commission’s event follows a report earlier this month by ProPublica that profiled a Massachusetts gambler who enjoyed VIP perks on DraftKings even as he repeatedly hit problem gambling thresholds and descended into debt and homelessness. (The company said it sent him nearly 300 responsible gaming messages.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "This past summer, news reports revealed that FanDuel sent a personalized video featuring MLB star Bryce Harper to a customer who had lost $1.5 million on the app. The bettor later filed a lawsuit against FanDuel, DraftKings and others, accusing them of profiting from his gambling addiction. Both companies denied the allegation and sought to dismiss the suit. The case is ongoing. Sen. Richard Blumenthal, a Democrat from Connecticut, and Rep. Paul Tonko, a Democrat from New York, have introduced legislation that would prohibit VIP programs entirely."
+        },
+        {
+          "type": "paragraph",
+          "text": "New Jersey’s gambling regulation also requires operators to track additional metrics, including self-imposed exclusions from betting and time spent on the app, that did not appear in the data ProPublica gathered."
+        },
+        {
+          "type": "paragraph",
+          "text": "While the majority of VIPs in our data showed some signs of at-risk behavior, experts told ProPublica that it can be difficult to diagnose gambling addiction using only data because there is no agreed-upon definition of which behaviors indicate someone is experiencing harm. In part, that’s because the data doesn’t include other important factors, like their financial situation."
+        },
+        {
+          "type": "paragraph",
+          "text": "Indicators like those developed by leading regulators in New Jersey are helpful and provide a baseline for flagging concerning behavior, said Kasra Ghaharian, director of research at the University of Nevada, Las Vegas International Gaming Institute."
+        },
+        {
+          "type": "paragraph",
+          "text": "“It is a starting point,” he said in an interview with ProPublica. “At least the community is trying to come up with a standard set of markers that operators should be cognizant of and start to track.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "DraftKings and FanDuel say that their VIP programs serve only a small portion of their millions of users and are about keeping their customers loyal, not targeting problem gamblers. The companies disputed the value of ProPublica’s analysis, citing the limitations of our methodology. In statements, each said it takes problem gaming seriously and pointed to millions of dollars in investments to promote safe play."
+        },
+        {
+          "type": "paragraph",
+          "text": "“The results should be considered purely anecdotal,” a FanDuel spokesperson said in a statement."
+        },
+        {
+          "type": "paragraph",
+          "text": "DraftKings also pushed back against the statistical validity of ProPublica’s findings. It said that the company uses evidence-based indicators to intervene when customers show at-risk behavior and that it doesn’t assess which users are problem gamblers."
+        },
+        {
+          "type": "paragraph",
+          "text": "“DraftKings employees are not in a position to make a medical diagnosis of gambling disorders or to predict which customers might develop compulsive behaviors,” the company said in a statement to ProPublica."
+        },
+        {
+          "type": "paragraph",
+          "text": "A defining trait of the VIPs in our sample is that their gambling typically intensified over time, while non-VIPs stayed more consistent. VIPs were more likely to deposit money into their accounts several times a day, and their deposits grew as they used the apps longer. The typical VIP in our sample had spent about five and a half years on the platforms and went from depositing about $300 a month in their first year to $8,000 in their most recent."
+        },
+        {
+          "type": "paragraph",
+          "text": "Take, for example, one user’s records, which span nearly eight years. Their losses mounted gradually at first. But in the years after they were invited into a VIP trial period, the losses sped up, and the bettor lost more than $250,000 in less than three years. In all, the bettor lost more than $300,000."
+        },
+        {
+          "type": "paragraph",
+          "text": "For some VIPs, it’s not just how they put money into their accounts, but also how they took it out. At least three bettors appear to have repeatedly canceled their withdrawals, putting money they sought to cash out back into their accounts so they could keep betting. One VIP’s records suggest that they canceled their withdrawals and placed a new bet minutes later on more than 100 occasions."
+        },
+        {
+          "type": "paragraph",
+          "text": "“For bigger withdrawals, sometimes it takes, like, a couple days [for it to process],” the bettor told ProPublica. They asked to remain anonymous to protect their reputation and family relationships. “So I would click withdraw, but then lose everything that’s still available in my account, and then go back and cancel the withdrawal, and then withdraw less so that I still had some money to gamble with until the withdrawal was processed,” they said."
+        },
+        {
+          "type": "paragraph",
+          "text": "Regulators have flagged withdrawal cancellations as a key warning sign of problem gambling. Since 2021, the U.K. has prohibited all online gambling operators from letting customers cancel a withdrawal request. The U.K. Gambling Commission wrote that reverse withdrawals had been “widely recognised as an indicator of harm for many years.” The practice is still allowed under New Jersey’s rules, but as of October, the state treats three or more canceled withdrawals within 10 days as a sign of possible problem gambling. This bettor met that standard repeatedly."
+        },
+        {
+          "type": "paragraph",
+          "text": "The bettor said that they received both responsible gaming notices and promotions after risky betting behavior, and that they sometimes used tools that would prevent them from betting after they had lost a preset amount. Recently, they realized their gambling has become a problem and are trying to change their habits, but most of the time, they said, they dismissed responsible gaming notices when they appeared."
+        },
+        {
+          "type": "paragraph",
+          "text": "DraftKings said in a statement that it monitors withdrawal activity as part of its responsible gaming measures. It said that nearly 97% of withdrawals are processed in five minutes or less and that only 0.12% of customer-initiated withdrawal requests were canceled in November. FanDuel did not respond to questions about its withdrawal policies."
+        },
+        {
+          "type": "paragraph",
+          "text": "Our data also turned up examples of FanDuel sending promotions to bettors who show signs of at-risk behavior. (New rules in New Jersey prohibit the sportsbooks from offering special deals to bettors the apps determine to be most at risk.) Three FanDuel VIPs in our sample received more than 40 bonuses in total, worth about $20,000, from FanDuel employees within a week of their deposits crossing New Jersey’s problem gambling thresholds."
+        },
+        {
+          "type": "paragraph",
+          "text": "The bettor who canceled withdrawals more than 100 times also received VIP bonuses week after week for months, even as their deposits stayed above the three-month trigger. The other two received bonuses on a handful of separate occasions, including within days of depositing more than $10,000 in a single day. FanDuel did not comment on the promotions but said it “takes problematic gambling very seriously” and is “confident that we’ve developed a comprehensive framework to proactively identify problem play.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "The description of each of those bonuses mentioned the VIP program."
+        }
+      ],
+      "block_count": 31,
+      "paragraph_count": 31,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-18/01_propublica_2026-12-17_draftkings-dismissed-our-investigation-as-a-one-off-it-wasnt-most-vips-in-our-data-showed-at-risk-betting-behavior.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-18/01_propublica_2026-12-17_draftkings-dismissed-our-investigation-as-a-one-off-it-wasnt-most-vips-in-our-data-showed-at-risk-betting-behavior.json"
+    },
+    {
+      "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
+      "author": "Ej Dickson",
+      "published": "2026-12-17",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+      "word_count": 1785,
+      "body_markdown": "A few months ago, Jimmy, 23, was about to start his fifth year in nursing school when he logged on to X and joined a random Space, the platform’s live chat feature. Amid the cacophony of voices, someone started talking about a new way to make money: by posting fake celebrity gossip stories on X.\n\nJimmy was intrigued. The nursing student in Nigeria, who requested his real name be withheld due to the questionable ethics of his activities, was struggling to make ends meet. He says his mother was sending him less and less money for tuition, and he couldn’t even afford the registration fees for his licensing test. “It has not been easy,” he tells WIRED. “So I just said, ‘Let me see if I could possibly monetize my account so I could be earning something for myself.’”\n\nIn the past, Jimmy had used his X account to post clips from popular movies and TV shows, which tended to go viral. But he grew frustrated after he started getting copyright strikes from the platform, and he thought he could go more viral with original content. So for the past few months, Jimmy has been using another one of his X accounts, which has more than 30,000 followers. His avatar photo shows him as a sultry, blue-haired woman with a nose ring and a neck tattoo.\n\nAt one point, he primarily used the account to post AI-generated fictional stories about celebrities like Kendall Jenner, Robert Downey Jr., and Shaquille O’Neal. Using the X AI assistant Grok, he posts AI-generated photos of Robert Pattinson looking dangerously emaciated, or a morbidly obese Jean-Claude Van Damme, or a news item about a famous Olympic athlete being impregnated by her father.\n\nThe posts are, more often than not, outrageously fake. But his goal is not to convince people that his content is real, it’s to create something incendiary enough to get them to stop scrolling—or, even better, leave an angry reply in the comments, thus increasing the post’s engagement.\n\n“People seem to give more attention to what they've not seen before,” Jimmy says. “If this kind of shocking news pops up on a person's timeline, he or she will want to pay more attention to get to know if it's actually true or not,” making it more likely that X’s algorithm will promote it.\n\nJimmy’s is one of a slew of X accounts modeled after actual celebrity news and gossip accounts like @PopCrave, except they’re using the platform to generate totally false gossip items. The stories themselves are manufactured whole cloth, but they’re posted alongside extremely realistic-looking AI-generated photos or videos—realistic enough to stoke doubt in someone casually scrolling through their feed, which might cause them to linger, or to try to vet the claim. The posts are almost exclusively about American or British celebrities, even though Jimmy is Nigerian and has no idea who some of them are. (At one point in our conversation, he told me that one of his posts had been inspired by a photo he came across of a pregnant Kendall Jenner, believing it to be authentic even though he did not know who Jenner was.)\n\nIn itself, the proliferation of such accounts on X isn’t that surprising: Infamous for its lack of moderation, X has long been a hotbed for spammy, graphic, or intentionally misleading content, even though its user policies specifically prohibit the sharing of “manipulated, or out-of-context media that may result in widespread confusion on public issues, impact public safety, or cause serious harm.” It’s also much easier for bad actors to exploit X’s creator rewards program, which offers eligible participants payouts depending on how much engagement their posts get. (X did not reply to WIRED’s request for comment.)\n\nThese accounts aren’t just on X. By searching the names of celebrities like Selena Gomez and Kim Kardashian (all of whom are regular fodder for fake celebrity gossip accounts), WIRED was able to find similar accounts on platforms like TikTok, Threads, and Bluesky, though in most cases the posts had far less reach than analogous content on X.\n\nThe AI celebrity gossip slop accounts reflect a larger trend of content that “isn’t actually about deception but about monetization, dressed up in deception’s clothing,” says Sam Gregory, a researcher and technologist focused on generative AI and deepfakes. “Usually they are about gaming the platforms' monetization while those platforms turn a blind eye to the content, treating it as low-harm, and label it inadequately if at all.”\n\nSometimes, the accounts are operating in coordination with each other, he says—and, indeed, many of the fake gossip accounts I found on X followed each other, replying to one another’s posts and liking their content in order to game the algorithm. (Jimmy says he sometimes sees accounts coordinating on X Spaces or setting up group chats, but he tries to avoid interacting too much with other accounts for fear of being banned by X.) Often, it’s just desperate creators throwing content at the wall to see what sticks.\n\nThat was certainly the case for Shawn (also a pseudonym), who also runs a fake gossip account. When we spoke on a WhatsApp video call in November, he was initially skeptical about revealing how he runs his account—“you know the FBI? CIA?” he asked me—but quickly opened up.\n\nLike Jimmy, Shawn is a Nigerian student in his twenties. He grew up obsessed with sci-fi, idolizing Elon Musk and dreaming of moving to America to work at SpaceX. He currently studies generative AI at his university. “All I could ever dream of is waking up in a sci-fi world, and I want to be a part of that,” he says.\n\nWhen he started his account a few years ago, he initially posted crypto and Web 3.0 memes but realized a few months ago that “people on X tend to fuck more with” celebrity content. After he had a few viral tweets, he got his account banned, leading to him adding a disclaimer in his bio on his new account stating he posts “celebrity fantasies.”\n\nNeither Jimmy nor Shawn makes any money off their accounts, as neither currently qualifies for X’s Original Creator Rewards Program. (Criteria include having at least 500,000 impressions over the last 90 days, or having at least 500 verified followers.) But both told me that was the goal, though Shawn framed his account less as a moneymaking scheme and more as a “psychology experiment.”\n\nHe bristles at the suggestion that he is intentionally spreading misinformation or deceiving people with “fake news.”\n\n“As humans we have imaginations in our heads,” he says. “And if I could bring imaginations into life, I don't think that's fake.” Those who fall for his posts, such as an AI-generated photo of North West with a caption claiming she spent millions of dollars on an elaborate diamond necklace, only have themselves to blame for being duped, he claims.\n\n“People don't take the time to fact-check,” he says. “So why do I need to feel bad about people not being able to fact-check things themselves? It’s their decision.”\n\nJimmy, however, feels differently. The past few years have been tough for him. His father recently died, and his mother has been struggling financially, so he has to pay for school on his own. He even had to borrow money to pay for his blue verified X check, which costs about $8 a month.\n\nLying on the internet for potential profit doesn’t sit well with him, especially since he says that, if he were accepted into the monetization program, he’d probably only make at most a few hundred dollars a month. “I’m not really cool with this. I’m not comfortable with it,” he says. “Even if the majority of people don’t believe [what I’ve posted], for the few who do, I feel bad about the whole thing. I won’t lie. And I feel bad for myself that I’m actually doing this to try to earn a living.”\n\nHe’s hoping to stop in a few months, after he gets monetized, passes his exams, and graduates from school. Before he logged off, he asked me if there were any other online jobs I knew of that I could refer him to, like clipping or “one or two other tasks. I would so much appreciate it.”\n\nJimmy says that he’s never seen any mainstream media outlets pick up his news stories, and not even his most viral tweets have gotten enough traction that they’ve been amplified by large verified accounts. But there’s some evidence to suggest that the fake celebrity gossip trend may be skewing that way, seeping into the mainstream information ecosystem.\n\nIn October, a fake AI-generated photo of Mia Goth wearing a T-shirt referencing her divorce went viral on Instagram; the account that initially posted it had more than 1 million followers and a verification check before Goth’s representatives successfully got it taken down. And in early November, a fake gossip account on X circulated a fraudulent AI-generated photo of Jeff Bezos after getting hair transplant surgery. The tweet was taken down, but not before it had been promoted by journalists and Tony Award–winning actresses alike.\n\n“The downstream impact—how the false story generated for cursory engagement, and to build an audience—can end up polluting the information ecosystem more long-term,” Gregory writes in an email to WIRED. “And entertainment and gossip content, because it is weak on verification already, is fodder for confusing the record.”\n\nBut if the fake gossip accounts are intentionally blurring the line between reality and fantasy for profit, they’re certainly not alone. In an era where people believe deepfakes of Trump farting in the Oval Office, or gravity-defying AI-generated pet tricks, Shawn says he doesn’t think most people care whether the stories he publishes are fake. “Real life is starting to become boring to people,” he says. “Look at your socials—you check TikTok, Instagram. 60 to 70 percent of the content you’re seeing is definitely AI. We want to consume fantasies now.”\n\nStill, the business of creating fake celebrity news seems to be an ephemeral one. After our final conversation, Jimmy deleted his celebrity tweets and has pivoted instead to posting motivational quotes; Shawn, too, has started posting memes and promoting crypto trading platforms, and he’s using his real face as his avatar.\n\n“I’m literally moving on with my experiment by posting original content that I make by myself,” Shawn told me. “Hopefully you’ll support me too by liking my posts, and I am using this opportunity to pitch my skills to you. I can make smooth and clean ads for brands. Could be skin care and beauty or fashion and apparel. If you want I could send you my portfolio for a review.”",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A few months ago, Jimmy, 23, was about to start his fifth year in nursing school when he logged on to X and joined a random Space, the platform’s live chat feature. Amid the cacophony of voices, someone started talking about a new way to make money: by posting fake celebrity gossip stories on X."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jimmy was intrigued. The nursing student in Nigeria, who requested his real name be withheld due to the questionable ethics of his activities, was struggling to make ends meet. He says his mother was sending him less and less money for tuition, and he couldn’t even afford the registration fees for his licensing test. “It has not been easy,” he tells WIRED. “So I just said, ‘Let me see if I could possibly monetize my account so I could be earning something for myself.’”"
+        },
+        {
+          "type": "paragraph",
+          "text": "In the past, Jimmy had used his X account to post clips from popular movies and TV shows, which tended to go viral. But he grew frustrated after he started getting copyright strikes from the platform, and he thought he could go more viral with original content. So for the past few months, Jimmy has been using another one of his X accounts, which has more than 30,000 followers. His avatar photo shows him as a sultry, blue-haired woman with a nose ring and a neck tattoo."
+        },
+        {
+          "type": "paragraph",
+          "text": "At one point, he primarily used the account to post AI-generated fictional stories about celebrities like Kendall Jenner, Robert Downey Jr., and Shaquille O’Neal. Using the X AI assistant Grok, he posts AI-generated photos of Robert Pattinson looking dangerously emaciated, or a morbidly obese Jean-Claude Van Damme, or a news item about a famous Olympic athlete being impregnated by her father."
+        },
+        {
+          "type": "paragraph",
+          "text": "The posts are, more often than not, outrageously fake. But his goal is not to convince people that his content is real, it’s to create something incendiary enough to get them to stop scrolling—or, even better, leave an angry reply in the comments, thus increasing the post’s engagement."
+        },
+        {
+          "type": "paragraph",
+          "text": "“People seem to give more attention to what they've not seen before,” Jimmy says. “If this kind of shocking news pops up on a person's timeline, he or she will want to pay more attention to get to know if it's actually true or not,” making it more likely that X’s algorithm will promote it."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jimmy’s is one of a slew of X accounts modeled after actual celebrity news and gossip accounts like @PopCrave, except they’re using the platform to generate totally false gossip items. The stories themselves are manufactured whole cloth, but they’re posted alongside extremely realistic-looking AI-generated photos or videos—realistic enough to stoke doubt in someone casually scrolling through their feed, which might cause them to linger, or to try to vet the claim. The posts are almost exclusively about American or British celebrities, even though Jimmy is Nigerian and has no idea who some of them are. (At one point in our conversation, he told me that one of his posts had been inspired by a photo he came across of a pregnant Kendall Jenner, believing it to be authentic even though he did not know who Jenner was.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "In itself, the proliferation of such accounts on X isn’t that surprising: Infamous for its lack of moderation, X has long been a hotbed for spammy, graphic, or intentionally misleading content, even though its user policies specifically prohibit the sharing of “manipulated, or out-of-context media that may result in widespread confusion on public issues, impact public safety, or cause serious harm.” It’s also much easier for bad actors to exploit X’s creator rewards program, which offers eligible participants payouts depending on how much engagement their posts get. (X did not reply to WIRED’s request for comment.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "These accounts aren’t just on X. By searching the names of celebrities like Selena Gomez and Kim Kardashian (all of whom are regular fodder for fake celebrity gossip accounts), WIRED was able to find similar accounts on platforms like TikTok, Threads, and Bluesky, though in most cases the posts had far less reach than analogous content on X."
+        },
+        {
+          "type": "paragraph",
+          "text": "The AI celebrity gossip slop accounts reflect a larger trend of content that “isn’t actually about deception but about monetization, dressed up in deception’s clothing,” says Sam Gregory, a researcher and technologist focused on generative AI and deepfakes. “Usually they are about gaming the platforms' monetization while those platforms turn a blind eye to the content, treating it as low-harm, and label it inadequately if at all.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sometimes, the accounts are operating in coordination with each other, he says—and, indeed, many of the fake gossip accounts I found on X followed each other, replying to one another’s posts and liking their content in order to game the algorithm. (Jimmy says he sometimes sees accounts coordinating on X Spaces or setting up group chats, but he tries to avoid interacting too much with other accounts for fear of being banned by X.) Often, it’s just desperate creators throwing content at the wall to see what sticks."
+        },
+        {
+          "type": "paragraph",
+          "text": "That was certainly the case for Shawn (also a pseudonym), who also runs a fake gossip account. When we spoke on a WhatsApp video call in November, he was initially skeptical about revealing how he runs his account—“you know the FBI? CIA?” he asked me—but quickly opened up."
+        },
+        {
+          "type": "paragraph",
+          "text": "Like Jimmy, Shawn is a Nigerian student in his twenties. He grew up obsessed with sci-fi, idolizing Elon Musk and dreaming of moving to America to work at SpaceX. He currently studies generative AI at his university. “All I could ever dream of is waking up in a sci-fi world, and I want to be a part of that,” he says."
+        },
+        {
+          "type": "paragraph",
+          "text": "When he started his account a few years ago, he initially posted crypto and Web 3.0 memes but realized a few months ago that “people on X tend to fuck more with” celebrity content. After he had a few viral tweets, he got his account banned, leading to him adding a disclaimer in his bio on his new account stating he posts “celebrity fantasies.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Neither Jimmy nor Shawn makes any money off their accounts, as neither currently qualifies for X’s Original Creator Rewards Program. (Criteria include having at least 500,000 impressions over the last 90 days, or having at least 500 verified followers.) But both told me that was the goal, though Shawn framed his account less as a moneymaking scheme and more as a “psychology experiment.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "He bristles at the suggestion that he is intentionally spreading misinformation or deceiving people with “fake news.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“As humans we have imaginations in our heads,” he says. “And if I could bring imaginations into life, I don't think that's fake.” Those who fall for his posts, such as an AI-generated photo of North West with a caption claiming she spent millions of dollars on an elaborate diamond necklace, only have themselves to blame for being duped, he claims."
+        },
+        {
+          "type": "paragraph",
+          "text": "“People don't take the time to fact-check,” he says. “So why do I need to feel bad about people not being able to fact-check things themselves? It’s their decision.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jimmy, however, feels differently. The past few years have been tough for him. His father recently died, and his mother has been struggling financially, so he has to pay for school on his own. He even had to borrow money to pay for his blue verified X check, which costs about $8 a month."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lying on the internet for potential profit doesn’t sit well with him, especially since he says that, if he were accepted into the monetization program, he’d probably only make at most a few hundred dollars a month. “I’m not really cool with this. I’m not comfortable with it,” he says. “Even if the majority of people don’t believe [what I’ve posted], for the few who do, I feel bad about the whole thing. I won’t lie. And I feel bad for myself that I’m actually doing this to try to earn a living.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "He’s hoping to stop in a few months, after he gets monetized, passes his exams, and graduates from school. Before he logged off, he asked me if there were any other online jobs I knew of that I could refer him to, like clipping or “one or two other tasks. I would so much appreciate it.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jimmy says that he’s never seen any mainstream media outlets pick up his news stories, and not even his most viral tweets have gotten enough traction that they’ve been amplified by large verified accounts. But there’s some evidence to suggest that the fake celebrity gossip trend may be skewing that way, seeping into the mainstream information ecosystem."
+        },
+        {
+          "type": "paragraph",
+          "text": "In October, a fake AI-generated photo of Mia Goth wearing a T-shirt referencing her divorce went viral on Instagram; the account that initially posted it had more than 1 million followers and a verification check before Goth’s representatives successfully got it taken down. And in early November, a fake gossip account on X circulated a fraudulent AI-generated photo of Jeff Bezos after getting hair transplant surgery. The tweet was taken down, but not before it had been promoted by journalists and Tony Award–winning actresses alike."
+        },
+        {
+          "type": "paragraph",
+          "text": "“The downstream impact—how the false story generated for cursory engagement, and to build an audience—can end up polluting the information ecosystem more long-term,” Gregory writes in an email to WIRED. “And entertainment and gossip content, because it is weak on verification already, is fodder for confusing the record.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "But if the fake gossip accounts are intentionally blurring the line between reality and fantasy for profit, they’re certainly not alone. In an era where people believe deepfakes of Trump farting in the Oval Office, or gravity-defying AI-generated pet tricks, Shawn says he doesn’t think most people care whether the stories he publishes are fake. “Real life is starting to become boring to people,” he says. “Look at your socials—you check TikTok, Instagram. 60 to 70 percent of the content you’re seeing is definitely AI. We want to consume fantasies now.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Still, the business of creating fake celebrity news seems to be an ephemeral one. After our final conversation, Jimmy deleted his celebrity tweets and has pivoted instead to posting motivational quotes; Shawn, too, has started posting memes and promoting crypto trading platforms, and he’s using his real face as his avatar."
+        },
+        {
+          "type": "paragraph",
+          "text": "“I’m literally moving on with my experiment by posting original content that I make by myself,” Shawn told me. “Hopefully you’ll support me too by liking my posts, and I am using this opportunity to pitch my skills to you. I can make smooth and clean ads for brands. Could be skin care and beauty or fashion and apparel. If you want I could send you my portfolio for a review.”"
+        }
+      ],
+      "block_count": 27,
+      "paragraph_count": 27,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-18/02_wired_2026-12-17_these-ai-slop-grifters-are-posting-fake-celeb-gossip-and-people-are-falling-for-it.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-18/02_wired_2026-12-17_these-ai-slop-grifters-are-posting-fake-celeb-gossip-and-people-are-falling-for-it.json"
+    },
+    {
+      "title": "Why Europe's White Storks Are Thriving as Other Birds Vanish",
+      "author": "Christian Schwägerl",
+      "published": "2026-12-17",
+      "source": "Yale Environment 360",
+      "url": "https://e360.yale.edu/features/europe-lapwings-storks-agriculture",
+      "word_count": 2060,
+      "body_markdown": "For centuries, white storks and northern lapwings thrived side by side in the moist, green meadows and pastures that European farmers maintained for haymaking and cattle grazing. Both birds stand out against the landscape with their black-and-white plumage. Both feature prominently in folklore as harbingers of spring—storks with their rooftop clattering, and lapwings with their acrobatic flights, courtship calls, and wings that shimmer with vivid colors in the sunlight.\n\nIn the landscapes of preindustrial times, storks and lapwings were common sights—lapwings were so numerous that villagers collected their eggs to sell at markets, with little apparent impact on their populations.\n\nBut decades of intensive farming in Europe have turned thriving grasslands into what Thomas Borsch, director of Berlin’s Botanic Garden and Museum, calls “green deserts.” “These landscapes may still look green, but ecologically they are worlds apart from the flower-rich meadows and species-rich pastures of the past,” he says. Climate change, which is shifting rainfall and fueling more intense heat, further compounds these pressures. Caught up in the transformations are iconic grassland birds like storks and lapwings.\n\nToday, the two birds still share much of their habitat. But their fortunes couldn’t be more different. While storks have made astonishing adaptations to thrive in the modern environment (at least for now), lapwings are in freefall. The different ways they are responding to these profound changes hint at how other species might survive the 21st century—or not.\n\nSince 1980, populations of lapwings have declined by more than 90 percent in some parts of Europe.\n\nScientists keep warning that Europe’s birds are in crisis. A 2023 analysis led by the U.K.’s Royal Society for the Protection of Birds concludes that between 1980 and 2017, the overall European bird population shrank by 550 million individuals, or roughly 20 percent.\n\nIn early December, the European Bird Census Council and BirdLife International published new long-term data confirming that so-called farmland birds—species such as white storks and lapwings that have adapted to human presence and rely on agricultural lands for at least part of the year—have been hardest hit. Their population declined a staggering 58 percent between 1980 and 2024.\n\nAmong this group, lapwings were hit particularly hard: Over this same time period, their population shrank by an average of 72 percent across Europe, and by more than 90 percent in some regions.\n\nBefore the spread of industrialized agriculture, lapwings inhabited extensive grasslands that stayed soggy during the breeding season, which discouraged mowing. “Meadows were mown once or twice a year starting in June,” says Lioba Degenfelder, an environmental engineer in Bavaria who advises landowners on how to foster biodiversity. The grass was then dried in the sun and stored in barns for winter feed.\n\nBut traditional meadows and pastures, with their diverse mix of grasses and flowering plants, have disappeared in large parts of Europe. Some were replaced by high-yield grass monocultures that are fermented as feed for cattle kept indoors. Most were converted into fields to grow corn and other grains for livestock. The transformation allowed the mass production of meat and milk.\n\nA warming climate also now triggers grass to grow several weeks earlier than usual. Early heat waves bake soils dry and hard, allowing farmers to easily get onto their plots with heavy tractors. Now, the first cut often happens as early as late March or April, just when lapwing chicks hatch. Up to six more cuts follow during the weeks when the young birds should be exploring their surroundings, pecking protein-rich insects from wet, soft soil, and fledging. “Birds nesting on meadows hardly have a chance of raising their young under these conditions,” Degenfelder says.\n\nResearchers have found that cornfields can become an ecological trap. They look attractive to birds in the spring but are later worked with heavy machinery and treated with pesticides and fertilizers, which can reduce the abundance of insects that birds rely on. A 2022 study showed that an average of just 0.2 lapwing chicks survive per pair each year in cornfields, a survival rate four times lower than what is needed to keep the population stable.\n\nThe lapwing’s chances of survival will continue to dwindle without major changes in land use and real progress on climate change, experts say. For now, only hands-on efforts by conservationists are keeping populations from slipping further. Every spring, volunteers in Central and Western Europe race to find individual nests, fence them off against predators, and mark them with flags as “lapwing islands” that farmers can steer their tractors around. But so far, those efforts haven’t stopped the decline.\n\nIn stark contrast to the lapwing’s predicament, white storks are thriving. Every 10 years, about a thousand ornithologists and birdwatchers across 55 countries join forces to count storks across their entire range, from Russia to Portugal and from Sweden to North Africa. The latest census, conducted in 2024, recorded 23,000 breeding pairs in France, the Netherlands, Germany, and Switzerland alone—almost four times as many as in 2004. In Germany, the number of breeding pairs has continued to rise since that census, from 13,000 to more than 15,000 this year. “Even a hundred years ago, there weren’t this many storks in Germany,” says Bernd Petri, a stork expert who serves as a deputy state chair, in Hesse, for NABU.\n\nThis sharp increase marks a remarkable comeback for a species that was thought to be doomed in the 1980s, when agricultural intensification in Europe and prolonged drought in overwintering habitats in Africa took a heavy toll. In some French and German villages and rural towns, the number of breeding pairs has risen from just one to more than 10, and their familiar clattering can once again be heard above market squares. The bird is so popular that the European Central Bank will depict it on the next series of €50 banknotes.\n\nConservation organizations are taking some credit for the white stork’s recovery. In many areas, additional nesting platforms have been installed on rooftops, allowing storks to raise their young out of the reach of foxes or invasive raccoons. Utilities have been persuaded to gradually retrofit power poles to prevent storks from being electrocuted. In some regions, conservationists have bought or leased land to restore long-lost ponds and wetlands, giving storks new places to find frogs, a major food source.\n\nWhen Spain began dumping waste in open landfills, storks discovered these pits presented a reliable source of food.\n\nStill, the main cause for the stork’s success lies in its capacity for adaptation. While lapwings, curlews, and corncrakes suffer from early and repeated grassland mowing, storks, which don’t nest on the ground, have learned to closely follow tractors, picking up mice and frogs that have been sliced into bloody fillets by sharp blades.\n\nBut the real trick that helps storks thrive is even more closely linked with human behavior—thousands of miles away, in Spain.\n\nHistorically, the western part of the global stork population only passed through Spain on its way to overwintering grounds in sub-Saharan Africa. Beginning in the 1980s, when Spain began dumping waste in large open landfills, individual storks from Spanish populations discovered that these pits presented a reliable source of food. Since the turn of the century, a growing share of migratory storks has cut its journey to Africa short by spending the winter in Spain and feeding on human dregs.\n\nStudies suggest this behavior has spread to three-quarters of the population. At some landfills, dozens or even hundreds of storks can be seen scavenging through piles of rubbish. The discarded food also attracts mice and rats, which are part of the stork’s diet. The advantage is clear: “In Africa, storks have to fly dozens of kilometers per day to find food,” says Kai-Michael Thomsen, the scientist in charge of the international stork census. “In Spain, they just sleep in trees close to landfills and get their meals served.” The birds have even adapted to newer waste-processing methods, in which food waste is separated and stored for composting in large storage facilities. “In some places, they simply walk into these warehouses as if it were the most natural thing in the world,” Thomsen says.\n\nBlas Molina, a biologist with the Spanish Society of Ornithology who has tracked the behavioral change over the years, highlights a second additional food source overwintering storks have learned to exploit: the red swamp crayfish, considered one of the most damaging invasive species in Spain. The crustacean has conquered lagoons and rice paddies, where it consumes young plants, and offers storks a rich source of protein.\n\nPortuguese scientists were surprised by how quickly young storks learned to skip the trip to Africa. Using GPS trackers, they determined that 98 percent of first-year storks from Portugal follow their innate migratory program. By age two, one-third overwintered locally, and in the following year two out of three stayed behind.\n\nThe western route into Spain has become attractive even for storks from parts of Germany and Poland that used to fly a longer, easterly route to sub-Saharan Africa via the Balkans, Turkey, the Levant, and Egypt. Many of these eastern storks joined the western population that migrates to Spain.\n\nBut the landfill smorgasbord could soon come to an end. As part of a plan to reduce methane emissions and create a circular economy, the E.U. requires the percentage of waste delivered to landfills to be reduced to 10 percent by 2035. This will lead to a large number of landfills closing. Spain has been slow to implement the directive, but where it has, the effects are already being felt. “In the Extremadura region,” says Molina, “entire stork colonies have disappeared following the closure of landfills.”\n\nThe Spanish stork population might fall to 1980s levels if landfills close and climate change continues to dry up wetlands.\n\nAccording to the international stork census released in early December, Spain’s native breeding stork population declined by almost 20 percent between 2014 and 2024, from about 42,000 to about 34,000 birds. The country where the boom originated is now one of the few to experience a loss. A team of biologists from the Complutense University of Madrid led by Alejandro López-García predicts that the Spanish stork population might fall back to 1980s levels if all landfills are closed and climate change continues to dry up wetlands and rice paddies.\n\nTo protect storks, López-García recommends a more gradual process in which the effects of landfill closures are balanced by restoring and creating suitable feeding grounds for storks and by reducing pesticide pollution from farms. But so far, no such plans are in place.\n\nThe Eastern European population, which rarely feeds on landfills and doesn’t benefit from shorter migration routes, is already stagnating. According to the latest census data, stork numbers have fallen over the past decade in Poland and the Baltic states. Without concerted conservation efforts across Europe, the stork boom may well subside—and in a worst-case scenario, the birds will join lapwings and curlews in their downward trends.\n\nProtecting grassland birds against industrial agriculture and climate change is increasingly an uphill battle in Europe. In Brussels, politicians and lobby groups are debating whether the bloc’s $54 billion in annual farm subsidies should be more or less closely tied to biodiversity protection in its next round of Common Agricultural Policy, for 2028 to 2034. Mainstream farming organizations in recent months persuaded the European Parliament to roll back several environmental regulations that would have protected native grassland species, too.\n\nMeanwhile, conservation groups, scientists, and some farmers are pushing for additional payments to reward environmentally friendly practices. Restoring meadows and pastures, they argue, can help wildlife thrive while drawing carbon out of the atmosphere and storing it in soils. These practices include delaying grass-cutting until after the birds’ breeding season and moving cattle out of vast industrial barns and back onto open pastures, where their dung supports insect populations and their grazing creates a mosaic of short and tall vegetation, providing ideal conditions for lapwing nesting and foraging.\n\nHelgard Lemke, a landscape ecologist with the Nature and Biodiversity Conservation Union in Germany, dreams of a policy that makes protecting biodiversity an integral part of farming. She cites an existing scheme in which the E.U. pays farmers for meadow flowers growing on their land instead of grass monocultures. “How about an E.U.-wide bonus for managing your land sustainably for grass-nesting birds,” she asks, with “an extra bonus if lapwings have successfully bred?”",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For centuries, white storks and northern lapwings thrived side by side in the moist, green meadows and pastures that European farmers maintained for haymaking and cattle grazing. Both birds stand out against the landscape with their black-and-white plumage. Both feature prominently in folklore as harbingers of spring—storks with their rooftop clattering, and lapwings with their acrobatic flights, courtship calls, and wings that shimmer with vivid colors in the sunlight."
+        },
+        {
+          "type": "paragraph",
+          "text": "In the landscapes of preindustrial times, storks and lapwings were common sights—lapwings were so numerous that villagers collected their eggs to sell at markets, with little apparent impact on their populations."
+        },
+        {
+          "type": "paragraph",
+          "text": "But decades of intensive farming in Europe have turned thriving grasslands into what Thomas Borsch, director of Berlin’s Botanic Garden and Museum, calls “green deserts.” “These landscapes may still look green, but ecologically they are worlds apart from the flower-rich meadows and species-rich pastures of the past,” he says. Climate change, which is shifting rainfall and fueling more intense heat, further compounds these pressures. Caught up in the transformations are iconic grassland birds like storks and lapwings."
+        },
+        {
+          "type": "paragraph",
+          "text": "Today, the two birds still share much of their habitat. But their fortunes couldn’t be more different. While storks have made astonishing adaptations to thrive in the modern environment (at least for now), lapwings are in freefall. The different ways they are responding to these profound changes hint at how other species might survive the 21st century—or not."
+        },
+        {
+          "type": "quote",
+          "text": "Since 1980, populations of lapwings have declined by more than 90 percent in some parts of Europe."
+        },
+        {
+          "type": "paragraph",
+          "text": "Scientists keep warning that Europe’s birds are in crisis. A 2023 analysis led by the U.K.’s Royal Society for the Protection of Birds concludes that between 1980 and 2017, the overall European bird population shrank by 550 million individuals, or roughly 20 percent."
+        },
+        {
+          "type": "paragraph",
+          "text": "In early December, the European Bird Census Council and BirdLife International published new long-term data confirming that so-called farmland birds—species such as white storks and lapwings that have adapted to human presence and rely on agricultural lands for at least part of the year—have been hardest hit. Their population declined a staggering 58 percent between 1980 and 2024."
+        },
+        {
+          "type": "paragraph",
+          "text": "Among this group, lapwings were hit particularly hard: Over this same time period, their population shrank by an average of 72 percent across Europe, and by more than 90 percent in some regions."
+        },
+        {
+          "type": "paragraph",
+          "text": "Before the spread of industrialized agriculture, lapwings inhabited extensive grasslands that stayed soggy during the breeding season, which discouraged mowing. “Meadows were mown once or twice a year starting in June,” says Lioba Degenfelder, an environmental engineer in Bavaria who advises landowners on how to foster biodiversity. The grass was then dried in the sun and stored in barns for winter feed."
+        },
+        {
+          "type": "paragraph",
+          "text": "But traditional meadows and pastures, with their diverse mix of grasses and flowering plants, have disappeared in large parts of Europe. Some were replaced by high-yield grass monocultures that are fermented as feed for cattle kept indoors. Most were converted into fields to grow corn and other grains for livestock. The transformation allowed the mass production of meat and milk."
+        },
+        {
+          "type": "paragraph",
+          "text": "A warming climate also now triggers grass to grow several weeks earlier than usual. Early heat waves bake soils dry and hard, allowing farmers to easily get onto their plots with heavy tractors. Now, the first cut often happens as early as late March or April, just when lapwing chicks hatch. Up to six more cuts follow during the weeks when the young birds should be exploring their surroundings, pecking protein-rich insects from wet, soft soil, and fledging. “Birds nesting on meadows hardly have a chance of raising their young under these conditions,” Degenfelder says."
+        },
+        {
+          "type": "paragraph",
+          "text": "Researchers have found that cornfields can become an ecological trap. They look attractive to birds in the spring but are later worked with heavy machinery and treated with pesticides and fertilizers, which can reduce the abundance of insects that birds rely on. A 2022 study showed that an average of just 0.2 lapwing chicks survive per pair each year in cornfields, a survival rate four times lower than what is needed to keep the population stable."
+        },
+        {
+          "type": "paragraph",
+          "text": "The lapwing’s chances of survival will continue to dwindle without major changes in land use and real progress on climate change, experts say. For now, only hands-on efforts by conservationists are keeping populations from slipping further. Every spring, volunteers in Central and Western Europe race to find individual nests, fence them off against predators, and mark them with flags as “lapwing islands” that farmers can steer their tractors around. But so far, those efforts haven’t stopped the decline."
+        },
+        {
+          "type": "paragraph",
+          "text": "In stark contrast to the lapwing’s predicament, white storks are thriving. Every 10 years, about a thousand ornithologists and birdwatchers across 55 countries join forces to count storks across their entire range, from Russia to Portugal and from Sweden to North Africa. The latest census, conducted in 2024, recorded 23,000 breeding pairs in France, the Netherlands, Germany, and Switzerland alone—almost four times as many as in 2004. In Germany, the number of breeding pairs has continued to rise since that census, from 13,000 to more than 15,000 this year. “Even a hundred years ago, there weren’t this many storks in Germany,” says Bernd Petri, a stork expert who serves as a deputy state chair, in Hesse, for NABU."
+        },
+        {
+          "type": "paragraph",
+          "text": "This sharp increase marks a remarkable comeback for a species that was thought to be doomed in the 1980s, when agricultural intensification in Europe and prolonged drought in overwintering habitats in Africa took a heavy toll. In some French and German villages and rural towns, the number of breeding pairs has risen from just one to more than 10, and their familiar clattering can once again be heard above market squares. The bird is so popular that the European Central Bank will depict it on the next series of €50 banknotes."
+        },
+        {
+          "type": "paragraph",
+          "text": "Conservation organizations are taking some credit for the white stork’s recovery. In many areas, additional nesting platforms have been installed on rooftops, allowing storks to raise their young out of the reach of foxes or invasive raccoons. Utilities have been persuaded to gradually retrofit power poles to prevent storks from being electrocuted. In some regions, conservationists have bought or leased land to restore long-lost ponds and wetlands, giving storks new places to find frogs, a major food source."
+        },
+        {
+          "type": "quote",
+          "text": "When Spain began dumping waste in open landfills, storks discovered these pits presented a reliable source of food."
+        },
+        {
+          "type": "paragraph",
+          "text": "Still, the main cause for the stork’s success lies in its capacity for adaptation. While lapwings, curlews, and corncrakes suffer from early and repeated grassland mowing, storks, which don’t nest on the ground, have learned to closely follow tractors, picking up mice and frogs that have been sliced into bloody fillets by sharp blades."
+        },
+        {
+          "type": "paragraph",
+          "text": "But the real trick that helps storks thrive is even more closely linked with human behavior—thousands of miles away, in Spain."
+        },
+        {
+          "type": "paragraph",
+          "text": "Historically, the western part of the global stork population only passed through Spain on its way to overwintering grounds in sub-Saharan Africa. Beginning in the 1980s, when Spain began dumping waste in large open landfills, individual storks from Spanish populations discovered that these pits presented a reliable source of food. Since the turn of the century, a growing share of migratory storks has cut its journey to Africa short by spending the winter in Spain and feeding on human dregs."
+        },
+        {
+          "type": "paragraph",
+          "text": "Studies suggest this behavior has spread to three-quarters of the population. At some landfills, dozens or even hundreds of storks can be seen scavenging through piles of rubbish. The discarded food also attracts mice and rats, which are part of the stork’s diet. The advantage is clear: “In Africa, storks have to fly dozens of kilometers per day to find food,” says Kai-Michael Thomsen, the scientist in charge of the international stork census. “In Spain, they just sleep in trees close to landfills and get their meals served.” The birds have even adapted to newer waste-processing methods, in which food waste is separated and stored for composting in large storage facilities. “In some places, they simply walk into these warehouses as if it were the most natural thing in the world,” Thomsen says."
+        },
+        {
+          "type": "paragraph",
+          "text": "Blas Molina, a biologist with the Spanish Society of Ornithology who has tracked the behavioral change over the years, highlights a second additional food source overwintering storks have learned to exploit: the red swamp crayfish, considered one of the most damaging invasive species in Spain. The crustacean has conquered lagoons and rice paddies, where it consumes young plants, and offers storks a rich source of protein."
+        },
+        {
+          "type": "paragraph",
+          "text": "Portuguese scientists were surprised by how quickly young storks learned to skip the trip to Africa. Using GPS trackers, they determined that 98 percent of first-year storks from Portugal follow their innate migratory program. By age two, one-third overwintered locally, and in the following year two out of three stayed behind."
+        },
+        {
+          "type": "paragraph",
+          "text": "The western route into Spain has become attractive even for storks from parts of Germany and Poland that used to fly a longer, easterly route to sub-Saharan Africa via the Balkans, Turkey, the Levant, and Egypt. Many of these eastern storks joined the western population that migrates to Spain."
+        },
+        {
+          "type": "paragraph",
+          "text": "But the landfill smorgasbord could soon come to an end. As part of a plan to reduce methane emissions and create a circular economy, the E.U. requires the percentage of waste delivered to landfills to be reduced to 10 percent by 2035. This will lead to a large number of landfills closing. Spain has been slow to implement the directive, but where it has, the effects are already being felt. “In the Extremadura region,” says Molina, “entire stork colonies have disappeared following the closure of landfills.”"
+        },
+        {
+          "type": "quote",
+          "text": "The Spanish stork population might fall to 1980s levels if landfills close and climate change continues to dry up wetlands."
+        },
+        {
+          "type": "paragraph",
+          "text": "According to the international stork census released in early December, Spain’s native breeding stork population declined by almost 20 percent between 2014 and 2024, from about 42,000 to about 34,000 birds. The country where the boom originated is now one of the few to experience a loss. A team of biologists from the Complutense University of Madrid led by Alejandro López-García predicts that the Spanish stork population might fall back to 1980s levels if all landfills are closed and climate change continues to dry up wetlands and rice paddies."
+        },
+        {
+          "type": "paragraph",
+          "text": "To protect storks, López-García recommends a more gradual process in which the effects of landfill closures are balanced by restoring and creating suitable feeding grounds for storks and by reducing pesticide pollution from farms. But so far, no such plans are in place."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Eastern European population, which rarely feeds on landfills and doesn’t benefit from shorter migration routes, is already stagnating. According to the latest census data, stork numbers have fallen over the past decade in Poland and the Baltic states. Without concerted conservation efforts across Europe, the stork boom may well subside—and in a worst-case scenario, the birds will join lapwings and curlews in their downward trends."
+        },
+        {
+          "type": "paragraph",
+          "text": "Protecting grassland birds against industrial agriculture and climate change is increasingly an uphill battle in Europe. In Brussels, politicians and lobby groups are debating whether the bloc’s $54 billion in annual farm subsidies should be more or less closely tied to biodiversity protection in its next round of Common Agricultural Policy, for 2028 to 2034. Mainstream farming organizations in recent months persuaded the European Parliament to roll back several environmental regulations that would have protected native grassland species, too."
+        },
+        {
+          "type": "paragraph",
+          "text": "Meanwhile, conservation groups, scientists, and some farmers are pushing for additional payments to reward environmentally friendly practices. Restoring meadows and pastures, they argue, can help wildlife thrive while drawing carbon out of the atmosphere and storing it in soils. These practices include delaying grass-cutting until after the birds’ breeding season and moving cattle out of vast industrial barns and back onto open pastures, where their dung supports insect populations and their grazing creates a mosaic of short and tall vegetation, providing ideal conditions for lapwing nesting and foraging."
+        },
+        {
+          "type": "paragraph",
+          "text": "Helgard Lemke, a landscape ecologist with the Nature and Biodiversity Conservation Union in Germany, dreams of a policy that makes protecting biodiversity an integral part of farming. She cites an existing scheme in which the E.U. pays farmers for meadow flowers growing on their land instead of grass monocultures. “How about an E.U.-wide bonus for managing your land sustainably for grass-nesting birds,” she asks, with “an extra bonus if lapwings have successfully bred?”"
+        }
+      ],
+      "block_count": 32,
+      "paragraph_count": 29,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-18/03_yale-environment-360_2026-12-17_why-europes-white-storks-are-thriving-as-other-birds-vanish.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-18/03_yale-environment-360_2026-12-17_why-europes-white-storks-are-thriving-as-other-birds-vanish.json"
+    }
+  ]
+}

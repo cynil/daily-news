@@ -1,0 +1,287 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T04:04:22+08:00",
+  "requested": 3,
+  "selected": 3,
+  "sources": [
+    "ProPublica",
+    "Wired",
+    "Yale Environment 360"
+  ],
+  "criteria": {
+    "requested_count": 3,
+    "full_text_only": true,
+    "exclude_paywalled_without_full_text": true,
+    "exclude_podcast_video_gallery_letters": true,
+    "exclude_sponsored_or_advertorial": true,
+    "exclude_interview": true,
+    "reading_length": "英语母语者5-15分钟；按200-250词/分钟折算约1000-3750词，本次采用1250-3000词保守区间",
+    "word_count_floor": 1250,
+    "word_count_ceiling": 3000,
+    "cross_day_dedup": true,
+    "dedup_scope": "GitHub daily-news gh-pages 历史 + 本地历史；合计 173 个标题、173 个URL"
+  },
+  "candidate_pool": {
+    "total": 172,
+    "available_before": 154,
+    "selected": 3,
+    "rejected": 146,
+    "rejected_by_reason": {
+      "跨天重复": 24,
+      "非全文/付费墙": 5,
+      "篇幅不符": 99,
+      "体裁:poem": 1,
+      "软广/导购": 6,
+      "体裁:interview": 11
+    },
+    "issues": {
+      "01_economist/te_2026.12.12": {
+        "source": "The Economist",
+        "added": 71,
+        "extracted": 72
+      },
+      "02_new_yorker/2026.12.14": {
+        "source": "The New Yorker",
+        "added": 18,
+        "extracted": 19
+      },
+      "04_atlantic/2026.09.02": {
+        "source": "The Atlantic",
+        "added": 13,
+        "extracted": 14
+      },
+      "05_wired/2026.12.02": {
+        "source": "Wired",
+        "added": 55,
+        "extracted": 55
+      }
+    },
+    "fallback_used": true,
+    "allow_interview": false,
+    "preferred": {
+      "date": "2026-12-18",
+      "ids": [
+        "e360-web-2026-12-17-why-europes-white-storks-are-thriving-as-other-birds-vanish",
+        "art-web-2026-12-17-draftkings-dismissed-our-investigation-as-a-one-off-it-wasnt-most-vips-in-our-data-showed-",
+        "wired-web-2026-12-17-these-ai-slop-grifters-are-posting-fake-celeb-gossip-and-people-are-falling-for-it"
+      ]
+    }
+  },
+  "source_priority": {
+    "primary": "awesome-english-ebooks 最新期 EPUB",
+    "issues_checked": [
+      "01_economist/te_2026.12.12",
+      "02_new_yorker/2026.12.14",
+      "04_atlantic/2026.09.02",
+      "05_wired/2026.12.02"
+    ],
+    "fallback": "公开互联网（ProPublica、Wired、Yale Environment 360）",
+    "reason_for_fallback": "目标 3 篇；候选池中1250-3000 词、非软广/通讯/读者来信且未跨天使用的报道体不足，补充公开网页全文 3 篇"
+  },
+  "selected_articles": [
+    {
+      "source": "ProPublica",
+      "title": "DraftKings Dismissed Our Investigation as a One-Off. It Wasn’t. Most VIPs in Our Data Showed At-Risk Betting Behavior.",
+      "published": "2026-12-17",
+      "word_count": 1749,
+      "minutes_at_200_250wpm": "7.0-8.7",
+      "url": "https://www.propublica.org/article/draftkings-fanduel-vip-data-analysis",
+      "file": "01_propublica_2026-12-17_draftkings-dismissed-our-investigation-as-a-one-off-it-wasnt-most-vips-in-our-data-showed-at-risk-betting-behavior"
+    },
+    {
+      "source": "Wired",
+      "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
+      "published": "2026-12-17",
+      "word_count": 1785,
+      "minutes_at_200_250wpm": "7.1-8.9",
+      "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+      "file": "02_wired_2026-12-17_these-ai-slop-grifters-are-posting-fake-celeb-gossip-and-people-are-falling-for-it"
+    },
+    {
+      "source": "Yale Environment 360",
+      "title": "Why Europe's White Storks Are Thriving as Other Birds Vanish",
+      "published": "2026-12-17",
+      "word_count": 2060,
+      "minutes_at_200_250wpm": "8.2-10.3",
+      "url": "https://e360.yale.edu/features/europe-lapwings-storks-agriculture",
+      "file": "03_yale-environment-360_2026-12-17_why-europes-white-storks-are-thriving-as-other-birds-vanish"
+    }
+  ],
+  "rejected_examples": [
+    {
+      "source": "The Atlantic",
+      "title": "Bring Back the Blue-Book Exam",
+      "word_count": 1723,
+      "reason": "跨天重复"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "Hard-Luck Men in Hardscrabble Towns",
+      "word_count": 2113,
+      "reason": "跨天重复"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "J. D. Vance’s New Book Wasn’t Meant to Be Read",
+      "word_count": 1756,
+      "reason": "跨天重复"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "Look Closer: David Hockney’s Rules of Beauty",
+      "word_count": 313,
+      "reason": "非全文/付费墙"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "Marlon James Returns to Realism, and to Jamaica",
+      "word_count": 2366,
+      "reason": "跨天重复"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "Pete Hegseth, You Call That a Pull-Up?",
+      "word_count": 1404,
+      "reason": "跨天重复"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "The Cities That Said Yes to Drugs",
+      "word_count": 5295,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "The Great Romance Slump",
+      "word_count": 6672,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "The Return of the Monarch",
+      "word_count": 5233,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "What Happened to al-Qaeda?",
+      "word_count": 6849,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "Why Widow’s Bay Is the Show of the Summer",
+      "word_count": 1091,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Economist",
+      "title": "A haven for dissenting Russians is turning against them",
+      "word_count": 622,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Economist",
+      "title": "A modest proposal for an immodest president",
+      "word_count": 613,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Economist",
+      "title": "A surprising, welcome shift in China’s justice system",
+      "word_count": 660,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Economist",
+      "title": "AI has weakened the cryptography underpinning the digital economy",
+      "word_count": 2492,
+      "reason": "跨天重复"
+    },
+    {
+      "source": "The Economist",
+      "title": "America needs more Buffett, less bitcoin",
+      "word_count": 936,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Economist",
+      "title": "Americans, anxious about costs, are spending as if they aren’t",
+      "word_count": 857,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Economist",
+      "title": "America’s packaging giant is back in its box",
+      "word_count": 560,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Economist",
+      "title": "Brazil promises new cuts. Investors want a lot more",
+      "word_count": 645,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Economist",
+      "title": "British AI has benefited from Brexit",
+      "word_count": 1045,
+      "reason": "篇幅不符"
+    }
+  ],
+  "notes": [
+    "抓取时点为 2026-12-18T04:04:22+08:00（UTC+8）。",
+    "本轮目标 3 篇，按候选池质量评分选稿。",
+    "候选池由 scripts/01a_ingest_issues.py 按整期 EPUB 全量清洗生成；不足部分由 scripts/01b_ingest_fallback.py 从公开网页补充。",
+    "未改写、未编造、未截断；仅清理转换空格、图注、相关阅读、页脚推广与文末信函征集。",
+    "已剔除播客、视频、图集、读者来信、产品导购、问答访谈等非目标体裁。",
+    "共 3 篇正文，分别为 1749、1785、2060 词，按200-250词/分钟计约 7.0-8.7、7.1-8.9、8.2-10.3 分钟。",
+    "仓库检查：awesome-english-ebooks 最新期为 te_2026.12.12 / 2026.12.14 / 2026.09.02 / 2026.12.02，均已入库，本次无新 EPUB；因池内符合 5-15 分钟阅读区间且未去重命中的文章不足 3 篇，补充公开网页全文 3 篇（ProPublica、Wired、Yale Environment 360），均验证为可访问全文。"
+  ],
+  "articles": [
+    {
+      "title": "DraftKings Dismissed Our Investigation as a One-Off. It Wasn’t. Most VIPs in Our Data Showed At-Risk Betting Behavior.",
+      "source": "ProPublica",
+      "published": "2026-12-17",
+      "word_count": 1749,
+      "blocks": 31,
+      "url": "https://www.propublica.org/article/draftkings-fanduel-vip-data-analysis"
+    },
+    {
+      "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
+      "source": "Wired",
+      "published": "2026-12-17",
+      "word_count": 1785,
+      "blocks": 27,
+      "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/"
+    },
+    {
+      "title": "Why Europe's White Storks Are Thriving as Other Birds Vanish",
+      "source": "Yale Environment 360",
+      "published": "2026-12-17",
+      "word_count": 2060,
+      "blocks": 32,
+      "url": "https://e360.yale.edu/features/europe-lapwings-storks-agriculture"
+    }
+  ],
+  "repo_check": {
+    "repository": "hehonghui/awesome-english-ebooks",
+    "checked_at": "2026-12-18T04:00:43+08:00",
+    "repo_pushed_at": "2026-12-11T21:46:42Z",
+    "latest_issue_by_folder": {
+      "01_economist": "te_2026.12.12",
+      "02_new_yorker": "2026.12.14",
+      "04_atlantic": "2026.09.02",
+      "05_wired": "2026.12.02"
+    },
+    "processed_issues": [
+      "01_economist/te_2026.12.12",
+      "02_new_yorker/2026.12.14",
+      "04_atlantic/2026.09.02",
+      "05_wired/2026.12.02"
+    ],
+    "new_epub_this_run": false,
+    "new_epub_count": 0,
+    "note": "仓库最新期与本地 processed_issues.json 完全一致；未发现新 EPUB，因此未重复下载/入库。1250-3000 词且未跨天使用的候选为 0，按优先级降级到公开互联网补充 3 篇全文。"
+  }
+}
