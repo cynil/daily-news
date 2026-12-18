@@ -1,8 +1,461 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T04:04:22+08:00",
-  "count": 3,
+  "generated_at": "2026-12-18T09:43:31+08:00",
+  "count": 8,
   "articles": [
+    {
+      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "author": "Joe Tidy",
+      "published": "2026-12-18",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+      "word_count": 983,
+      "body_markdown": "**Take a look at the image above. Each logo is from an organisation that's been affected by a cyber-attack since the start of November.**\n\nIt seems no sector is safe in what is an unprecedented global surge in hacks.\n\nCrucial government services, including the UK's Department for Work and Pensions (DWP), have been hit.\n\nSo have big brands, travel and transport firms, financial and medical organisations and even cyber-security companies, with varying amounts of damage, disruption or data stolen from them or their suppliers.\n\n\"I've never seen anything like this in my 25 years of reporting on cyber security,\" said podcaster Patrick Gray on his latest Risky Business show.\n\n\"I just keep rubbing my eyes. It's never got to a point where I can't keep up with what's going on until now.\"\n\nSo what has happened to explain this surge?\n\nThe main reason appears to be the arrival of a new powerful AI hacking tool: Artex.\n\n## What is Artex?\n\nThere have been growing fears this year that ever-more powerful AI systems will supercharge hacking.\n\nArtex appears to be the first tool where that hypothetical risk has become real.\n\nIt allows low-skilled users to turn a chatbot into a persistent hacker capable of carrying out automated cyber attacks with little human oversight.\n\nThe software was first shared online in July 2026 by a developer using the username Autumn-27.\n\nIt was designed to help security experts bolster their own systems, but criminals quickly downloaded it in their thousands to launch real-world attacks.\n\nHacks targeting South Korean banks linked to the tool prompted its creator to take it offline in October.\n\nThe Chinese company that Autumn-27 works for has now put Artex behind a paywall with checks to prevent abuse.\n\nBut it's too late.\n\nWorking versions remain freely available online alongside dozens of similar copycat programs now referred to as Agentic Offensive Frameworks (AOFs).\n\n\"We've seen a clear jump in attack volume and velocity over the last 30 days,\" says Snehal Antani, CEO of cyber security firm Horizon3.\n\nHe said what used to take a skilled hacker days or weeks \"is now happening in hours\".\n\n\"Frameworks like Artex let a single actor stand up fleets of agents with almost no further human input after the initial goal is set,\" he said.\n\n## Like fighting an octopus\n\nWhat makes AOFs so potent isn't their hacking skill - it's their speed and persistence.\n\nActing independently, they can simultaneously test multiple potential vulnerabilities in case one of them allows access to a computer server.\n\nOne cyber-attack responder, who sits in high-level UK meetings about the cyber threat, told me fending off an Artex attack is like \"having a punch up with an octopus\".\n\nIt's allowing less skilled hackers to break into systems using simple prompts.\n\nWe know this because some careless Artex users have left folders exposed online for researchers to analyse.\n\nExperts at cyber security company Have I Been Squatted found one Chinese-speaking criminal's chat history with Artex, powered by the chatbots DeepSeek and Claude.\n\nThe hacker typed just 166 short instructions and his AI agents carried out more than 120,000 actions, day and night.\n\nThey asked it to target \"high and critical vulnerabilities only\", and told it to \"be thorough, miss nothing\".\n\nThe logs show the hacker targeting organisations in three countries, successfully stealing private data and passwords from a Japanese university.\n\n## It's not always AI\n\nMany victim organisations, including the European Commission and the UK's Department for Work and Pensions (DWP), are describing attacks as \"AI-enabled\".\n\nBut that doesn't necessarily mean criminals are using AOFs like Artex.\n\nSome hackers might simply be using ordinary AI chatbots for research and translation, much like office workers.\n\nAnd some incidents don't involve AI at all.\n\nThe strange and disruptive fridge and freezer hacks in October and November were blamed on poorly protected systems targeted by human hackers.\n\nAnd a portion of the ongoing cyber crime wave is likely to just be a part of the steady drumbeat of ransomware or extortion that we have got used to in the past eight years or so.\n\nBut there is little doubt AI is pouring huge amounts of fuel on the fire, with security flaws being discovered in widely-used software at an alarming rate.\n\nIt is making it difficult for defenders to keep up.\n\n\"The chaos phase of cyber security is here,\" says Oege de Moor, founder and CEO of Xbow, which recently used AI to discover a major flaw in Google Chrome and win a $250,000 (Â£195,000) bounty.\n\n\"We cannot say that AI is behind every breach we've seen over the past month.\n\n\"But the conditions for a sustained increase in cyber attacks are there: a vast amount of vulnerable software, increasingly accessible offensive capabilities and organisations that cannot fix weaknesses as quickly as attackers can find them.\"\n\n## 'Bumpy ride' ahead\n\nThe good news is cyber experts say AI tools are not delivering new methods but only making everything faster - and adding scale to attacks.\n\nThe advice is largely the same as it has been for the last few years: keep systems patched, use multi-factor authentication, restrict access to sensitive systems and monitor for suspicious activity - particularly unusual behaviour by automated tools.\n\nSome cyber security companies are also boasting that their defensive AI tools are catching up and able to recognise AOF intrusions to repeal them in minutes.\n\nThe head of the UK's National Cyber Security Centre recently said he believes AI will ultimately be a net win for cyber defence, but the next period will be a \"bumpy ride\".\n\nIn the short to medium term, all these data breaches mean a fresh tsunami of stolen information is entering criminal networks.\n\nAnd while victim organisations are being transparent about losing our data, it's us, the public, who are left with the heightened risk of targeted attacks like scams and fraud in the months and years ahead.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Take a look at the image above. Each logo is from an organisation that's been affected by a cyber-attack since the start of November.**"
+        },
+        {
+          "type": "paragraph",
+          "text": "It seems no sector is safe in what is an unprecedented global surge in hacks."
+        },
+        {
+          "type": "paragraph",
+          "text": "Crucial government services, including the UK's Department for Work and Pensions (DWP), have been hit."
+        },
+        {
+          "type": "paragraph",
+          "text": "So have big brands, travel and transport firms, financial and medical organisations and even cyber-security companies, with varying amounts of damage, disruption or data stolen from them or their suppliers."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"I've never seen anything like this in my 25 years of reporting on cyber security,\" said podcaster Patrick Gray on his latest Risky Business show."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"I just keep rubbing my eyes. It's never got to a point where I can't keep up with what's going on until now.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "So what has happened to explain this surge?"
+        },
+        {
+          "type": "paragraph",
+          "text": "The main reason appears to be the arrival of a new powerful AI hacking tool: Artex."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What is Artex?"
+        },
+        {
+          "type": "paragraph",
+          "text": "There have been growing fears this year that ever-more powerful AI systems will supercharge hacking."
+        },
+        {
+          "type": "paragraph",
+          "text": "Artex appears to be the first tool where that hypothetical risk has become real."
+        },
+        {
+          "type": "paragraph",
+          "text": "It allows low-skilled users to turn a chatbot into a persistent hacker capable of carrying out automated cyber attacks with little human oversight."
+        },
+        {
+          "type": "paragraph",
+          "text": "The software was first shared online in July 2026 by a developer using the username Autumn-27."
+        },
+        {
+          "type": "paragraph",
+          "text": "It was designed to help security experts bolster their own systems, but criminals quickly downloaded it in their thousands to launch real-world attacks."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hacks targeting South Korean banks linked to the tool prompted its creator to take it offline in October."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Chinese company that Autumn-27 works for has now put Artex behind a paywall with checks to prevent abuse."
+        },
+        {
+          "type": "paragraph",
+          "text": "But it's too late."
+        },
+        {
+          "type": "paragraph",
+          "text": "Working versions remain freely available online alongside dozens of similar copycat programs now referred to as Agentic Offensive Frameworks (AOFs)."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"We've seen a clear jump in attack volume and velocity over the last 30 days,\" says Snehal Antani, CEO of cyber security firm Horizon3."
+        },
+        {
+          "type": "paragraph",
+          "text": "He said what used to take a skilled hacker days or weeks \"is now happening in hours\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Frameworks like Artex let a single actor stand up fleets of agents with almost no further human input after the initial goal is set,\" he said."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Like fighting an octopus"
+        },
+        {
+          "type": "paragraph",
+          "text": "What makes AOFs so potent isn't their hacking skill - it's their speed and persistence."
+        },
+        {
+          "type": "paragraph",
+          "text": "Acting independently, they can simultaneously test multiple potential vulnerabilities in case one of them allows access to a computer server."
+        },
+        {
+          "type": "paragraph",
+          "text": "One cyber-attack responder, who sits in high-level UK meetings about the cyber threat, told me fending off an Artex attack is like \"having a punch up with an octopus\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "It's allowing less skilled hackers to break into systems using simple prompts."
+        },
+        {
+          "type": "paragraph",
+          "text": "We know this because some careless Artex users have left folders exposed online for researchers to analyse."
+        },
+        {
+          "type": "paragraph",
+          "text": "Experts at cyber security company Have I Been Squatted found one Chinese-speaking criminal's chat history with Artex, powered by the chatbots DeepSeek and Claude."
+        },
+        {
+          "type": "paragraph",
+          "text": "The hacker typed just 166 short instructions and his AI agents carried out more than 120,000 actions, day and night."
+        },
+        {
+          "type": "paragraph",
+          "text": "They asked it to target \"high and critical vulnerabilities only\", and told it to \"be thorough, miss nothing\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "The logs show the hacker targeting organisations in three countries, successfully stealing private data and passwords from a Japanese university."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "It's not always AI"
+        },
+        {
+          "type": "paragraph",
+          "text": "Many victim organisations, including the European Commission and the UK's Department for Work and Pensions (DWP), are describing attacks as \"AI-enabled\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "But that doesn't necessarily mean criminals are using AOFs like Artex."
+        },
+        {
+          "type": "paragraph",
+          "text": "Some hackers might simply be using ordinary AI chatbots for research and translation, much like office workers."
+        },
+        {
+          "type": "paragraph",
+          "text": "And some incidents don't involve AI at all."
+        },
+        {
+          "type": "paragraph",
+          "text": "The strange and disruptive fridge and freezer hacks in October and November were blamed on poorly protected systems targeted by human hackers."
+        },
+        {
+          "type": "paragraph",
+          "text": "And a portion of the ongoing cyber crime wave is likely to just be a part of the steady drumbeat of ransomware or extortion that we have got used to in the past eight years or so."
+        },
+        {
+          "type": "paragraph",
+          "text": "But there is little doubt AI is pouring huge amounts of fuel on the fire, with security flaws being discovered in widely-used software at an alarming rate."
+        },
+        {
+          "type": "paragraph",
+          "text": "It is making it difficult for defenders to keep up."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"The chaos phase of cyber security is here,\" says Oege de Moor, founder and CEO of Xbow, which recently used AI to discover a major flaw in Google Chrome and win a $250,000 (Â£195,000) bounty."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"We cannot say that AI is behind every breach we've seen over the past month."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"But the conditions for a sustained increase in cyber attacks are there: a vast amount of vulnerable software, increasingly accessible offensive capabilities and organisations that cannot fix weaknesses as quickly as attackers can find them.\""
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "'Bumpy ride' ahead"
+        },
+        {
+          "type": "paragraph",
+          "text": "The good news is cyber experts say AI tools are not delivering new methods but only making everything faster - and adding scale to attacks."
+        },
+        {
+          "type": "paragraph",
+          "text": "The advice is largely the same as it has been for the last few years: keep systems patched, use multi-factor authentication, restrict access to sensitive systems and monitor for suspicious activity - particularly unusual behaviour by automated tools."
+        },
+        {
+          "type": "paragraph",
+          "text": "Some cyber security companies are also boasting that their defensive AI tools are catching up and able to recognise AOF intrusions to repeal them in minutes."
+        },
+        {
+          "type": "paragraph",
+          "text": "The head of the UK's National Cyber Security Centre recently said he believes AI will ultimately be a net win for cyber defence, but the next period will be a \"bumpy ride\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "In the short to medium term, all these data breaches mean a fresh tsunami of stolen information is entering criminal networks."
+        },
+        {
+          "type": "paragraph",
+          "text": "And while victim organisations are being transparent about losing our data, it's us, the public, who are left with the heightened risk of targeted attacks like scams and fraud in the months and years ahead."
+        }
+      ],
+      "block_count": 50,
+      "paragraph_count": 46,
+      "heading_count": 4,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-18/03_bbc-news_2026-12-18_chaos-phase-of-cyber-security-is-here-how-one-ai-tool-is-supercharging-h.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-18/03_bbc-news_2026-12-18_chaos-phase-of-cyber-security-is-here-how-one-ai-tool-is-supercharging-h.json"
+    },
+    {
+      "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+      "author": "Shannon Bond",
+      "published": "2026-12-17",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
+      "word_count": 1682,
+      "body_markdown": "Commerce Secretary Howard Lutnick struck a defiant and combative tone on Thursday in response to a bipartisan barrage from lawmakers over his agency's failure to move quicker to block advanced AI chips from reaching China.\n\nLutnick was the first Trump official to face questions under oath amid a widening national security scandal enveloping the semiconductor giant Nvidia. In addition to chip smuggling concerns, the saga has put a spotlight on the close ties between Nvidia CEO Jensen Huang and top Trump administration officials including Lutnick and on Trump insiders' financial interests in the AI industry.\n\nAt a public hearing stretching more than three hours on Thursday, the Senate Banking Committee pressed Lutnick about the Commerce Department's oversight of chip exports and why his agency didn't add Megaspeed, a Singapore-based data center company under investigation for diverting Nvidia chips to China, to a government blacklist until last month. (Megaspeed has denied wrongdoing.)\n\n\"Republicans and Democrats on this committee are trying to get to the bottom of a massive national security scandal, and it is a massive scandal because under your watch, China's military got its hands on billions of dollars worth of advanced chips, and that puts our security at risk,\" Massachusetts Sen. Elizabeth Warren, the committee's top Democrat, told Lutnick.\n\nLutnick was in turns aggressive and aggrieved, blaming other U.S. officials for the delay and arguing that the government didn't need to blacklist Megaspeed because Nvidia had already added it to an internal sales block list in June 2025.\n\n\"I will not sit quietly while I am called soft on national security,\" he said in his opening remarks. At multiple points, Lutnick, a former Wall Street CEO, called the senators' questions \"unfair.\"\n\nHe was met with pushback from both sides of the aisle, reflecting how concerns about self-dealing and accountability for tech titans are reverberating across American politics.\n\n\"Why are ordinary, everyday Americans being told they must make sacrifices for us to win the race for AI while there are legitimate concerns and questions about whether some of the wealthiest individuals and corporations in the world are not making the same sacrifices?\" the committee's Republican chairman, Sen. Tim Scott of South Carolina, asked in his opening statement.\n\nLutnick's appearance followed three visits by Huang to Capitol Hill this month, including a blistering grilling by the same Senate committee on Dec. 3. Huang and Nvidia have come under intense scrutiny since the CEO admitted to an affair with Alice Huang, a former Megaspeed executive whom U.S. officials say had contact with Chinese intelligence. Jensen Huang briefly resigned from Nvidia in November but the company's board reinstated him 11 days later after the White House intervened.\n\nHere are five takeaways from the hearing:\n\n### The circle of Nvidia-related investigations is expanding\n\nLutnick told lawmakers he's expecting indictments of Alice Huang and her business partner, who has also been described as her husband, over chip smuggling allegations, but did not give a specific timeline for when that would happen.\n\n\"Based on what I know, I expect Alice Huang and her associate Kang Wei to be eventually, and I think very soon, indicted,\" Lutnick said. He said he cleared his statement with the Justice Department.\n\nAttorney General Todd Blanche was asked about Lutnick's remarks by reporters at the Justice Department on Thursday.\n\n\"I understand that he said something about impending charges. He's not investigating it, I don't think. So I don't know, he very well could be completely right but that's not, that's not knowledge I have,\" Blanche said.\n\n\"I don't authorize or not authorize cabinet members to say things,\" he added.\n\nLutnick said he did not think Jensen Huang should be indicted and that he did not believe the Nvidia CEO had put national security at risk. However, he later said the government should investigate Huang if there is reason to do so.\n\n\"What would be bad about investigating? If we have suspicion of anything, we should investigate, right? Trust but verify,\" Lutnick said.\n\nAs the spotlight on Nvidia intensifies, investigators' focus is expanding. The leadership of the Banking Committee sent letters on Thursday requesting testimony from multiple members of Nvidia's board, the company's general counsel Tim Teter and Commerce Department Under Secretary Jeffrey Kessler, who directly oversees export control rules and enforcement. Scott said he would ask Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer to testify as well.\n\n### Lawmakers scrutinized the Commerce Department's decisions\n\nSenators returned repeatedly to questions about the steps Lutnick's agency has and has not taken to prevent sensitive technology from being accessed by Chinese AI firms and military.\n\nLawmakers zeroed in on the 18-month gap between when the U.S. government says Nvidia put Megaspeed on its internal no-sell list and when the Commerce Department added Megaspeed to its \"entity list,\" which prevents American suppliers from selling to designated companies without a government license.\n\nLutnick argued that the moves are \"effectively the same,\" to the disbelief of multiple senators. \"The only difference is one is public and one is private,\" he said.\n\nScott disputed Lutnick's framing, emphasizing the difference between a \"government-dictated and enforced de facto ban\" and \"an internal, non-public, non-enforced corporate policy.\"\n\n\"It is a huge distinction. This is a voluntary choice by Nvidia not to sell to Megaspeed. You put Megaspeed on the entity list, and that would prevent all the middlemen from buying or selling,\" said Sen. Mark Warner, D-Va. \"So the secretary has been completely dissembling.\"\n\nLutnick told the committee the Commerce Department was working on a new rule that would require chipmakers to use software that would disable chips if they are taken to China.\n\n\"Like the equivalent of a GPS in their software that says when it goes to China, it bricks and shuts down,\" he said. \"I think you'll see that over the next month.\"\n\n### Lutnick pointed the finger at other Trump officials\n\nLutnick tried to steer some of the blame coming his way toward Treasury Secretary Bessent and U.S. Trade Representative Greer, whom Lutnick referred to as the \"trade team.\" He said they were responsible for pausing or delaying crackdowns on Chinese firms in the chip space to stabilize relations with China.\n\nHe said Bessent and Greer \"ran the trading relationship with China,\" including export control policy, on behalf of President Trump, and that it was \"just not fair and not right\" to blame Lutnick for negotiations they conducted.\n\nWhen Sen. Thom Tillis, R-N.C., asked who was responsible for the lengthy delay in investigating chip smuggling to China, Lutnick again said the trade team should be looked at, and noted that there are documents that can prove this.\n\n\"The trade team has made lots and lots of decisions,\" said Lutnick. \"I know you blame me for it. I understand that you blame me because they're in Commerce. But the fact is, we work together as a team.\"\n\nHe added that these deals were made to have a \"great\" relationship with China, and continue to build chips and manufacture pharmaceuticals in America.\n\n\"I do not believe that President Trump or Secretary Bessent or Secretary Rubio told you not to enforce America's export control laws,\" said Sen. John Kennedy, R-La. \"I don't believe that.\"\n\nThere is no love lost between Lutnick and his fellow Cabinet members, many of whom, including Bessent and Secretary of State Rubio, are more hawkish toward China than Lutnick.\n\n\"Your testimony today, under oath, has blamed the president, blamed Secretary Bessent, blamed Secretary Rubio, blamed Secretary \\[of Defense Pete\\] Hegseth, and has blamed Ambassador Greer. I want to know if you have any responsibility for the fact that we have seen industrial-scale advanced chip diversion to China. Not everybody else,\" Warren said.\n\n### Senators questioned Lutnick's financial interests\n\nSenators raised questions about conflicts of interest between Lutnick's former Wall Street firm, Cantor Fitzgerald, and industries the Commerce Department is involved in overseeing, including rare earths, cryptocurrency and data center development. Lutnick's sons now run the firm, which holds Nvidia stock.\n\n\"Cantor Fitzgerald stands to make money from Nvidia directly or indirectly in multiple ways,\" Warren said.\n\nWhen Warren asked him whether the delay in new restrictions on chip sales was to \"protect your family's ability to get rich off Nvidia's international chip deals,\" Lutnick forcefully denied the allegation.\n\n\"No, no, no. Stop quoting fake news,\" he said.\n\nDuring questioning from Warner, Lutnick said he doesn't discuss Commerce Department business with his sons, and he denied to Sen. David McCormick, R-Pa., that his sons gained any benefit from him being Commerce secretary.\n\nIn a fact sheet the firm put out ahead of the hearing, Cantor Fitzgerald said: \"Secretary Lutnick holds no ownership stake in Cantor and is fully divested from the business.\"\n\n### There's an audience of one\n\nBoth Lutnick and senators appeared at times to be speaking directly to President Trump, assuming he was watching the hearing.\n\nLutnick repeatedly invoked the phrase \"fake news\" to dismiss news reports about the Commerce Department's actions — a favorite phrase of the president.\n\nBut his answers left many lawmakers from both parties dissatisfied, with several Democrats saying he shouldn't have his position.\n\n\"I hope that the president watches this and realizes that you are not fit for this job,\" said Sen. Lisa Blunt Rochester, D-Del.\n\n\"You seem to be a liability to our national security, and I do not understand why you are still secretary of Commerce,\" Warren said.\n\n\"This is a disaster, an absolute failure, and I absolutely come out of this with zero confidence in your actions, and I call on you to resign,\" said Democratic Sen. Andy Kim of New Jersey.\n\nOn the Republican side, Kennedy was among Lutnick's most blunt critics, telling him, \"you're really hurting the president of the United States, and I think you're hurting your country.\"\n\nSpeaking on condition of anonymity because they did not have the authority to discuss the hearing with the media, a White House official told NPR: \"President Trump maintains complete confidence in the secretary and his ability to carry out the position as the most transformative Commerce Secretary in modern history.\"\n\n*NPR's Ryan Lucas contributed reporting.*",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Commerce Secretary Howard Lutnick struck a defiant and combative tone on Thursday in response to a bipartisan barrage from lawmakers over his agency's failure to move quicker to block advanced AI chips from reaching China."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lutnick was the first Trump official to face questions under oath amid a widening national security scandal enveloping the semiconductor giant Nvidia. In addition to chip smuggling concerns, the saga has put a spotlight on the close ties between Nvidia CEO Jensen Huang and top Trump administration officials including Lutnick and on Trump insiders' financial interests in the AI industry."
+        },
+        {
+          "type": "paragraph",
+          "text": "At a public hearing stretching more than three hours on Thursday, the Senate Banking Committee pressed Lutnick about the Commerce Department's oversight of chip exports and why his agency didn't add Megaspeed, a Singapore-based data center company under investigation for diverting Nvidia chips to China, to a government blacklist until last month. (Megaspeed has denied wrongdoing.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Republicans and Democrats on this committee are trying to get to the bottom of a massive national security scandal, and it is a massive scandal because under your watch, China's military got its hands on billions of dollars worth of advanced chips, and that puts our security at risk,\" Massachusetts Sen. Elizabeth Warren, the committee's top Democrat, told Lutnick."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lutnick was in turns aggressive and aggrieved, blaming other U.S. officials for the delay and arguing that the government didn't need to blacklist Megaspeed because Nvidia had already added it to an internal sales block list in June 2025."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"I will not sit quietly while I am called soft on national security,\" he said in his opening remarks. At multiple points, Lutnick, a former Wall Street CEO, called the senators' questions \"unfair.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "He was met with pushback from both sides of the aisle, reflecting how concerns about self-dealing and accountability for tech titans are reverberating across American politics."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Why are ordinary, everyday Americans being told they must make sacrifices for us to win the race for AI while there are legitimate concerns and questions about whether some of the wealthiest individuals and corporations in the world are not making the same sacrifices?\" the committee's Republican chairman, Sen. Tim Scott of South Carolina, asked in his opening statement."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lutnick's appearance followed three visits by Huang to Capitol Hill this month, including a blistering grilling by the same Senate committee on Dec. 3. Huang and Nvidia have come under intense scrutiny since the CEO admitted to an affair with Alice Huang, a former Megaspeed executive whom U.S. officials say had contact with Chinese intelligence. Jensen Huang briefly resigned from Nvidia in November but the company's board reinstated him 11 days later after the White House intervened."
+        },
+        {
+          "type": "paragraph",
+          "text": "Here are five takeaways from the hearing:"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "The circle of Nvidia-related investigations is expanding"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lutnick told lawmakers he's expecting indictments of Alice Huang and her business partner, who has also been described as her husband, over chip smuggling allegations, but did not give a specific timeline for when that would happen."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Based on what I know, I expect Alice Huang and her associate Kang Wei to be eventually, and I think very soon, indicted,\" Lutnick said. He said he cleared his statement with the Justice Department."
+        },
+        {
+          "type": "paragraph",
+          "text": "Attorney General Todd Blanche was asked about Lutnick's remarks by reporters at the Justice Department on Thursday."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"I understand that he said something about impending charges. He's not investigating it, I don't think. So I don't know, he very well could be completely right but that's not, that's not knowledge I have,\" Blanche said."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"I don't authorize or not authorize cabinet members to say things,\" he added."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lutnick said he did not think Jensen Huang should be indicted and that he did not believe the Nvidia CEO had put national security at risk. However, he later said the government should investigate Huang if there is reason to do so."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"What would be bad about investigating? If we have suspicion of anything, we should investigate, right? Trust but verify,\" Lutnick said."
+        },
+        {
+          "type": "paragraph",
+          "text": "As the spotlight on Nvidia intensifies, investigators' focus is expanding. The leadership of the Banking Committee sent letters on Thursday requesting testimony from multiple members of Nvidia's board, the company's general counsel Tim Teter and Commerce Department Under Secretary Jeffrey Kessler, who directly oversees export control rules and enforcement. Scott said he would ask Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer to testify as well."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Lawmakers scrutinized the Commerce Department's decisions"
+        },
+        {
+          "type": "paragraph",
+          "text": "Senators returned repeatedly to questions about the steps Lutnick's agency has and has not taken to prevent sensitive technology from being accessed by Chinese AI firms and military."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lawmakers zeroed in on the 18-month gap between when the U.S. government says Nvidia put Megaspeed on its internal no-sell list and when the Commerce Department added Megaspeed to its \"entity list,\" which prevents American suppliers from selling to designated companies without a government license."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lutnick argued that the moves are \"effectively the same,\" to the disbelief of multiple senators. \"The only difference is one is public and one is private,\" he said."
+        },
+        {
+          "type": "paragraph",
+          "text": "Scott disputed Lutnick's framing, emphasizing the difference between a \"government-dictated and enforced de facto ban\" and \"an internal, non-public, non-enforced corporate policy.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "\"It is a huge distinction. This is a voluntary choice by Nvidia not to sell to Megaspeed. You put Megaspeed on the entity list, and that would prevent all the middlemen from buying or selling,\" said Sen. Mark Warner, D-Va. \"So the secretary has been completely dissembling.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Lutnick told the committee the Commerce Department was working on a new rule that would require chipmakers to use software that would disable chips if they are taken to China."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Like the equivalent of a GPS in their software that says when it goes to China, it bricks and shuts down,\" he said. \"I think you'll see that over the next month.\""
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Lutnick pointed the finger at other Trump officials"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lutnick tried to steer some of the blame coming his way toward Treasury Secretary Bessent and U.S. Trade Representative Greer, whom Lutnick referred to as the \"trade team.\" He said they were responsible for pausing or delaying crackdowns on Chinese firms in the chip space to stabilize relations with China."
+        },
+        {
+          "type": "paragraph",
+          "text": "He said Bessent and Greer \"ran the trading relationship with China,\" including export control policy, on behalf of President Trump, and that it was \"just not fair and not right\" to blame Lutnick for negotiations they conducted."
+        },
+        {
+          "type": "paragraph",
+          "text": "When Sen. Thom Tillis, R-N.C., asked who was responsible for the lengthy delay in investigating chip smuggling to China, Lutnick again said the trade team should be looked at, and noted that there are documents that can prove this."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"The trade team has made lots and lots of decisions,\" said Lutnick. \"I know you blame me for it. I understand that you blame me because they're in Commerce. But the fact is, we work together as a team.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "He added that these deals were made to have a \"great\" relationship with China, and continue to build chips and manufacture pharmaceuticals in America."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"I do not believe that President Trump or Secretary Bessent or Secretary Rubio told you not to enforce America's export control laws,\" said Sen. John Kennedy, R-La. \"I don't believe that.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "There is no love lost between Lutnick and his fellow Cabinet members, many of whom, including Bessent and Secretary of State Rubio, are more hawkish toward China than Lutnick."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Your testimony today, under oath, has blamed the president, blamed Secretary Bessent, blamed Secretary Rubio, blamed Secretary \\[of Defense Pete\\] Hegseth, and has blamed Ambassador Greer. I want to know if you have any responsibility for the fact that we have seen industrial-scale advanced chip diversion to China. Not everybody else,\" Warren said."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Senators questioned Lutnick's financial interests"
+        },
+        {
+          "type": "paragraph",
+          "text": "Senators raised questions about conflicts of interest between Lutnick's former Wall Street firm, Cantor Fitzgerald, and industries the Commerce Department is involved in overseeing, including rare earths, cryptocurrency and data center development. Lutnick's sons now run the firm, which holds Nvidia stock."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Cantor Fitzgerald stands to make money from Nvidia directly or indirectly in multiple ways,\" Warren said."
+        },
+        {
+          "type": "paragraph",
+          "text": "When Warren asked him whether the delay in new restrictions on chip sales was to \"protect your family's ability to get rich off Nvidia's international chip deals,\" Lutnick forcefully denied the allegation."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"No, no, no. Stop quoting fake news,\" he said."
+        },
+        {
+          "type": "paragraph",
+          "text": "During questioning from Warner, Lutnick said he doesn't discuss Commerce Department business with his sons, and he denied to Sen. David McCormick, R-Pa., that his sons gained any benefit from him being Commerce secretary."
+        },
+        {
+          "type": "paragraph",
+          "text": "In a fact sheet the firm put out ahead of the hearing, Cantor Fitzgerald said: \"Secretary Lutnick holds no ownership stake in Cantor and is fully divested from the business.\""
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "There's an audience of one"
+        },
+        {
+          "type": "paragraph",
+          "text": "Both Lutnick and senators appeared at times to be speaking directly to President Trump, assuming he was watching the hearing."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lutnick repeatedly invoked the phrase \"fake news\" to dismiss news reports about the Commerce Department's actions — a favorite phrase of the president."
+        },
+        {
+          "type": "paragraph",
+          "text": "But his answers left many lawmakers from both parties dissatisfied, with several Democrats saying he shouldn't have his position."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"I hope that the president watches this and realizes that you are not fit for this job,\" said Sen. Lisa Blunt Rochester, D-Del."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"You seem to be a liability to our national security, and I do not understand why you are still secretary of Commerce,\" Warren said."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"This is a disaster, an absolute failure, and I absolutely come out of this with zero confidence in your actions, and I call on you to resign,\" said Democratic Sen. Andy Kim of New Jersey."
+        },
+        {
+          "type": "paragraph",
+          "text": "On the Republican side, Kennedy was among Lutnick's most blunt critics, telling him, \"you're really hurting the president of the United States, and I think you're hurting your country.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Speaking on condition of anonymity because they did not have the authority to discuss the hearing with the media, a White House official told NPR: \"President Trump maintains complete confidence in the secretary and his ability to carry out the position as the most transformative Commerce Secretary in modern history.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "*NPR's Ryan Lucas contributed reporting.*"
+        }
+      ],
+      "block_count": 53,
+      "paragraph_count": 48,
+      "heading_count": 5,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-18/04_npr_2026-12-17_in-combative-senate-banking-committee-hearing-lutnick-defends-his-approa.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-18/04_npr_2026-12-17_in-combative-senate-banking-committee-hearing-lutnick-defends-his-approa.json"
+    },
     {
       "title": "DraftKings Dismissed Our Investigation as a One-Off. It Wasn’t. Most VIPs in Our Data Showed At-Risk Betting Behavior.",
       "author": "Ellis Simani, Beatrix Lockwood, and Chris Alcantara",
@@ -142,6 +595,446 @@
       "heading_count": 0,
       "markdown_url": "https://cynil.github.io/daily-news/2026-12-18/01_propublica_2026-12-17_draftkings-dismissed-our-investigation-as-a-one-off-it-wasnt-most-vips-in-our-data-showed-at-risk-betting-behavior.md",
       "json_url": "https://cynil.github.io/daily-news/2026-12-18/01_propublica_2026-12-17_draftkings-dismissed-our-investigation-as-a-one-off-it-wasnt-most-vips-in-our-data-showed-at-risk-betting-behavior.json"
+    },
+    {
+      "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
+      "author": "Robin George Andrews",
+      "published": "2026-12-16",
+      "source": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216",
+      "word_count": 1663,
+      "body_markdown": "## Introduction\n\nImagine spinning pizza dough around with your hands: Whirl too fast, and dough will splatter across the walls. The same is thought to be true of most asteroids. “If you spin them fast, they just disappear,” said Dmitrii Vavilov, an astronomer at the University of Washington.\n\nBut new discoveries are upending this assumption in a big way. Astronomers recently spotted dozens of asteroids spinning like figure skaters while somehow remaining intact. The observations suggest we need new theories to explain the structures of these mysterious solar system bodies.\n\nAsteroids aren’t interchangeable rocks lounging about in space. Some are brimming with water and carbon, while others are stony and suffused with metal. Some are rigid, monolithic monsters, but most — by some estimates, the vast majority — have the disunity of a children’s ball pit.\n\nScientists have a rule of thumb for these asteroids — if they spin on their axis faster than once every 2.2 hours, they must be small, no bigger than 150 to 200 meters or so in diameter. Any larger than that, and the immense rotational forces acting on them would tear them apart. But whenever scientists try to put natural phenomena into neat boxes, nature tends to laugh. Case in point: After looking through some of the earliest images taken by the Vera C. Rubin Observatory, Vavilov and his colleagues found 66 asteroids spinning much faster than once every 2.2 hours. Almost all of them are bigger than 150 meters across. And, as reported in a preprint, a pair of them are at least 2 kilometers across, and both spin once every five or so minutes.\n\nAsteroids like this shouldn’t exist. Most are thought to be fragile collections of boulders, which should easily succumb to spin-based self-destruction. And yet, here are 66 asteroids pirouetting like defiant rocky ballerinas. “Maybe we need some new ideas, or to edit our theories and our models and our understanding here,” said Sarah Greenstreet, an astronomer at the University of Washington and one of the authors of the preprint.\n\nWorking out what’s going on here won’t just enlighten scientists as to how asteroids — and rocky planets, their considerably bigger siblings — first took shape. It will also have pragmatic consequences. Very rarely, large asteroids strike Earth. Space agencies have the technology to divert these threats, chiefly by ramming into them with spacecraft.\n\n“You want to really know what your object is made of before you try and deflect it,” said Federica Spoto, an asteroid dynamicist at the Harvard-Smithsonian Center for Astrophysics. Firing something at a rigid monolith is quite a different prospect from attacking a crumbly space rock. When it comes to saving the world, Spoto added, “you don’t want to shoot blindly.”\n\n## Spin Cycle\n\nIn 2022, NASA’s DART spacecraft — that’s Double Asteroid Redirection Test — crashed into an asteroid. The idea was to see if the impact could change its orbit, just in case one like it was earthward bound in the future. DART demonstrated, with aplomb, that it could — while also revealing just how flimsy many of these rocks are.\n\nDART’s target, Dimorphos, was like many others visited by spacecraft: a rubble pile. These asteroids are “made of smaller rocks held together by gravity,” Vavilov said.\n\nSince at least the 1980s, astronomers have suspected that most large asteroids are like this, and the recent fleet of asteroid-approaching spacecraft seemed to validate that idea. Only a few asteroids appeared to be rigid stony shards, and they were usually quite small.\n\nMore evidence for this view came from the way asteroids spin. Several things can make an asteroid rotate, including a collision with another one. Often, sunlight is the accelerant: When a slowly rotating asteroid’s sunward side gets hot, then turns to face the darkness, the release of that heat back into space acts like a small thruster. “That can cause an object to spin pretty quickly,” said Sean Stokes, a planetary defense researcher at Lawrence Livermore National Laboratory in California.\n\nAstronomers in the early 20th century began to catalog these spinning asteroids, and by the mid-1990s, they couldn’t find any larger than a kilometer across spinning faster than once every 2.2 hours. As telescope technology improved, smaller asteroids around 200 meters across were found spinning madly, but the 2.2-hour barrier held.\n\nThe limit supported the idea that almost all asteroids are rubble piles. Those big asteroids just can’t rotate past the speed limit without breaking up. And while a handful of heftier asteroids defying this barrier were known, these were the exceptions that proved the rule.\n\nIn 2026, the spin barrier was still seen as more or less steadfast. Then the Rubin telescope opened its eyes.\n\n## The Gang of 66\n\nRubin, sitting atop a Chilean mountain, is an immensely powerful observatory. Due to its enormous field of view and its house-size nest of mirrors, it can drink up the faintest reflected light from the farthest reaches of the solar system. It’s forecast to find a staggering 3.7 million new asteroids in the belt, along with 89,000 near-Earth asteroids, over the next decade.\n\nRubin became fully operational by June 2026. But even the initial data, from when the telescope was still being fine-tuned, allowed Vavilov, Greenstreet, and Siegfried Eggl of the University of Illinois, Urbana-Champaign to find 66 superfast rotator asteroids spinning quicker than once every 2.2 hours.\n\nMost remarkable are the two giants. One of them, roughly 2 kilometers long, spins once every 5.34 minutes. The other is 2.5 kilometers across and spins once every 4.18 minutes, making it the largest ultrafast rotator asteroid ever found. Astronomers struggle to imagine what it would be like to stand on the surface of this pinwheeling space rock. “I get motion sickness even going in a car,” Spoto said. “I think I would die on top of this one.”\n\nBut all this rotation raises some questions: Just what are these whirligigs made of? And if they’re not made of the same stuff that most other asteroids are, then where, exactly, did they come from?\n\nBased on their color, the study’s authors think that the two large asteroids are C-types, rocky objects rich in carbon-bearing compounds and hydrous minerals like clays. Asteroids like this tend to be crumbly, said Cristina Thomas, a planetary astronomer at Northern Arizona University. We know because spacecraft that have touched down on them to grab some of their pebbles found that they can have the consistency of cappuccino foam.\n\nIt would make more sense if these tremendous spinners were run through with tougher stuff — more rigid rocks, or perhaps even a bunch of metal. “In order to keep their structure, they must be very strong,” said Sabina Rǎducan, a planetary scientist at the Free University of Brussels.\n\nA metallic interior layered with a bunch of rock makes scientists think of planets. The four inner planets — Mercury, Venus, Earth, and Mars — are all rocky worlds with metal-rich interiors. Most scientists think that they initially took shape when a cascade of large asteroid-like objects slammed into one another. This titanic pileup generated a lot of heat, as did all the radioactively decaying elements swept up in the fracas. Surrounded by enough rocky insulation, the insides of these protoplanets became gooey and molten. The denser elements, like iron, then sank into their deep cores, while the lighter silicate-bearing rocks floated up top.\n\nThis process, known as planetary differentiation, isn’t exclusive to planets. Vesta, a 525-kilometer-long mega-asteroid in the belt, also experienced this internal rearrangement. Thanks to NASA’s Dawn spacecraft, which studied Vesta up close, we know that this sizable space rock has a crust, a mantle, and a core, a little like Earth. These differentiated geologic layers are considerably more compact, rigid, and mechanically strong than rubble piles.\n\nIt’s easy to imagine that several other planetary embryos like Vesta once existed. And big asteroids make for big targets. Throw one at another, and boom — you’ve just sent huge pieces of them spinning off into space.\n\nSeveral of these 66 superfast rotators, then — particularly the two giant ones — “may be the shards of the interiors of seriously large asteroids that formed early on,” Greenstreet said. And as the science of building planets is also debated, these spinning objects “are giving us a new probe and understanding into the process by which asteroids and planets can form.”\n\nThey may also shift our understanding as to what kinds of asteroids can threaten Earth.\n\n## On Target\n\nWhen the DART spacecraft hit the asteroid Dimorphos, it didn’t just transfer its momentum to the asteroid. Because Dimorphos is a rubble pile, a huge amount of material was blasted off its surface. This spray acted like a temporary rocket booster, giving Dimorphos a far greater backward impulse. It made DART deflect the asteroid more than expected.\n\nConversely, trying to ram a rapidly spinning, super-tough asteroid would not generate the same kind of rocky spray, meaning you would get a weaker deflection — literally less bang for your buck. In this case, Rǎducan said, you would need additional spacecraft to ram it, one after another.\n\n“For planetary defense, it absolutely matters whether an object is this loosely held together aggregate of a bunch of small things, or if it’s a solid chunk of rock,” Greenstreet said. Even now, after these 66 have been identified, most asteroids are still thought to be rubble piles. But, she added, “it looks like there’s more of these solid bodies as well than we originally thought.”\n\nIf we have to defend the planet from a killer asteroid, space agencies would prefer to send a reconnaissance spacecraft to the interloper first to nail down its composition and internal structure. But if time is short, we can rely on our telescopes to give us clues. If we see that the incoming asteroid is breaking the spin barrier, it may be safe to assume it’s an especially tough cookie — one that might need a bigger thwack.",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Introduction"
+        },
+        {
+          "type": "paragraph",
+          "text": "Imagine spinning pizza dough around with your hands: Whirl too fast, and dough will splatter across the walls. The same is thought to be true of most asteroids. “If you spin them fast, they just disappear,” said Dmitrii Vavilov, an astronomer at the University of Washington."
+        },
+        {
+          "type": "paragraph",
+          "text": "But new discoveries are upending this assumption in a big way. Astronomers recently spotted dozens of asteroids spinning like figure skaters while somehow remaining intact. The observations suggest we need new theories to explain the structures of these mysterious solar system bodies."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asteroids aren’t interchangeable rocks lounging about in space. Some are brimming with water and carbon, while others are stony and suffused with metal. Some are rigid, monolithic monsters, but most — by some estimates, the vast majority — have the disunity of a children’s ball pit."
+        },
+        {
+          "type": "paragraph",
+          "text": "Scientists have a rule of thumb for these asteroids — if they spin on their axis faster than once every 2.2 hours, they must be small, no bigger than 150 to 200 meters or so in diameter. Any larger than that, and the immense rotational forces acting on them would tear them apart. But whenever scientists try to put natural phenomena into neat boxes, nature tends to laugh. Case in point: After looking through some of the earliest images taken by the Vera C. Rubin Observatory, Vavilov and his colleagues found 66 asteroids spinning much faster than once every 2.2 hours. Almost all of them are bigger than 150 meters across. And, as reported in a preprint, a pair of them are at least 2 kilometers across, and both spin once every five or so minutes."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asteroids like this shouldn’t exist. Most are thought to be fragile collections of boulders, which should easily succumb to spin-based self-destruction. And yet, here are 66 asteroids pirouetting like defiant rocky ballerinas. “Maybe we need some new ideas, or to edit our theories and our models and our understanding here,” said Sarah Greenstreet, an astronomer at the University of Washington and one of the authors of the preprint."
+        },
+        {
+          "type": "paragraph",
+          "text": "Working out what’s going on here won’t just enlighten scientists as to how asteroids — and rocky planets, their considerably bigger siblings — first took shape. It will also have pragmatic consequences. Very rarely, large asteroids strike Earth. Space agencies have the technology to divert these threats, chiefly by ramming into them with spacecraft."
+        },
+        {
+          "type": "paragraph",
+          "text": "“You want to really know what your object is made of before you try and deflect it,” said Federica Spoto, an asteroid dynamicist at the Harvard-Smithsonian Center for Astrophysics. Firing something at a rigid monolith is quite a different prospect from attacking a crumbly space rock. When it comes to saving the world, Spoto added, “you don’t want to shoot blindly.”"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Spin Cycle"
+        },
+        {
+          "type": "paragraph",
+          "text": "In 2022, NASA’s DART spacecraft — that’s Double Asteroid Redirection Test — crashed into an asteroid. The idea was to see if the impact could change its orbit, just in case one like it was earthward bound in the future. DART demonstrated, with aplomb, that it could — while also revealing just how flimsy many of these rocks are."
+        },
+        {
+          "type": "paragraph",
+          "text": "DART’s target, Dimorphos, was like many others visited by spacecraft: a rubble pile. These asteroids are “made of smaller rocks held together by gravity,” Vavilov said."
+        },
+        {
+          "type": "paragraph",
+          "text": "Since at least the 1980s, astronomers have suspected that most large asteroids are like this, and the recent fleet of asteroid-approaching spacecraft seemed to validate that idea. Only a few asteroids appeared to be rigid stony shards, and they were usually quite small."
+        },
+        {
+          "type": "paragraph",
+          "text": "More evidence for this view came from the way asteroids spin. Several things can make an asteroid rotate, including a collision with another one. Often, sunlight is the accelerant: When a slowly rotating asteroid’s sunward side gets hot, then turns to face the darkness, the release of that heat back into space acts like a small thruster. “That can cause an object to spin pretty quickly,” said Sean Stokes, a planetary defense researcher at Lawrence Livermore National Laboratory in California."
+        },
+        {
+          "type": "paragraph",
+          "text": "Astronomers in the early 20th century began to catalog these spinning asteroids, and by the mid-1990s, they couldn’t find any larger than a kilometer across spinning faster than once every 2.2 hours. As telescope technology improved, smaller asteroids around 200 meters across were found spinning madly, but the 2.2-hour barrier held."
+        },
+        {
+          "type": "paragraph",
+          "text": "The limit supported the idea that almost all asteroids are rubble piles. Those big asteroids just can’t rotate past the speed limit without breaking up. And while a handful of heftier asteroids defying this barrier were known, these were the exceptions that proved the rule."
+        },
+        {
+          "type": "paragraph",
+          "text": "In 2026, the spin barrier was still seen as more or less steadfast. Then the Rubin telescope opened its eyes."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The Gang of 66"
+        },
+        {
+          "type": "paragraph",
+          "text": "Rubin, sitting atop a Chilean mountain, is an immensely powerful observatory. Due to its enormous field of view and its house-size nest of mirrors, it can drink up the faintest reflected light from the farthest reaches of the solar system. It’s forecast to find a staggering 3.7 million new asteroids in the belt, along with 89,000 near-Earth asteroids, over the next decade."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rubin became fully operational by June 2026. But even the initial data, from when the telescope was still being fine-tuned, allowed Vavilov, Greenstreet, and Siegfried Eggl of the University of Illinois, Urbana-Champaign to find 66 superfast rotator asteroids spinning quicker than once every 2.2 hours."
+        },
+        {
+          "type": "paragraph",
+          "text": "Most remarkable are the two giants. One of them, roughly 2 kilometers long, spins once every 5.34 minutes. The other is 2.5 kilometers across and spins once every 4.18 minutes, making it the largest ultrafast rotator asteroid ever found. Astronomers struggle to imagine what it would be like to stand on the surface of this pinwheeling space rock. “I get motion sickness even going in a car,” Spoto said. “I think I would die on top of this one.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "But all this rotation raises some questions: Just what are these whirligigs made of? And if they’re not made of the same stuff that most other asteroids are, then where, exactly, did they come from?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Based on their color, the study’s authors think that the two large asteroids are C-types, rocky objects rich in carbon-bearing compounds and hydrous minerals like clays. Asteroids like this tend to be crumbly, said Cristina Thomas, a planetary astronomer at Northern Arizona University. We know because spacecraft that have touched down on them to grab some of their pebbles found that they can have the consistency of cappuccino foam."
+        },
+        {
+          "type": "paragraph",
+          "text": "It would make more sense if these tremendous spinners were run through with tougher stuff — more rigid rocks, or perhaps even a bunch of metal. “In order to keep their structure, they must be very strong,” said Sabina Rǎducan, a planetary scientist at the Free University of Brussels."
+        },
+        {
+          "type": "paragraph",
+          "text": "A metallic interior layered with a bunch of rock makes scientists think of planets. The four inner planets — Mercury, Venus, Earth, and Mars — are all rocky worlds with metal-rich interiors. Most scientists think that they initially took shape when a cascade of large asteroid-like objects slammed into one another. This titanic pileup generated a lot of heat, as did all the radioactively decaying elements swept up in the fracas. Surrounded by enough rocky insulation, the insides of these protoplanets became gooey and molten. The denser elements, like iron, then sank into their deep cores, while the lighter silicate-bearing rocks floated up top."
+        },
+        {
+          "type": "paragraph",
+          "text": "This process, known as planetary differentiation, isn’t exclusive to planets. Vesta, a 525-kilometer-long mega-asteroid in the belt, also experienced this internal rearrangement. Thanks to NASA’s Dawn spacecraft, which studied Vesta up close, we know that this sizable space rock has a crust, a mantle, and a core, a little like Earth. These differentiated geologic layers are considerably more compact, rigid, and mechanically strong than rubble piles."
+        },
+        {
+          "type": "paragraph",
+          "text": "It’s easy to imagine that several other planetary embryos like Vesta once existed. And big asteroids make for big targets. Throw one at another, and boom — you’ve just sent huge pieces of them spinning off into space."
+        },
+        {
+          "type": "paragraph",
+          "text": "Several of these 66 superfast rotators, then — particularly the two giant ones — “may be the shards of the interiors of seriously large asteroids that formed early on,” Greenstreet said. And as the science of building planets is also debated, these spinning objects “are giving us a new probe and understanding into the process by which asteroids and planets can form.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "They may also shift our understanding as to what kinds of asteroids can threaten Earth."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "On Target"
+        },
+        {
+          "type": "paragraph",
+          "text": "When the DART spacecraft hit the asteroid Dimorphos, it didn’t just transfer its momentum to the asteroid. Because Dimorphos is a rubble pile, a huge amount of material was blasted off its surface. This spray acted like a temporary rocket booster, giving Dimorphos a far greater backward impulse. It made DART deflect the asteroid more than expected."
+        },
+        {
+          "type": "paragraph",
+          "text": "Conversely, trying to ram a rapidly spinning, super-tough asteroid would not generate the same kind of rocky spray, meaning you would get a weaker deflection — literally less bang for your buck. In this case, Rǎducan said, you would need additional spacecraft to ram it, one after another."
+        },
+        {
+          "type": "paragraph",
+          "text": "“For planetary defense, it absolutely matters whether an object is this loosely held together aggregate of a bunch of small things, or if it’s a solid chunk of rock,” Greenstreet said. Even now, after these 66 have been identified, most asteroids are still thought to be rubble piles. But, she added, “it looks like there’s more of these solid bodies as well than we originally thought.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "If we have to defend the planet from a killer asteroid, space agencies would prefer to send a reconnaissance spacecraft to the interloper first to nail down its composition and internal structure. But if time is short, we can rely on our telescopes to give us clues. If we see that the incoming asteroid is breaking the spin barrier, it may be safe to assume it’s an especially tough cookie — one that might need a bigger thwack."
+        }
+      ],
+      "block_count": 33,
+      "paragraph_count": 29,
+      "heading_count": 4,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-18/05_quanta-magazine_2026-12-16_these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-don-t.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-18/05_quanta-magazine_2026-12-16_these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-don-t.json"
+    },
+    {
+      "title": "2026 gave us the greatest map of our galaxy ever. Here’s how to read it",
+      "author": "Sanidhya Sharma",
+      "published": "2026-12-16",
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/heres-how-to-read-the-greatest-map-of-our-galaxy-ever-made",
+      "word_count": 1648,
+      "body_markdown": "If you ask an average person what the biggest change on Earth has been over the past decade, you’ll get any number of answers: say, record-breaking temperatures, global pandemics or the rise of artificial intelligence.\n\nIf you ask an astronomer what the biggest change in the sky has been in that time, however, you’re likely to get just one response: Gaia, a European Space Agency (ESA) spacecraft that quietly danced roughly a million miles from Earth, where it observed as much of the heavens as it could, in the past decade.\n\nIt’s not really Gaia itself that’s so transformative per se—what’s changing everything is its data. Unlike the eye-catching vistas from more glamorous missions such as the James Webb Space Telescope and Hubble Space Telescope, no single celestial snapshot accounts for Gaia’s allure. The project’s power came from the stubborn, simple business of keeping tabs, tracking the changing positions of stars and other objects. And earlier this month Gaia’s long-accruing tab yielded its biggest payoff yet: a newly released catalog called Data Release 4 (DR4) that contains a mind-boggling 1.5 trillion observations of some 2.8 billion celestial objects.\n\nDR4 is now “the greatest map of the galaxy ever made,” says Jackie Faherty, curator in charge in the department of astrophysics at the American Museum of Natural History in New York City.\n\nAs much as I was buzzing about the release's facts and figures—pinch me, it really is 400 awe-inspiring terabytes of data—I wanted to understand how an astronomer would actually make sense of the tiny motions buried inside. So, I visualized them directly from DR4, starting with a single star's imperceptible \"wobble\" and zoomed out until the entire sky joined in.\n\nIf light is astronomy’s currency—with photons being nickel-and-dime drips into some data bank—then motion is its storyteller.\n\nEverything’s movements reveal that which we cannot see: the invisible pull of gravity, which can trace the hidden menace of black holes, the fossil remains of half-dissolved galaxies and the mysterious behavior of dark matter. The longer Gaia watched the stars, the more precisely astronomers could determine their idiosyncrasies, with every small kink or quirk of their motions as a potential missing piece of the puzzle of our Milky Way’s deepest history.\n\nThose measurements piled up one sweep at a time as Gaia itself moved alongside Earth in an orbital trip around the Sun. Gaia spins on its axis once every six hours, dragging the gaze of its twin telescopes across the sky in overlapping circles. Its first release, Data Release 1 (DR1) in 2016, rested on 14 months of that scanning; DR4 rests on 66. In the video below, brighter regions mark the parts of the sky Gaia swept most often, and no part was missed.\n\nEach time Gaia’s view crossed a star or other celestial object, it logged where that object was, like a ping from a radio-tagged shiny fish swimming in a cosmic sea. Where earlier releases reduced most stars’ pings down to a summary, DR4 hands astronomers a more encyclopedic accounting, tracking not just what each star’s motion was but also how bright it shone and what color it glowed on every pass.\n\nWith DR4’s predecessor, Data Release 3 (DR3), “we did not publish the individual measurements so that you could actually follow the progression of the star over the sky,” says Anthony Brown of Leiden University in the Netherlands, who leads Gaia’s data processing consortium. With DR4, which holds roughly 40 times more data, those limits are largely things of the past.\n\nProject scientist Johannes Sahlmann calls this shift a “really cardinal change.” Astronomers digging through Gaia’s treasure trove have already found two dozen previously unknown dormant black holes, thousands of possible exoplanets and clues that could help decode the distribution of dark matter in our galaxy.\n\nAnd almost all those discoveries emerge from just watching how a star moves.\n\nEvery star is constantly in transit, and so is our sun. From Earth, our solar system’s motion through the Milky Way shows up as a slow, steady drift across the sky; every other star has a similar motion, too, though our ability to detect it fades across our galaxy’s vast distances. Astronomers call this “proper motion.” DR3 drew on Gaia’s first 34 months of watching , so DR4 has about twice as many sightings of a typical star.\n\nThat drift isn’t the only motion. Earth circles the sun, so on one side of our orbit, we view the cosmos from a slightly different spot than we do on the other. Hold a finger in front of your nose and blink your left eye and then your right: your finger will seem to jump between the two blinks, and the closer it is, the bigger its displacement. This phenomenon is called *parallax,* and writ large in our planet’s solar circuit, it’s how we measure the distances to the nearest stars.\n\nAdd the drift of proper motion and the loop of parallax, and you get a stretched coil, like a Slinky. A star that drifts faster draws a longer coil, and its distance decides the width of the coil.\n\nThat coil is the star’s trajectory. But if something unseen is circling the star, the two tug on each other, and the star strays. Our own sun does this, too: “Jupiter is so large that the center of mass between it and the sun is *outside* of the sun,” Faherty says, so the two circle a shared point, “causing the sun to wobble back and forth.” Some extraterrestrial astronomer could be watching that wobble right now and working out that our sun has planets. A heavier companion makes a bigger wobble, and the more precisely the coil is known, the smaller a stray can be spotted.\n\nTake Gaia-4, a humdrum star some 240 light-years away that DR4 shows to be orbited by a planet nearly 12 times as massive as Jupiter. The planet’s pull throws the star slightly off its coil. That wobble spans about five million kilometers, more than a dozen times the distance between Earth and the moon. But across the interstellar gulf, here in the solar system, that looks no wider than a quarter seen from 10,000 kilometers away. Gaia was able to measure it anyway.\n\nAnd motions don’t just reveal a star’s companions—they also show where it’s been and where it’s bound. Zooming out to the 500 brightest stars in the small patch of sky around Gaia-4, each drawn the same way and placed where it sits, this is easier to see.\n\nThese 500 stars are only the brightest. Gaia’s new catalog lists 75,869 sources in the same patch, and when you add all of them below by the same rules and at the same scale...\n\n...most become so distant that their paths shrink to specks.\n\nAt this scale, the individual journeys dissolve. So I “combed” the patch. Each stroke stands for a neighborhood of stars and other celestial objects: the 500 nearest to one another. It starts from where those objects are today and ends where their drifts will carry them 50 years from now. A longer stroke means a faster drift.\n\nEarlier releases could be combed like this, too; DR4 does it with sharper motions for more stars and other objects. Using its data, I did the same for the entire sky.\n\nAs a result, the galaxy showed its head of hair. “If you know the dynamics, you know our history, you know where we’ve come from, and you know where we’re going,” Faherty says.\n\nSome of that history has already surfaced. In 2018, using an earlier Gaia release, astronomers identified remnants of a galaxy that collided with ours some 10 billion years ago; its former inhabitants still move, out of step with their neighbors, through our galaxy.“The Milky Way is much more dynamic than what we thought before Gaia,” Sahlmann says.\n\nSharper measurements will dig deeper. For a fraction of Gaia’s stars and other objects—about 85 million, up from 33 million in DR3—subtle measurements of shifting colors reveal stellar motions that are not in the apparent flat plain of the firmament but in the three-dimensional volume of the sky. This can further refine detections of hidden, twirling exoplanets, among other things. Altogether, tracking stellar motions in bulk, especially toward the Milky Way’s outskirts, can reveal the murky influence of immense dark matter halos that are thought to envelop our galaxy.\n\nThe people who made this map will not be the ones to finish reading it. “We of course have not looked at every one of them,” Brown says of the individual measurements. Some peculiarities may be errors; others could reveal “new phenomena that we hadn’t anticipated.”\n\n“Everyone can download the data for free,” says Alexander Bock, an immersive visualization researcher at Linköping University in Sweden. Anyone can load it into open-source software and “just look at it and see, ‘Oh, what’s this group over here? That looks weird.’ And then, all of a sudden, that could be a discovery.”\n\nJust a day after the release, a team led by astronomer Nora Shipp described a previously unknown “stellar stream,” which the researchers named Beas: a ribbon of about 1,300 co-moving stars spotted by combining DR4’s stellar motions with deep images from another survey.\n\nGaia itself is gone: the spacecraft stopped taking science data early last year, and was shunted into a graveyard orbit around the sun. But even in its afterlife, Gaia isn’t close to done. Its final release, Data Release 5 (DR5), will draw on all 10 and a half years of its pilgrimage and is expected no earlier than the end of 2030. And yet its map covers only about 1 percent of the Milky Way’s stars. “Depending on how you go \\[into these data\\], you come out feeling really small, or you come out feeling really big,” Bock says, “because we have figured all of this out as humanity.”",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If you ask an average person what the biggest change on Earth has been over the past decade, you’ll get any number of answers: say, record-breaking temperatures, global pandemics or the rise of artificial intelligence."
+        },
+        {
+          "type": "paragraph",
+          "text": "If you ask an astronomer what the biggest change in the sky has been in that time, however, you’re likely to get just one response: Gaia, a European Space Agency (ESA) spacecraft that quietly danced roughly a million miles from Earth, where it observed as much of the heavens as it could, in the past decade."
+        },
+        {
+          "type": "paragraph",
+          "text": "It’s not really Gaia itself that’s so transformative per se—what’s changing everything is its data. Unlike the eye-catching vistas from more glamorous missions such as the James Webb Space Telescope and Hubble Space Telescope, no single celestial snapshot accounts for Gaia’s allure. The project’s power came from the stubborn, simple business of keeping tabs, tracking the changing positions of stars and other objects. And earlier this month Gaia’s long-accruing tab yielded its biggest payoff yet: a newly released catalog called Data Release 4 (DR4) that contains a mind-boggling 1.5 trillion observations of some 2.8 billion celestial objects."
+        },
+        {
+          "type": "paragraph",
+          "text": "DR4 is now “the greatest map of the galaxy ever made,” says Jackie Faherty, curator in charge in the department of astrophysics at the American Museum of Natural History in New York City."
+        },
+        {
+          "type": "paragraph",
+          "text": "As much as I was buzzing about the release's facts and figures—pinch me, it really is 400 awe-inspiring terabytes of data—I wanted to understand how an astronomer would actually make sense of the tiny motions buried inside. So, I visualized them directly from DR4, starting with a single star's imperceptible \"wobble\" and zoomed out until the entire sky joined in."
+        },
+        {
+          "type": "paragraph",
+          "text": "If light is astronomy’s currency—with photons being nickel-and-dime drips into some data bank—then motion is its storyteller."
+        },
+        {
+          "type": "paragraph",
+          "text": "Everything’s movements reveal that which we cannot see: the invisible pull of gravity, which can trace the hidden menace of black holes, the fossil remains of half-dissolved galaxies and the mysterious behavior of dark matter. The longer Gaia watched the stars, the more precisely astronomers could determine their idiosyncrasies, with every small kink or quirk of their motions as a potential missing piece of the puzzle of our Milky Way’s deepest history."
+        },
+        {
+          "type": "paragraph",
+          "text": "Those measurements piled up one sweep at a time as Gaia itself moved alongside Earth in an orbital trip around the Sun. Gaia spins on its axis once every six hours, dragging the gaze of its twin telescopes across the sky in overlapping circles. Its first release, Data Release 1 (DR1) in 2016, rested on 14 months of that scanning; DR4 rests on 66. In the video below, brighter regions mark the parts of the sky Gaia swept most often, and no part was missed."
+        },
+        {
+          "type": "paragraph",
+          "text": "Each time Gaia’s view crossed a star or other celestial object, it logged where that object was, like a ping from a radio-tagged shiny fish swimming in a cosmic sea. Where earlier releases reduced most stars’ pings down to a summary, DR4 hands astronomers a more encyclopedic accounting, tracking not just what each star’s motion was but also how bright it shone and what color it glowed on every pass."
+        },
+        {
+          "type": "paragraph",
+          "text": "With DR4’s predecessor, Data Release 3 (DR3), “we did not publish the individual measurements so that you could actually follow the progression of the star over the sky,” says Anthony Brown of Leiden University in the Netherlands, who leads Gaia’s data processing consortium. With DR4, which holds roughly 40 times more data, those limits are largely things of the past."
+        },
+        {
+          "type": "paragraph",
+          "text": "Project scientist Johannes Sahlmann calls this shift a “really cardinal change.” Astronomers digging through Gaia’s treasure trove have already found two dozen previously unknown dormant black holes, thousands of possible exoplanets and clues that could help decode the distribution of dark matter in our galaxy."
+        },
+        {
+          "type": "paragraph",
+          "text": "And almost all those discoveries emerge from just watching how a star moves."
+        },
+        {
+          "type": "paragraph",
+          "text": "Every star is constantly in transit, and so is our sun. From Earth, our solar system’s motion through the Milky Way shows up as a slow, steady drift across the sky; every other star has a similar motion, too, though our ability to detect it fades across our galaxy’s vast distances. Astronomers call this “proper motion.” DR3 drew on Gaia’s first 34 months of watching , so DR4 has about twice as many sightings of a typical star."
+        },
+        {
+          "type": "paragraph",
+          "text": "That drift isn’t the only motion. Earth circles the sun, so on one side of our orbit, we view the cosmos from a slightly different spot than we do on the other. Hold a finger in front of your nose and blink your left eye and then your right: your finger will seem to jump between the two blinks, and the closer it is, the bigger its displacement. This phenomenon is called *parallax,* and writ large in our planet’s solar circuit, it’s how we measure the distances to the nearest stars."
+        },
+        {
+          "type": "paragraph",
+          "text": "Add the drift of proper motion and the loop of parallax, and you get a stretched coil, like a Slinky. A star that drifts faster draws a longer coil, and its distance decides the width of the coil."
+        },
+        {
+          "type": "paragraph",
+          "text": "That coil is the star’s trajectory. But if something unseen is circling the star, the two tug on each other, and the star strays. Our own sun does this, too: “Jupiter is so large that the center of mass between it and the sun is *outside* of the sun,” Faherty says, so the two circle a shared point, “causing the sun to wobble back and forth.” Some extraterrestrial astronomer could be watching that wobble right now and working out that our sun has planets. A heavier companion makes a bigger wobble, and the more precisely the coil is known, the smaller a stray can be spotted."
+        },
+        {
+          "type": "paragraph",
+          "text": "Take Gaia-4, a humdrum star some 240 light-years away that DR4 shows to be orbited by a planet nearly 12 times as massive as Jupiter. The planet’s pull throws the star slightly off its coil. That wobble spans about five million kilometers, more than a dozen times the distance between Earth and the moon. But across the interstellar gulf, here in the solar system, that looks no wider than a quarter seen from 10,000 kilometers away. Gaia was able to measure it anyway."
+        },
+        {
+          "type": "paragraph",
+          "text": "And motions don’t just reveal a star’s companions—they also show where it’s been and where it’s bound. Zooming out to the 500 brightest stars in the small patch of sky around Gaia-4, each drawn the same way and placed where it sits, this is easier to see."
+        },
+        {
+          "type": "paragraph",
+          "text": "These 500 stars are only the brightest. Gaia’s new catalog lists 75,869 sources in the same patch, and when you add all of them below by the same rules and at the same scale..."
+        },
+        {
+          "type": "paragraph",
+          "text": "...most become so distant that their paths shrink to specks."
+        },
+        {
+          "type": "paragraph",
+          "text": "At this scale, the individual journeys dissolve. So I “combed” the patch. Each stroke stands for a neighborhood of stars and other celestial objects: the 500 nearest to one another. It starts from where those objects are today and ends where their drifts will carry them 50 years from now. A longer stroke means a faster drift."
+        },
+        {
+          "type": "paragraph",
+          "text": "Earlier releases could be combed like this, too; DR4 does it with sharper motions for more stars and other objects. Using its data, I did the same for the entire sky."
+        },
+        {
+          "type": "paragraph",
+          "text": "As a result, the galaxy showed its head of hair. “If you know the dynamics, you know our history, you know where we’ve come from, and you know where we’re going,” Faherty says."
+        },
+        {
+          "type": "paragraph",
+          "text": "Some of that history has already surfaced. In 2018, using an earlier Gaia release, astronomers identified remnants of a galaxy that collided with ours some 10 billion years ago; its former inhabitants still move, out of step with their neighbors, through our galaxy.“The Milky Way is much more dynamic than what we thought before Gaia,” Sahlmann says."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sharper measurements will dig deeper. For a fraction of Gaia’s stars and other objects—about 85 million, up from 33 million in DR3—subtle measurements of shifting colors reveal stellar motions that are not in the apparent flat plain of the firmament but in the three-dimensional volume of the sky. This can further refine detections of hidden, twirling exoplanets, among other things. Altogether, tracking stellar motions in bulk, especially toward the Milky Way’s outskirts, can reveal the murky influence of immense dark matter halos that are thought to envelop our galaxy."
+        },
+        {
+          "type": "paragraph",
+          "text": "The people who made this map will not be the ones to finish reading it. “We of course have not looked at every one of them,” Brown says of the individual measurements. Some peculiarities may be errors; others could reveal “new phenomena that we hadn’t anticipated.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Everyone can download the data for free,” says Alexander Bock, an immersive visualization researcher at Linköping University in Sweden. Anyone can load it into open-source software and “just look at it and see, ‘Oh, what’s this group over here? That looks weird.’ And then, all of a sudden, that could be a discovery.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Just a day after the release, a team led by astronomer Nora Shipp described a previously unknown “stellar stream,” which the researchers named Beas: a ribbon of about 1,300 co-moving stars spotted by combining DR4’s stellar motions with deep images from another survey."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gaia itself is gone: the spacecraft stopped taking science data early last year, and was shunted into a graveyard orbit around the sun. But even in its afterlife, Gaia isn’t close to done. Its final release, Data Release 5 (DR5), will draw on all 10 and a half years of its pilgrimage and is expected no earlier than the end of 2030. And yet its map covers only about 1 percent of the Milky Way’s stars. “Depending on how you go \\[into these data\\], you come out feeling really small, or you come out feeling really big,” Bock says, “because we have figured all of this out as humanity.”"
+        }
+      ],
+      "block_count": 29,
+      "paragraph_count": 29,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-18/02_scientific-american_2026-12-16_2026-gave-us-the-greatest-map-of-our-galaxy-ever-here-s-how-to-read-it.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-18/02_scientific-american_2026-12-16_2026-gave-us-the-greatest-map-of-our-galaxy-ever-here-s-how-to-read-it.json"
+    },
+    {
+      "title": "Underground with the Subway Safety Teams",
+      "author": "Adam Iscoe",
+      "published": "2026-12-17",
+      "source": "The New Yorker",
+      "url": "https://www.newyorker.com/news/our-local-correspondents/underground-with-the-subway-safety-teams",
+      "word_count": 2826,
+      "body_markdown": "On a recent weekday morning, in the Long Island Rail Road portion of the Penn Station train terminal, a man wearing dirty bluejeans with a dirty black backpack and shoes without shoelaces spoke softly to himself. Eugene Ferguson, a nurse who is employed by the City of New York’s Department of Homeless Services, approached the man with a smile. “Hey, big brother, how’re you today?” he said.\n\nThe man quickened his pace.\n\nFerguson was accompanied by five Metropolitan Transportation Authority police officers, each with a body camera, a bulletproof vest, and a department-issued firearm. Together, they make up one of fifteen Subway Co-Response Outreach Teams, in which state cops work alongside a city nurse to assist unsheltered passengers in the subway system. The *SCOUT* program was designed to monitor and manage a group of two thousand or so people, whom the M.T.A. has dubbed its “most troubled, most troubling clients.” Ferguson walked side by side with the man for a few moments, observing him. Then he said, “I’m just checking in, man, doing a wellness check—”\n\nThe man cut in. “You got any cash?”\n\n“Nah, I don’t have any cash.”\n\n“I don’t want to talk no more!”\n\n“Sir, I’m doing a wellness check.”\n\n“Sir, I don’t want to talk no more!”\n\nFerguson was trying to assess whether the man was a candidate for what’s known among clinicians and cops in New York as a nine-five-eight—referring to Section 9.58 of the state’s mental-health act—an involuntary removal to the hospital for further evaluation. He needed to answer two questions: Did the man pose a risk of harm to himself or others? And was the man’s judgment of his own situation so impaired that he didn’t understand that he needed help?\n\nAs Ferguson spoke to the man, the man continued to speak to himself. His hands moved quickly in the air, almost as if he were swatting away gnats. He murmured something incomprehensible, aggressive. In that instant, Ferguson made the call—the answer to both questions was yes. He signalled to the cops that the man should be removed from the subway and transported to the hospital against his will. A moment later, the man was in handcuffs, a police officer holding him firmly on each side. The man shouted, “Why are they turning me around?” His voice rose further: “What the fuck is going on? You locking me up? How long?”\n\nFerguson said, “Big guy, we just want to—”\n\n“I don’t want to fucking talk to you!”\n\nAs the man shouted, he shook his head and flailed his feet. Ferguson smiled and said, “You’re not gonna kick me.” Several passersby stopped their hurried walk through the train terminal to watch the scene, but most did not notice. Eventually, the man stopped trying to kick Ferguson, and his anger seemed to subside. His voice trembled as he asked, quietly, “How long am I gonna go to the crazy house?”\n\nTwenty-eight minutes later, an ambulance crew arrived to transport the man to Bellevue, New York’s largest city-run hospital. Four of the police officers hauled the man onto a stair-lift stretcher; their commanding officer, a clean-shaven lieutenant, held down the man’s feet. The man shouted, “I don’t want to go wherever you’re taking me.” A young cop, who works as an oncology home-care nurse on her off days, used orange nylon webbing to strap him down. In the ambulance, the man spoke in an endless rush, like water spewing from a fire hydrant. Ferguson listened patiently as the man went on and on about Beyoncé tickets, the Olympics, his taxes, some sort of real-estate deal. Two cops also rode along in the ambulance, because, recently, en route to another hospital, a client had managed to shimmy loose from his restraints and kick a nurse in the face. “With an emotionally disturbed patient, you never know what can happen,” the lieutenant said. “They can snap at any moment.”\n\nAt the hospital, the police remain with *SCOUT* clients until the handoff to the psychiatric emergency department is complete—not only to protect the nurses and the doctors but to make sure a patient brought to the hospital against her will doesn’t wander away. That shouldn’t happen, but it often does, especially when medical staff find themselves overwhelmed with other obligations. Bellevue can be chaotic. One day, I watched as an ambulance carrying a student who had been stabbed in the head during an altercation at his high school nearly crashed into a man in acute psychosis, who, in an effort to avoid being involuntarily hospitalized by two N.Y.P.D. officers, had sat down in the middle of the road and refused to move. Now, as Ferguson and his client pulled up, five other ambulances arrived nearly simultaneously, and an N.Y.P.D. officer wearing a bulletproof vest emblazoned with the word “*COUNTERTERRORISM*” barked into his cellphone.\n\nFerguson’s client made it into the psychiatric emergency department without incident. Legally, he could be kept there for seventy-two hours. Clinicians could authorize his continued involuntary hospitalization, but, barring an emergency, the involuntary administration of psychotropic medicines would require authorization from a judge. In his case, he was admitted to an inpatient psychiatric ward upstairs for twenty-one days. On a windy fall afternoon, he was discharged from the psych ward into the care of a state-funded social-services team, which escorted him to long-term supportive housing.\n\nGovernor Kathy Hochul and the M.T.A. launched *SCOUT* as a pilot program during the fall of 2023. The following spring, after a straphanger was shot and killed on a subway platform in the Bronx and, in a separate incident, a subway-train conductor was slashed in the neck, Hochul held a press conference during which she announced twenty million dollars in additional funding for more *SCOUT* teams. “These brazen, heinous attacks on our subway system will not be tolerated,” she said, flanked by four men in camouflage Army fatigues. “To those who are feeling anxious whenever they walk through those turnstiles, we will stop at nothing to keep you safe.”\n\nFor years, mental-health and homeless-rights activists have argued that the response to psychiatric crises across the U.S. is too coercive, too reliant on the police, and too quick to reach for involuntary hospitalization. In New York City, *SCOUT*’s tactics—and, really, any effort to address mental illness that involves involuntary hospitalization or the police, including a city-run sister program called Partnership Assistance for Transit Homelessness, or *PATH*—have drawn criticism from mental-health and civil-liberties advocates.\n\nOn the campaign trail, Mayor Zohran Mamdani also registered concerns. “The city’s overreliance on involuntary hospitalization,” the Mayor said last year, “has contributed to a revolving door for people with severe mental illness.” He announced plans to dispatch social workers and other mental-health professionals, instead of police, to many nonviolent psychiatric emergencies. In an interview with Jon Stewart, Mamdani called for a “new model” in responding to mental-health crises in public places. This past March, City Hall launched the Office of Community Safety, which assumed oversight for several existing offices and programs, including work related to preventing gun violence, domestic and gender-based violence, hate crimes, and mental health. Governor Hochul, meanwhile, put twenty-five million dollars into the state budget to expand the *SCOUT* program.\n\nThe state pays for the *SCOUT* nurses, but the city manages them—and has continued to do so under Mamdani. In deed, if not word, he is aligned with Hochul. City Hall declined to speak with me on the record for this article, but two officials familiar with his thinking told me that he’s navigating two factions in City Hall: results-driven technocrats who generally favor the effectiveness of *SCOUT*, and mental-health advocates who oppose involuntary removal on principle.\n\nOne official who works on the *SCOUT* program told me that Eric Adams, Mamdani’s predecessor, “made a big show of programs like this, but Mamdani has preferred to let it happen quietly.” He shrugged and said, “As the program grew this year, the nurses and resources kept coming.”\n\nNot long ago, at the Norwood-205th Street subway station, in the Bronx, a nurse named Michael Kiragu, patrolling alongside four police officers assigned to his *SCOUT* team, happened upon a man resting inside a subway car. It was just after nine o’clock in the morning. Outside, passengers hurried to catch a departing D train.\n\nKiragu greeted the man on the bench with enthusiasm. The rider was dressed in a fleece overshirt and tidy slacks, and, although he was dozing in the morning light, he held a cup of deli coffee upright in his left hand. Kiragu said, “Good morning, sir, how are you doing?” The man didn’t stir at first, so Kiragu raised his voice: “*Gooooooood morning, sir!”* A police officer then tapped the seat with his baton and said, more firmly, “Sir, good morning! M.T.A. police!” As the cop spoke, Kiragu noticed that the man’s face was not brown but gray; his arms were rigid and his coffee was cold. Somehow, as the subway passengers came and went throughout the evening, and into the long night and through the morning hours, no one had noticed that the sleeping man was dying.\n\nKiragu began to perform CPR, although the man’s stiff arms indicated that he was not coming back. Eventually, an ambulance arrived; later, he was pronounced dead. Afterward, Kiragu told me, “He didn’t look unkempt or unkept—he looked like a person going through a difficult time in life. He was, like, a regular dad, or a grandpa.”\n\nI asked Jeremy Feigelson, an M.T.A. executive who is one of the main architects of the *SCOUT* program, about the incident. He told me that people spiral downward inside the subway system all the time—and that the *SCOUT* teams’ mandate to help mentally ill passengers wasn’t only about removing dangerous, unstable people from the trains. “It’s an everyday thing,” Feigelson said. “We’ve gotten to the point where we’ve let our fellow New Yorkers, the people in the most desperate circumstances, just”—he paused for a moment, tears welling—“just, *expire*.” Feigelson paused again, composing himself before he went on. “And the whole spirit of this program is: we’re going to step in, and we’re not going to hesitate to offer help when it’s needed.” He continued, “I get that in some corners of the city there’s a lot of skepticism toward the *involuntary* aspect, but if you see the folks that are actually being brought in—there’s just too many people out there that we’re allowing to suffer and physically and psychiatrically rot.”\n\nSometimes *SCOUT* teams encounter clients who really want the help. Ferguson and four cops recently approached a young man who was sitting alone on a bench at a station in Manhattan, trembling. He said that he was a veteran. He said that he had been diagnosed with major depression and psychosis. He said that he wasn’t sure where he was or where he was going or what to do next. He said that he had a mom, and two small dogs. Ferguson asked, “You wanna get checked out at the hospital?” The young man immediately agreed. Ferguson called him an ambulance. After the young man was admitted to the psych ward, Ferguson texted the patient’s mother, to let her know where he was.\n\nFifteen days later, the man was discharged from Bellevue’s psych ward into the outpatient Veterans Affairs psychiatric program—and into the care of his mom, who lives on Ocean Avenue in South Brooklyn.\n\nLiving within the city’s revolving-door mental-health system—between hospitals and psych wards and homeless shelters and the helping hands of the taxpayer-funded outreach providers—is a kind of civic purgatory, an endless in-between. Living with untreated severe mental illness outside that system—in the subways or on the street, unconnected to care—is hell. In New York City, and in other places, too, thousands of people who most need help from a hospital never receive it, because they cannot get themselves to an E.R. when they most need to, and because no one is willing to help them get there. Increasingly, I’ve heard from dozens of cops, nurses, ambulance workers, and outpatient clinicians that New York and other cities have let down their most vulnerable citizens by failing to provide reliable and continual care, and by neglecting to intervene at all.\n\nNurses and police officers with *SCOUT* have been responsible for twenty thousand nights of inpatient psychiatric care during the past three years. (“Pre-*SCOUT* removals were nearly random, poorly tracked, and beset by logistics failures,” one official who works on the program told me.) On any given night, there are roughly fifty people with severe mental illness in city and state hospitals because of an involuntary transport from *SCOUT* or *PATH*. “These are fifty of the people who, if you saw them in your subway car or your subway station, you’d be equally concerned for them and yourself, or your child who you’re trying to bring to school,” Feigelson told me. “That’s a lot of people. And that’s a lot of fear.”\n\nSince the *SCOUT* program débuted, M.T.A.’s customer-satisfaction surveys have improved. According to one survey, the share of M.T.A. riders who cited “erratic behavior” as a concern fell from thirty-five per cent, in 2024, to twenty-eight per cent, in September of 2026. “It’s a modest but measurable improvement in customers’ sense of safety,” Feigelson told me. “So when we ask ourselves, ‘Should we continue this?,’ we look at the data and we feel certain that we should.” Still, he said, “We’d never ask customers to take comfort in these statistics alone.”\n\nAlthough major crime in the subway system is down over all—to its second-lowest rate in more than a decade, excluding the pandemic—felony assaults are up nearly eighteen per cent compared with last year. About half of those assaults have been committed by people “with a documented mental-health history with the police department,” the N.Y.P.D. commissioner, Jessica Tisch, said at a recent press conference. Homicides in the subways are also up—more than double the number last year. The night before Thanksgiving, Liang Jiecai, a forty-two-year-old chef, was attacked by a group of minors while he was riding the train home from work. He died nine days later. I asked Ferguson, the *SCOUT* nurse, what he thought about Liang’s killing. The circumstances of the case were different than those he normally sees—a boy who was twelve years old at the time reportedly knocked the hat off Liang’s head, then joined a seventeen-year-old in beating him, in an attack that many have described as an act of anti-Asian violence—but Ferguson still wished that he had been there. “Our team would have intervened,” he said. “And that would have been a totally different situation. I think that guy would still be alive today.”\n\nNo one program or strategy can fix the subway system. In recent months, a subway cleaner had part of his ear bitten off, an elderly woman was pushed onto the tracks in Queens, and a thirty-seven-year-old man was stabbed at a subway station in the Bronx. Despite the tens of thousands of contacts, *SCOUT* has resulted in just over five hundred shelter placements. Still, in a single week this fall, among the people whom *SCOUT* teams involuntarily transported to city- and state-run hospitals were one man who insisted that he was a criminal-court judge while cursing and spitting at a nurse and at police; another man, in his forties, who insisted that he was ninety-nine years old; and another who shouted angrily at straphangers aboard a Manhattan-bound F train. “It was almost exactly the template of the Jordan Neely incident, except it ended with a nurse saying, ‘This person needs to go to the hospital,’ and the person ended his day in hospital care and not in a body bag,” Feigelson told me. Neely, a man with a history of mental illness and homelessness, died in 2023, when he shouted at passengers aboard an F train and a former marine named Daniel Penny placed him in a fatal choke hold.\n\nOn a recent afternoon, at the World Trade Center station, Ferguson came upon a loud man dressed in camouflage, who was shouting nonsense at no one in particular, almost like a ghost. Other passengers rushed past him, clearly disturbed. Ferguson approached the man slowly and carefully, and stood about three feet away as he rambled for about twenty minutes. Eventually, Ferguson chimed in: “Are you hearing voices?”\n\n“I’m hearing your voice,” the man shouted. “I seen Napoleon! I see the ladies sitting at the desk right there, thinking everything was cool, and then I sat down and I was sitting in feces that had just dried up.”\n\nFerguson listened a while longer, before walking down the platform to check on someone else. The man wearing camo continued to shout at people. I asked Ferguson why he wasn’t hospitalizing the man. “Just because you’re making a commotion doesn’t mean I can involuntarily take you off the street,” he explained. “He’s harmless. He just needs someone to talk to, you know, and no one probably ever stopped.” ♦",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "On a recent weekday morning, in the Long Island Rail Road portion of the Penn Station train terminal, a man wearing dirty bluejeans with a dirty black backpack and shoes without shoelaces spoke softly to himself. Eugene Ferguson, a nurse who is employed by the City of New York’s Department of Homeless Services, approached the man with a smile. “Hey, big brother, how’re you today?” he said."
+        },
+        {
+          "type": "paragraph",
+          "text": "The man quickened his pace."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ferguson was accompanied by five Metropolitan Transportation Authority police officers, each with a body camera, a bulletproof vest, and a department-issued firearm. Together, they make up one of fifteen Subway Co-Response Outreach Teams, in which state cops work alongside a city nurse to assist unsheltered passengers in the subway system. The *SCOUT* program was designed to monitor and manage a group of two thousand or so people, whom the M.T.A. has dubbed its “most troubled, most troubling clients.” Ferguson walked side by side with the man for a few moments, observing him. Then he said, “I’m just checking in, man, doing a wellness check—”"
+        },
+        {
+          "type": "paragraph",
+          "text": "The man cut in. “You got any cash?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Nah, I don’t have any cash.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“I don’t want to talk no more!”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Sir, I’m doing a wellness check.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Sir, I don’t want to talk no more!”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ferguson was trying to assess whether the man was a candidate for what’s known among clinicians and cops in New York as a nine-five-eight—referring to Section 9.58 of the state’s mental-health act—an involuntary removal to the hospital for further evaluation. He needed to answer two questions: Did the man pose a risk of harm to himself or others? And was the man’s judgment of his own situation so impaired that he didn’t understand that he needed help?"
+        },
+        {
+          "type": "paragraph",
+          "text": "As Ferguson spoke to the man, the man continued to speak to himself. His hands moved quickly in the air, almost as if he were swatting away gnats. He murmured something incomprehensible, aggressive. In that instant, Ferguson made the call—the answer to both questions was yes. He signalled to the cops that the man should be removed from the subway and transported to the hospital against his will. A moment later, the man was in handcuffs, a police officer holding him firmly on each side. The man shouted, “Why are they turning me around?” His voice rose further: “What the fuck is going on? You locking me up? How long?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ferguson said, “Big guy, we just want to—”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“I don’t want to fucking talk to you!”"
+        },
+        {
+          "type": "paragraph",
+          "text": "As the man shouted, he shook his head and flailed his feet. Ferguson smiled and said, “You’re not gonna kick me.” Several passersby stopped their hurried walk through the train terminal to watch the scene, but most did not notice. Eventually, the man stopped trying to kick Ferguson, and his anger seemed to subside. His voice trembled as he asked, quietly, “How long am I gonna go to the crazy house?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Twenty-eight minutes later, an ambulance crew arrived to transport the man to Bellevue, New York’s largest city-run hospital. Four of the police officers hauled the man onto a stair-lift stretcher; their commanding officer, a clean-shaven lieutenant, held down the man’s feet. The man shouted, “I don’t want to go wherever you’re taking me.” A young cop, who works as an oncology home-care nurse on her off days, used orange nylon webbing to strap him down. In the ambulance, the man spoke in an endless rush, like water spewing from a fire hydrant. Ferguson listened patiently as the man went on and on about Beyoncé tickets, the Olympics, his taxes, some sort of real-estate deal. Two cops also rode along in the ambulance, because, recently, en route to another hospital, a client had managed to shimmy loose from his restraints and kick a nurse in the face. “With an emotionally disturbed patient, you never know what can happen,” the lieutenant said. “They can snap at any moment.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "At the hospital, the police remain with *SCOUT* clients until the handoff to the psychiatric emergency department is complete—not only to protect the nurses and the doctors but to make sure a patient brought to the hospital against her will doesn’t wander away. That shouldn’t happen, but it often does, especially when medical staff find themselves overwhelmed with other obligations. Bellevue can be chaotic. One day, I watched as an ambulance carrying a student who had been stabbed in the head during an altercation at his high school nearly crashed into a man in acute psychosis, who, in an effort to avoid being involuntarily hospitalized by two N.Y.P.D. officers, had sat down in the middle of the road and refused to move. Now, as Ferguson and his client pulled up, five other ambulances arrived nearly simultaneously, and an N.Y.P.D. officer wearing a bulletproof vest emblazoned with the word “*COUNTERTERRORISM*” barked into his cellphone."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ferguson’s client made it into the psychiatric emergency department without incident. Legally, he could be kept there for seventy-two hours. Clinicians could authorize his continued involuntary hospitalization, but, barring an emergency, the involuntary administration of psychotropic medicines would require authorization from a judge. In his case, he was admitted to an inpatient psychiatric ward upstairs for twenty-one days. On a windy fall afternoon, he was discharged from the psych ward into the care of a state-funded social-services team, which escorted him to long-term supportive housing."
+        },
+        {
+          "type": "paragraph",
+          "text": "Governor Kathy Hochul and the M.T.A. launched *SCOUT* as a pilot program during the fall of 2023. The following spring, after a straphanger was shot and killed on a subway platform in the Bronx and, in a separate incident, a subway-train conductor was slashed in the neck, Hochul held a press conference during which she announced twenty million dollars in additional funding for more *SCOUT* teams. “These brazen, heinous attacks on our subway system will not be tolerated,” she said, flanked by four men in camouflage Army fatigues. “To those who are feeling anxious whenever they walk through those turnstiles, we will stop at nothing to keep you safe.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "For years, mental-health and homeless-rights activists have argued that the response to psychiatric crises across the U.S. is too coercive, too reliant on the police, and too quick to reach for involuntary hospitalization. In New York City, *SCOUT*’s tactics—and, really, any effort to address mental illness that involves involuntary hospitalization or the police, including a city-run sister program called Partnership Assistance for Transit Homelessness, or *PATH*—have drawn criticism from mental-health and civil-liberties advocates."
+        },
+        {
+          "type": "paragraph",
+          "text": "On the campaign trail, Mayor Zohran Mamdani also registered concerns. “The city’s overreliance on involuntary hospitalization,” the Mayor said last year, “has contributed to a revolving door for people with severe mental illness.” He announced plans to dispatch social workers and other mental-health professionals, instead of police, to many nonviolent psychiatric emergencies. In an interview with Jon Stewart, Mamdani called for a “new model” in responding to mental-health crises in public places. This past March, City Hall launched the Office of Community Safety, which assumed oversight for several existing offices and programs, including work related to preventing gun violence, domestic and gender-based violence, hate crimes, and mental health. Governor Hochul, meanwhile, put twenty-five million dollars into the state budget to expand the *SCOUT* program."
+        },
+        {
+          "type": "paragraph",
+          "text": "The state pays for the *SCOUT* nurses, but the city manages them—and has continued to do so under Mamdani. In deed, if not word, he is aligned with Hochul. City Hall declined to speak with me on the record for this article, but two officials familiar with his thinking told me that he’s navigating two factions in City Hall: results-driven technocrats who generally favor the effectiveness of *SCOUT*, and mental-health advocates who oppose involuntary removal on principle."
+        },
+        {
+          "type": "paragraph",
+          "text": "One official who works on the *SCOUT* program told me that Eric Adams, Mamdani’s predecessor, “made a big show of programs like this, but Mamdani has preferred to let it happen quietly.” He shrugged and said, “As the program grew this year, the nurses and resources kept coming.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Not long ago, at the Norwood-205th Street subway station, in the Bronx, a nurse named Michael Kiragu, patrolling alongside four police officers assigned to his *SCOUT* team, happened upon a man resting inside a subway car. It was just after nine o’clock in the morning. Outside, passengers hurried to catch a departing D train."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kiragu greeted the man on the bench with enthusiasm. The rider was dressed in a fleece overshirt and tidy slacks, and, although he was dozing in the morning light, he held a cup of deli coffee upright in his left hand. Kiragu said, “Good morning, sir, how are you doing?” The man didn’t stir at first, so Kiragu raised his voice: “*Gooooooood morning, sir!”* A police officer then tapped the seat with his baton and said, more firmly, “Sir, good morning! M.T.A. police!” As the cop spoke, Kiragu noticed that the man’s face was not brown but gray; his arms were rigid and his coffee was cold. Somehow, as the subway passengers came and went throughout the evening, and into the long night and through the morning hours, no one had noticed that the sleeping man was dying."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kiragu began to perform CPR, although the man’s stiff arms indicated that he was not coming back. Eventually, an ambulance arrived; later, he was pronounced dead. Afterward, Kiragu told me, “He didn’t look unkempt or unkept—he looked like a person going through a difficult time in life. He was, like, a regular dad, or a grandpa.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "I asked Jeremy Feigelson, an M.T.A. executive who is one of the main architects of the *SCOUT* program, about the incident. He told me that people spiral downward inside the subway system all the time—and that the *SCOUT* teams’ mandate to help mentally ill passengers wasn’t only about removing dangerous, unstable people from the trains. “It’s an everyday thing,” Feigelson said. “We’ve gotten to the point where we’ve let our fellow New Yorkers, the people in the most desperate circumstances, just”—he paused for a moment, tears welling—“just, *expire*.” Feigelson paused again, composing himself before he went on. “And the whole spirit of this program is: we’re going to step in, and we’re not going to hesitate to offer help when it’s needed.” He continued, “I get that in some corners of the city there’s a lot of skepticism toward the *involuntary* aspect, but if you see the folks that are actually being brought in—there’s just too many people out there that we’re allowing to suffer and physically and psychiatrically rot.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sometimes *SCOUT* teams encounter clients who really want the help. Ferguson and four cops recently approached a young man who was sitting alone on a bench at a station in Manhattan, trembling. He said that he was a veteran. He said that he had been diagnosed with major depression and psychosis. He said that he wasn’t sure where he was or where he was going or what to do next. He said that he had a mom, and two small dogs. Ferguson asked, “You wanna get checked out at the hospital?” The young man immediately agreed. Ferguson called him an ambulance. After the young man was admitted to the psych ward, Ferguson texted the patient’s mother, to let her know where he was."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fifteen days later, the man was discharged from Bellevue’s psych ward into the outpatient Veterans Affairs psychiatric program—and into the care of his mom, who lives on Ocean Avenue in South Brooklyn."
+        },
+        {
+          "type": "paragraph",
+          "text": "Living within the city’s revolving-door mental-health system—between hospitals and psych wards and homeless shelters and the helping hands of the taxpayer-funded outreach providers—is a kind of civic purgatory, an endless in-between. Living with untreated severe mental illness outside that system—in the subways or on the street, unconnected to care—is hell. In New York City, and in other places, too, thousands of people who most need help from a hospital never receive it, because they cannot get themselves to an E.R. when they most need to, and because no one is willing to help them get there. Increasingly, I’ve heard from dozens of cops, nurses, ambulance workers, and outpatient clinicians that New York and other cities have let down their most vulnerable citizens by failing to provide reliable and continual care, and by neglecting to intervene at all."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nurses and police officers with *SCOUT* have been responsible for twenty thousand nights of inpatient psychiatric care during the past three years. (“Pre-*SCOUT* removals were nearly random, poorly tracked, and beset by logistics failures,” one official who works on the program told me.) On any given night, there are roughly fifty people with severe mental illness in city and state hospitals because of an involuntary transport from *SCOUT* or *PATH*. “These are fifty of the people who, if you saw them in your subway car or your subway station, you’d be equally concerned for them and yourself, or your child who you’re trying to bring to school,” Feigelson told me. “That’s a lot of people. And that’s a lot of fear.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Since the *SCOUT* program débuted, M.T.A.’s customer-satisfaction surveys have improved. According to one survey, the share of M.T.A. riders who cited “erratic behavior” as a concern fell from thirty-five per cent, in 2024, to twenty-eight per cent, in September of 2026. “It’s a modest but measurable improvement in customers’ sense of safety,” Feigelson told me. “So when we ask ourselves, ‘Should we continue this?,’ we look at the data and we feel certain that we should.” Still, he said, “We’d never ask customers to take comfort in these statistics alone.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Although major crime in the subway system is down over all—to its second-lowest rate in more than a decade, excluding the pandemic—felony assaults are up nearly eighteen per cent compared with last year. About half of those assaults have been committed by people “with a documented mental-health history with the police department,” the N.Y.P.D. commissioner, Jessica Tisch, said at a recent press conference. Homicides in the subways are also up—more than double the number last year. The night before Thanksgiving, Liang Jiecai, a forty-two-year-old chef, was attacked by a group of minors while he was riding the train home from work. He died nine days later. I asked Ferguson, the *SCOUT* nurse, what he thought about Liang’s killing. The circumstances of the case were different than those he normally sees—a boy who was twelve years old at the time reportedly knocked the hat off Liang’s head, then joined a seventeen-year-old in beating him, in an attack that many have described as an act of anti-Asian violence—but Ferguson still wished that he had been there. “Our team would have intervened,” he said. “And that would have been a totally different situation. I think that guy would still be alive today.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "No one program or strategy can fix the subway system. In recent months, a subway cleaner had part of his ear bitten off, an elderly woman was pushed onto the tracks in Queens, and a thirty-seven-year-old man was stabbed at a subway station in the Bronx. Despite the tens of thousands of contacts, *SCOUT* has resulted in just over five hundred shelter placements. Still, in a single week this fall, among the people whom *SCOUT* teams involuntarily transported to city- and state-run hospitals were one man who insisted that he was a criminal-court judge while cursing and spitting at a nurse and at police; another man, in his forties, who insisted that he was ninety-nine years old; and another who shouted angrily at straphangers aboard a Manhattan-bound F train. “It was almost exactly the template of the Jordan Neely incident, except it ended with a nurse saying, ‘This person needs to go to the hospital,’ and the person ended his day in hospital care and not in a body bag,” Feigelson told me. Neely, a man with a history of mental illness and homelessness, died in 2023, when he shouted at passengers aboard an F train and a former marine named Daniel Penny placed him in a fatal choke hold."
+        },
+        {
+          "type": "paragraph",
+          "text": "On a recent afternoon, at the World Trade Center station, Ferguson came upon a loud man dressed in camouflage, who was shouting nonsense at no one in particular, almost like a ghost. Other passengers rushed past him, clearly disturbed. Ferguson approached the man slowly and carefully, and stood about three feet away as he rambled for about twenty minutes. Eventually, Ferguson chimed in: “Are you hearing voices?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“I’m hearing your voice,” the man shouted. “I seen Napoleon! I see the ladies sitting at the desk right there, thinking everything was cool, and then I sat down and I was sitting in feces that had just dried up.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ferguson listened a while longer, before walking down the platform to check on someone else. The man wearing camo continued to shout at people. I asked Ferguson why he wasn’t hospitalizing the man. “Just because you’re making a commotion doesn’t mean I can involuntarily take you off the street,” he explained. “He’s harmless. He just needs someone to talk to, you know, and no one probably ever stopped.” ♦"
+        }
+      ],
+      "block_count": 35,
+      "paragraph_count": 35,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-18/01_the-new-yorker_2026-12-17_underground-with-the-subway-safety-teams.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-18/01_the-new-yorker_2026-12-17_underground-with-the-subway-safety-teams.json"
     },
     {
       "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
