@@ -1,0 +1,271 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T04:02:37+08:00",
+  "requested": 3,
+  "selected": 3,
+  "sources": [
+    "Nautilus",
+    "The Economist",
+    "Yale Environment 360"
+  ],
+  "criteria": {
+    "requested_count": 3,
+    "full_text_only": true,
+    "exclude_paywalled_without_full_text": true,
+    "exclude_podcast_video_gallery_letters": true,
+    "exclude_sponsored_or_advertorial": true,
+    "exclude_interview": true,
+    "reading_length": "英语母语者5-15分钟；按200-250词/分钟折算约1000-3750词，本次采用1000-3750词区间",
+    "word_count_floor": 1000,
+    "word_count_ceiling": 3750,
+    "cross_day_dedup": true,
+    "dedup_scope": "GitHub daily-news gh-pages 历史 + 本地历史；合计 194 个标题、194 个URL"
+  },
+  "candidate_pool": {
+    "total": 260,
+    "available_before": 231,
+    "selected": 3,
+    "rejected": 180,
+    "rejected_by_reason": {
+      "跨天重复": 24,
+      "非全文/付费墙": 5,
+      "篇幅不符": 133,
+      "体裁:poem": 1,
+      "软广/导购": 6,
+      "体裁:interview": 11
+    },
+    "issues": {
+      "01_economist/te_2026.12.12": {
+        "source": "The Economist",
+        "added": 71,
+        "extracted": 72
+      },
+      "02_new_yorker/2026.12.14": {
+        "source": "The New Yorker",
+        "added": 18,
+        "extracted": 19
+      },
+      "04_atlantic/2026.09.02": {
+        "source": "The Atlantic",
+        "added": 13,
+        "extracted": 14
+      },
+      "05_wired/2026.12.02": {
+        "source": "Wired",
+        "added": 55,
+        "extracted": 55
+      },
+      "01_economist/te_2026.12.19": {
+        "source": "The Economist",
+        "added": 66,
+        "extracted": 69
+      },
+      "02_new_yorker/2026.12.21": {
+        "source": "The New Yorker",
+        "added": 17,
+        "extracted": 18
+      }
+    },
+    "fallback_used": true,
+    "allow_interview": false,
+    "preferred": {}
+  },
+  "source_priority": {
+    "primary": "awesome-english-ebooks 最新期 EPUB",
+    "issues_checked": [
+      "01_economist/te_2026.12.12",
+      "01_economist/te_2026.12.19",
+      "02_new_yorker/2026.12.14",
+      "02_new_yorker/2026.12.21",
+      "04_atlantic/2026.09.02",
+      "05_wired/2026.12.02"
+    ],
+    "fallback": "公开互联网（Nautilus、Yale Environment 360）",
+    "reason_for_fallback": "目标 3 篇；候选池中1000-3750 词、非软广/通讯/读者来信且未跨天使用的报道体不足，补充公开网页全文 2 篇"
+  },
+  "selected_articles": [
+    {
+      "source": "Nautilus",
+      "title": "The Soviets Drilled the Deepest Hole Ever",
+      "published": "2026-08-11",
+      "word_count": 2175,
+      "minutes_at_200_250wpm": "8.7-10.9",
+      "url": "https://nautil.us/the-soviets-drilled-the-deepest-hole-ever-1283561/",
+      "file": "01_nautilus_2026-08-11_the-soviets-drilled-the-deepest-hole-ever"
+    },
+    {
+      "source": "The Economist",
+      "title": "A pair of famous off-gridders lived 150 years apart",
+      "published": "2026-12-17",
+      "word_count": 1475,
+      "minutes_at_200_250wpm": "5.9-7.4",
+      "url": "https://www.economist.com/christmas-specials/2026/12/17/a-pair-of-famous-off-gridders-lived-150-years-apart",
+      "file": "02_the-economist_2026-12-17_a-pair-of-famous-off-gridders-lived-150-years-apart"
+    },
+    {
+      "source": "Yale Environment 360",
+      "title": "How This Year's Super El Niño Will Worsen Global Hunger",
+      "published": "2026-11-05",
+      "word_count": 1959,
+      "minutes_at_200_250wpm": "7.8-9.8",
+      "url": "https://e360.yale.edu/features/super-el-nino-agriculture",
+      "file": "03_yale-environment-360_2026-11-05_how-this-years-super-el-ni-o-will-worsen-global-hunger"
+    }
+  ],
+  "rejected_examples": [
+    {
+      "source": "The Atlantic",
+      "title": "Bring Back the Blue-Book Exam",
+      "word_count": 1723,
+      "reason": "跨天重复"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "Hard-Luck Men in Hardscrabble Towns",
+      "word_count": 2113,
+      "reason": "跨天重复"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "J. D. Vance’s New Book Wasn’t Meant to Be Read",
+      "word_count": 1756,
+      "reason": "跨天重复"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "Look Closer: David Hockney’s Rules of Beauty",
+      "word_count": 313,
+      "reason": "非全文/付费墙"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "Marlon James Returns to Realism, and to Jamaica",
+      "word_count": 2366,
+      "reason": "跨天重复"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "Pete Hegseth, You Call That a Pull-Up?",
+      "word_count": 1404,
+      "reason": "跨天重复"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "The Cities That Said Yes to Drugs",
+      "word_count": 5295,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "The Great Romance Slump",
+      "word_count": 6672,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "The Return of the Monarch",
+      "word_count": 5233,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "What Happened to al-Qaeda?",
+      "word_count": 6849,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Economist",
+      "title": "A French dessert is a study of innovation—done the European way",
+      "word_count": 963,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Economist",
+      "title": "A haven for dissenting Russians is turning against them",
+      "word_count": 622,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Economist",
+      "title": "A modest proposal for an immodest president",
+      "word_count": 613,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Economist",
+      "title": "A newly discovered material superconducts at a record-breaking 0°C",
+      "word_count": 608,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Economist",
+      "title": "A rare chance to rescue Haiti from rule by gangsters",
+      "word_count": 633,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Economist",
+      "title": "A series of sordid scandals discredits American sports betting",
+      "word_count": 817,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Economist",
+      "title": "A surprising, welcome shift in China’s justice system",
+      "word_count": 660,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Economist",
+      "title": "AI has weakened the cryptography underpinning the digital economy",
+      "word_count": 2492,
+      "reason": "跨天重复"
+    },
+    {
+      "source": "The Economist",
+      "title": "AI will redraw the boundaries of companies",
+      "word_count": 942,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Economist",
+      "title": "America needs more Buffett, less bitcoin",
+      "word_count": 936,
+      "reason": "篇幅不符"
+    }
+  ],
+  "notes": [
+    "抓取时点为 2026-12-20T04:02:37+08:00（UTC+8）。",
+    "本轮目标 3 篇，按候选池质量评分选稿。",
+    "候选池由 scripts/01a_ingest_issues.py 按整期 EPUB 全量清洗生成；不足部分由 scripts/01b_ingest_fallback.py 从公开网页补充。",
+    "未改写、未编造、未截断；仅清理转换空格、图注、相关阅读、页脚推广与文末信函征集。",
+    "已剔除播客、视频、图集、读者来信、产品导购、问答访谈等非目标体裁。",
+    "共 3 篇正文，分别为 2175、1475、1959 词，按200-250词/分钟计约 8.7-10.9、5.9-7.4、7.8-9.8 分钟。"
+  ],
+  "articles": [
+    {
+      "title": "The Soviets Drilled the Deepest Hole Ever",
+      "source": "Nautilus",
+      "published": "2026-08-11",
+      "word_count": 2175,
+      "blocks": 33,
+      "url": "https://nautil.us/the-soviets-drilled-the-deepest-hole-ever-1283561/"
+    },
+    {
+      "title": "A pair of famous off-gridders lived 150 years apart",
+      "source": "The Economist",
+      "published": "2026-12-17",
+      "word_count": 1475,
+      "blocks": 16,
+      "url": "https://www.economist.com/christmas-specials/2026/12/17/a-pair-of-famous-off-gridders-lived-150-years-apart"
+    },
+    {
+      "title": "How This Year's Super El Niño Will Worsen Global Hunger",
+      "source": "Yale Environment 360",
+      "published": "2026-11-05",
+      "word_count": 1959,
+      "blocks": 23,
+      "url": "https://e360.yale.edu/features/super-el-nino-agriculture"
+    }
+  ]
+}
