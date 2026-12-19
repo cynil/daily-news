@@ -1,33 +1,36 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T04:06:37+08:00",
-  "requested": 3,
-  "selected": 3,
+  "generated_at": "2026-12-19T10:49:42+08:00",
+  "requested": 8,
+  "selected": 8,
   "sources": [
+    "CNBC",
+    "Korea Herald",
+    "Korea Times",
     "The Economist"
   ],
   "criteria": {
-    "requested_count": 3,
+    "requested_count": 8,
     "full_text_only": true,
     "exclude_paywalled_without_full_text": true,
     "exclude_podcast_video_gallery_letters": true,
     "exclude_sponsored_or_advertorial": true,
     "exclude_interview": true,
-    "reading_length": "英语母语者5-15分钟；按200-250词/分钟折算约1000-3750词，本次采用1250-3000词保守区间",
-    "word_count_floor": 1250,
+    "reading_length": "英语母语者5-15分钟；按200-250词/分钟折算约1000-3750词，本次采用900-3000词区间",
+    "word_count_floor": 900,
     "word_count_ceiling": 3000,
     "cross_day_dedup": true,
     "dedup_scope": "GitHub daily-news gh-pages 历史 + 本地历史；合计 181 个标题、181 个URL"
   },
   "candidate_pool": {
-    "total": 238,
-    "available_before": 217,
-    "selected": 3,
-    "rejected": 194,
+    "total": 243,
+    "available_before": 219,
+    "selected": 8,
+    "rejected": 150,
     "rejected_by_reason": {
       "跨天重复": 24,
       "非全文/付费墙": 5,
-      "篇幅不符": 147,
+      "篇幅不符": 103,
       "体裁:poem": 1,
       "软广/导购": 6,
       "体裁:interview": 11
@@ -59,14 +62,16 @@
         "extracted": 69
       }
     },
-    "fallback_used": false,
+    "fallback_used": true,
     "allow_interview": false,
     "preferred": {
       "date": "2026-12-19",
       "ids": [
-        "ec-te-2026-12-19-reading-kafka-in-kabul",
-        "ec-te-2026-12-19-forget-the-legions-it-was-concrete-that-made-the-roman-empire",
-        "ec-te-2026-12-19-as-the-history-of-hong-kong-shows-free-trade-has-never-been-easy"
+        "cnbc-web-2026-12-19-chocolate-beer-and-auto-parts-once-fueled-this-corner-of-the-rust-belt-now-comes-microns-1",
+        "cnbc-web-2026-12-19-the-fed-is-rethinking-how-it-signals-interest-rates-what-could-replace-the-dot-plot",
+        "kh-web-2026-12-19-is-japan-next-in-northeast-asias-nuclear-submarine-race",
+        "kh-web-2026-12-19-well-have-to-leave-trump-ties-future-of-us-troops-in-korea-to-trade-deficit",
+        "kt-web-2026-12-19-ais-turbulent-2026-rogue-agents-an-intensifying-us-china-tech-race-and-nvidias-scandal"
       ]
     }
   },
@@ -79,10 +84,55 @@
       "04_atlantic/2026.09.02",
       "05_wired/2026.12.02"
     ],
-    "fallback": "",
-    "reason_for_fallback": ""
+    "fallback": "公开互联网（CNBC、Korea Herald、Korea Times）",
+    "reason_for_fallback": "目标 8 篇；候选池中900-3000 词、非软广/通讯/读者来信且未跨天使用的报道体不足，补充公开网页全文 5 篇"
   },
   "selected_articles": [
+    {
+      "source": "CNBC",
+      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+      "published": "2026-12-18",
+      "word_count": 2443,
+      "minutes_at_200_250wpm": "9.8-12.2",
+      "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+      "file": "01_cnbc_2026-12-18_chocolate-beer-and-auto-parts-once-fueled-this-corner-of-the-rust-belt-now-comes-microns-100-billion-ai-chip-bet"
+    },
+    {
+      "source": "CNBC",
+      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+      "published": "2026-12-18",
+      "word_count": 1267,
+      "minutes_at_200_250wpm": "5.1-6.3",
+      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+      "file": "02_cnbc_2026-12-18_the-fed-is-rethinking-how-it-signals-interest-rates-what-could-replace-the-dot-plot"
+    },
+    {
+      "source": "Korea Herald",
+      "title": "Is Japan next in Northeast Asia’s nuclear submarine race?",
+      "published": "2026-12-18",
+      "word_count": 1077,
+      "minutes_at_200_250wpm": "4.3-5.4",
+      "url": "https://www.koreaherald.com/article/10974408",
+      "file": "03_korea-herald_2026-12-18_is-japan-next-in-northeast-asias-nuclear-submarine-race"
+    },
+    {
+      "source": "Korea Herald",
+      "title": "‘We’ll have to leave’: Trump ties future of US troops in Korea to trade deficit",
+      "published": "2026-12-19",
+      "word_count": 920,
+      "minutes_at_200_250wpm": "3.7-4.6",
+      "url": "https://www.koreaherald.com/article/10974551",
+      "file": "04_korea-herald_2026-12-19_well-have-to-leave-trump-ties-future-of-us-troops-in-korea-to-trade-deficit"
+    },
+    {
+      "source": "Korea Times",
+      "title": "AI's turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia's scandal",
+      "published": "2026-12-19",
+      "word_count": 1058,
+      "minutes_at_200_250wpm": "4.2-5.3",
+      "url": "https://www.koreatimes.co.kr/world/20261219/ais-turbulent-2026-rogue-agents-an-intensifying-us-china-tech-race-and-nvidias-scandal",
+      "file": "05_korea-times_2026-12-19_ais-turbulent-2026-rogue-agents-an-intensifying-us-china-tech-race-and-nvidias-scandal"
+    },
     {
       "source": "The Economist",
       "title": "As the history of Hong Kong shows, free trade has never been easy",
@@ -90,7 +140,7 @@
       "word_count": 2180,
       "minutes_at_200_250wpm": "8.7-10.9",
       "url": "https://www.economist.com/christmas-specials/2026/12/17/as-the-history-of-hong-kong-shows-free-trade-has-never-been-easy",
-      "file": "01_the-economist_2026-12-17_as-the-history-of-hong-kong-shows-free-trade-has-never-been-easy"
+      "file": "06_the-economist_2026-12-17_as-the-history-of-hong-kong-shows-free-trade-has-never-been-easy"
     },
     {
       "source": "The Economist",
@@ -99,7 +149,7 @@
       "word_count": 2066,
       "minutes_at_200_250wpm": "8.3-10.3",
       "url": "https://www.economist.com/christmas-specials/2026/12/17/forget-the-legions-it-was-concrete-that-made-the-roman-empire",
-      "file": "02_the-economist_2026-12-17_forget-the-legions-it-was-concrete-that-made-the-roman-empire"
+      "file": "07_the-economist_2026-12-17_forget-the-legions-it-was-concrete-that-made-the-roman-empire"
     },
     {
       "source": "The Economist",
@@ -108,7 +158,7 @@
       "word_count": 2502,
       "minutes_at_200_250wpm": "10.0-12.5",
       "url": "https://www.economist.com/christmas-specials/2026/12/17/reading-kafka-in-kabul",
-      "file": "03_the-economist_2026-12-17_reading-kafka-in-kabul"
+      "file": "08_the-economist_2026-12-17_reading-kafka-in-kabul"
     }
   ],
   "rejected_examples": [
@@ -173,18 +223,6 @@
       "reason": "篇幅不符"
     },
     {
-      "source": "The Atlantic",
-      "title": "Why Widow’s Bay Is the Show of the Summer",
-      "word_count": 1091,
-      "reason": "篇幅不符"
-    },
-    {
-      "source": "The Economist",
-      "title": "A French dessert is a study of innovation—done the European way",
-      "word_count": 963,
-      "reason": "篇幅不符"
-    },
-    {
       "source": "The Economist",
       "title": "A haven for dissenting Russians is turning against them",
       "word_count": 622,
@@ -228,20 +266,72 @@
     },
     {
       "source": "The Economist",
-      "title": "AI will redraw the boundaries of companies",
-      "word_count": 942,
+      "title": "Americans, anxious about costs, are spending as if they aren’t",
+      "word_count": 857,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Economist",
+      "title": "America’s packaging giant is back in its box",
+      "word_count": 560,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Economist",
+      "title": "Andy Burnham’s ten-year plan is a damp squib",
+      "word_count": 542,
       "reason": "篇幅不符"
     }
   ],
   "notes": [
-    "抓取时点为 2026-12-19T04:06:37+08:00（UTC+8）。",
-    "本轮目标 3 篇，按候选池质量评分选稿。",
+    "抓取时点为 2026-12-19T10:49:42+08:00（UTC+8）。",
+    "本轮目标 8 篇，按候选池质量评分选稿。",
     "候选池由 scripts/01a_ingest_issues.py 按整期 EPUB 全量清洗生成；不足部分由 scripts/01b_ingest_fallback.py 从公开网页补充。",
     "未改写、未编造、未截断；仅清理转换空格、图注、相关阅读、页脚推广与文末信函征集。",
     "已剔除播客、视频、图集、读者来信、产品导购、问答访谈等非目标体裁。",
-    "共 3 篇正文，分别为 2180、2066、2502 词，按200-250词/分钟计约 8.7-10.9、8.3-10.3、10.0-12.5 分钟。"
+    "共 8 篇正文，分别为 2443、1267、1077、920、1058、2180、2066、2502 词，按200-250词/分钟计约 9.8-12.2、5.1-6.3、4.3-5.4、3.7-4.6、4.2-5.3、8.7-10.9、8.3-10.3、10.0-12.5 分钟。"
   ],
   "articles": [
+    {
+      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+      "source": "CNBC",
+      "published": "2026-12-18",
+      "word_count": 2443,
+      "blocks": 57,
+      "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html"
+    },
+    {
+      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+      "source": "CNBC",
+      "published": "2026-12-18",
+      "word_count": 1267,
+      "blocks": 36,
+      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
+    },
+    {
+      "title": "Is Japan next in Northeast Asia’s nuclear submarine race?",
+      "source": "Korea Herald",
+      "published": "2026-12-18",
+      "word_count": 1077,
+      "blocks": 43,
+      "url": "https://www.koreaherald.com/article/10974408"
+    },
+    {
+      "title": "‘We’ll have to leave’: Trump ties future of US troops in Korea to trade deficit",
+      "source": "Korea Herald",
+      "published": "2026-12-19",
+      "word_count": 920,
+      "blocks": 35,
+      "url": "https://www.koreaherald.com/article/10974551"
+    },
+    {
+      "title": "AI's turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia's scandal",
+      "source": "Korea Times",
+      "published": "2026-12-19",
+      "word_count": 1058,
+      "blocks": 33,
+      "url": "https://www.koreatimes.co.kr/world/20261219/ais-turbulent-2026-rogue-agents-an-intensifying-us-china-tech-race-and-nvidias-scandal"
+    },
     {
       "title": "As the history of Hong Kong shows, free trade has never been easy",
       "source": "The Economist",
