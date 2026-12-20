@@ -88,7 +88,7 @@
       "05_wired/2026.12.02"
     ],
     "fallback": "公开互联网（Yale Environment 360）",
-    "reason_for_fallback": "目标 3 篇；候选池中1000-3750 词、非软广/通讯/读者来信且未跨天使用的报道体不足，补充公开网页全文 1 篇"
+    "reason_for_fallback": "主仓库 awesome-english-ebooks 最新期为 The Economist 2026-12-19 与 The New Yorker 2026-12-21，均已入库，无新期；候选池中符合 1000-3750 词、非软广/访谈/付费墙且未跨天使用的文章有 48 篇，足以选满 3 篇。为兼顾来源与主题多样性，人工优先选取 1 篇此前已入库的 Yale Environment 360 公开网页全文（气候数据），其余 2 篇来自主仓库 EPUB。"
   },
   "selected_articles": [
     {
@@ -243,8 +243,8 @@
   ],
   "notes": [
     "抓取时点为 2026-12-21T04:03:36+08:00（UTC+8）。",
-    "本轮目标 3 篇，按候选池质量评分选稿。",
-    "候选池由 scripts/01a_ingest_issues.py 按整期 EPUB 全量清洗生成；不足部分由 scripts/01b_ingest_fallback.py 从公开网页补充。",
+    "本轮目标 3 篇：主仓库 awesome-english-ebooks 的 The Economist te_2026.12.19 与 The New Yorker 2026.12.21 均已入库，无新期可抓；候选池 48 篇符合本次门槛，按质量、来源与主题多样性人工优先选稿。",
+    "候选池由 scripts/01a_ingest_issues.py 按整期 EPUB 全量清洗生成；1 篇公开网页全文由 scripts/01b_ingest_fallback.py 早前补充，本次用于来源与主题多样性。",
     "未改写、未编造、未截断；仅清理转换空格、图注、相关阅读、页脚推广与文末信函征集。",
     "已剔除播客、视频、图集、读者来信、产品导购、问答访谈等非目标体裁。",
     "共 3 篇正文，分别为 1712、1588、1938 词，按200-250词/分钟计约 6.8-8.6、6.4-7.9、7.8-9.7 分钟。"
