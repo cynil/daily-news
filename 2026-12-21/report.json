@@ -1,0 +1,278 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T04:03:36+08:00",
+  "requested": 3,
+  "selected": 3,
+  "sources": [
+    "The Economist",
+    "The New Yorker",
+    "Yale Environment 360"
+  ],
+  "criteria": {
+    "requested_count": 3,
+    "full_text_only": true,
+    "exclude_paywalled_without_full_text": true,
+    "exclude_podcast_video_gallery_letters": true,
+    "exclude_sponsored_or_advertorial": true,
+    "exclude_interview": true,
+    "reading_length": "英语母语者5-15分钟；按200-250词/分钟折算约1000-3750词，本次采用1000-3750词区间",
+    "word_count_floor": 1000,
+    "word_count_ceiling": 3750,
+    "cross_day_dedup": true,
+    "dedup_scope": "GitHub daily-news gh-pages 历史 + 本地历史；合计 202 个标题、202 个URL"
+  },
+  "candidate_pool": {
+    "total": 260,
+    "available_before": 228,
+    "selected": 3,
+    "rejected": 180,
+    "rejected_by_reason": {
+      "跨天重复": 24,
+      "非全文/付费墙": 5,
+      "篇幅不符": 133,
+      "体裁:poem": 1,
+      "软广/导购": 6,
+      "体裁:interview": 11
+    },
+    "issues": {
+      "01_economist/te_2026.12.12": {
+        "source": "The Economist",
+        "added": 71,
+        "extracted": 72
+      },
+      "02_new_yorker/2026.12.14": {
+        "source": "The New Yorker",
+        "added": 18,
+        "extracted": 19
+      },
+      "04_atlantic/2026.09.02": {
+        "source": "The Atlantic",
+        "added": 13,
+        "extracted": 14
+      },
+      "05_wired/2026.12.02": {
+        "source": "Wired",
+        "added": 55,
+        "extracted": 55
+      },
+      "01_economist/te_2026.12.19": {
+        "source": "The Economist",
+        "added": 66,
+        "extracted": 69
+      },
+      "02_new_yorker/2026.12.21": {
+        "source": "The New Yorker",
+        "added": 17,
+        "extracted": 18
+      }
+    },
+    "fallback_used": true,
+    "allow_interview": false,
+    "preferred": {
+      "date": "2026-12-21",
+      "ids": [
+        "ec-te-2026-12-19-seven-days-on-haitis-gang-riddled-streets",
+        "ny-2026-12-21-does-doja-cat-want-to-be-popular-or-polarizing",
+        "e360-web-2026-09-17-why-germany-is-building-an-ark-for-u-s-climate-data"
+      ]
+    }
+  },
+  "source_priority": {
+    "primary": "awesome-english-ebooks 最新期 EPUB",
+    "issues_checked": [
+      "01_economist/te_2026.12.12",
+      "01_economist/te_2026.12.19",
+      "02_new_yorker/2026.12.14",
+      "02_new_yorker/2026.12.21",
+      "04_atlantic/2026.09.02",
+      "05_wired/2026.12.02"
+    ],
+    "fallback": "公开互联网（Yale Environment 360）",
+    "reason_for_fallback": "目标 3 篇；候选池中1000-3750 词、非软广/通讯/读者来信且未跨天使用的报道体不足，补充公开网页全文 1 篇"
+  },
+  "selected_articles": [
+    {
+      "source": "The Economist",
+      "title": "Seven days on Haiti’s gang-riddled streets",
+      "published": "2026-12-16",
+      "word_count": 1712,
+      "minutes_at_200_250wpm": "6.8-8.6",
+      "url": "https://www.economist.com/the-americas/2026/12/16/seven-days-on-haitis-gang-riddled-streets",
+      "file": "01_the-economist_2026-12-16_seven-days-on-haitis-gang-riddled-streets"
+    },
+    {
+      "source": "The New Yorker",
+      "title": "Does Doja Cat Want to Be Popular or Polarizing?",
+      "published": "2026-12-21",
+      "word_count": 1588,
+      "minutes_at_200_250wpm": "6.4-7.9",
+      "url": "https://www.newyorker.com/magazine/2026/12/21/does-doja-cat-want-to-be-popular-or-polarizing",
+      "file": "02_the-new-yorker_2026-12-21_does-doja-cat-want-to-be-popular-or-polarizing"
+    },
+    {
+      "source": "Yale Environment 360",
+      "title": "Why Germany Is Building an Ark for U.S. Climate Data",
+      "published": "2026-09-17",
+      "word_count": 1938,
+      "minutes_at_200_250wpm": "7.8-9.7",
+      "url": "https://e360.yale.edu/features/germany-us-climate-data",
+      "file": "03_yale-environment-360_2026-09-17_why-germany-is-building-an-ark-for-u-s-climate-data"
+    }
+  ],
+  "rejected_examples": [
+    {
+      "source": "The Atlantic",
+      "title": "Bring Back the Blue-Book Exam",
+      "word_count": 1723,
+      "reason": "跨天重复"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "Hard-Luck Men in Hardscrabble Towns",
+      "word_count": 2113,
+      "reason": "跨天重复"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "J. D. Vance’s New Book Wasn’t Meant to Be Read",
+      "word_count": 1756,
+      "reason": "跨天重复"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "Look Closer: David Hockney’s Rules of Beauty",
+      "word_count": 313,
+      "reason": "非全文/付费墙"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "Marlon James Returns to Realism, and to Jamaica",
+      "word_count": 2366,
+      "reason": "跨天重复"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "Pete Hegseth, You Call That a Pull-Up?",
+      "word_count": 1404,
+      "reason": "跨天重复"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "The Cities That Said Yes to Drugs",
+      "word_count": 5295,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "The Great Romance Slump",
+      "word_count": 6672,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "The Return of the Monarch",
+      "word_count": 5233,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "What Happened to al-Qaeda?",
+      "word_count": 6849,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Economist",
+      "title": "A French dessert is a study of innovation—done the European way",
+      "word_count": 963,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Economist",
+      "title": "A haven for dissenting Russians is turning against them",
+      "word_count": 622,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Economist",
+      "title": "A modest proposal for an immodest president",
+      "word_count": 613,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Economist",
+      "title": "A newly discovered material superconducts at a record-breaking 0°C",
+      "word_count": 608,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Economist",
+      "title": "A rare chance to rescue Haiti from rule by gangsters",
+      "word_count": 633,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Economist",
+      "title": "A series of sordid scandals discredits American sports betting",
+      "word_count": 817,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Economist",
+      "title": "A surprising, welcome shift in China’s justice system",
+      "word_count": 660,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Economist",
+      "title": "AI has weakened the cryptography underpinning the digital economy",
+      "word_count": 2492,
+      "reason": "跨天重复"
+    },
+    {
+      "source": "The Economist",
+      "title": "AI will redraw the boundaries of companies",
+      "word_count": 942,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Economist",
+      "title": "America needs more Buffett, less bitcoin",
+      "word_count": 936,
+      "reason": "篇幅不符"
+    }
+  ],
+  "notes": [
+    "抓取时点为 2026-12-21T04:03:36+08:00（UTC+8）。",
+    "本轮目标 3 篇，按候选池质量评分选稿。",
+    "候选池由 scripts/01a_ingest_issues.py 按整期 EPUB 全量清洗生成；不足部分由 scripts/01b_ingest_fallback.py 从公开网页补充。",
+    "未改写、未编造、未截断；仅清理转换空格、图注、相关阅读、页脚推广与文末信函征集。",
+    "已剔除播客、视频、图集、读者来信、产品导购、问答访谈等非目标体裁。",
+    "共 3 篇正文，分别为 1712、1588、1938 词，按200-250词/分钟计约 6.8-8.6、6.4-7.9、7.8-9.7 分钟。"
+  ],
+  "articles": [
+    {
+      "title": "Seven days on Haiti’s gang-riddled streets",
+      "source": "The Economist",
+      "published": "2026-12-16",
+      "word_count": 1712,
+      "blocks": 20,
+      "url": "https://www.economist.com/the-americas/2026/12/16/seven-days-on-haitis-gang-riddled-streets"
+    },
+    {
+      "title": "Does Doja Cat Want to Be Popular or Polarizing?",
+      "source": "The New Yorker",
+      "published": "2026-12-21",
+      "word_count": 1588,
+      "blocks": 9,
+      "url": "https://www.newyorker.com/magazine/2026/12/21/does-doja-cat-want-to-be-popular-or-polarizing"
+    },
+    {
+      "title": "Why Germany Is Building an Ark for U.S. Climate Data",
+      "source": "Yale Environment 360",
+      "published": "2026-09-17",
+      "word_count": 1938,
+      "blocks": 26,
+      "url": "https://e360.yale.edu/features/germany-us-climate-data"
+    }
+  ]
+}
