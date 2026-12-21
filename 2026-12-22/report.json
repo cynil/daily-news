@@ -1,0 +1,286 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T04:08:43+08:00",
+ "requested": 3,
+ "selected": 3,
+ "sources": [
+  "The Economist",
+  "The New Yorker"
+ ],
+ "criteria": {
+  "requested_count": 3,
+  "full_text_only": true,
+  "exclude_paywalled_without_full_text": true,
+  "exclude_podcast_video_gallery_letters": true,
+  "exclude_sponsored_or_advertorial": true,
+  "exclude_interview": true,
+  "reading_length": "英语母语者5-15分钟；按200-250词/分钟折算约1000-3750词，本次采用1250-3000词区间",
+  "word_count_floor": 1250,
+  "word_count_ceiling": 3000,
+  "cross_day_dedup": true,
+  "dedup_scope": "GitHub daily-news gh-pages 历史 + 本地历史；合计 210 个标题、210 个URL"
+ },
+ "candidate_pool": {
+  "total": 275,
+  "available_before": 240,
+  "selected": 3,
+  "rejected": 217,
+  "rejected_by_reason": {
+   "篇幅不符": 166,
+   "跨天重复": 24,
+   "非全文/付费墙": 7,
+   "软广/导购": 8,
+   "体裁:poem": 1,
+   "体裁:interview": 11
+  },
+  "issues": {
+   "01_economist/te_2026.12.12": {
+    "source": "The Economist",
+    "added": 71,
+    "extracted": 72
+   },
+   "02_new_yorker/2026.12.14": {
+    "source": "The New Yorker",
+    "added": 18,
+    "extracted": 19
+   },
+   "04_atlantic/2026.09.02": {
+    "source": "The Atlantic",
+    "added": 13,
+    "extracted": 14
+   },
+   "05_wired/2026.12.02": {
+    "source": "Wired",
+    "added": 55,
+    "extracted": 55
+   },
+   "01_economist/te_2026.12.19": {
+    "source": "The Economist",
+    "added": 66,
+    "extracted": 69
+   },
+   "02_new_yorker/2026.12.21": {
+    "source": "The New Yorker",
+    "added": 17,
+    "extracted": 18
+   },
+   "04_atlantic/2027.01": {
+    "source": "The Atlantic",
+    "added": 15,
+    "extracted": 15
+   }
+  },
+  "fallback_used": false,
+  "allow_interview": false,
+  "preferred": {
+   "date": "2026-12-22",
+   "ids": [
+    "ec-te-2026-12-19-am-ai-the-asshole",
+    "ec-te-2026-12-19-disney-world-and-the-paradox-at-the-heart-of-americas-economy",
+    "ny-2026-12-21-the-worm-turns-mostly-for-the-better-in-dune-part-three"
+   ]
+  }
+ },
+ "source_priority": {
+  "primary": "awesome-english-ebooks 最新期 EPUB",
+  "issues_checked": [
+   "01_economist/te_2026.12.12",
+   "01_economist/te_2026.12.19",
+   "02_new_yorker/2026.12.14",
+   "02_new_yorker/2026.12.21",
+   "04_atlantic/2026.09.02",
+   "04_atlantic/2027.01",
+   "05_wired/2026.12.02"
+  ],
+  "fallback": "",
+  "reason_for_fallback": ""
+ },
+ "selected_articles": [
+  {
+   "source": "The Economist",
+   "title": "Am AI the Asshole?",
+   "published": "2026-12-17",
+   "word_count": 1369,
+   "minutes_at_200_250wpm": "5.5-6.8",
+   "url": "https://www.economist.com/christmas-specials/2026/12/17/am-ai-the-asshole",
+   "file": "01_the-economist_2026-12-17_am-ai-the-asshole"
+  },
+  {
+   "source": "The Economist",
+   "title": "Disney World and the paradox at the heart of America’s economy",
+   "published": "2026-12-15",
+   "word_count": 1424,
+   "minutes_at_200_250wpm": "5.7-7.1",
+   "url": "https://www.economist.com/business/2026/12/15/disney-world-and-the-paradox-at-the-heart-of-americas-economy",
+   "file": "02_the-economist_2026-12-15_disney-world-and-the-paradox-at-the-heart-of-americas-economy"
+  },
+  {
+   "source": "The New Yorker",
+   "title": "The Worm Turns—Mostly for the Better—in “Dune: Part Three”",
+   "published": "2026-12-21",
+   "word_count": 1503,
+   "minutes_at_200_250wpm": "6.0-7.5",
+   "url": "https://www.newyorker.com/magazine/2026/12/21/the-worm-turns-mostly-for-the-better-in-dune-part-three",
+   "file": "03_the-new-yorker_2026-12-21_the-worm-turns-mostly-for-the-better-in-dune-part-three"
+  }
+ ],
+ "rejected_examples": [
+  {
+   "source": "The Atlantic",
+   "title": "A New Age of Sail",
+   "word_count": 4174,
+   "reason": "篇幅不符"
+  },
+  {
+   "source": "The Atlantic",
+   "title": "Bring Back the Blue-Book Exam",
+   "word_count": 1723,
+   "reason": "跨天重复"
+  },
+  {
+   "source": "The Atlantic",
+   "title": "Everyone Needs a Wife",
+   "word_count": 10484,
+   "reason": "篇幅不符"
+  },
+  {
+   "source": "The Atlantic",
+   "title": "Hard-Luck Men in Hardscrabble Towns",
+   "word_count": 2113,
+   "reason": "跨天重复"
+  },
+  {
+   "source": "The Atlantic",
+   "title": "J. D. Vance’s New Book Wasn’t Meant to Be Read",
+   "word_count": 1756,
+   "reason": "跨天重复"
+  },
+  {
+   "source": "The Atlantic",
+   "title": "Look Closer: A Visual Love Letter",
+   "word_count": 348,
+   "reason": "非全文/付费墙"
+  },
+  {
+   "source": "The Atlantic",
+   "title": "Look Closer: David Hockney’s Rules of Beauty",
+   "word_count": 313,
+   "reason": "非全文/付费墙"
+  },
+  {
+   "source": "The Atlantic",
+   "title": "Marlon James Returns to Realism, and to Jamaica",
+   "word_count": 2366,
+   "reason": "跨天重复"
+  },
+  {
+   "source": "The Atlantic",
+   "title": "Paul Thomas Anderson Announces the Arrival of a New Rock Star",
+   "word_count": 1218,
+   "reason": "篇幅不符"
+  },
+  {
+   "source": "The Atlantic",
+   "title": "Pete Hegseth, You Call That a Pull-Up?",
+   "word_count": 1404,
+   "reason": "跨天重复"
+  },
+  {
+   "source": "The Atlantic",
+   "title": "The Bookstore",
+   "word_count": 160,
+   "reason": "非全文/付费墙"
+  },
+  {
+   "source": "The Atlantic",
+   "title": "The Cities That Said Yes to Drugs",
+   "word_count": 5295,
+   "reason": "篇幅不符"
+  },
+  {
+   "source": "The Atlantic",
+   "title": "The Drill-Rap Murders",
+   "word_count": 11979,
+   "reason": "软广/导购"
+  },
+  {
+   "source": "The Atlantic",
+   "title": "The Great Romance Slump",
+   "word_count": 6672,
+   "reason": "篇幅不符"
+  },
+  {
+   "source": "The Atlantic",
+   "title": "The Last Leopards of Palermo",
+   "word_count": 5738,
+   "reason": "软广/导购"
+  },
+  {
+   "source": "The Atlantic",
+   "title": "The Return of the Monarch",
+   "word_count": 5233,
+   "reason": "篇幅不符"
+  },
+  {
+   "source": "The Atlantic",
+   "title": "The Smallest Coup in the World",
+   "word_count": 5518,
+   "reason": "篇幅不符"
+  },
+  {
+   "source": "The Atlantic",
+   "title": "The Texans Who See Sharia Law Around Every Corner",
+   "word_count": 5426,
+   "reason": "篇幅不符"
+  },
+  {
+   "source": "The Atlantic",
+   "title": "What Happened to al-Qaeda?",
+   "word_count": 6849,
+   "reason": "篇幅不符"
+  },
+  {
+   "source": "The Atlantic",
+   "title": "Why Widow’s Bay Is the Show of the Summer",
+   "word_count": 1091,
+   "reason": "篇幅不符"
+  }
+ ],
+ "notes": [
+  "抓取时点为 2026-12-22T04:08:43+08:00（UTC+8）。",
+  "本轮目标 3 篇，按候选池质量评分选稿。",
+  "候选池由 scripts/01a_ingest_issues.py 按整期 EPUB 全量清洗生成；不足部分由 scripts/01b_ingest_fallback.py 从公开网页补充。",
+  "未改写、未编造、未截断；仅清理转换空格、图注、相关阅读、页脚推广与文末信函征集。",
+  "已剔除播客、视频、图集、读者来信、产品导购、问答访谈等非目标体裁。",
+  "共 3 篇正文，分别为 1369、1424、1503 词，按200-250词/分钟计约 5.5-6.8、5.7-7.1、6.0-7.5 分钟。",
+  "awesome-english-ebooks 主仓库最新期（The Economist 2026.12.19、The New Yorker 2026.12.21、The Atlantic 2026.09.02、Wired 2026.12.02）均已入库，无可入库新期。",
+  "补查 Monkfishare：The Atlantic 2027.01 为新期，已整期清洗新增 15 篇候选；The New Yorker 2026.12.28 EPUB 改用 feed_*/article_* 新目录结构与 paywall 段落类，现有提取器无法识别（0 篇），本轮未入库，留待适配。",
+  "本轮在 17 篇满足 1250-3000 词、全文、非软广/访谈/播客且未跨天重复的候选池中，按 preferred.json 人工偏好选取 3 篇，来源为主题分散：AI/社会、经济/商业、文化/影评；均未改写、未截断。"
+ ],
+ "articles": [
+  {
+   "title": "Am AI the Asshole?",
+   "source": "The Economist",
+   "published": "2026-12-17",
+   "word_count": 1369,
+   "blocks": 14,
+   "url": "https://www.economist.com/christmas-specials/2026/12/17/am-ai-the-asshole"
+  },
+  {
+   "title": "Disney World and the paradox at the heart of America’s economy",
+   "source": "The Economist",
+   "published": "2026-12-15",
+   "word_count": 1424,
+   "blocks": 19,
+   "url": "https://www.economist.com/business/2026/12/15/disney-world-and-the-paradox-at-the-heart-of-americas-economy"
+  },
+  {
+   "title": "The Worm Turns—Mostly for the Better—in “Dune: Part Three”",
+   "source": "The New Yorker",
+   "published": "2026-12-21",
+   "word_count": 1503,
+   "blocks": 10,
+   "url": "https://www.newyorker.com/magazine/2026/12/21/the-worm-turns-mostly-for-the-better-in-dune-part-three"
+  }
+ ]
+}

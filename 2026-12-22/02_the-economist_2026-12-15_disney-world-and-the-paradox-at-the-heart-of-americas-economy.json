@@ -1,0 +1,92 @@
+{
+  "title": "Disney World and the paradox at the heart of America’s economy",
+  "author": "The Economist",
+  "published": "2026-12-15",
+  "source": "The Economist",
+  "url": "https://www.economist.com/business/2026/12/15/disney-world-and-the-paradox-at-the-heart-of-americas-economy",
+  "word_count": 1424,
+  "body_markdown": "IT IS 7am on a November day. Your correspondent is in her kitchen, peering at her phone. In the Disney World app she is buying “Lightning Lanes”—access to shorter queues—before a family trip to Florida. She spent the previous evening on Thrill Data, a website with heatmap-style charts showing which “return times” (slots to skip the queue) tend to be available when.\n\nFor TRON Lightcycle/Run and the Seven Dwarfs Mine Train, two popular rides at Magic Kingdom, one of Disney World’s four parks, the only option is a “Single Pass”. This costs $13-25 per person and often sells out. For 18 other rides a “Multi Pass”, at up to $45, lets you choose three return times. But you can pre-book only one top-tier ride, such as Space Mountain; the other two must be humbler fare, such as Dumbo or the teacups. (Once in the park, after tapping in for one ride, you can choose another with no restrictions.)\n\nNo wonder a small army of third parties has sprung up to help park-goers navigate this bewildering mouse maze. Firms such as Thrill Data will do some of the hard work for you, for a fee. At $30 for a week, its “Wait Magic” service will book new Lightning Lanes as soon as you tap into a ride.\n\nIn theory, a visit to Disney World is fun. But the complexity can sap the spirit. One mother complained on TikTok last year about the “multi-month booking process” for “a normal Disney trip”. For instance: on the west coast, she missed the window for some dining reservations, which opens at 6am Eastern time 60 days ahead. On her return she called the whole business a “logistical, dystopian hellscape”.\n\nYet you can still just pack a lunch, turn up with a ticket and no phone, and join the queues. And by most checkable measures such a trip is no worse than it used to be. In 2025 attendance at Disney World’s parks was a sixth lower than in 2019, according to the Themed Entertainment Association (TEA), an industry body, and the parks have more attractions. The upshot? Standby queues—for those who haven’t booked—are shorter than before the pandemic (see chart). Yet visitors seem convinced that the place is busier, pricier and less fun. The perception of Disney World thus resembles the one many have of the American economy: worse than it really is.\n\n“These parks, as you know, are big and sometimes they can be complicated,” Josh D’Amaro, Disney’s chief executive, told investors in November. “There’s a lot to navigate.” At Disney World, a one-day ticket grants access to more than 80 attractions and 20 Broadway-style shows, parades and night-time spectaculars, plus dozens of chances to meet characters.\n\nAbout 80,000 people work at Disney World, making it America’s largest single-site employer. It has three monorail lines and three aerial-gondola lines. A fleet of over 400 buses shuttles guests between more than 25 hotels, four theme parks, two water parks and a shopping district.\n\nThough the whole site spans nearly 30,000 acres (12,000 hectares, or almost two Manhattans), most guests are funnelled into a fraction of it. Magic Kingdom covers just 142 acres, about a sixth of Central Park. On an average day, estimates TEA, nearly 50,000 people enter its gates. Queues are certain—and so are schemes to beat them. Len Testa, a computer scientist, wrote a master’s thesis on queue-dodging after waiting two hours for the Great Movie Ride (since demolished). He went on to found TouringPlans, a website that helps park-goers minimise waiting times.\n\nChoosing which spots to visit, and in which order, in the least time is a version of the travelling-salesman problem, a notorious conundrum in computer science. The more stops, the more possibilities. A day at Disney World might mean a dozen rides, lunch, a visit to a souvenir shop and a coffee: with 15 stops, there are 1.3trn potential routes. And because queues ebb and flow, the best route at 9am is not the best at noon. Furman University in South Carolina offers a summer course on this, called “Math and the Mouse”.\n\nQueue-jumping options make the puzzle harder still. Even so, the single best way to reduce waiting times is simply to get into the park as soon as it opens. By Mr Testa’s reckoning, every minute’s dawdling after that costs two more in queues later.\n\nDespite her best efforts your correspondent entered Animal Kingdom, another Disney World park, half an hour after it opened. Yet, thanks to pre-bookings, the delay seemed not to matter. Her family took in a river ride, a “Lion King” show, the Kilimanjaro safari—in which a bus zig-zags around a landscape dotted with real lions, elephants, giraffes and zebras—and much more. They fitted in 14 Magic Kingdom attractions the next day, though sunny weekend weather swelled the crowds. The longest wait was at Starbucks.\n\nThis, Disney argues, is the point. It must serve very different guests: a family with toddlers and grandparents, annual passholders who drop in every few weeks, a couple on a once-only splurge. Lightning Lanes let those willing to pay buy what they want most. (Mr Testa says some buy them “so they can sleep in on vacation”.) Standby, meanwhile, remains free to all.\n\nDate-based pricing, tiered Lightning Lanes, early entry for guests in the hotels: much of this exemplifies what economists call price discrimination, charging people different sums according to what they will bear. The prices of the cheapest day tickets have risen by less than inflation over the past decade. “For a family that doesn’t want to spend a lot at Disney, that price has really not changed,” says Steven Cahall of Wells Fargo, a bank. But “there are a lot of people who will spend a lot if you give them the opportunity,” he adds. “It’s not that different than what a lot of airlines have done, where most of the revenue growth is towards the front of the plane.” Between 2019 and 2025 spending per guest at Disney’s American parks rose by 59%, while consumer prices went up by 26%.\n\nTo some, this makes Disney look like one of its own screen villains. But the company has invested a lot in making a trip more enjoyable: $10bn on its American resorts and ships in the past three years; $60bn worldwide in the decade to 2033. That means shorter queues for all. Disney says it has reduced breakdowns on its highest-capacity rides and extended overnight maintenance windows—helping to increase the number of rides at Disneyland, in California, by perhaps 1.5m in 2025.\n\nIt has also tinkered with its queues. Lightning Lanes and standby lines merge at the ride. Until April 2025 Disney took several prepaid guests for every one from standby, says Mr Testa; now the ratio varies and can be as low as one to one. Sending parties with odd and even numbers to separate queues, so that every seat gets filled, he says, has raised utilisation on some rides by about 1.5%.\n\nFinancially, this is paying off. Disney is now largely a theme-park company. In 2010 the parks earned 17% of its operating profit (before corporate costs), at margins of 12%. Last year they produced roughly half of it, from just under two-fifths of revenue. The margins have doubled. Disney’s bosses used to be media men: Michael Eisner was a Hollywood executive; Bob Iger rose through its network broadcaster, ABC. But in March the company appeared to make the shift explicit by promoting Mr D’Amaro, who had previously run the parks.\n\nDespite the online grumbles, plenty of visitors seem happy, too. Satisfaction is “very high”, Mr D’Amaro said in March. Not everyone minds the homework. “We’re all really big on Excel spreadsheets,” says Mr Testa of the Disney faithful. For some, “the planning process is almost as enjoyable as the actual vacation”. Almost half his users buy Lightning Lanes.\n\nWhy, then, the angst? The answer may lie partly in the sheer amount of choice: it brings the nagging feeling that you may have missed something. Or maybe an enjoyable experience is tarnished if you can see that others have paid for something better. A well-known study of air rage published in 2016 found that outbursts in economy class were several times likelier on planes with a first-class cabin.\n\nThe gloom about America’s economy has many suspected causes. At Disney World it may be as simple as the queue next to the one you are standing in. Comparison is the thief of joy. It may also be the thief of magic.",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "IT IS 7am on a November day. Your correspondent is in her kitchen, peering at her phone. In the Disney World app she is buying “Lightning Lanes”—access to shorter queues—before a family trip to Florida. She spent the previous evening on Thrill Data, a website with heatmap-style charts showing which “return times” (slots to skip the queue) tend to be available when."
+    },
+    {
+      "type": "paragraph",
+      "text": "For TRON Lightcycle/Run and the Seven Dwarfs Mine Train, two popular rides at Magic Kingdom, one of Disney World’s four parks, the only option is a “Single Pass”. This costs $13-25 per person and often sells out. For 18 other rides a “Multi Pass”, at up to $45, lets you choose three return times. But you can pre-book only one top-tier ride, such as Space Mountain; the other two must be humbler fare, such as Dumbo or the teacups. (Once in the park, after tapping in for one ride, you can choose another with no restrictions.)"
+    },
+    {
+      "type": "paragraph",
+      "text": "No wonder a small army of third parties has sprung up to help park-goers navigate this bewildering mouse maze. Firms such as Thrill Data will do some of the hard work for you, for a fee. At $30 for a week, its “Wait Magic” service will book new Lightning Lanes as soon as you tap into a ride."
+    },
+    {
+      "type": "paragraph",
+      "text": "In theory, a visit to Disney World is fun. But the complexity can sap the spirit. One mother complained on TikTok last year about the “multi-month booking process” for “a normal Disney trip”. For instance: on the west coast, she missed the window for some dining reservations, which opens at 6am Eastern time 60 days ahead. On her return she called the whole business a “logistical, dystopian hellscape”."
+    },
+    {
+      "type": "paragraph",
+      "text": "Yet you can still just pack a lunch, turn up with a ticket and no phone, and join the queues. And by most checkable measures such a trip is no worse than it used to be. In 2025 attendance at Disney World’s parks was a sixth lower than in 2019, according to the Themed Entertainment Association (TEA), an industry body, and the parks have more attractions. The upshot? Standby queues—for those who haven’t booked—are shorter than before the pandemic (see chart). Yet visitors seem convinced that the place is busier, pricier and less fun. The perception of Disney World thus resembles the one many have of the American economy: worse than it really is."
+    },
+    {
+      "type": "paragraph",
+      "text": "“These parks, as you know, are big and sometimes they can be complicated,” Josh D’Amaro, Disney’s chief executive, told investors in November. “There’s a lot to navigate.” At Disney World, a one-day ticket grants access to more than 80 attractions and 20 Broadway-style shows, parades and night-time spectaculars, plus dozens of chances to meet characters."
+    },
+    {
+      "type": "paragraph",
+      "text": "About 80,000 people work at Disney World, making it America’s largest single-site employer. It has three monorail lines and three aerial-gondola lines. A fleet of over 400 buses shuttles guests between more than 25 hotels, four theme parks, two water parks and a shopping district."
+    },
+    {
+      "type": "paragraph",
+      "text": "Though the whole site spans nearly 30,000 acres (12,000 hectares, or almost two Manhattans), most guests are funnelled into a fraction of it. Magic Kingdom covers just 142 acres, about a sixth of Central Park. On an average day, estimates TEA, nearly 50,000 people enter its gates. Queues are certain—and so are schemes to beat them. Len Testa, a computer scientist, wrote a master’s thesis on queue-dodging after waiting two hours for the Great Movie Ride (since demolished). He went on to found TouringPlans, a website that helps park-goers minimise waiting times."
+    },
+    {
+      "type": "paragraph",
+      "text": "Choosing which spots to visit, and in which order, in the least time is a version of the travelling-salesman problem, a notorious conundrum in computer science. The more stops, the more possibilities. A day at Disney World might mean a dozen rides, lunch, a visit to a souvenir shop and a coffee: with 15 stops, there are 1.3trn potential routes. And because queues ebb and flow, the best route at 9am is not the best at noon. Furman University in South Carolina offers a summer course on this, called “Math and the Mouse”."
+    },
+    {
+      "type": "paragraph",
+      "text": "Queue-jumping options make the puzzle harder still. Even so, the single best way to reduce waiting times is simply to get into the park as soon as it opens. By Mr Testa’s reckoning, every minute’s dawdling after that costs two more in queues later."
+    },
+    {
+      "type": "paragraph",
+      "text": "Despite her best efforts your correspondent entered Animal Kingdom, another Disney World park, half an hour after it opened. Yet, thanks to pre-bookings, the delay seemed not to matter. Her family took in a river ride, a “Lion King” show, the Kilimanjaro safari—in which a bus zig-zags around a landscape dotted with real lions, elephants, giraffes and zebras—and much more. They fitted in 14 Magic Kingdom attractions the next day, though sunny weekend weather swelled the crowds. The longest wait was at Starbucks."
+    },
+    {
+      "type": "paragraph",
+      "text": "This, Disney argues, is the point. It must serve very different guests: a family with toddlers and grandparents, annual passholders who drop in every few weeks, a couple on a once-only splurge. Lightning Lanes let those willing to pay buy what they want most. (Mr Testa says some buy them “so they can sleep in on vacation”.) Standby, meanwhile, remains free to all."
+    },
+    {
+      "type": "paragraph",
+      "text": "Date-based pricing, tiered Lightning Lanes, early entry for guests in the hotels: much of this exemplifies what economists call price discrimination, charging people different sums according to what they will bear. The prices of the cheapest day tickets have risen by less than inflation over the past decade. “For a family that doesn’t want to spend a lot at Disney, that price has really not changed,” says Steven Cahall of Wells Fargo, a bank. But “there are a lot of people who will spend a lot if you give them the opportunity,” he adds. “It’s not that different than what a lot of airlines have done, where most of the revenue growth is towards the front of the plane.” Between 2019 and 2025 spending per guest at Disney’s American parks rose by 59%, while consumer prices went up by 26%."
+    },
+    {
+      "type": "paragraph",
+      "text": "To some, this makes Disney look like one of its own screen villains. But the company has invested a lot in making a trip more enjoyable: $10bn on its American resorts and ships in the past three years; $60bn worldwide in the decade to 2033. That means shorter queues for all. Disney says it has reduced breakdowns on its highest-capacity rides and extended overnight maintenance windows—helping to increase the number of rides at Disneyland, in California, by perhaps 1.5m in 2025."
+    },
+    {
+      "type": "paragraph",
+      "text": "It has also tinkered with its queues. Lightning Lanes and standby lines merge at the ride. Until April 2025 Disney took several prepaid guests for every one from standby, says Mr Testa; now the ratio varies and can be as low as one to one. Sending parties with odd and even numbers to separate queues, so that every seat gets filled, he says, has raised utilisation on some rides by about 1.5%."
+    },
+    {
+      "type": "paragraph",
+      "text": "Financially, this is paying off. Disney is now largely a theme-park company. In 2010 the parks earned 17% of its operating profit (before corporate costs), at margins of 12%. Last year they produced roughly half of it, from just under two-fifths of revenue. The margins have doubled. Disney’s bosses used to be media men: Michael Eisner was a Hollywood executive; Bob Iger rose through its network broadcaster, ABC. But in March the company appeared to make the shift explicit by promoting Mr D’Amaro, who had previously run the parks."
+    },
+    {
+      "type": "paragraph",
+      "text": "Despite the online grumbles, plenty of visitors seem happy, too. Satisfaction is “very high”, Mr D’Amaro said in March. Not everyone minds the homework. “We’re all really big on Excel spreadsheets,” says Mr Testa of the Disney faithful. For some, “the planning process is almost as enjoyable as the actual vacation”. Almost half his users buy Lightning Lanes."
+    },
+    {
+      "type": "paragraph",
+      "text": "Why, then, the angst? The answer may lie partly in the sheer amount of choice: it brings the nagging feeling that you may have missed something. Or maybe an enjoyable experience is tarnished if you can see that others have paid for something better. A well-known study of air rage published in 2016 found that outbursts in economy class were several times likelier on planes with a first-class cabin."
+    },
+    {
+      "type": "paragraph",
+      "text": "The gloom about America’s economy has many suspected causes. At Disney World it may be as simple as the queue next to the one you are standing in. Comparison is the thief of joy. It may also be the thief of magic."
+    }
+  ],
+  "block_count": 19,
+  "paragraph_count": 19,
+  "heading_count": 0,
+  "markdown_url": "https://cynil.github.io/daily-news/2026-12-22/02_the-economist_2026-12-15_disney-world-and-the-paradox-at-the-heart-of-americas-economy.md",
+  "json_url": "https://cynil.github.io/daily-news/2026-12-22/02_the-economist_2026-12-15_disney-world-and-the-paradox-at-the-heart-of-americas-economy.json"
+}
