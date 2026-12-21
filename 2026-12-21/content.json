@@ -1,8 +1,563 @@
 {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T04:03:36+08:00",
-  "count": 3,
+  "generated_at": "2026-12-21T09:42:57+08:00",
+  "count": 8,
   "articles": [
+    {
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "author": "Hugo Bachega; Tinshui Yeung",
+      "published": "2026-12-20",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+      "word_count": 718,
+      "body_markdown": "**Tens of thousands of supporters of the Lebanese Shia armed group Hezbollah have joined a protest in central Beirut, as a stand-off with the government intensifies.**\n\nThe crowds waved the group's yellow flag and pictures of fighters killed in wars against Israel near the government's headquarters. At least one person was killed after shots were fired as the crowds left the rally.\n\nThe protest comes amid the group's worst confrontation with the Lebanese state in almost two decades and in the wake of the government's decision to disarm Hezbollah.\n\nIt also follows a deal between Lebanon and Israel, external brokered by the US earlier this year which the Shia group condemned as capitulation. The Lebanese president's office has rejected the accusation as \"baseless\".\n\nMore than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.\n\nCrowds in the capital, Beirut, chanted and carried pictures of Hezbollah's late leader Hassan Nasrallah, as part of one of the largest demonstrations organised by the group recently.\n\nOn a stage fitted with a large screen, Hezbollah leader, Naim Qassem, called for the expulsion of US Ambassador Michel Issa, accusing him of wanting \"the \\[Lebanese\\] army to fight its own people\".\n\nHe also told the crowd that \"there are no limits to this mobilisation\", adding that Hezbollah would take \"every measure necessary to protect Lebanon on all fronts\".\n\nFor nearly three weeks, Hezbollah has organised protests in Beirut and other parts of the country.\n\nMore than 150 security forces and soldiers have been wounded, according to the prime minister.\n\nHezbollah is weakened and increasingly isolated after two devastating conflicts with Israel, and authorities have vowed to disarm the Shia militia. Critics say the group has taken Lebanon into unnecessary wars and that it defends the positions of its main supporter, Iran.\n\nSunday's protest came after the government decided to refer the seizure of half a tonne of explosives to Lebanon's top exceptional criminal court, which handles national security crimes.\n\nProsecutors have charged 13 people, including Hezbollah members.\n\nHezbollah says the explosives were intended for the fight against Israel, whose forces occupy parts of southern Lebanon.\n\nBut the government said the authority to defend the country is limited to the state. In March, it banned the group's military activities and demanded it surrender its weapons after it fired rockets into Israel at the start of the US-Israel war against Iran.\n\nOne Hezbollah supporter, 22-year-old Lea, said: \"Which weapons are we going to use to defend ourselves from Israel? That's why Hezbollah has weapons, to defend us from Israelâ¦ These are legal weapons because the army of Lebanon cannot defend our country so Hezbollah is doing this job.\"\n\nAnother supporter, Mohamad, 40, said: \"This government doesn't represent me. For now, we're only demanding the end of the persecution of the guys \\[involved in the explosives case\\]â¦ The government takes decisions under the influence of foreign governments against our interests.\"\n\nThe group was created in the 1980s during Israel's occupation of Lebanon in the Lebanese civil war, and been designated a terrorist organisation by countries including the UK and the US. Before the recent wars, it was considered more powerful than the country's chronically underfunded national army, and is also a political party.\n\nHezbollah has accused the government of making what it called \"politicised\" decisions after bowing under foreign pressure.\n\nBut Lebanese President Joseph Aoun's office said he had \"never acted at the behest of any external party, \\[and\\] has never received orders from anyone\".\n\n\"These claims are entirely unfounded, are not based on any facts, and constitute an attempt to shift national responsibility on to baseless interpretations and accusations,\" it said in a statement on Sunday.\n\nLebanon's prime minister said last week that the government \"wants no confrontation\" and that he was ready for \"any dialogue as part of our constitutional institutions\".\n\nHowever, he also vowed that \"we won't back down from our decisions \\[of disarming Hezbollah\\], because they are essential to rebuilding the state\".\n\nLast December, a Gallup poll suggested that nearly four in five Lebanese were in favour of only the national army being able to keep weapons.\n\nResponses reflected the country's divisions. There was overwhelming support among Christians, Druze and Sunnis, while more than two thirds of Shia - whose support Hezbollah enjoys - disagreed.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Tens of thousands of supporters of the Lebanese Shia armed group Hezbollah have joined a protest in central Beirut, as a stand-off with the government intensifies.**"
+        },
+        {
+          "type": "paragraph",
+          "text": "The crowds waved the group's yellow flag and pictures of fighters killed in wars against Israel near the government's headquarters. At least one person was killed after shots were fired as the crowds left the rally."
+        },
+        {
+          "type": "paragraph",
+          "text": "The protest comes amid the group's worst confrontation with the Lebanese state in almost two decades and in the wake of the government's decision to disarm Hezbollah."
+        },
+        {
+          "type": "paragraph",
+          "text": "It also follows a deal between Lebanon and Israel, external brokered by the US earlier this year which the Shia group condemned as capitulation. The Lebanese president's office has rejected the accusation as \"baseless\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source."
+        },
+        {
+          "type": "paragraph",
+          "text": "Crowds in the capital, Beirut, chanted and carried pictures of Hezbollah's late leader Hassan Nasrallah, as part of one of the largest demonstrations organised by the group recently."
+        },
+        {
+          "type": "paragraph",
+          "text": "On a stage fitted with a large screen, Hezbollah leader, Naim Qassem, called for the expulsion of US Ambassador Michel Issa, accusing him of wanting \"the \\[Lebanese\\] army to fight its own people\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "He also told the crowd that \"there are no limits to this mobilisation\", adding that Hezbollah would take \"every measure necessary to protect Lebanon on all fronts\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "For nearly three weeks, Hezbollah has organised protests in Beirut and other parts of the country."
+        },
+        {
+          "type": "paragraph",
+          "text": "More than 150 security forces and soldiers have been wounded, according to the prime minister."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hezbollah is weakened and increasingly isolated after two devastating conflicts with Israel, and authorities have vowed to disarm the Shia militia. Critics say the group has taken Lebanon into unnecessary wars and that it defends the positions of its main supporter, Iran."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sunday's protest came after the government decided to refer the seizure of half a tonne of explosives to Lebanon's top exceptional criminal court, which handles national security crimes."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prosecutors have charged 13 people, including Hezbollah members."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hezbollah says the explosives were intended for the fight against Israel, whose forces occupy parts of southern Lebanon."
+        },
+        {
+          "type": "paragraph",
+          "text": "But the government said the authority to defend the country is limited to the state. In March, it banned the group's military activities and demanded it surrender its weapons after it fired rockets into Israel at the start of the US-Israel war against Iran."
+        },
+        {
+          "type": "paragraph",
+          "text": "One Hezbollah supporter, 22-year-old Lea, said: \"Which weapons are we going to use to defend ourselves from Israel? That's why Hezbollah has weapons, to defend us from Israelâ¦ These are legal weapons because the army of Lebanon cannot defend our country so Hezbollah is doing this job.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Another supporter, Mohamad, 40, said: \"This government doesn't represent me. For now, we're only demanding the end of the persecution of the guys \\[involved in the explosives case\\]â¦ The government takes decisions under the influence of foreign governments against our interests.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "The group was created in the 1980s during Israel's occupation of Lebanon in the Lebanese civil war, and been designated a terrorist organisation by countries including the UK and the US. Before the recent wars, it was considered more powerful than the country's chronically underfunded national army, and is also a political party."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hezbollah has accused the government of making what it called \"politicised\" decisions after bowing under foreign pressure."
+        },
+        {
+          "type": "paragraph",
+          "text": "But Lebanese President Joseph Aoun's office said he had \"never acted at the behest of any external party, \\[and\\] has never received orders from anyone\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"These claims are entirely unfounded, are not based on any facts, and constitute an attempt to shift national responsibility on to baseless interpretations and accusations,\" it said in a statement on Sunday."
+        },
+        {
+          "type": "paragraph",
+          "text": "Lebanon's prime minister said last week that the government \"wants no confrontation\" and that he was ready for \"any dialogue as part of our constitutional institutions\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "However, he also vowed that \"we won't back down from our decisions \\[of disarming Hezbollah\\], because they are essential to rebuilding the state\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "Last December, a Gallup poll suggested that nearly four in five Lebanese were in favour of only the national army being able to keep weapons."
+        },
+        {
+          "type": "paragraph",
+          "text": "Responses reflected the country's divisions. There was overwhelming support among Christians, Druze and Sunnis, while more than two thirds of Shia - whose support Hezbollah enjoys - disagreed."
+        }
+      ],
+      "block_count": 25,
+      "paragraph_count": 25,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-21/03_bbc-news_2026-12-20_tens-of-thousands-of-hezbollah-supporters-stage-mass-protest-in-central.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-21/03_bbc-news_2026-12-20_tens-of-thousands-of-hezbollah-supporters-stage-mass-protest-in-central.json"
+    },
+    {
+      "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
+      "author": "Jordan-Marie Smith",
+      "published": "2026-12-20",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+      "word_count": 784,
+      "body_markdown": "On *Saturday Night Live*'s Christmas episode on Saturday, guest host Timothéee Chalamet made a plea during the show's final moments.\n\n\"Hey, now I want to say one thing. I'm not trying to dampen the mood, but this is a big platform,\" Chalamet said during SNL's traditional guest host goodnight.\n\nNielsen data on SNL's viewership won't be released until later this week, but with an average of over 4 million viewers watching any given Saturday evening episode, it's a good guess Chalamet did have a big platform at that moment, as he continued.\n\n\"I'm no expert on this subject. I've got no moral high ground, but the people that are experts on this artificial intelligence stuff, they're saying we need guardrails,\" he said. \"I'm no expert on this. I basically have no clue what I'm talking about. But those that are actually in power with this thing, please put some guardrails on if those are what the experts are saying because we don't all want to ----ing die.\"\n\nThe Oscar-winning actor and lead in director Denis Villeneuve's *Dune 3* used one moment and one chance to speak to millions of viewers about his fears around artificial intelligence.\n\nIn so many words, Chalamet said artificial intelligence could result in casualties. The scale? Unknown. The likelihood that a doomsday event may occur due to AI? Some experts and AI workers have said there's a 10% chance an artificial intelligence crisis could threaten aspects of modern-day livelihood.\n\nChalamet is not alone in believing something like this could happen.\n\nJeff Klingner worked at Google for over a decade. He served as a senior software engineer on Google Translate models, a department he characterized as on the periphery of Google's AI projects. That was, until artificial intelligence spilled into his own work.\n\n\"I have resigned from my position at Google,\" Klingner wrote on a standalone website published this month. \"Because the company broke its promise not to develop AI for autonomous weapons and because I am alarmed about the reckless pace of AI development at Google and the other frontier labs.\"\n\nAnother artificial intelligence engineer, Neel Nanda, announced his departure from Google's interpretability team – which studies the internal reasoning of AI models – on Friday via X. Nanda cited safety concerns about artificial intelligence usage and the lack of guardrails.\n\nIn his Friday thread on X, Nanda warned that \"\\[AI\\]Models are getting better and better at hiding their thinking, planning and deception. We're rapidly losing the ability to root cause incidents. We may not even notice subtle ones like sabotaging security,\" the former Google team lead wrote. \"It's like doing airplane safety but the plane may be trying to trick you.\"\n\nA *Washington Post*-Ipsos poll released Sunday found that 70% of those surveyed believe AI could lead to a doomsday event in the United States in the next 10 years. Seven out of 10 of the 2,473 U.S. adults surveyed are worried AI could threaten their lives.\n\nThat same poll, released in December, found that 53 percent of Americans are worried artificial intelligence will have more negative consequences than positive outcomes for society in the United States.\n\nA bipartisan group of four state attorneys general filed suit last week against a handful of big tech and artificial intelligence companies, including OpenAI, Meta, and Anthropic. Rhode Island, Kentucky, New Mexico and New Hampshire allege that the companies are developing technologies that pose serious threats ranging from \"catastrophic\" safety issues to violations of the federal Children's Online Privacy Protection Act.\n\nDespite the criticism, tech giant leaders continue to stress AI's ability to improve lives.\n\nOn *60 Minutes* last week, host Ross Douthat asked Anthropic's Dario Amodei about a warning from another high-profile tech worker who recently resigned about a 10% chance AI could topple humanity.\n\n\"My view is the chance is much lower than that,\" Amodei replied.\n\nFormer Google software engineer Jeff Klingner noted in his resignation letter that tech companies like his previous employer had pledged to ensure the safe use and distribution of artificial intelligence technologies.\n\nBut Klingner said those protections were cast aside in favor of U.S. government contracts that faced very few limits on AI usage.\n\n\"Earlier this year, Google signed a contract with the Pentagon to provide AI to the US military without a limit on its use in lethal autonomous weapons,\" Klingner wrote.\n\nSeveral Democratic senators cheered Chalamet's SNL closing words.\n\n\"I agree with Timothée Chalamet,\" Sen. Elizabeth Warren wrote on X. \"We need to rein in AI. I have a plan to get it done.\"\n\n\"Chalamet is 100% correct,\" Sen. Chuck Schumer posted. \"Our Senate Democratic majority will make it a top priority in the new Congress to urgently implement strong, durable AI guardrails.\"",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "On *Saturday Night Live*'s Christmas episode on Saturday, guest host Timothéee Chalamet made a plea during the show's final moments."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Hey, now I want to say one thing. I'm not trying to dampen the mood, but this is a big platform,\" Chalamet said during SNL's traditional guest host goodnight."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nielsen data on SNL's viewership won't be released until later this week, but with an average of over 4 million viewers watching any given Saturday evening episode, it's a good guess Chalamet did have a big platform at that moment, as he continued."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"I'm no expert on this subject. I've got no moral high ground, but the people that are experts on this artificial intelligence stuff, they're saying we need guardrails,\" he said. \"I'm no expert on this. I basically have no clue what I'm talking about. But those that are actually in power with this thing, please put some guardrails on if those are what the experts are saying because we don't all want to ----ing die.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "The Oscar-winning actor and lead in director Denis Villeneuve's *Dune 3* used one moment and one chance to speak to millions of viewers about his fears around artificial intelligence."
+        },
+        {
+          "type": "paragraph",
+          "text": "In so many words, Chalamet said artificial intelligence could result in casualties. The scale? Unknown. The likelihood that a doomsday event may occur due to AI? Some experts and AI workers have said there's a 10% chance an artificial intelligence crisis could threaten aspects of modern-day livelihood."
+        },
+        {
+          "type": "paragraph",
+          "text": "Chalamet is not alone in believing something like this could happen."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jeff Klingner worked at Google for over a decade. He served as a senior software engineer on Google Translate models, a department he characterized as on the periphery of Google's AI projects. That was, until artificial intelligence spilled into his own work."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"I have resigned from my position at Google,\" Klingner wrote on a standalone website published this month. \"Because the company broke its promise not to develop AI for autonomous weapons and because I am alarmed about the reckless pace of AI development at Google and the other frontier labs.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Another artificial intelligence engineer, Neel Nanda, announced his departure from Google's interpretability team – which studies the internal reasoning of AI models – on Friday via X. Nanda cited safety concerns about artificial intelligence usage and the lack of guardrails."
+        },
+        {
+          "type": "paragraph",
+          "text": "In his Friday thread on X, Nanda warned that \"\\[AI\\]Models are getting better and better at hiding their thinking, planning and deception. We're rapidly losing the ability to root cause incidents. We may not even notice subtle ones like sabotaging security,\" the former Google team lead wrote. \"It's like doing airplane safety but the plane may be trying to trick you.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "A *Washington Post*-Ipsos poll released Sunday found that 70% of those surveyed believe AI could lead to a doomsday event in the United States in the next 10 years. Seven out of 10 of the 2,473 U.S. adults surveyed are worried AI could threaten their lives."
+        },
+        {
+          "type": "paragraph",
+          "text": "That same poll, released in December, found that 53 percent of Americans are worried artificial intelligence will have more negative consequences than positive outcomes for society in the United States."
+        },
+        {
+          "type": "paragraph",
+          "text": "A bipartisan group of four state attorneys general filed suit last week against a handful of big tech and artificial intelligence companies, including OpenAI, Meta, and Anthropic. Rhode Island, Kentucky, New Mexico and New Hampshire allege that the companies are developing technologies that pose serious threats ranging from \"catastrophic\" safety issues to violations of the federal Children's Online Privacy Protection Act."
+        },
+        {
+          "type": "paragraph",
+          "text": "Despite the criticism, tech giant leaders continue to stress AI's ability to improve lives."
+        },
+        {
+          "type": "paragraph",
+          "text": "On *60 Minutes* last week, host Ross Douthat asked Anthropic's Dario Amodei about a warning from another high-profile tech worker who recently resigned about a 10% chance AI could topple humanity."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"My view is the chance is much lower than that,\" Amodei replied."
+        },
+        {
+          "type": "paragraph",
+          "text": "Former Google software engineer Jeff Klingner noted in his resignation letter that tech companies like his previous employer had pledged to ensure the safe use and distribution of artificial intelligence technologies."
+        },
+        {
+          "type": "paragraph",
+          "text": "But Klingner said those protections were cast aside in favor of U.S. government contracts that faced very few limits on AI usage."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Earlier this year, Google signed a contract with the Pentagon to provide AI to the US military without a limit on its use in lethal autonomous weapons,\" Klingner wrote."
+        },
+        {
+          "type": "paragraph",
+          "text": "Several Democratic senators cheered Chalamet's SNL closing words."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"I agree with Timothée Chalamet,\" Sen. Elizabeth Warren wrote on X. \"We need to rein in AI. I have a plan to get it done.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Chalamet is 100% correct,\" Sen. Chuck Schumer posted. \"Our Senate Democratic majority will make it a top priority in the new Congress to urgently implement strong, durable AI guardrails.\""
+        }
+      ],
+      "block_count": 23,
+      "paragraph_count": 23,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-21/04_npr_2026-12-20_many-americans-balk-at-ai-in-a-new-poll-timoth-e-chalamet-is-right-there.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-21/04_npr_2026-12-20_many-americans-balk-at-ai-in-a-new-poll-timoth-e-chalamet-is-right-there.json"
+    },
+    {
+      "title": "Why endometriosis extends beyond the reproductive system",
+      "author": "Auni Williams; Lacy M Alexander",
+      "published": "2026-12-20",
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/why-endometriosis-extends-beyond-the-reproductive-system",
+      "word_count": 1174,
+      "body_markdown": "Can you think of 10 women in your life? Odds are, one of them has endometriosis. That’s about 190 million women of reproductive age worldwide.\n\nCould you name two or three friends who have struggled to get pregnant? Whether they know it or not, one of them likely has endometriosis, too.\n\nDoctors and researchers have historically considered endometriosis to be a reproductive disease because it was most often identified in women experiencing painful periods or infertility. No doubt, the disease’s most obvious symptoms are reproductive. But lesser-known features of endometriosis are gaining more attention in research.\n\nWe are two vascular physiologists, and in our lab we study how blood vessels direct blood to parts of the body that need it most. We are finding that endometriosis impairs this process by changing how both the cardiovascular system and the nervous system work.\n\nOur work fits into emerging research showing that endometriosis goes way beyond the reproductive system—potentially explaining many disparate symptoms that patients have long reported but that doctors have struggled to identify or explain.\n\n## Endometriosis basics\n\nEndometriosis is a disease in which tissue similar to the lining of the uterus grows outside it. Most often, these lesions grow on organs in or near the pelvic area, such as the ovaries and the intestines. But they can grow anywhere—on the abdominal wall, the diaphragm or even in the brain or behind the eye.\n\nThis misplaced tissue responds to the hormones that govern the menstrual cycle: It thickens, then breaks down and bleeds. The same process occurs in cysts called endometriomas that grow on the ovaries. The disease also causes scarlike tissue called adhesions, which pull on other organs as you move throughout the day.\n\nEndometriosis commonly causes abnormally painful periods, pelvic pain or pain with intercourse. Patients experience flare-ups of these symptoms, often surrounding their periods or ovulation. The disease is also one of the most common causes of infertility. Nearly half of women seeking fertility treatment in the U.S. have it.\n\nResearchers don’t know what causes endometriosis, though some combination of genetic and environmental factors appears to be at play.\n\n## A lifelong disease\n\nWomen who have the disease spend, on average, five to 12 years seeking advice from three or more physicians before receiving a diagnosis. Too often that’s because clinicians fail to take patients’ symptoms seriously, instead offering a psychological explanation for their pain.\n\nMost often, doctors prescribe either birth control to manipulate menstrual cycle hormones or surgery to cut away the lesions, adhesions and cysts. Although many patients need multiple surgeries, both of these interventions can be effective. However, neither is a cure.\n\nPeople are often surprised to learn that endometriosis is a lifelong, incurable disease. We have met many women in the course of our research who say they “used to have endometriosis.” Unfortunately, they still have it.\n\nSomeone might have widespread endometriosis that causes no symptoms, a single lesion that leaves them disabled from pain, or anything in between. Scientists have struggled to understand the illness’s wide range of effects. But its disparate components are beginning to come more clearly into view.\n\n## The blood flow connection\n\nSome of the first hints that endometriosis affects the cardiovascular system came in a 2012 study. It found that women with endometriosis were more likely to have arteries that don’t widen effectively in response to blood flow, and overall poorer circulation, than women who do not have endometriosis. Poor blood vessel function is one of the earliest risk factors for heart attack or stroke.\n\nOur lab is further exploring the cardiovascular link. We tested blood vessel function in women in their 20s and 30s who had undergone at least one endometriosis surgery. On average, these women’s blood vessels were less healthy and functioned more poorly compared with women without endometriosis. That was true even after multiple surgeries or years of treatment. One woman we followed for a year after her first endometriosis surgery initially showed improvements in blood vessel function, but those gains tapered off after just a few months.\n\nOur work also suggests that endometriosis disrupts a vital connection between the cardiovascular system and the nervous system that helps regulate blood pressure and maintain blood flow throughout the body.\n\nScientists can activate the nervous system—for example, by dunking a person’s hand in icy water or having them perform exercise—to determine how these two organ systems interact. Normally this results in increased blood flow to the hand or working muscle. But we found in a 2025 study that women with endometriosis could not increase blood pressure like women who don’t have endometriosis could.\n\n## Far-reaching effects\n\nClinicians and scientists have long known that the nervous system is involved in this disease.\n\nPeople with endometriosis often experience nerve pain. But they also have unusually high rates of anxiety, depression and attention-deficit/hyperactivity disorder, as well as chronic fatigue. The disease’s broader effects on the nervous system may explain these disparate symptoms.\n\nSome of the pain and fatigue that people with endometriosis experience could also stem from the disease’s effects on the immune system. That achy feeling you get when you have a cold or get vaccinated is your immune system working overtime. For endometriosis patients, a flare-up of symptoms could be an immune reaction to nothing, everything or something in between.\n\nEndometriosis patients have inflammation chemicals in their blood—a sign of whole-body immune system overactivity. They also have higher rates of inflammatory diseases such as asthma, allergies and autoimmune conditions than women without endometriosis.\n\nEndometriosis can also wreak havoc on the digestive system. Patients often experience pain with bowel movements or urination, likely due to nerve or inflammatory pain. But such pain can also be structural: If adhesions in your belly are pulling on your organs when you move, imagine what they’re doing when the bowel is moving.\n\nBoth diarrhea and constipation, particularly during menstrual periods or flare-ups, are common in endometriosis. In fact, some endometriosis specialists think many young women diagnosed with irritable bowel syndrome, a chronic disease affecting the stomach and intestines, may actually have undiagnosed endometriosis.\n\n## Where do we go from here?\n\nOverall, research is increasingly revealing that endometriosis is a lifelong, whole-body chronic illness. Not even a hysterectomy can get rid of it. And even though hormone fluctuations with the menstrual cycle stop after menopause, endometriosis can continue, although many of the worst symptoms may ease.\n\nIf you’re already diagnosed with endometriosis, it’s likely that little in this article surprises you. You might even be irritated to see your experience, which you’ve been telling your doctors about for decades, described as if it’s news. Science and common knowledge are still trying to catch up to you.\n\nBut if you aren’t diagnosed with endometriosis and find something in this article that matches your experience, it’s worth exploring further. That might require finding an endometriosis specialist instead of a general practice gynecologist, or seeking out online groups for patients with endometriosis. Keep asking questions. We certainly are.\n\n*This article was first published by The Conversation. Read the original article here.*",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Can you think of 10 women in your life? Odds are, one of them has endometriosis. That’s about 190 million women of reproductive age worldwide."
+        },
+        {
+          "type": "paragraph",
+          "text": "Could you name two or three friends who have struggled to get pregnant? Whether they know it or not, one of them likely has endometriosis, too."
+        },
+        {
+          "type": "paragraph",
+          "text": "Doctors and researchers have historically considered endometriosis to be a reproductive disease because it was most often identified in women experiencing painful periods or infertility. No doubt, the disease’s most obvious symptoms are reproductive. But lesser-known features of endometriosis are gaining more attention in research."
+        },
+        {
+          "type": "paragraph",
+          "text": "We are two vascular physiologists, and in our lab we study how blood vessels direct blood to parts of the body that need it most. We are finding that endometriosis impairs this process by changing how both the cardiovascular system and the nervous system work."
+        },
+        {
+          "type": "paragraph",
+          "text": "Our work fits into emerging research showing that endometriosis goes way beyond the reproductive system—potentially explaining many disparate symptoms that patients have long reported but that doctors have struggled to identify or explain."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Endometriosis basics"
+        },
+        {
+          "type": "paragraph",
+          "text": "Endometriosis is a disease in which tissue similar to the lining of the uterus grows outside it. Most often, these lesions grow on organs in or near the pelvic area, such as the ovaries and the intestines. But they can grow anywhere—on the abdominal wall, the diaphragm or even in the brain or behind the eye."
+        },
+        {
+          "type": "paragraph",
+          "text": "This misplaced tissue responds to the hormones that govern the menstrual cycle: It thickens, then breaks down and bleeds. The same process occurs in cysts called endometriomas that grow on the ovaries. The disease also causes scarlike tissue called adhesions, which pull on other organs as you move throughout the day."
+        },
+        {
+          "type": "paragraph",
+          "text": "Endometriosis commonly causes abnormally painful periods, pelvic pain or pain with intercourse. Patients experience flare-ups of these symptoms, often surrounding their periods or ovulation. The disease is also one of the most common causes of infertility. Nearly half of women seeking fertility treatment in the U.S. have it."
+        },
+        {
+          "type": "paragraph",
+          "text": "Researchers don’t know what causes endometriosis, though some combination of genetic and environmental factors appears to be at play."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "A lifelong disease"
+        },
+        {
+          "type": "paragraph",
+          "text": "Women who have the disease spend, on average, five to 12 years seeking advice from three or more physicians before receiving a diagnosis. Too often that’s because clinicians fail to take patients’ symptoms seriously, instead offering a psychological explanation for their pain."
+        },
+        {
+          "type": "paragraph",
+          "text": "Most often, doctors prescribe either birth control to manipulate menstrual cycle hormones or surgery to cut away the lesions, adhesions and cysts. Although many patients need multiple surgeries, both of these interventions can be effective. However, neither is a cure."
+        },
+        {
+          "type": "paragraph",
+          "text": "People are often surprised to learn that endometriosis is a lifelong, incurable disease. We have met many women in the course of our research who say they “used to have endometriosis.” Unfortunately, they still have it."
+        },
+        {
+          "type": "paragraph",
+          "text": "Someone might have widespread endometriosis that causes no symptoms, a single lesion that leaves them disabled from pain, or anything in between. Scientists have struggled to understand the illness’s wide range of effects. But its disparate components are beginning to come more clearly into view."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The blood flow connection"
+        },
+        {
+          "type": "paragraph",
+          "text": "Some of the first hints that endometriosis affects the cardiovascular system came in a 2012 study. It found that women with endometriosis were more likely to have arteries that don’t widen effectively in response to blood flow, and overall poorer circulation, than women who do not have endometriosis. Poor blood vessel function is one of the earliest risk factors for heart attack or stroke."
+        },
+        {
+          "type": "paragraph",
+          "text": "Our lab is further exploring the cardiovascular link. We tested blood vessel function in women in their 20s and 30s who had undergone at least one endometriosis surgery. On average, these women’s blood vessels were less healthy and functioned more poorly compared with women without endometriosis. That was true even after multiple surgeries or years of treatment. One woman we followed for a year after her first endometriosis surgery initially showed improvements in blood vessel function, but those gains tapered off after just a few months."
+        },
+        {
+          "type": "paragraph",
+          "text": "Our work also suggests that endometriosis disrupts a vital connection between the cardiovascular system and the nervous system that helps regulate blood pressure and maintain blood flow throughout the body."
+        },
+        {
+          "type": "paragraph",
+          "text": "Scientists can activate the nervous system—for example, by dunking a person’s hand in icy water or having them perform exercise—to determine how these two organ systems interact. Normally this results in increased blood flow to the hand or working muscle. But we found in a 2025 study that women with endometriosis could not increase blood pressure like women who don’t have endometriosis could."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Far-reaching effects"
+        },
+        {
+          "type": "paragraph",
+          "text": "Clinicians and scientists have long known that the nervous system is involved in this disease."
+        },
+        {
+          "type": "paragraph",
+          "text": "People with endometriosis often experience nerve pain. But they also have unusually high rates of anxiety, depression and attention-deficit/hyperactivity disorder, as well as chronic fatigue. The disease’s broader effects on the nervous system may explain these disparate symptoms."
+        },
+        {
+          "type": "paragraph",
+          "text": "Some of the pain and fatigue that people with endometriosis experience could also stem from the disease’s effects on the immune system. That achy feeling you get when you have a cold or get vaccinated is your immune system working overtime. For endometriosis patients, a flare-up of symptoms could be an immune reaction to nothing, everything or something in between."
+        },
+        {
+          "type": "paragraph",
+          "text": "Endometriosis patients have inflammation chemicals in their blood—a sign of whole-body immune system overactivity. They also have higher rates of inflammatory diseases such as asthma, allergies and autoimmune conditions than women without endometriosis."
+        },
+        {
+          "type": "paragraph",
+          "text": "Endometriosis can also wreak havoc on the digestive system. Patients often experience pain with bowel movements or urination, likely due to nerve or inflammatory pain. But such pain can also be structural: If adhesions in your belly are pulling on your organs when you move, imagine what they’re doing when the bowel is moving."
+        },
+        {
+          "type": "paragraph",
+          "text": "Both diarrhea and constipation, particularly during menstrual periods or flare-ups, are common in endometriosis. In fact, some endometriosis specialists think many young women diagnosed with irritable bowel syndrome, a chronic disease affecting the stomach and intestines, may actually have undiagnosed endometriosis."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Where do we go from here?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Overall, research is increasingly revealing that endometriosis is a lifelong, whole-body chronic illness. Not even a hysterectomy can get rid of it. And even though hormone fluctuations with the menstrual cycle stop after menopause, endometriosis can continue, although many of the worst symptoms may ease."
+        },
+        {
+          "type": "paragraph",
+          "text": "If you’re already diagnosed with endometriosis, it’s likely that little in this article surprises you. You might even be irritated to see your experience, which you’ve been telling your doctors about for decades, described as if it’s news. Science and common knowledge are still trying to catch up to you."
+        },
+        {
+          "type": "paragraph",
+          "text": "But if you aren’t diagnosed with endometriosis and find something in this article that matches your experience, it’s worth exploring further. That might require finding an endometriosis specialist instead of a general practice gynecologist, or seeking out online groups for patients with endometriosis. Keep asking questions. We certainly are."
+        },
+        {
+          "type": "paragraph",
+          "text": "*This article was first published by The Conversation. Read the original article here.*"
+        }
+      ],
+      "block_count": 32,
+      "paragraph_count": 27,
+      "heading_count": 5,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-21/02_scientific-american_2026-12-20_why-endometriosis-extends-beyond-the-reproductive-system.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-21/02_scientific-american_2026-12-20_why-endometriosis-extends-beyond-the-reproductive-system.json"
+    },
+    {
+      "title": "Dumping carcasses of raw meat onto our table: what happened to mathematics in 2026",
+      "author": "Melissa Lee",
+      "published": "2026-12-20",
+      "source": "The Conversation",
+      "url": "https://theconversation.com/dumping-carcasses-of-raw-meat-onto-our-table-what-happened-to-mathematics-in-2026-299094",
+      "word_count": 1242,
+      "body_markdown": "2026 has been a frighteningly eventful year for mathematics and artificial intelligence (AI). It started with excitement: a small flurry of new results proved with AI assistance.\n\nNow, as we approach the year’s end, mathematicians are overwhelmed with a barely conceivable avalanche of discoveries. AI tools appear to have toppled some of humanity’s most enduring intellectual questions – including famed open problems such as the Riemann hypothesis and the Birch and Swinnerton-Dyer conjecture – and changed the discipline forever.\n\n## A moderate start\n\nIn the first half of the year, large language models started to make moderate progress in mathematical discoveries.\n\nPerhaps the first to make headlines were solutions to several long-standing open problems posed by the prolific Hungarian mathematician Paul Erdős. These problems (over 1,200 in total) vary in importance and scope, with Erdős himself assigning different bounties ranging from $0 to US$10,000 on their solutions.\n\nResearchers at Google DeepMind were the first to gain attention for work on these problems in February. First they solved four of Erdős’ open problems, before announcing solutions to another nine in May.\n\nThat same month, OpenAI announced an answer to one of the most famous Erdős problems, known as the unit distance conjecture.\n\nFields Medallist Jacob Tsimerman described the result – which disproved the conjecture – as “a really impressive piece of work”, and said he “would accept it for any journal without hesitation”. Experts spent a great deal of time picking over and reflecting on the proof.\n\nAt the same time, the mathematical community was thinking hard about what it means when machines can produce significant results. In June, the Leiden declaration on the use of AI in mathematics was endorsed by the International Mathematical Union, the peak international representative body for mathematicians.\n\n## ‘Dumping carcasses’\n\nThings changed again in July, when Turkish-American mathematician and Anthropic employee Levent Alpöge – now a ubiquitous name in AI-generated mathematics – posted an extremely casual announcement of a significant mathematical discovery on X.\n\nThe problem in question – the Jacobian conjecture – had stood for more than 85 years.\n\nAlpöge was in the news again in September, when OpenAI proposed a solution to the Navier-Stokes problem, one of seven Millenium Problems carrying a US$1 million prize for a solution. Alpöge and Melbourne-born mathematician Tristan Buckmaster, who had also been working on the problem, alleged OpenAI had accessed their data and used their ideas. (OpenAI denied these claims.)\n\nThe controversy – in particular the apparent gap between the goals of AI companies and those of the mathematical community – led to the establishment of the Association for Human Mathematics. September also saw another declaration, entitled A Severe Misalignment of AI in Mathematics, endorsed by dozens of mathematical heavyweights.\n\nFamed Australian-American mathematician Terence Tao described the issue:\n\nThese companies are dumping carcasses of raw meat onto our table and saying ‘here you go, I solved your food problem’ and then they just leave.\n\n## A rush of results, and the Riemann hypothesis\n\nIn October, OpenAI dumped more carcasses: 722 papers covering 377 open problems, published on the code-sharing site GitHub. The papers claimed progress on important unsolved problems, including several other Millenium Problems, but many were poorly written and even experts struggled to make sense of them.\n\nIn November, Alpöge announced he had used Claude to obtain a proof of the Riemann hypothesis, another Millenium Problem, which is widely considered to be one of the most important problems in mathematics.\n\nAlpöge made the announcement in a four-page statement on his website. In contrast to previous announcements, this time he was careful to mention some of the key ideas and the timeline of the proof’s discovery, as well as thanking various colleagues for their support by name.\n\n## Cracking cryptography\n\nUntil late November, most of these discoveries had limited immediate practical impact. That changed when Anthropic revealed mathematical weaknesses in two cryptographic algorithms.\n\nWe have known for 30 years that many of the encryption systems that keep our data safe would be vulnerable to attacks by quantum computers. While nobody has yet built a useful quantum computer, cryptographers have been working on new “quantum-safe” encryption algorithms in preparation, with the Australian Signals Directorate setting a 2030 target for a transition to post-quantum cryptography.\n\nIn 2024, the US based National Institute of Standards and Technology published three algorithms that it believed were quantum safe. Anthropic showed two of these may actually be vulnerable to an attacker with a quantum computer. This was concerning in principle, but the size of the quantum computer required is impractically large.\n\nIn early December the stakes rose again. OpenAI and Anthropic released a joint statement describing their discoveries of unspecified weaknesses in some of the cryptography that *currently* protects the internet. They urged organisations to start using post-quantum cryptography as soon as possible, echoed by the US National Security Agency and other governments.\n\nThere have also been whispers of other attacks on current encryption systems, and reports that the NSA has asked Anthropic and OpenAI to pause their cryptography research.\n\n## Lean on me\n\nA key factor in the surge of AI-generated results has been the use of Lean. This is a programming language used for formalising mathematics.\n\nHistorically, mathematical theorems are usually accepted as true by the community after rigorous checking by the author and referees during the peer review process.\n\nFormalisation tools such as Lean provide a possible alternative. They let a computer check every step in the logic of an argument, built up from the very foundations of mathematics.\n\nUntil recently, these tools have been on the periphery of research mathematics. They have largely been used to shore up some important results that were proved exhaustively by computation or were very long and hard to understand.\n\nNow Lean has hit the mainstream, as large language models generate incredible results with proofs too long for humans to digest over a few days or even weeks.\n\nIn November, the Lean Focused Research Organisation gave its seal of approval to Alpöge’s Lean proof of the Riemann hypothesis. (Alpöge said the proof would have run to more than 250,000 pages if written as a mathematical paper.)\n\n## What now?\n\nThe pace of discoveries has not slowed. On December 7, Alpöge announced he had found a proof of the famous *abc* conjecture. His announcement was accompanied by partially complete Lean files, with the promise of more detail in due course.\n\nOn December 11 he was beaten to the punch by OpenAI, who published an 82-page paper claiming a full proof of the conjecture, as part of a tranche of results that also includes supposed proofs of Schanuel’s conjecture and the extended Riemann hypothesis.\n\nOn December 14 OpenAI dropped a further bombshell: a claimed proof of Beal’s conjecture, a famous problem related to Fermat’s last theorem.\n\nAnd just yesterday, while mathematicians were still chewing on the *abc* and Beal results, came  another carcass: an apparent proof of a third Millennium Problem, the Birch and Swinnerton-Dyer conjecture. Notably, like several of OpenAI’s other recent results, it appears to rely on a purported novel AI-developed framework called “arithmetic tensor geometry”.\n\nWhat will 2027 hold? It is difficult to say. Given the recent developments in cryptography and escalating reports of AI-powered hacking of businesses and governments, we may see AI companies move their focus away from pure mathematics.\n\nHopefully this would leave us mathematicians to pick up the pieces and bring our ecosystem of students, colleagues and research back into equilibrium.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "2026 has been a frighteningly eventful year for mathematics and artificial intelligence (AI). It started with excitement: a small flurry of new results proved with AI assistance."
+        },
+        {
+          "type": "paragraph",
+          "text": "Now, as we approach the year’s end, mathematicians are overwhelmed with a barely conceivable avalanche of discoveries. AI tools appear to have toppled some of humanity’s most enduring intellectual questions – including famed open problems such as the Riemann hypothesis and the Birch and Swinnerton-Dyer conjecture – and changed the discipline forever."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "A moderate start"
+        },
+        {
+          "type": "paragraph",
+          "text": "In the first half of the year, large language models started to make moderate progress in mathematical discoveries."
+        },
+        {
+          "type": "paragraph",
+          "text": "Perhaps the first to make headlines were solutions to several long-standing open problems posed by the prolific Hungarian mathematician Paul Erdős. These problems (over 1,200 in total) vary in importance and scope, with Erdős himself assigning different bounties ranging from $0 to US$10,000 on their solutions."
+        },
+        {
+          "type": "paragraph",
+          "text": "Researchers at Google DeepMind were the first to gain attention for work on these problems in February. First they solved four of Erdős’ open problems, before announcing solutions to another nine in May."
+        },
+        {
+          "type": "paragraph",
+          "text": "That same month, OpenAI announced an answer to one of the most famous Erdős problems, known as the unit distance conjecture."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fields Medallist Jacob Tsimerman described the result – which disproved the conjecture – as “a really impressive piece of work”, and said he “would accept it for any journal without hesitation”. Experts spent a great deal of time picking over and reflecting on the proof."
+        },
+        {
+          "type": "paragraph",
+          "text": "At the same time, the mathematical community was thinking hard about what it means when machines can produce significant results. In June, the Leiden declaration on the use of AI in mathematics was endorsed by the International Mathematical Union, the peak international representative body for mathematicians."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "‘Dumping carcasses’"
+        },
+        {
+          "type": "paragraph",
+          "text": "Things changed again in July, when Turkish-American mathematician and Anthropic employee Levent Alpöge – now a ubiquitous name in AI-generated mathematics – posted an extremely casual announcement of a significant mathematical discovery on X."
+        },
+        {
+          "type": "paragraph",
+          "text": "The problem in question – the Jacobian conjecture – had stood for more than 85 years."
+        },
+        {
+          "type": "paragraph",
+          "text": "Alpöge was in the news again in September, when OpenAI proposed a solution to the Navier-Stokes problem, one of seven Millenium Problems carrying a US$1 million prize for a solution. Alpöge and Melbourne-born mathematician Tristan Buckmaster, who had also been working on the problem, alleged OpenAI had accessed their data and used their ideas. (OpenAI denied these claims.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "The controversy – in particular the apparent gap between the goals of AI companies and those of the mathematical community – led to the establishment of the Association for Human Mathematics. September also saw another declaration, entitled A Severe Misalignment of AI in Mathematics, endorsed by dozens of mathematical heavyweights."
+        },
+        {
+          "type": "paragraph",
+          "text": "Famed Australian-American mathematician Terence Tao described the issue:"
+        },
+        {
+          "type": "paragraph",
+          "text": "These companies are dumping carcasses of raw meat onto our table and saying ‘here you go, I solved your food problem’ and then they just leave."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "A rush of results, and the Riemann hypothesis"
+        },
+        {
+          "type": "paragraph",
+          "text": "In October, OpenAI dumped more carcasses: 722 papers covering 377 open problems, published on the code-sharing site GitHub. The papers claimed progress on important unsolved problems, including several other Millenium Problems, but many were poorly written and even experts struggled to make sense of them."
+        },
+        {
+          "type": "paragraph",
+          "text": "In November, Alpöge announced he had used Claude to obtain a proof of the Riemann hypothesis, another Millenium Problem, which is widely considered to be one of the most important problems in mathematics."
+        },
+        {
+          "type": "paragraph",
+          "text": "Alpöge made the announcement in a four-page statement on his website. In contrast to previous announcements, this time he was careful to mention some of the key ideas and the timeline of the proof’s discovery, as well as thanking various colleagues for their support by name."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Cracking cryptography"
+        },
+        {
+          "type": "paragraph",
+          "text": "Until late November, most of these discoveries had limited immediate practical impact. That changed when Anthropic revealed mathematical weaknesses in two cryptographic algorithms."
+        },
+        {
+          "type": "paragraph",
+          "text": "We have known for 30 years that many of the encryption systems that keep our data safe would be vulnerable to attacks by quantum computers. While nobody has yet built a useful quantum computer, cryptographers have been working on new “quantum-safe” encryption algorithms in preparation, with the Australian Signals Directorate setting a 2030 target for a transition to post-quantum cryptography."
+        },
+        {
+          "type": "paragraph",
+          "text": "In 2024, the US based National Institute of Standards and Technology published three algorithms that it believed were quantum safe. Anthropic showed two of these may actually be vulnerable to an attacker with a quantum computer. This was concerning in principle, but the size of the quantum computer required is impractically large."
+        },
+        {
+          "type": "paragraph",
+          "text": "In early December the stakes rose again. OpenAI and Anthropic released a joint statement describing their discoveries of unspecified weaknesses in some of the cryptography that *currently* protects the internet. They urged organisations to start using post-quantum cryptography as soon as possible, echoed by the US National Security Agency and other governments."
+        },
+        {
+          "type": "paragraph",
+          "text": "There have also been whispers of other attacks on current encryption systems, and reports that the NSA has asked Anthropic and OpenAI to pause their cryptography research."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Lean on me"
+        },
+        {
+          "type": "paragraph",
+          "text": "A key factor in the surge of AI-generated results has been the use of Lean. This is a programming language used for formalising mathematics."
+        },
+        {
+          "type": "paragraph",
+          "text": "Historically, mathematical theorems are usually accepted as true by the community after rigorous checking by the author and referees during the peer review process."
+        },
+        {
+          "type": "paragraph",
+          "text": "Formalisation tools such as Lean provide a possible alternative. They let a computer check every step in the logic of an argument, built up from the very foundations of mathematics."
+        },
+        {
+          "type": "paragraph",
+          "text": "Until recently, these tools have been on the periphery of research mathematics. They have largely been used to shore up some important results that were proved exhaustively by computation or were very long and hard to understand."
+        },
+        {
+          "type": "paragraph",
+          "text": "Now Lean has hit the mainstream, as large language models generate incredible results with proofs too long for humans to digest over a few days or even weeks."
+        },
+        {
+          "type": "paragraph",
+          "text": "In November, the Lean Focused Research Organisation gave its seal of approval to Alpöge’s Lean proof of the Riemann hypothesis. (Alpöge said the proof would have run to more than 250,000 pages if written as a mathematical paper.)"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What now?"
+        },
+        {
+          "type": "paragraph",
+          "text": "The pace of discoveries has not slowed. On December 7, Alpöge announced he had found a proof of the famous *abc* conjecture. His announcement was accompanied by partially complete Lean files, with the promise of more detail in due course."
+        },
+        {
+          "type": "paragraph",
+          "text": "On December 11 he was beaten to the punch by OpenAI, who published an 82-page paper claiming a full proof of the conjecture, as part of a tranche of results that also includes supposed proofs of Schanuel’s conjecture and the extended Riemann hypothesis."
+        },
+        {
+          "type": "paragraph",
+          "text": "On December 14 OpenAI dropped a further bombshell: a claimed proof of Beal’s conjecture, a famous problem related to Fermat’s last theorem."
+        },
+        {
+          "type": "paragraph",
+          "text": "And just yesterday, while mathematicians were still chewing on the *abc* and Beal results, came  another carcass: an apparent proof of a third Millennium Problem, the Birch and Swinnerton-Dyer conjecture. Notably, like several of OpenAI’s other recent results, it appears to rely on a purported novel AI-developed framework called “arithmetic tensor geometry”."
+        },
+        {
+          "type": "paragraph",
+          "text": "What will 2027 hold? It is difficult to say. Given the recent developments in cryptography and escalating reports of AI-powered hacking of businesses and governments, we may see AI companies move their focus away from pure mathematics."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hopefully this would leave us mathematicians to pick up the pieces and bring our ecosystem of students, colleagues and research back into equilibrium."
+        }
+      ],
+      "block_count": 40,
+      "paragraph_count": 34,
+      "heading_count": 6,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-21/05_the-conversation_2026-12-20_dumping-carcasses-of-raw-meat-onto-our-table-what-happened-to-mathematic.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-21/05_the-conversation_2026-12-20_dumping-carcasses-of-raw-meat-onto-our-table-what-happened-to-mathematic.json"
+    },
     {
       "title": "Seven days on Haiti’s gang-riddled streets",
       "author": "The Economist",
@@ -150,6 +705,222 @@
       "heading_count": 0,
       "markdown_url": "https://cynil.github.io/daily-news/2026-12-21/02_the-new-yorker_2026-12-21_does-doja-cat-want-to-be-popular-or-polarizing.md",
       "json_url": "https://cynil.github.io/daily-news/2026-12-21/02_the-new-yorker_2026-12-21_does-doja-cat-want-to-be-popular-or-polarizing.json"
+    },
+    {
+      "title": "How Andrew Tate’s Empire of Abuse Finally Crumbled",
+      "author": "Heidi Blake",
+      "published": "2026-12-20",
+      "source": "The New Yorker",
+      "url": "https://www.newyorker.com/how-andrew-tates-empire-of-abuse-finally-crumbled",
+      "word_count": 4774,
+      "body_markdown": "Late last month, the British American influencer Andrew Tate shuffled into a federal courtroom in Florida, alongside his younger brother, Tristan. For nearly a decade, while Andrew was establishing himself as the defining figure of the manosphere, the Tates often posted images of themselves on yachts or private jets, posing in designer clothes. Now they wore beige prison-issue jumpsuits, with shackles at their wrists and ankles. Their hair and beards had grown scraggly since July, when they were arrested by U.S. marshals acting on a British request. They were in court to fight an extradition to the United Kingdom, where they face a combined sixty-three counts of rape, human trafficking, violent sexual assault, and child pornography.\n\nFor years, Andrew Tate described himself as a “gangster pimp,” whose money and influence placed him “above the law.” In court, he disavowed his former boasts. During hours of rambling testimony, he and Tristan strenuously denied any wrongdoing and insisted that the wealth that they had flaunted to millions of followers was an illusion; their supercars and superyacht were borrowed, and their promotion of misogyny and sexual violence had all been a performance. “It is a lie. It is a joke. It’s not real,” Tate said. The British prosecutors’ case, he insisted, was a politically motivated effort to silence him.\n\nTate’s lawyers had made repeated public appeals to the Trump Administration for help, but the White House declined. At the latest hearing, on November 30th, Abbie Waxman, an Assistant U.S. Attorney on the case, told the judge that U.K. prosecutors had supplied a “horrendous set of facts,” establishing that the brothers were a danger to the community. In an accompanying filing, the U.S. Department of Justice noted, “Multiple independent complainants describe remarkably similar patterns of sexual and physical violence, recruitment, manipulation, coercion, and exploitation.” The judge, Melissa Damian, assessed that the brothers were “very dangerous defendants” and ordered that they remain in federal detention while their extradition case proceeds.\n\nWhen I met the Tates this spring, in a private cigar lounge near the compound where they lived in Bucharest, they were certain of their impunity. They had moved to Romania in 2015 to build a webcam-pornography empire, and though they had been under investigation there for human trafficking, they assured me there was “zero” chance of the case going to trial. A travel ban related to the case had held them in Romania for a time, but that didn’t last. Tate had urged his followers to vote for Donald Trump in 2024, and soon after Trump took office prosecutors in Bucharest had succumbed to pressure from the U.S. to free the brothers. Since then, the Tates had traversed the globe, while the investigation stalled. “It’s just garbage out of a corrupt country,” Tate told me, puffing on a cigar. “I’ve never done anything wrong in my life.”\n\nThis June, I published an investigation in *The New Yorker* detailing how the Tates built a vast fortune—and became a political force—by systematically exploiting women. The story charted the making of their online-pornography operation, demonstrating how the brothers had coerced women into sex work through a combination of seduction and abuse. In the U.K. and later in Romania, the Tates had recruited scores of women, whom they referred to as “slaves,” and branded many with tattoos marking them as “Tate Property.” More than a dozen survivors described how the brothers had raped, beaten, choked, and whipped them.\n\nThe month after the story ran, the Tates were arrested in Miami. British prosecutors had previously charged them with rape and trafficking, but had agreed to wait for the Romanian case to run its course before seeking an extradition. Now they requested that the U.S. detain the Tates in federal custody, citing private messages I’d obtained in which the brothers and their advisers had noted that they had effectively been “protected by Romania.” The British prosecutors, quoting passages from *The New Yorker*, asserted that the Tates and their lawyers had waged a campaign to silence their accusers. The Department of Justice also repeatedly cited the article as it argued that the brothers were “a danger to the community and a flight risk.” (The Tates’ lawyer, Joseph McBride, denied that he or the brothers had engaged in victim intimidation, or that they had ever planned to evade justice.)\n\nIn September, the British government produced extradition packets laying out detailed evidence to support the charges that the brothers now faced. There were additional allegations of rape and trafficking. Crucially, there were also fifteen new child-pornography charges relating to a teen-ager whose recruitment and abuse I had documented.\n\nThe tone of the British filings was urgent, as prosecutors argued that the new charges made the case against the Tates “considerably more serious” than it had been in 2024. But buried in the paperwork was proof of something that I had heard months earlier, during my reporting. Police in the U.K. had been sitting on crucial evidence of some of Tate’s most serious alleged crimes for more than ten years.\n\nIn 2015, three women went to the British police, accusing Andrew Tate of raping and strangling them. At the time, Tate was enlisting workers for a nascent webcam operation, in a flat in Hertfordshire; two of the accusers were among his earliest recruits. In my reporting, one described to me how Tate had beguiled her with flattery and promises of easy money, then repeatedly raped her and beat her with a belt, while coercing her to work punishing hours on camera.\n\nIn July, 2015, police raided the flat and confiscated Tate’s iPhone, along with a Samsung phone and a laptop. Tate was questioned, but he denied everything and was quickly released. Soon afterward, he left for Romania, where he and Tristan began building their webcam business into an industrial operation. In their absence, the police bungled the investigation. They failed to take proper statements from the victims or to pursue key lines of inquiry, and left Tate’s phone lying around the station without properly examining it. They did, however, scour the victims’ devices for anything that might compromise their credibility. Four years after the women reported Tate to the police, they were told that the case had been dropped. In explaining the decision, prosecutors noted text messages exchanged by two of them in the months after leaving Tate’s flat, in which they talked about feeling “hoe-ish” and discussed “dick sizes.” The women were perplexed. “Sorry, are we never allowed to talk about dicks ever again?” one said.\n\nA longtime Hertfordshire detective told me that the case had foundered because officers had failed to take the women’s allegations seriously, partly because two of them were sex workers. (The force declined to comment.) “It was one of many cases that were completely cocked up because of poor policing,” he said. He also suggested that the force had overlooked evidence on Tate’s phone, which might have implicated him in other crimes.\n\nThis spring, after I reached out to other officers about the phone, the Independent Office for Police Conduct abruptly announced an inquiry into gross misconduct in the case. The next day, the Hertfordshire police declared that they were reopening their own investigation. When Tate’s devices were properly examined, they were found to contain scores of pornographic images and videos. Sixty-six of them fell into the most serious category of child-sexual-abuse material.\n\nThe child pornography all involved the same girl: Tate’s first recruit, a Slovakian teen-ager named Bibiana Hruskova. As I reported in June, Tate had met Hruskova in her home town in 2012, the year that she turned fifteen and he turned twenty-six. He had taken to collecting girlfriends, and Hruskova became one of them. Two years later, Tate summoned her to England, and Hruskova told her parents that she was going to London to study. Instead, Tate put her to work, seventeen hours a day, on a webcam site that allows users to pay models to perform private shows. For a price, Tate himself would have sex with Hruskova on camera. “She will perform anal sex in front of hundreds of viewers, who will keep tipping to push her boundaries,” a review site noted. In the first month, he claimed to have made more than a hundred thousand dollars.\n\nTate’s phones contained messages in which he and his brother acknowledged that Hruskova was underage and celebrated the income that she was generating. He forwarded friends screenshots of his bank account and boasted, “She gives me all the money.” He also shared explicit images of Hruskova and bragged about the control that he exerted over her. “One guy said he would pay her 1000 dollars every day” to perform a painful sex act on camera, Tate said. “So I told her she had to do it.” His messages were accompanied by a video in which Hruskova carried out the instruction. The recipients were delighted. “I’m speechless at how legendary you guys are,” one wrote. (Hruskova, who now works as a gemologist in Dubai, asked me not to specify the act that she was compelled to perform. “I live a completely different life now,” she wrote.)\n\nIn January, 2015, Hruskova texted Tate that her father had grown suspicious about what she was doing in the U.K. “Well then we have a problem legally,” he replied. “Ur not old enough to do this.” He added, “If he wants to bring direct heat on me it’ll be easy and I could get in legal trouble.”\n\nSoon after, Hruskova’s parents saw explicit videos of her circulating online, and wrote to Tate. “It has psychologically devastated our entire family,” her mother wrote. “My husband was an evangelical pastor. . . . Now he has lost his job and his home. It is a disgrace.”\n\nHruskova’s father was more direct. “Do you realize that her doing casts a shadow on all of us, including you?” he wrote, in English. “I am not completely familiar with the UK legislative system, but promotion of images and videos with sexual content with an underage participant is a crime here in Slovakia.” (The e-mails are cited in the extradition file but not reproduced in full; I verified their contents separately.) In response, Tate claimed that Hruskova had been making pornography behind his back. “She tricked me just like she tricked everyone else,” he wrote. “I’m very angry with her. I think it’s easy to become addicted to attention.”\n\nHruskova remained loyal to Tate for years; when he fled to Romania, she went with him, and became what he called his “bottom bitch,” a recruiting sergeant whom he used to lure in other women. Her own recruitment was the subject of lessons on the War Room, an online network in which Tate taught thousands of other men how to coerce women into “female sexual slavery.”\n\nAfter British prosecutors finally reviewed the evidence on Tate’s phone, they charged the brothers with thirty-eight additional sex crimes, including nineteen counts of extreme pornography and indecent images of a child. Earlier this month, they charged Tate with four more counts of sexual activity with a child, dating back to when Hruskova was fifteen. Along with more than a hundred and sixty images and videos of Hruskova’s sexual abuse, investigators found other illegal pornography in Tate’s possession, including videos of gruesome genital mutilation and of people having penetrative sex with a horse and a live eel.\n\nBritish prosecutors have still not filed charges based on the testimony of the three women who first accused Tate in 2015. But their new filings contain strikingly similar accusations of rape and trafficking from seven other British women, who testified on video and supplied corroborating statements, photographs, travel records, and text messages.\n\nOne of the new witnesses told police that Tate approached her about webcam work in January, 2015, and came to her house with food from McDonald’s to discuss the job. As she set the food down, she said, he hooked his arm around her neck from behind and raped her as he strangled her. The woman said that she blacked out, and that when she regained consciousness, “Tate’s tears were splashing on her face, and he was crying, saying, ‘I love you . . . that’s why I am raping you.’ ” Police also obtained screenshots of messages that he sent her later, in which he wrote, “I might rape you again . . . I’ll wait outside ur house . . . With a rope . . . And a boner.”\n\nAnother woman described how the Tates had invited her and her girlfriend to their flat, and had then throttled them with belts to force them to drink spiked Kool-Aid. She recalled that she quickly became incapacitated, that she fell down, and that Tristan threw her into his bedroom and raped her. She spent the rest of the night vomiting blue liquid in the hallway, she said. Later, he raped her again, telling her that he was an “alpha,” and that it was impossible for women not to be attracted to him.\n\nThe other five women in the British case had met the Tates in the U.K. and later travelled to Romania to work for them on webcam. Once they arrived, according to prosecutors, their passports were confiscated, and “the Tate brothers would repeatedly use rape and sexual violence to establish control.” One woman told police that, after Tristan had raped and beaten her, he would make her clean his flat in her underwear, so that he could admire her injuries; when she tried to quit the webcam operation, she said, he threatened her with a machete.\n\nAnother woman described how Andrew held a samurai sword to her throat while making her iron his clothes. She was forced to perform anal penetration on camera, she said. Once, she “had to fuck a bed knob for an hour.” The violence was continual; she was choked, tripped, slapped, and left on the floor unconscious. Tate sometimes demanded that she wear little girls’ clothing while he had sex with her. Another webcam worker told police that she was ordered to engage in anal penetration and act like a three-year-old on camera, and that afterward she was “sobbing.”\n\nFor years, the Tates operated with apparent impunity in Romania, recruiting women with increasingly brazen tactics. They began targeting teen-age girls, reaching out to high schoolers on social media and hosting parties for them at their compound. Andrew shared a video of one such event with his followers. “16 year old hoes are all over the house,” he wrote, adding, “More girls = more money.”\n\nThe Tates shared “receipts” of the girls they cultivated, often including intimate photographs. “I’m actively eugenically selecting aesthetically similar teen-age models. Because I like how they look together. In bed,” Tate tweeted in 2019. He added, “I’ve fucked endless virgins.” Tristan documented scores of conquests, several of whom he said were teen-agers. He wrote about one, “Inexperienced as she was, it caused her a lot of discomfort.”\n\nRomanian prosecutors investigated the Tates’ grooming of teen-agers, but for years the case went nowhere, and the files remained sealed. This fall, after I reported the details of how Tate had targeted a fifteen-year-old girl, whom I called Irina Pavel, prosecutors in Bucharest indicted him for having sex with her when she was underage and then attempting to bribe her to stay silent.\n\nPavel met Tate in December, 2020, when she was a boarding student at a local dance school. Tristan had reached out to a friend of hers, whom I’ll call Eleonora Sturza, on social media, and invited her to a party at a chalet in Transylvania; he offered to send a car for both girls. At the chalet, they chatted with the Tates and their friends, drank wine, and sat in a hot tub. Then, Pavel said, Andrew took her into a bedroom, while Sturza disappeared with Tristan. She remembered that Andrew was so drunk that he spat as he talked.\n\nPavel later told Romanian prosecutors that Andrew raped her, but she had no way to leave the chalet, as the party continued for several days. Finally, the whole group returned to the brothers’ compound in Bucharest, where, Pavel said, Tate continued having sex with her. “We had normal, oral, and anal sexual relations, but I mention that the anal sexual acts were traumatic for me because I was in pain,” she said in a statement. “Even though I asked Andrew to stop, he continued.”\n\nThe girls eventually had to go back to school, but every few weeks the Tates sent a taxi to bring them to the compound. “Andrew promised me that I would be his wife,” Pavel said. “He told me that when I grew up, he would buy me nice things.” Several months into their relationship, though, Tate discovered that she had been exchanging messages with a boy, and he kicked her out onto the street. Afterward, Pavel said, she kept worrying about Sturza, who remained in the compound. She said that the brothers had destroyed her friend’s phone, but she went back and managed to talk to her through the fence. Sturza confided “that Tristan had told her to stay with him because she would be the mother of his children,” Pavel said.\n\nAccording to text messages recovered by Romanian prosecutors, Tristan was subjecting Sturza to the recruitment methods that the brothers had honed. She initially told him that she was eighteen. When he found out that she was two years younger, he told her, “I need to punish you . . . For the next 10 times we have sex, its only in your ass.” He gave her instructions on how to prepare for the experience the way “porn girls and videochat girls do.”\n\nEventually, Sturza’s father discovered where she was and worried that she was being groomed for sex work. He told me that he blamed himself. “She was just a child,” he said. “I left her alone in a herd of wolves.” After he relayed his suspicions to the police, Sturza was taken away from the compound—but no action was taken against the brothers at the time. Tate was unabashed. “Virginity is biologically desired,” he tweeted that month. “It has been coveted by every society on earth since the dawn of human time.”\n\nWhen Romanian prosecutors later reached out to Sturza, she strenuously denied that there had been any attempt to traffic her. She made a similar argument when I spoke to her this spring, after Tristan Tate assured me she would vouch for his innocence. “I’m not a victim,” she said. “I don’t see a problem in those messages. I had to stop lying.”\n\nPavel told investigators that Tristan had agreed to pay Sturza seven thousand euros a month for her silence. She said that Andrew had made her a similar offer. He had invited her to dinner at a restaurant in Bucharest called Arogant, and told her that he hoped she would be “a good girl” and say nothing to the authorities. Later, he offered to pay her five thousand euros, with half up front, and he bought her a dummy phone to give to investigators. Pavel took the phone and the money—but ultimately decided to tell investigators that Tate had raped her. She wrote in a text, “You take her so young, you fool her and make her your slave? Fuck you.” (Tate denies raping or attempting to bribe Pavel.)\n\nRomanian prosecutors have filed papers in U.S. federal court, supplying evidence that the brothers attempted to induce at least a dozen witnesses to give false testimony. The allegations—along with *The New Yorker’s* reporting on the intimidation of witnesses in the U.S. by the Tates, their lawyers, and their online network—supported arguments from the U.K. and the D.O.J. that the brothers would be dangerous if granted bail. Their lawyer, Joseph McBride, denied in a letter to *The New Yorker* that they had attempted to suborn witnesses, insisting that the brothers had “threatened no one.”\n\nI’d had my own experience of the backlash that could result from holding the Tates to account. After my story was published this June, it was attacked online by countless sock-puppet accounts championing the brothers; X investigated, and subsequently suspended three thousand bots. Tristan Tate also sent messages to me and to a fact checker on the piece, saying that I had “awoken a monster” and claiming that two of the women whose exploitation I had documented wanted me dead. “Are we about to go to war?” he wrote. “You’ll regret it beyond anything you’ve ever regretted.”\n\nAt Tate’s first bail hearing in Miami, in August, he pointed out that several women had recorded statements in his defense. “The girls themselves are making videos, crying on camera, saying, ‘Help the boys. We’re not victims,’ ” he said. But Tate has a history of extracting statements from women he is accused of trafficking. When he was first arrested in Romania, at the end of 2022, he called an associate from jail and ordered him to obtain videos from webcam workers—including Hruskova, his first underage recruit—in which they proclaimed his innocence. “Don’t let them get lazy and wake up in the morning and look like shit,” he instructed. “No one cares what ugly girls say.”\n\nOne woman from whom he had solicited such a video, a British model named Natasha Sesay, was called to testify during the bail hearing. Sesay told the court that she and Tate were in a “romantic relationship” and that they had an eight-month-old son. The brothers have frequently boasted that they have fathered “double-digit” children in an effort to spread their genes. “I’m the big gorilla. I take the fertile females and I impregnate them,” Tate said on social media last year. It emerged during the hearings, though, that his baby with Sesay had been conceived through I.V.F.; she disclosed that they were expecting another child via a surrogate. She echoed the Tates’ argument that their online image was all an act. “I see myself as a woman who also respects other women, champions other women,” she said. “And I’m treated very well by Andrew at home,” she went on. “So half of what I see online, I just wave it away.”\n\nSesay denied that she had ever worked for Tate on webcam. But leaked messages show that he had told associates he was grooming her for sex work. After he met her, in Ibiza in 2021, he reported that she had passed a test of subservience that he required of all his “hoes,” and that he was trying to get her on OnlyFans. Later, he brought her to the complex in Bucharest where he housed recruits. There, he tasked a webcam worker with spying on her, writing, “She’s a fucking child. You’re a real woman. This is why it’s important you and I work together and just control them all.” He texted another woman with orders to choose a “little whore” to have sex with, then sent a photo of Sesay. (Tate’s lawyers deny that he groomed Sesay or mistreated her in any way. Sesay declined to comment.)\n\nIn 2022, Sesay appeared to briefly escape Tate’s influence: a woman in the compound texted her mother that Sesay had returned to London and broken ties with him. Tate texted another webcam worker about the situation, reporting that “something weird” was happening and that Sesay was planning to go to the police. “I’m in real trouble,” he wrote.\n\nTate had apparently pressured her to demonstrate loyalty; the woman in the compound told her mother, “He texted her telling her if she loves him, she will cut an A into her wrist.” Accounting documents indicate that he also funnelled about a hundred and seventeen thousand dollars into Sesay’s bank accounts. Eventually, she reunited with him. At the bail hearing, she described Tate as a generous benefactor, who provided everything she needed, including luxury handbags, shoes, and jewelry. For the defense, this turned out to be a tactical mistake. Prosecutors pointed to her testimony as evidence that Tate was lying about having faked his wealth, and argued that his access to large amounts of money made him a flight risk.\n\nTate’s compulsion to posture online has been a gift to the prosecution. Even from inside federal prison, he had intermediaries issue provocative posts for him on social media. After the U.K. filings described images of bestiality on his phone, he tweeted, “I wish I was into eels and horses instead of little lying hoes.”\n\nOn social media and in court, the brothers have complained furiously about the conditions in Miami’s Federal Detention Center, where they share a cell in the Special Housing Unit. “The Miami heat, the human feces, the urine, the flies, and the cockroaches, this is torture,” Tate tweeted at the beginning of December. His lawyer, McBride, who became a star in *MAGA* circles by defending several January 6th rioters, has accused the prison of violating the Tates’ human rights. “They are covered in filth, and on Sunday my co-counsel noticed a strong odor on both men,” he wrote in a recent complaint.\n\nThe brothers have claimed that they’re being denied proper nutrition and held in their cell twenty-three hours a day. Prison authorities responded that the Tates were, in fact, being allowed out of their cell to work as orderlies, doing prison laundry. Commissary receipts showed that they had bought ample supplies of deodorant, shampoo, and body wash. They had also ordered “an inordinate amount of food,” including twenty packs of beef jerky, twenty chocolate bars, and twenty packets of soup, in addition to vitamins and cough drops. (Their lawyer, McBride, disputed these records, writing, “The prison authorities who jailed Nelson Mandela could have produced receipts too.”)\n\nAt one hearing, Alejandra L. Lopez, an Assistant U.S. Attorney on the case, told the judge that “Andrew Tate’s Twitter account posted that on the 20th, he received a piece of bread and three fish sticks. That was it.” But, she noted, records show that everyone at the facility had been given the same meals that day. “Breakfast: applesauce, cereal, breakfast pastry, and milk. Lunch was baked chicken, mashed potatoes, broccoli, and a slice of bread. Dinner was chicken, fried rice, black beans, and carrots.” When the brothers claimed they were growing emaciated in detention, the prison produced records showing that they had actually gained a few pounds.\n\nThe judge dismissed all those complaints, and on November 30th the Tates were again denied bail. McBride had been pleading for the White House to intervene, noting Tate’s role in “ensuring President Trump’s victory.” Now he posted on X, “President Trump has spent years telling us that he was politically persecuted in American courts. He cannot now hand two American citizens to the United Kingdom for the same treatment.”\n\nBut the White House had made its position clear. When journalists asked the then press secretary Karoline Leavitt whether the Administration intended to shield the Tates from extradition, she replied unequivocally: “No.” Trump and his family are facing sharp scrutiny over their links to the brothers. Two Democratic members of Congress have written to Attorney General Todd Blanche and Secretary of State Marco Rubio demanding to know whether the Administration pushed Romania to lift the Tates’ travel ban because of their electoral support for Trump. There have also been calls for an investigation by the House Oversight Committee into Tate’s connections with Trump’s sons, political associates, and Administration officials.\n\nThe final extradition hearings are currently scheduled for January 14th and 15th. If the brothers go to trial in the U.K., they could face life sentences. Yet the three women who first accused Tate in 2015—whose reports triggered the raid on his flat and the discovery of the phones that are now central to the prosecution case—are still waiting for charges to be filed.\n\nThe three were left to watch in horror as Tate rose to global fame. “Seeing him all the time, having him come back into my life unconsensually—that really pushed me to the edge,” one told me. “It’s always there—him, and us needing to go to court and get justice.”\n\nThe women have been pursuing a crowdfunded civil lawsuit against Tate; it was postponed this summer after the criminal investigation into their reports was finally reopened. Their lawyer, Matt Jury, told me that he finds himself considering the “butterfly effect” of the British police’s decision to drop the investigation all those years ago. “What stays with me is that these women went to the police when hardly anyone had heard of Andrew Tate. How might the whole world be different if they had been listened to?” ♦",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Late last month, the British American influencer Andrew Tate shuffled into a federal courtroom in Florida, alongside his younger brother, Tristan. For nearly a decade, while Andrew was establishing himself as the defining figure of the manosphere, the Tates often posted images of themselves on yachts or private jets, posing in designer clothes. Now they wore beige prison-issue jumpsuits, with shackles at their wrists and ankles. Their hair and beards had grown scraggly since July, when they were arrested by U.S. marshals acting on a British request. They were in court to fight an extradition to the United Kingdom, where they face a combined sixty-three counts of rape, human trafficking, violent sexual assault, and child pornography."
+        },
+        {
+          "type": "paragraph",
+          "text": "For years, Andrew Tate described himself as a “gangster pimp,” whose money and influence placed him “above the law.” In court, he disavowed his former boasts. During hours of rambling testimony, he and Tristan strenuously denied any wrongdoing and insisted that the wealth that they had flaunted to millions of followers was an illusion; their supercars and superyacht were borrowed, and their promotion of misogyny and sexual violence had all been a performance. “It is a lie. It is a joke. It’s not real,” Tate said. The British prosecutors’ case, he insisted, was a politically motivated effort to silence him."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tate’s lawyers had made repeated public appeals to the Trump Administration for help, but the White House declined. At the latest hearing, on November 30th, Abbie Waxman, an Assistant U.S. Attorney on the case, told the judge that U.K. prosecutors had supplied a “horrendous set of facts,” establishing that the brothers were a danger to the community. In an accompanying filing, the U.S. Department of Justice noted, “Multiple independent complainants describe remarkably similar patterns of sexual and physical violence, recruitment, manipulation, coercion, and exploitation.” The judge, Melissa Damian, assessed that the brothers were “very dangerous defendants” and ordered that they remain in federal detention while their extradition case proceeds."
+        },
+        {
+          "type": "paragraph",
+          "text": "When I met the Tates this spring, in a private cigar lounge near the compound where they lived in Bucharest, they were certain of their impunity. They had moved to Romania in 2015 to build a webcam-pornography empire, and though they had been under investigation there for human trafficking, they assured me there was “zero” chance of the case going to trial. A travel ban related to the case had held them in Romania for a time, but that didn’t last. Tate had urged his followers to vote for Donald Trump in 2024, and soon after Trump took office prosecutors in Bucharest had succumbed to pressure from the U.S. to free the brothers. Since then, the Tates had traversed the globe, while the investigation stalled. “It’s just garbage out of a corrupt country,” Tate told me, puffing on a cigar. “I’ve never done anything wrong in my life.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "This June, I published an investigation in *The New Yorker* detailing how the Tates built a vast fortune—and became a political force—by systematically exploiting women. The story charted the making of their online-pornography operation, demonstrating how the brothers had coerced women into sex work through a combination of seduction and abuse. In the U.K. and later in Romania, the Tates had recruited scores of women, whom they referred to as “slaves,” and branded many with tattoos marking them as “Tate Property.” More than a dozen survivors described how the brothers had raped, beaten, choked, and whipped them."
+        },
+        {
+          "type": "paragraph",
+          "text": "The month after the story ran, the Tates were arrested in Miami. British prosecutors had previously charged them with rape and trafficking, but had agreed to wait for the Romanian case to run its course before seeking an extradition. Now they requested that the U.S. detain the Tates in federal custody, citing private messages I’d obtained in which the brothers and their advisers had noted that they had effectively been “protected by Romania.” The British prosecutors, quoting passages from *The New Yorker*, asserted that the Tates and their lawyers had waged a campaign to silence their accusers. The Department of Justice also repeatedly cited the article as it argued that the brothers were “a danger to the community and a flight risk.” (The Tates’ lawyer, Joseph McBride, denied that he or the brothers had engaged in victim intimidation, or that they had ever planned to evade justice.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "In September, the British government produced extradition packets laying out detailed evidence to support the charges that the brothers now faced. There were additional allegations of rape and trafficking. Crucially, there were also fifteen new child-pornography charges relating to a teen-ager whose recruitment and abuse I had documented."
+        },
+        {
+          "type": "paragraph",
+          "text": "The tone of the British filings was urgent, as prosecutors argued that the new charges made the case against the Tates “considerably more serious” than it had been in 2024. But buried in the paperwork was proof of something that I had heard months earlier, during my reporting. Police in the U.K. had been sitting on crucial evidence of some of Tate’s most serious alleged crimes for more than ten years."
+        },
+        {
+          "type": "paragraph",
+          "text": "In 2015, three women went to the British police, accusing Andrew Tate of raping and strangling them. At the time, Tate was enlisting workers for a nascent webcam operation, in a flat in Hertfordshire; two of the accusers were among his earliest recruits. In my reporting, one described to me how Tate had beguiled her with flattery and promises of easy money, then repeatedly raped her and beat her with a belt, while coercing her to work punishing hours on camera."
+        },
+        {
+          "type": "paragraph",
+          "text": "In July, 2015, police raided the flat and confiscated Tate’s iPhone, along with a Samsung phone and a laptop. Tate was questioned, but he denied everything and was quickly released. Soon afterward, he left for Romania, where he and Tristan began building their webcam business into an industrial operation. In their absence, the police bungled the investigation. They failed to take proper statements from the victims or to pursue key lines of inquiry, and left Tate’s phone lying around the station without properly examining it. They did, however, scour the victims’ devices for anything that might compromise their credibility. Four years after the women reported Tate to the police, they were told that the case had been dropped. In explaining the decision, prosecutors noted text messages exchanged by two of them in the months after leaving Tate’s flat, in which they talked about feeling “hoe-ish” and discussed “dick sizes.” The women were perplexed. “Sorry, are we never allowed to talk about dicks ever again?” one said."
+        },
+        {
+          "type": "paragraph",
+          "text": "A longtime Hertfordshire detective told me that the case had foundered because officers had failed to take the women’s allegations seriously, partly because two of them were sex workers. (The force declined to comment.) “It was one of many cases that were completely cocked up because of poor policing,” he said. He also suggested that the force had overlooked evidence on Tate’s phone, which might have implicated him in other crimes."
+        },
+        {
+          "type": "paragraph",
+          "text": "This spring, after I reached out to other officers about the phone, the Independent Office for Police Conduct abruptly announced an inquiry into gross misconduct in the case. The next day, the Hertfordshire police declared that they were reopening their own investigation. When Tate’s devices were properly examined, they were found to contain scores of pornographic images and videos. Sixty-six of them fell into the most serious category of child-sexual-abuse material."
+        },
+        {
+          "type": "paragraph",
+          "text": "The child pornography all involved the same girl: Tate’s first recruit, a Slovakian teen-ager named Bibiana Hruskova. As I reported in June, Tate had met Hruskova in her home town in 2012, the year that she turned fifteen and he turned twenty-six. He had taken to collecting girlfriends, and Hruskova became one of them. Two years later, Tate summoned her to England, and Hruskova told her parents that she was going to London to study. Instead, Tate put her to work, seventeen hours a day, on a webcam site that allows users to pay models to perform private shows. For a price, Tate himself would have sex with Hruskova on camera. “She will perform anal sex in front of hundreds of viewers, who will keep tipping to push her boundaries,” a review site noted. In the first month, he claimed to have made more than a hundred thousand dollars."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tate’s phones contained messages in which he and his brother acknowledged that Hruskova was underage and celebrated the income that she was generating. He forwarded friends screenshots of his bank account and boasted, “She gives me all the money.” He also shared explicit images of Hruskova and bragged about the control that he exerted over her. “One guy said he would pay her 1000 dollars every day” to perform a painful sex act on camera, Tate said. “So I told her she had to do it.” His messages were accompanied by a video in which Hruskova carried out the instruction. The recipients were delighted. “I’m speechless at how legendary you guys are,” one wrote. (Hruskova, who now works as a gemologist in Dubai, asked me not to specify the act that she was compelled to perform. “I live a completely different life now,” she wrote.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "In January, 2015, Hruskova texted Tate that her father had grown suspicious about what she was doing in the U.K. “Well then we have a problem legally,” he replied. “Ur not old enough to do this.” He added, “If he wants to bring direct heat on me it’ll be easy and I could get in legal trouble.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Soon after, Hruskova’s parents saw explicit videos of her circulating online, and wrote to Tate. “It has psychologically devastated our entire family,” her mother wrote. “My husband was an evangelical pastor. . . . Now he has lost his job and his home. It is a disgrace.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hruskova’s father was more direct. “Do you realize that her doing casts a shadow on all of us, including you?” he wrote, in English. “I am not completely familiar with the UK legislative system, but promotion of images and videos with sexual content with an underage participant is a crime here in Slovakia.” (The e-mails are cited in the extradition file but not reproduced in full; I verified their contents separately.) In response, Tate claimed that Hruskova had been making pornography behind his back. “She tricked me just like she tricked everyone else,” he wrote. “I’m very angry with her. I think it’s easy to become addicted to attention.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hruskova remained loyal to Tate for years; when he fled to Romania, she went with him, and became what he called his “bottom bitch,” a recruiting sergeant whom he used to lure in other women. Her own recruitment was the subject of lessons on the War Room, an online network in which Tate taught thousands of other men how to coerce women into “female sexual slavery.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "After British prosecutors finally reviewed the evidence on Tate’s phone, they charged the brothers with thirty-eight additional sex crimes, including nineteen counts of extreme pornography and indecent images of a child. Earlier this month, they charged Tate with four more counts of sexual activity with a child, dating back to when Hruskova was fifteen. Along with more than a hundred and sixty images and videos of Hruskova’s sexual abuse, investigators found other illegal pornography in Tate’s possession, including videos of gruesome genital mutilation and of people having penetrative sex with a horse and a live eel."
+        },
+        {
+          "type": "paragraph",
+          "text": "British prosecutors have still not filed charges based on the testimony of the three women who first accused Tate in 2015. But their new filings contain strikingly similar accusations of rape and trafficking from seven other British women, who testified on video and supplied corroborating statements, photographs, travel records, and text messages."
+        },
+        {
+          "type": "paragraph",
+          "text": "One of the new witnesses told police that Tate approached her about webcam work in January, 2015, and came to her house with food from McDonald’s to discuss the job. As she set the food down, she said, he hooked his arm around her neck from behind and raped her as he strangled her. The woman said that she blacked out, and that when she regained consciousness, “Tate’s tears were splashing on her face, and he was crying, saying, ‘I love you . . . that’s why I am raping you.’ ” Police also obtained screenshots of messages that he sent her later, in which he wrote, “I might rape you again . . . I’ll wait outside ur house . . . With a rope . . . And a boner.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Another woman described how the Tates had invited her and her girlfriend to their flat, and had then throttled them with belts to force them to drink spiked Kool-Aid. She recalled that she quickly became incapacitated, that she fell down, and that Tristan threw her into his bedroom and raped her. She spent the rest of the night vomiting blue liquid in the hallway, she said. Later, he raped her again, telling her that he was an “alpha,” and that it was impossible for women not to be attracted to him."
+        },
+        {
+          "type": "paragraph",
+          "text": "The other five women in the British case had met the Tates in the U.K. and later travelled to Romania to work for them on webcam. Once they arrived, according to prosecutors, their passports were confiscated, and “the Tate brothers would repeatedly use rape and sexual violence to establish control.” One woman told police that, after Tristan had raped and beaten her, he would make her clean his flat in her underwear, so that he could admire her injuries; when she tried to quit the webcam operation, she said, he threatened her with a machete."
+        },
+        {
+          "type": "paragraph",
+          "text": "Another woman described how Andrew held a samurai sword to her throat while making her iron his clothes. She was forced to perform anal penetration on camera, she said. Once, she “had to fuck a bed knob for an hour.” The violence was continual; she was choked, tripped, slapped, and left on the floor unconscious. Tate sometimes demanded that she wear little girls’ clothing while he had sex with her. Another webcam worker told police that she was ordered to engage in anal penetration and act like a three-year-old on camera, and that afterward she was “sobbing.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "For years, the Tates operated with apparent impunity in Romania, recruiting women with increasingly brazen tactics. They began targeting teen-age girls, reaching out to high schoolers on social media and hosting parties for them at their compound. Andrew shared a video of one such event with his followers. “16 year old hoes are all over the house,” he wrote, adding, “More girls = more money.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Tates shared “receipts” of the girls they cultivated, often including intimate photographs. “I’m actively eugenically selecting aesthetically similar teen-age models. Because I like how they look together. In bed,” Tate tweeted in 2019. He added, “I’ve fucked endless virgins.” Tristan documented scores of conquests, several of whom he said were teen-agers. He wrote about one, “Inexperienced as she was, it caused her a lot of discomfort.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Romanian prosecutors investigated the Tates’ grooming of teen-agers, but for years the case went nowhere, and the files remained sealed. This fall, after I reported the details of how Tate had targeted a fifteen-year-old girl, whom I called Irina Pavel, prosecutors in Bucharest indicted him for having sex with her when she was underage and then attempting to bribe her to stay silent."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pavel met Tate in December, 2020, when she was a boarding student at a local dance school. Tristan had reached out to a friend of hers, whom I’ll call Eleonora Sturza, on social media, and invited her to a party at a chalet in Transylvania; he offered to send a car for both girls. At the chalet, they chatted with the Tates and their friends, drank wine, and sat in a hot tub. Then, Pavel said, Andrew took her into a bedroom, while Sturza disappeared with Tristan. She remembered that Andrew was so drunk that he spat as he talked."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pavel later told Romanian prosecutors that Andrew raped her, but she had no way to leave the chalet, as the party continued for several days. Finally, the whole group returned to the brothers’ compound in Bucharest, where, Pavel said, Tate continued having sex with her. “We had normal, oral, and anal sexual relations, but I mention that the anal sexual acts were traumatic for me because I was in pain,” she said in a statement. “Even though I asked Andrew to stop, he continued.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "The girls eventually had to go back to school, but every few weeks the Tates sent a taxi to bring them to the compound. “Andrew promised me that I would be his wife,” Pavel said. “He told me that when I grew up, he would buy me nice things.” Several months into their relationship, though, Tate discovered that she had been exchanging messages with a boy, and he kicked her out onto the street. Afterward, Pavel said, she kept worrying about Sturza, who remained in the compound. She said that the brothers had destroyed her friend’s phone, but she went back and managed to talk to her through the fence. Sturza confided “that Tristan had told her to stay with him because she would be the mother of his children,” Pavel said."
+        },
+        {
+          "type": "paragraph",
+          "text": "According to text messages recovered by Romanian prosecutors, Tristan was subjecting Sturza to the recruitment methods that the brothers had honed. She initially told him that she was eighteen. When he found out that she was two years younger, he told her, “I need to punish you . . . For the next 10 times we have sex, its only in your ass.” He gave her instructions on how to prepare for the experience the way “porn girls and videochat girls do.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Eventually, Sturza’s father discovered where she was and worried that she was being groomed for sex work. He told me that he blamed himself. “She was just a child,” he said. “I left her alone in a herd of wolves.” After he relayed his suspicions to the police, Sturza was taken away from the compound—but no action was taken against the brothers at the time. Tate was unabashed. “Virginity is biologically desired,” he tweeted that month. “It has been coveted by every society on earth since the dawn of human time.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "When Romanian prosecutors later reached out to Sturza, she strenuously denied that there had been any attempt to traffic her. She made a similar argument when I spoke to her this spring, after Tristan Tate assured me she would vouch for his innocence. “I’m not a victim,” she said. “I don’t see a problem in those messages. I had to stop lying.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pavel told investigators that Tristan had agreed to pay Sturza seven thousand euros a month for her silence. She said that Andrew had made her a similar offer. He had invited her to dinner at a restaurant in Bucharest called Arogant, and told her that he hoped she would be “a good girl” and say nothing to the authorities. Later, he offered to pay her five thousand euros, with half up front, and he bought her a dummy phone to give to investigators. Pavel took the phone and the money—but ultimately decided to tell investigators that Tate had raped her. She wrote in a text, “You take her so young, you fool her and make her your slave? Fuck you.” (Tate denies raping or attempting to bribe Pavel.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Romanian prosecutors have filed papers in U.S. federal court, supplying evidence that the brothers attempted to induce at least a dozen witnesses to give false testimony. The allegations—along with *The New Yorker’s* reporting on the intimidation of witnesses in the U.S. by the Tates, their lawyers, and their online network—supported arguments from the U.K. and the D.O.J. that the brothers would be dangerous if granted bail. Their lawyer, Joseph McBride, denied in a letter to *The New Yorker* that they had attempted to suborn witnesses, insisting that the brothers had “threatened no one.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "I’d had my own experience of the backlash that could result from holding the Tates to account. After my story was published this June, it was attacked online by countless sock-puppet accounts championing the brothers; X investigated, and subsequently suspended three thousand bots. Tristan Tate also sent messages to me and to a fact checker on the piece, saying that I had “awoken a monster” and claiming that two of the women whose exploitation I had documented wanted me dead. “Are we about to go to war?” he wrote. “You’ll regret it beyond anything you’ve ever regretted.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "At Tate’s first bail hearing in Miami, in August, he pointed out that several women had recorded statements in his defense. “The girls themselves are making videos, crying on camera, saying, ‘Help the boys. We’re not victims,’ ” he said. But Tate has a history of extracting statements from women he is accused of trafficking. When he was first arrested in Romania, at the end of 2022, he called an associate from jail and ordered him to obtain videos from webcam workers—including Hruskova, his first underage recruit—in which they proclaimed his innocence. “Don’t let them get lazy and wake up in the morning and look like shit,” he instructed. “No one cares what ugly girls say.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "One woman from whom he had solicited such a video, a British model named Natasha Sesay, was called to testify during the bail hearing. Sesay told the court that she and Tate were in a “romantic relationship” and that they had an eight-month-old son. The brothers have frequently boasted that they have fathered “double-digit” children in an effort to spread their genes. “I’m the big gorilla. I take the fertile females and I impregnate them,” Tate said on social media last year. It emerged during the hearings, though, that his baby with Sesay had been conceived through I.V.F.; she disclosed that they were expecting another child via a surrogate. She echoed the Tates’ argument that their online image was all an act. “I see myself as a woman who also respects other women, champions other women,” she said. “And I’m treated very well by Andrew at home,” she went on. “So half of what I see online, I just wave it away.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sesay denied that she had ever worked for Tate on webcam. But leaked messages show that he had told associates he was grooming her for sex work. After he met her, in Ibiza in 2021, he reported that she had passed a test of subservience that he required of all his “hoes,” and that he was trying to get her on OnlyFans. Later, he brought her to the complex in Bucharest where he housed recruits. There, he tasked a webcam worker with spying on her, writing, “She’s a fucking child. You’re a real woman. This is why it’s important you and I work together and just control them all.” He texted another woman with orders to choose a “little whore” to have sex with, then sent a photo of Sesay. (Tate’s lawyers deny that he groomed Sesay or mistreated her in any way. Sesay declined to comment.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "In 2022, Sesay appeared to briefly escape Tate’s influence: a woman in the compound texted her mother that Sesay had returned to London and broken ties with him. Tate texted another webcam worker about the situation, reporting that “something weird” was happening and that Sesay was planning to go to the police. “I’m in real trouble,” he wrote."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tate had apparently pressured her to demonstrate loyalty; the woman in the compound told her mother, “He texted her telling her if she loves him, she will cut an A into her wrist.” Accounting documents indicate that he also funnelled about a hundred and seventeen thousand dollars into Sesay’s bank accounts. Eventually, she reunited with him. At the bail hearing, she described Tate as a generous benefactor, who provided everything she needed, including luxury handbags, shoes, and jewelry. For the defense, this turned out to be a tactical mistake. Prosecutors pointed to her testimony as evidence that Tate was lying about having faked his wealth, and argued that his access to large amounts of money made him a flight risk."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tate’s compulsion to posture online has been a gift to the prosecution. Even from inside federal prison, he had intermediaries issue provocative posts for him on social media. After the U.K. filings described images of bestiality on his phone, he tweeted, “I wish I was into eels and horses instead of little lying hoes.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "On social media and in court, the brothers have complained furiously about the conditions in Miami’s Federal Detention Center, where they share a cell in the Special Housing Unit. “The Miami heat, the human feces, the urine, the flies, and the cockroaches, this is torture,” Tate tweeted at the beginning of December. His lawyer, McBride, who became a star in *MAGA* circles by defending several January 6th rioters, has accused the prison of violating the Tates’ human rights. “They are covered in filth, and on Sunday my co-counsel noticed a strong odor on both men,” he wrote in a recent complaint."
+        },
+        {
+          "type": "paragraph",
+          "text": "The brothers have claimed that they’re being denied proper nutrition and held in their cell twenty-three hours a day. Prison authorities responded that the Tates were, in fact, being allowed out of their cell to work as orderlies, doing prison laundry. Commissary receipts showed that they had bought ample supplies of deodorant, shampoo, and body wash. They had also ordered “an inordinate amount of food,” including twenty packs of beef jerky, twenty chocolate bars, and twenty packets of soup, in addition to vitamins and cough drops. (Their lawyer, McBride, disputed these records, writing, “The prison authorities who jailed Nelson Mandela could have produced receipts too.”)"
+        },
+        {
+          "type": "paragraph",
+          "text": "At one hearing, Alejandra L. Lopez, an Assistant U.S. Attorney on the case, told the judge that “Andrew Tate’s Twitter account posted that on the 20th, he received a piece of bread and three fish sticks. That was it.” But, she noted, records show that everyone at the facility had been given the same meals that day. “Breakfast: applesauce, cereal, breakfast pastry, and milk. Lunch was baked chicken, mashed potatoes, broccoli, and a slice of bread. Dinner was chicken, fried rice, black beans, and carrots.” When the brothers claimed they were growing emaciated in detention, the prison produced records showing that they had actually gained a few pounds."
+        },
+        {
+          "type": "paragraph",
+          "text": "The judge dismissed all those complaints, and on November 30th the Tates were again denied bail. McBride had been pleading for the White House to intervene, noting Tate’s role in “ensuring President Trump’s victory.” Now he posted on X, “President Trump has spent years telling us that he was politically persecuted in American courts. He cannot now hand two American citizens to the United Kingdom for the same treatment.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "But the White House had made its position clear. When journalists asked the then press secretary Karoline Leavitt whether the Administration intended to shield the Tates from extradition, she replied unequivocally: “No.” Trump and his family are facing sharp scrutiny over their links to the brothers. Two Democratic members of Congress have written to Attorney General Todd Blanche and Secretary of State Marco Rubio demanding to know whether the Administration pushed Romania to lift the Tates’ travel ban because of their electoral support for Trump. There have also been calls for an investigation by the House Oversight Committee into Tate’s connections with Trump’s sons, political associates, and Administration officials."
+        },
+        {
+          "type": "paragraph",
+          "text": "The final extradition hearings are currently scheduled for January 14th and 15th. If the brothers go to trial in the U.K., they could face life sentences. Yet the three women who first accused Tate in 2015—whose reports triggered the raid on his flat and the discovery of the phones that are now central to the prosecution case—are still waiting for charges to be filed."
+        },
+        {
+          "type": "paragraph",
+          "text": "The three were left to watch in horror as Tate rose to global fame. “Seeing him all the time, having him come back into my life unconsensually—that really pushed me to the edge,” one told me. “It’s always there—him, and us needing to go to court and get justice.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "The women have been pursuing a crowdfunded civil lawsuit against Tate; it was postponed this summer after the criminal investigation into their reports was finally reopened. Their lawyer, Matt Jury, told me that he finds himself considering the “butterfly effect” of the British police’s decision to drop the investigation all those years ago. “What stays with me is that these women went to the police when hardly anyone had heard of Andrew Tate. How might the whole world be different if they had been listened to?” ♦"
+        }
+      ],
+      "block_count": 50,
+      "paragraph_count": 50,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-21/01_the-new-yorker_2026-12-20_how-andrew-tate-s-empire-of-abuse-finally-crumbled.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-21/01_the-new-yorker_2026-12-20_how-andrew-tate-s-empire-of-abuse-finally-crumbled.json"
     },
     {
       "title": "Why Germany Is Building an Ark for U.S. Climate Data",
