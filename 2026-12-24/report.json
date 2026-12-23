@@ -1,0 +1,310 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T04:02:56+08:00",
+  "requested": 3,
+  "selected": 3,
+  "sources": [
+    "The Atlantic",
+    "The Economist",
+    "The New Yorker"
+  ],
+  "criteria": {
+    "requested_count": 3,
+    "full_text_only": true,
+    "exclude_paywalled_without_full_text": true,
+    "exclude_podcast_video_gallery_letters": true,
+    "exclude_sponsored_or_advertorial": true,
+    "exclude_interview": true,
+    "reading_length": "英语母语者5-15分钟；按200-250词/分钟折算约1000-3750词，本次采用1250-3000词区间",
+    "word_count_floor": 1250,
+    "word_count_ceiling": 3000,
+    "cross_day_dedup": true,
+    "dedup_scope": "GitHub daily-news gh-pages 历史 + 本地历史；合计 231 个标题、231 个URL"
+  },
+  "candidate_pool": {
+    "total": 287,
+    "available_before": 246,
+    "selected": 3,
+    "rejected": 226,
+    "rejected_by_reason": {
+      "篇幅不符": 175,
+      "跨天重复": 24,
+      "非全文/付费墙": 7,
+      "软广/导购": 8,
+      "体裁:poem": 1,
+      "体裁:interview": 11
+    },
+    "issues": {
+      "01_economist/te_2026.12.12": {
+        "source": "The Economist",
+        "added": 71,
+        "extracted": 72
+      },
+      "02_new_yorker/2026.12.14": {
+        "source": "The New Yorker",
+        "added": 18,
+        "extracted": 19
+      },
+      "04_atlantic/2026.09.02": {
+        "source": "The Atlantic",
+        "added": 13,
+        "extracted": 14
+      },
+      "05_wired/2026.12.02": {
+        "source": "Wired",
+        "added": 55,
+        "extracted": 55
+      },
+      "01_economist/te_2026.12.19": {
+        "source": "The Economist",
+        "added": 66,
+        "extracted": 69
+      },
+      "02_new_yorker/2026.12.21": {
+        "source": "The New Yorker",
+        "added": 17,
+        "extracted": 18
+      },
+      "04_atlantic/2027.01": {
+        "source": "The Atlantic",
+        "added": 15,
+        "extracted": 15
+      },
+      "02_new_yorker/2026.12.28": {
+        "source": "The New Yorker",
+        "added": 12,
+        "extracted": 13
+      }
+    },
+    "fallback_used": false,
+    "allow_interview": false,
+    "preferred": {
+      "date": "2026-12-24",
+      "ids": [
+        "atl-2027-01-why-i-changed-my-mind-about-the-death-penalty",
+        "ec-te-2026-12-19-the-little-amish-town-where-pop-stars-get-their-acts-together",
+        "ny-2026-12-28-marina-abramovi-s-balkan-extravaganza"
+      ]
+    }
+  },
+  "source_priority": {
+    "primary": "awesome-english-ebooks 最新期 EPUB",
+    "issues_checked": [
+      "01_economist/te_2026.12.12",
+      "01_economist/te_2026.12.19",
+      "02_new_yorker/2026.12.14",
+      "02_new_yorker/2026.12.21",
+      "02_new_yorker/2026.12.28",
+      "04_atlantic/2026.09.02",
+      "04_atlantic/2027.01",
+      "05_wired/2026.12.02"
+    ],
+    "fallback": "",
+    "reason_for_fallback": ""
+  },
+  "selected_articles": [
+    {
+      "source": "The Atlantic",
+      "title": "Why I Changed My Mind About the Death Penalty",
+      "published": "2027-01-01",
+      "word_count": 2588,
+      "minutes_at_200_250wpm": "10.4-12.9",
+      "url": "https://www.theatlantic.com/magazine/2027/01/pro-life-death-penalty/689406/",
+      "file": "01_the-atlantic_2027-01-01_why-i-changed-my-mind-about-the-death-penalty"
+    },
+    {
+      "source": "The Economist",
+      "title": "The little Amish town where pop stars get their acts together",
+      "published": "2026-12-17",
+      "word_count": 2000,
+      "minutes_at_200_250wpm": "8.0-10.0",
+      "url": "https://www.economist.com/christmas-specials/2026/12/17/the-little-amish-town-where-pop-stars-get-their-acts-together",
+      "file": "02_the-economist_2026-12-17_the-little-amish-town-where-pop-stars-get-their-acts-together"
+    },
+    {
+      "source": "The New Yorker",
+      "title": "Marina Abramović’s Balkan Extravaganza",
+      "published": "2026-12-28",
+      "word_count": 1381,
+      "minutes_at_200_250wpm": "5.5-6.9",
+      "url": "https://www.newyorker.com/magazine/2026/12/28/marina-abramovi-s-balkan-extravaganza",
+      "file": "03_the-new-yorker_2026-12-28_marina-abramovi-s-balkan-extravaganza"
+    }
+  ],
+  "rejected_examples": [
+    {
+      "source": "The Atlantic",
+      "title": "A New Age of Sail",
+      "word_count": 4170,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "Bring Back the Blue-Book Exam",
+      "word_count": 1723,
+      "reason": "跨天重复"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "Everyone Needs a Wife",
+      "word_count": 10480,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "Hard-Luck Men in Hardscrabble Towns",
+      "word_count": 2113,
+      "reason": "跨天重复"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "J. D. Vance’s New Book Wasn’t Meant to Be Read",
+      "word_count": 1756,
+      "reason": "跨天重复"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "Look Closer: A Visual Love Letter",
+      "word_count": 321,
+      "reason": "非全文/付费墙"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "Look Closer: David Hockney’s Rules of Beauty",
+      "word_count": 313,
+      "reason": "非全文/付费墙"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "Marlon James Returns to Realism, and to Jamaica",
+      "word_count": 2366,
+      "reason": "跨天重复"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "Paul Thomas Anderson Announces the Arrival of a New Rock Star",
+      "word_count": 1214,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "Pete Hegseth, You Call That a Pull-Up?",
+      "word_count": 1404,
+      "reason": "跨天重复"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "The Bookstore",
+      "word_count": 156,
+      "reason": "非全文/付费墙"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "The Cities That Said Yes to Drugs",
+      "word_count": 5295,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "The Drill-Rap Murders",
+      "word_count": 11965,
+      "reason": "软广/导购"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "The Great Romance Slump",
+      "word_count": 6672,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "The Last Leopards of Palermo",
+      "word_count": 5734,
+      "reason": "软广/导购"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "The Return of the Monarch",
+      "word_count": 5233,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "The Smallest Coup in the World",
+      "word_count": 5510,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "The Texans Who See Sharia Law Around Every Corner",
+      "word_count": 5400,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "What Happened to al-Qaeda?",
+      "word_count": 6849,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "Why Widow’s Bay Is the Show of the Summer",
+      "word_count": 1091,
+      "reason": "篇幅不符"
+    }
+  ],
+  "notes": [
+    "抓取时点为 2026-12-24T04:02:56+08:00（UTC+8）。",
+    "2026-12-24 检查 awesome-english-ebooks 与 Monkfishare：四刊最新期均已入库，无新期；本轮 3 篇全部来自既有候选池（EPUB 全文），未使用网页降级来源。",
+    "本轮目标 3 篇，按候选池质量评分选稿。",
+    "候选池由 scripts/01a_ingest_issues.py 按整期 EPUB 全量清洗生成；不足部分由 scripts/01b_ingest_fallback.py 从公开网页补充。",
+    "未改写、未编造、未截断；仅清理转换空格、图注、相关阅读、页脚推广与文末信函征集。",
+    "已剔除播客、视频、图集、读者来信、产品导购、问答访谈等非目标体裁。",
+    "共 3 篇正文，分别为 2588、2000、1381 词，按200-250词/分钟计约 10.4-12.9、8.0-10.0、5.5-6.9 分钟。"
+  ],
+  "articles": [
+    {
+      "title": "Why I Changed My Mind About the Death Penalty",
+      "source": "The Atlantic",
+      "published": "2027-01-01",
+      "word_count": 2588,
+      "blocks": 24,
+      "url": "https://www.theatlantic.com/magazine/2027/01/pro-life-death-penalty/689406/"
+    },
+    {
+      "title": "The little Amish town where pop stars get their acts together",
+      "source": "The Economist",
+      "published": "2026-12-17",
+      "word_count": 2000,
+      "blocks": 28,
+      "url": "https://www.economist.com/christmas-specials/2026/12/17/the-little-amish-town-where-pop-stars-get-their-acts-together"
+    },
+    {
+      "title": "Marina Abramović’s Balkan Extravaganza",
+      "source": "The New Yorker",
+      "published": "2026-12-28",
+      "word_count": 1381,
+      "blocks": 11,
+      "url": "https://www.newyorker.com/magazine/2026/12/28/marina-abramovi-s-balkan-extravaganza"
+    }
+  ],
+  "source_check": {
+    "checked_at": "2026-12-24T04:02:00+08:00",
+    "awesome_english_ebooks_latest": {
+      "01_economist": "te_2026.12.19",
+      "02_new_yorker": "2026.12.21",
+      "04_atlantic": "2026.09.02",
+      "05_wired": "2026.12.02"
+    },
+    "monkfishare_latest": {
+      "The_Economist": "2026-12-19",
+      "New_Yorker": "2026-12-28",
+      "The_Atlantic": "2027-01",
+      "Scientific_American": "2026-12",
+      "TIME_magazine": "2026-12-28"
+    },
+    "new_issues_found": [],
+    "decision": "awesome-english-ebooks 四刊最新期均已入库，未发现更新期；Monkfishare 对应四刊亦无更新期。候选池中满足 1250-3000 词、非软广/非访谈/非付费墙且跨天未用的文章共 20 篇，足够选出目标 3 篇，无需降级到其他 GitHub 仓库或公开互联网。",
+    "selected_by": "按 preferred.json 当日偏好从候选池选取 3 篇，均为 awesome-english-ebooks / Monkfishare 已入库 EPUB 全文，来源分别为 The Atlantic、The Economist、The New Yorker。"
+  }
+}

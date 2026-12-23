@@ -1,0 +1,59 @@
+# The little Amish town where pop stars get their acts together
+
+*The Economist · 2026-12-17*
+
+The streets of Lititz, Pennsylvania (pop. 9,700) are filled with charming storefronts selling pretzels and handmade furniture. On Sundays choral music pipes out of local churches. The park features a bubbling creek and a 1930s-style band shell.
+
+Yet occasionally something strange punctures its down-home idyll. Locals whisper about Taylor Swift passing through. Steven Tyler of Aerosmith pops up in the hardware shop. Jon Bon Jovi and his bandmates slurp spaghetti at the Italian spot.
+
+Drive a few minutes north of town and, if you avoid getting stuck behind an Amish horse-and-buggy, you will see why. Suddenly out of the cornfields rises a black, windowless cube, 100ft (30 metres) high. It is the centre of Rock Lititz, a campus of firms that make the biggest concert tours on Earth possible. Over the past few decades, Lititz has become an unlikely hub for the $40bn-a-year global live-music industry. Before going to Madison Square Garden or Wembley, stars stop in Amish country to fine-tune their shows.
+
+Despite hosting divas, rock gods and bevies of backing singers, the town has largely remained a secret to those outside the music industry. “Hopefully you’ve never heard of us,” says Adam Davis of Tait, a staging firm with its HQ in Lititz. “But in fact, when you look back at your life at all those magical moments, you’ll find we were the elves helping it happen.”
+
+As touring has become the main source of income for pop stars, such work is increasingly high-stakes. Between November 2025 and August 2026, the 100 biggest touring artists grossed more than $6.1bn in concert revenues, up by 5% from the previous year, according to Pollstar, a data firm. Fans clamour to see their idols, sometimes several times on the same tour, despite rising ticket prices. To make their extravagance seem worthwhile, shows must become more dazzling each year. That is where the “elves” of Lititz come in.
+
+It all started in the mid-1950s, when Lititz teenagers Roy and Gene Clair received a sound system as a Christmas gift from their father. They soon began to test it at school dances and local parades.
+
+At the time, concert tours were mainly regional affairs. Even the biggest bands would use whatever stages and sound systems were already in place at each venue. The Clair brothers saw an opportunity.
+
+One day in 1966 they heard the Four Seasons were coming to perform at a nearby college. Through connections, they ended up providing sound for the concert. The seamless audio impressed Frankie Valli, the lead singer, who asked the Clairs if they might bring their kit to the group’s next few shows. Thus began Clair Bros., Lititz’s first concert business.
+
+A natural step would have been to move to New York or Los Angeles. But the Clairs chose to stay in Amish country. As their business grew, they lured a friend, an Australian lighting whiz named Michael Tait, to town. He had recently begun selling portable lighting displays called “Tait Towers”.
+
+At first, the two firms shared a small office space in a former paper-box factory. Mr Tait lived on the Clairs’ couch. “Lititz was a one-horse town,” says Willie Williams, a stage designer who visited often during the early years. “In fact, I don’t think they had a horse.”
+
+Success for these small-town concert conjurers seemed unlikely. Yet Messrs Clair and Mr Tait benefited from several trends in the touring business. Beginning in the 1960s, America’s interstate highway system made it possible for artists to take more equipment on tour. Lititz’s location near the eastern seaboard—part of the world’s most lucrative concert market—proved convenient as roads expanded. When tours began to go overseas, it was also easy to transport kit from Pennsylvania to ports in Baltimore and New York. A company diary from August 1977 shows Clair’s sound systems travelling to concerts for Yes in Rhode Island and Fleetwood Mac in Las Vegas, among others.
+
+As tours expanded, more razzle-dazzle was needed to attract fans. Acts had to innovate. In the 1970s David Bowie dressed up as an alien with a red mullet and a succession of outrageous costumes. In the 1980s KISS and Pink Floyd wowed crowds with explosive pyrotechnics. In the 1990s, U2 pioneered the use of huge LED video screens (and a massive lemon). All of this kept Lititz’s workers busy building speakers, lights and whizzy moving bits.
+
+Mr Davis, who joined Tait in 1997, says at first he worried all the firm’s clients would retire, meaning it would constantly have to chase new artists. He feared “we were gonna go bankrupt” if acts like Elton John and the Rolling Stones stopped releasing new albums.
+
+What he did not realise was that baby-boomers would keep buying tickets for the stars of their youth, even if they hadn’t released a hit in years. In fact, they preferred the old songs, which brought back memories of when they were cool and sexy and could dance without hurting their knees.
+
+Despite Mr Davis’s fears, new business flowed in, too. Marty Hom, a tour manager for the likes of Beyoncé, Fleetwood Mac and Olivia Rodrigo, says stars will pay a premium for Tait gear. At least 85% of top tours in the past 20 years worked with firms in Lititz.
+
+As shows and tours grew bigger, new problems kept cropping up. Automated lighting robots needed to be programmed and tested before opening night. Road crews needed to practise setting up and breaking down increasingly complicated equipment. To perfect loading in and out dozens of trucks’ worth of gear, tours began to rent out sports venues to practise. But because those venues insisted on hosting sports matches, the musicians could rarely reserve more than a few days in a row.
+
+Hearing such complaints gave Mr Davis an idea. In the early 2010s he sent the Clairs and others an email with the subject line “Rock Lititz”. He proposed using farmland on the edge of Lititz to start a kind of Disney World for concert touring. The campus would be a purpose-built park where crews could come and practise in seclusion before their first show. By 2014 a construction crew had broken ground on the first big black pod, Studio 1. The process was not seamless. Tait and Clair had bought a nearly 100-acre plot, but they were still surrounded by Amish farmers. At least one refused to sell, leaving a corner of the campus occupied by a barn and grain silo.
+
+Through old connections, Rock Lititz cajoled Usher, an r&b star, to inaugurate the studio. His crew moved in to rehearse in the autumn of 2014. During the first week of rehearsals, the sound system’s pulsing bass began to shake nearby farmhouses. Neighbours demanded that Rock Lititz shut down. Its managers spent the next three weeks frantically searching for a solution. Eventually sound engineers figured putting “shotcrete” (a type of sprayable mortar) on the studio walls might work. To their relief, it did.
+
+Today, Rock Lititz is occupied nearly all year. One star might load out at 11pm; by the next morning at 6am, a new act has arrived. One reason for the campus’s success is its proximity to Clair, Tait and other vendors. “If you need a widget, you can literally go next door,” says Mr Williams.
+
+Facilities in Los Angeles or New York are filled with the distractions of celebrity life; in Lititz there is not much to do but rehearse. The campus has a large, rock-themed hotel, an ever-changing menu for picky eaters and a fine gym set-up. Employees are used to pounding the treadmill beside the likes of Harry Styles. For crew members, there is a clinic for much-needed medical check-ups between long stints travelling. “It’s roadie heaven,” says Rachel Hales, a former tour crew member who now works in Lititz. Even crew members who do not work on the campus have moved to Lancaster County, creating a social scene of current and former roadies. In town they are easily distinguished by a uniform of black t-shirts and cargo shorts.
+
+Elsewhere on campus, Clair, Tait and other tenants occupy factories dedicated to making concerts ever more spectacular. Tait’s warehouses in Lititz are packed with memorabilia such as Rihanna’s Super Bowl half-time stage. Each tour can present new technical puzzles. When designing a field of flowers for Olivia Rodrigo, staff at Tait had to blast them with fire in a sealed box to comply with German safety regulations. When your correspondent toured Clair’s factory, a speaker box set for repair bore the label: “screen was either victim of a hate crime or Delta Airlines”. Most concert gear is leased, meaning it must be quickly repaired before it goes back on the road.
+
+Streaming has made touring essential by upending the economics of music. In the old days artists collected 10-15% of the revenue from album sales, and record labels paid for tours as a promotional tool to sell vinyl. Now Spotify reportedly pays $0.003-0.005 per stream on average, meaning even a mega-hit with 1bn listens will make just $3m-5m for rightsholders. Such payouts are not the stuff of which a rock-star lifestyle is made. So artists release music in order to go on tour.
+
+Mr Hom says successful tours aim for a whopping 40% profit margin. Fans pay up because concerts have become quasi-religious events. Anne Carson, a poet, watched Rosalía, a Spanish pop star, and gushed in the London Review of Books: “Total adoration pours towards her from the seats.” Such fervour has allowed ticket prices to keep rising. The average ticket for a concert in one of the top 100 worldwide tours cost $133 in 2025, up nearly 10% in real terms since 2019. Top-end seats can be as much as $10,000. Fans complain about pricey tickets, but keep buying them.
+
+No matter how whizzy tours get, next year artists will demand something bigger. Last year having an on-stage house became de rigueur. Before that, it was rotating stages. “You gotta make your show a little bit more spectacular than your last show or maybe the last tour that went out by somebody else,” says Gary Ferenchak, who manages one of Rock Lititz’s studios. “It’s like, ‘Oh well, this person did a thing where they flew around with flames shooting out of their butt.’”
+
+At the same time, AEG and Live Nation, the two main promotion companies, have perfected the art of scheduling a tour to pack in as many sold-out shows as possible. In between dates, artists may also jump to a private performance at a party in Dubai or a billionaire’s wedding in India. Tight schedules and budgets make practising in Lititz even more useful. An extra 20 minutes wasted at a border crossing can add tens of thousands in labour costs or force a production to slash a whole section of a concert, says Chastity O’Bradovich, a crew member at Tait.
+
+This glitter-packed arms race has been good for business. In 2024 the private-equity arm of Goldman Sachs, a bank, bought a controlling stake in Tait, reportedly valuing it at $1.3bn. Both Clair and Tait have acquired several smaller competitors in recent years. Asked whether Clair would consider selling up, its current boss Troy Clair (Gene’s son) scoffs. The next two generations of Clairs are already involved in the business, including his teenage grand-daughters, who are putting in time in the factory as interns.
+
+As the music business has transformed Lititz, so Lititz has helped transform the music business. A once-scrappy trade has professionalised. Tours used to recruit roadies from audiences at shows or the ranks of circus performers. Today Clair’s training programme has a lower acceptance rate than Yale, reckons Shaun Clair (Troy’s son), who leads sales for the firm.
+
+“Everybody dies famous in a small town,” sang Miranda Lambert, a country star. She meant that everyone knows everyone and gossips about who was once late for church. In Lititz, by contrast, the globally famous have found a small town that quietly and efficiently helps them shine.
