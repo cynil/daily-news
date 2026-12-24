@@ -1,0 +1,132 @@
+{
+  "title": "The year AI came for math",
+  "author": "Joseph Howlett; Jeffery DelViscio; Oscar Durand; Dipen Maharjan; Ruben Del Rio; Carin Leong; Naeem Amarsy",
+  "published": "2026-12-23",
+  "source": "Scientific American",
+  "url": "https://www.scientificamerican.com/article/ai-comes-for-math",
+  "fetched_at": "2026-12-24T09:42:03+08:00",
+  "word_count": 1141,
+  "markdown_path": "C:\\Users\\zhoulianjian\\WorkBuddy\\automation-2026-11-21-13-34-31\\articles\\2026-12-24\\01_scientific-american_2026-12-23_the-year-ai-came-for-math.md",
+  "body_markdown": "This year was the most transformative in math’s millennia-long history. As artificial intelligence has continued to snag mathematicians’ most coveted prizes and hallowed aspirations from the rafters, the community is struggling to make sense of the chaos.\n\n## Jacob Tsimerman\n\nFears that superintelligent AI could destroy humanity\n\n**Jacob Tsimerman** won a Fields Medal, math’s highest honor, at this summer’s International Congress of Mathematicians in Philadelphia. He’s been using the megaphone this afforded him to stress the importance of AI safety—putting up guardrails around AI so it doesn’t harm humans. Immediately after his win, he took leave from the University of Toronto and founded the Mathematical AI Safety Institute in Emeryville, Calif. There he will bring mathematicians together to help erect guardrails around the technology he feels they ignored for too long. “The vast majority of society has gotten AI wrong so far, and I include myself in that. And I feel like there’s not enough grappling with that fact,” he says. “If you keep being surprised day in and day out, you’re doing something wrong.”\n\n## Melanie Matchett Wood\n\nIs in the “what a time to be alive” camp\n\n**Melanie Matchett Wood** is a mathematician at Harvard University. Since earlier this year, she has criticized AI’s handling of norms in the field. In May, referring to missing citations in OpenAI’s “unit distance” proof, she told SciAm that “if a human had been familiar with those results and not credited them, then that would be professional malpractice.” She’s since joined the Advisory Group on Mathematics and Artificial Intelligence, and as a member, she has advocated for more transparency from AI companies on math results. “I am in the ‘what a time to be alive’ camp,” she says. “But also, what I’ve been dealing with in the last few months are the very real challenges of a field that has to transform what feels like overnight.”\n\n## Ken Ono\n\nHates that the tech is dividing mathematicians\n\n**Ken Ono** is a well-known number theorist at the University of Virginia but has always engaged in interesting extracurriculars, such as consulting for the U.S. Olympic swim team. His latest side quest meant going on academic leave to join Axiom Math, a Palo Alto start-up using AI to advance “formalization,” the technology that automatically checks whether a math proof is logically sound. He was too wowed to stand on the sidelines after his first experience trying to stump an internal ChatGPT model on math. It didn’t just answer correctly—it got snarky about it. “Imagine being in my position, thinking, ‘I’m going to write these hard problems; the models can’t get them right,’ and then I get an insult after being shocked.”\n\n## Emily Riehl\n\nFeels humbled by AI’s math achievements\n\n**Emily Riehl**, a mathematician at Johns Hopkins University, works in the field of category theory, which remains largely untouched by AI. But she sees how it is fundamentally changing the practice of math and has gotten involved—particularly with making mathematical proofs (AI or human) objectively verifiable. She’s also concerned about the gap in resources between academic mathematicians and those at AI research labs. “The mathematicians there have access to much more powerful models than the rest of us,” she says—“agent swarms of a degree that would completely dwarf an academic researcher’s budget.”\n\n## Srivatsav Kunnawalkam Elayavalli\n\nSays AI won’t stop at math; it will permeate into everything\n\n**Srivatsav Kunnawalkam Elayavalli**, who goes by Sri, is an assistant professor at the University of California, Berkeley. He’s relatively early in his career, and the field he’s entered has already shifted dramatically beneath his feet. He has no doubt that AI will continue to advance in mathematics and every other scientific field—“the aspect of science in the profession has been taken away from us,” he says—but for him, that was never the entire point. “We were artists. We really cared about the beauty of what we were doing, and that was what actually kept us motivated every single day,” he says. In order to confront AI, Elayavalli argues, “we need to understand what is it that we care about as human beings.”\n\n## Lauren Williams\n\nWorries how the companies are reshaping math’s norms in real time\n\n**Lauren Williams** helped organize the First Proof project in February as an independent assessment of AI’s improvement. The Harvard University mathematician has been vocal from the beginning about how math’s hard-won standards of academic openness and access are being disrupted by AI. “Our norms are being reshaped in real time,” she says. Williams remains focused on preserving the math community and making sure it benefits from what she sees as an exciting technology—she’s less interested in which model solved which famous problem first. “What it looks like is two companies that are trying to one-up each other,” she says. “And they don’t really care if they’re devastating young mathematicians everywhere.”\n\n## Ravi Vakil\n\nFeels tremendous uncertainty about math’s future\n\n**Ravi Vakil** is a mathematician at Stanford University and president of the American Mathematical Society for the term spanning 2025 and 2026. His job has been to guide the math community in the U.S. through the most intense period of crisis in its history. His most striking concern is how the ongoing fight for math’s soul affects the next generation of would-be mathematicians coming up now. “People say silly things like ‘math is solved,’ a phrase which doesn’t actually have any meaning,” he says. “It worries me because it’s being used by people as a Trojan horse for some sort of anti-intellectualism—a movement against science.”\n\n## Daniel Litt\n\nIs cautiously optimistic that AI will make math better\n\n**Daniel Litt’s** popular X account started with fun math riddles and observational dad comedy. But the University of Toronto mathematician has become one of the community’s most respected and moderated voices on the AI revolution. He stands out for pushing back on tech companies’ academic practices and tendencies for hype while also clearly acknowledging his own shock at the models’ rapid improvement. “More mathematics than has been produced in the last thousand years will be produced in the next five years, and most of it won’t be read by anyone,” he tells SciAm. “A lot of what we’re going to have to do is figure out what we’re interested in.”\n\nWords fail to express just how staggering the pace has been. In a year, AIs have gone from performing like an exceptional high school student to solving problems most world-leading experts thought would require decades or centuries of work.\n\nMath will never be over. Each answer unlocks more new questions, and the AI-generated proofs of this year are loaded with as-yet unplumbed mathematical treasures that will take generations to unravel. But AI has exploded math’s hard-won norms. Now mathematicians are fighting to build a future in which AI will realize its potential to make math better, not worse.",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "This year was the most transformative in math’s millennia-long history. As artificial intelligence has continued to snag mathematicians’ most coveted prizes and hallowed aspirations from the rafters, the community is struggling to make sense of the chaos."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Jacob Tsimerman"
+    },
+    {
+      "type": "paragraph",
+      "text": "Fears that superintelligent AI could destroy humanity"
+    },
+    {
+      "type": "paragraph",
+      "text": "**Jacob Tsimerman** won a Fields Medal, math’s highest honor, at this summer’s International Congress of Mathematicians in Philadelphia. He’s been using the megaphone this afforded him to stress the importance of AI safety—putting up guardrails around AI so it doesn’t harm humans. Immediately after his win, he took leave from the University of Toronto and founded the Mathematical AI Safety Institute in Emeryville, Calif. There he will bring mathematicians together to help erect guardrails around the technology he feels they ignored for too long. “The vast majority of society has gotten AI wrong so far, and I include myself in that. And I feel like there’s not enough grappling with that fact,” he says. “If you keep being surprised day in and day out, you’re doing something wrong.”"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Melanie Matchett Wood"
+    },
+    {
+      "type": "paragraph",
+      "text": "Is in the “what a time to be alive” camp"
+    },
+    {
+      "type": "paragraph",
+      "text": "**Melanie Matchett Wood** is a mathematician at Harvard University. Since earlier this year, she has criticized AI’s handling of norms in the field. In May, referring to missing citations in OpenAI’s “unit distance” proof, she told SciAm that “if a human had been familiar with those results and not credited them, then that would be professional malpractice.” She’s since joined the Advisory Group on Mathematics and Artificial Intelligence, and as a member, she has advocated for more transparency from AI companies on math results. “I am in the ‘what a time to be alive’ camp,” she says. “But also, what I’ve been dealing with in the last few months are the very real challenges of a field that has to transform what feels like overnight.”"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Ken Ono"
+    },
+    {
+      "type": "paragraph",
+      "text": "Hates that the tech is dividing mathematicians"
+    },
+    {
+      "type": "paragraph",
+      "text": "**Ken Ono** is a well-known number theorist at the University of Virginia but has always engaged in interesting extracurriculars, such as consulting for the U.S. Olympic swim team. His latest side quest meant going on academic leave to join Axiom Math, a Palo Alto start-up using AI to advance “formalization,” the technology that automatically checks whether a math proof is logically sound. He was too wowed to stand on the sidelines after his first experience trying to stump an internal ChatGPT model on math. It didn’t just answer correctly—it got snarky about it. “Imagine being in my position, thinking, ‘I’m going to write these hard problems; the models can’t get them right,’ and then I get an insult after being shocked.”"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Emily Riehl"
+    },
+    {
+      "type": "paragraph",
+      "text": "Feels humbled by AI’s math achievements"
+    },
+    {
+      "type": "paragraph",
+      "text": "**Emily Riehl**, a mathematician at Johns Hopkins University, works in the field of category theory, which remains largely untouched by AI. But she sees how it is fundamentally changing the practice of math and has gotten involved—particularly with making mathematical proofs (AI or human) objectively verifiable. She’s also concerned about the gap in resources between academic mathematicians and those at AI research labs. “The mathematicians there have access to much more powerful models than the rest of us,” she says—“agent swarms of a degree that would completely dwarf an academic researcher’s budget.”"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Srivatsav Kunnawalkam Elayavalli"
+    },
+    {
+      "type": "paragraph",
+      "text": "Says AI won’t stop at math; it will permeate into everything"
+    },
+    {
+      "type": "paragraph",
+      "text": "**Srivatsav Kunnawalkam Elayavalli**, who goes by Sri, is an assistant professor at the University of California, Berkeley. He’s relatively early in his career, and the field he’s entered has already shifted dramatically beneath his feet. He has no doubt that AI will continue to advance in mathematics and every other scientific field—“the aspect of science in the profession has been taken away from us,” he says—but for him, that was never the entire point. “We were artists. We really cared about the beauty of what we were doing, and that was what actually kept us motivated every single day,” he says. In order to confront AI, Elayavalli argues, “we need to understand what is it that we care about as human beings.”"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Lauren Williams"
+    },
+    {
+      "type": "paragraph",
+      "text": "Worries how the companies are reshaping math’s norms in real time"
+    },
+    {
+      "type": "paragraph",
+      "text": "**Lauren Williams** helped organize the First Proof project in February as an independent assessment of AI’s improvement. The Harvard University mathematician has been vocal from the beginning about how math’s hard-won standards of academic openness and access are being disrupted by AI. “Our norms are being reshaped in real time,” she says. Williams remains focused on preserving the math community and making sure it benefits from what she sees as an exciting technology—she’s less interested in which model solved which famous problem first. “What it looks like is two companies that are trying to one-up each other,” she says. “And they don’t really care if they’re devastating young mathematicians everywhere.”"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Ravi Vakil"
+    },
+    {
+      "type": "paragraph",
+      "text": "Feels tremendous uncertainty about math’s future"
+    },
+    {
+      "type": "paragraph",
+      "text": "**Ravi Vakil** is a mathematician at Stanford University and president of the American Mathematical Society for the term spanning 2025 and 2026. His job has been to guide the math community in the U.S. through the most intense period of crisis in its history. His most striking concern is how the ongoing fight for math’s soul affects the next generation of would-be mathematicians coming up now. “People say silly things like ‘math is solved,’ a phrase which doesn’t actually have any meaning,” he says. “It worries me because it’s being used by people as a Trojan horse for some sort of anti-intellectualism—a movement against science.”"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Daniel Litt"
+    },
+    {
+      "type": "paragraph",
+      "text": "Is cautiously optimistic that AI will make math better"
+    },
+    {
+      "type": "paragraph",
+      "text": "**Daniel Litt’s** popular X account started with fun math riddles and observational dad comedy. But the University of Toronto mathematician has become one of the community’s most respected and moderated voices on the AI revolution. He stands out for pushing back on tech companies’ academic practices and tendencies for hype while also clearly acknowledging his own shock at the models’ rapid improvement. “More mathematics than has been produced in the last thousand years will be produced in the next five years, and most of it won’t be read by anyone,” he tells SciAm. “A lot of what we’re going to have to do is figure out what we’re interested in.”"
+    },
+    {
+      "type": "paragraph",
+      "text": "Words fail to express just how staggering the pace has been. In a year, AIs have gone from performing like an exceptional high school student to solving problems most world-leading experts thought would require decades or centuries of work."
+    },
+    {
+      "type": "paragraph",
+      "text": "Math will never be over. Each answer unlocks more new questions, and the AI-generated proofs of this year are loaded with as-yet unplumbed mathematical treasures that will take generations to unravel. But AI has exploded math’s hard-won norms. Now mathematicians are fighting to build a future in which AI will realize its potential to make math better, not worse."
+    }
+  ],
+  "block_count": 27,
+  "paragraph_count": 19,
+  "heading_count": 8
+}

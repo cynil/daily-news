@@ -1,8 +1,643 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-24T04:02:56+08:00",
-  "count": 3,
+  "generated_at": "2026-12-24T09:48:08+08:00",
+  "count": 8,
   "articles": [
+    {
+      "title": "This astrophysicist’s techniques could reveal the very first stars",
+      "author": "Jonathan O'Callaghan",
+      "published": "2026-12-23",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars",
+      "word_count": 1413,
+      "body_markdown": "Seiji Fujimoto’s work on the first galaxies is giving us a whole new window into how the universe began.\n\nSeiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.”\n\nBut it was here—as a postdoctoral researcher at the Cosmic Dawn Center, a hub focused on the beginnings of the cosmos and jointly operated by the University of Copenhagen and the Technical University of Denmark—that Fujimoto would make his name in astronomy. With plenty of time on his hands during lockdown, he submitted proposal after proposal for time on telescopes and built a vast network of international collaborators. His time in the dark yielded the discovery of an unusual distant object—still unexplained—and laid the groundwork for a new computational technique that could reveal how some of the universe’s earliest galaxies took shape, reconstructing their structure and motion in unprecedented detail.\n\nFujimoto has since moved to slightly sunnier climes—he is now an assistant professor at the University of Toronto—but he has maintained a relentless pace in his work, contributing to, all told, about 300 papers, 19 as lead author. “He’s always working on something,” says Jeyhan Kartaltepe, an associate professor of astrophysics at the Rochester Institute of Technology who has collaborated with Fujimoto. “I don’t know how he finds the time.”\n\nNot only are Fujimoto’s enthusiasm and ambition infectious, says Richard Ellis, another collaborator and a professor of astrophysics at University College London, but his work has had a big impact in the field. “He’s shown how many of the stories that we had about the early universe have turned out to be incorrect,” Ellis says.\n\nLike many astronomers, Fujimoto examines distant objects by exploiting gravitational lensing, a celestial phenomenon in which the gravity of an object, such as a cluster of galaxies, can magnify the light of more distant objects as that light makes its way to Earth. With that bent light, he’s been able to peer far enough back to piece together how galaxies came together in the first billion years of the universe.\n\nBut he doesn’t plan on stopping there. Already well known for his productivity, Fujimoto was awarded time on the James Webb Space Telescope (JWST) in March 2025 for a massive project that will take his search even deeper, into the earliest moments of the cosmos. “I want to know when and how the first galaxies, the first stars, and the first black holes formed,” he says.\n\nFujimoto was born in Kyoto, Japan, in 1991. His parents ran a local patisserie, but he did not share their skill—“I’m not good at cooking,” he says—and he instead found himself increasingly interested in how the world works. The best way to learn more, he decided, was to pursue the mystery of the universe itself.\n\nHe left Kyoto to study astronomy at the University of Tokyo in 2010 and was soon captivated by the cosmos. The move came at a perfect time. In the 2010s, astronomers began using the powerful Atacama Large Millimeter/submillimeter Array (ALMA), a vast network of antennas spread across the Atacama Desert in Chile, to study distant galaxies. “I was fascinated by the great power of ALMA,” Fujimoto says.\n\n**If it’s not possible to see the light from the universe’s very first stars, the effort might still be able to spot the flash from some going supernova as they sparked out of existence.**\n\nWhile working on his master’s degree and PhD in Tokyo, he explored topics such as how stars formed in distant galaxies. He ultimately decided he wanted to experience life outside Japan, so he applied to institutions abroad, settling on the Cosmic Dawn Center. It was in Denmark, as he holed up during covid, that he became known for his unrivaled work ethic. Over two years, he wrote 50 proposals to use many different telescopes, roughly half of which were accepted.\n\nAs the astrophysics community eagerly awaited the launch of the James Webb Space Telescope in 2021, Fujimoto chipped away at our understanding of what happened soon after the Big Bang. Using time on the Hubble Space Telescope, for example, he published an influential finding in *Nature* that identified a small red object in the early universe. It appeared to be an extremely dusty or compact galaxy—perhaps the progenitor of a supermassive black hole. JWST would later find more such objects, nicknamed “little red dots,” that are unlike anything seen before and remain a mystery today.\n\nMany of Fujimoto’s papers have focused on the structure and appearance of early galaxies. For example, he was part of a group of astronomers who worked on the ALMA Lensing Cluster Survey in 2018 and 2019. The effort combined ALMA’s powerful array with the effects of gravitational lensing to uncover and study distant or faint galaxies. It was through one of these galaxies that Fujimoto would do some of his most important work.\n\nIn 2022, Fujimoto left the Cosmic Dawn Center to become a NASA Hubble Fellow at the University of Texas at Austin. There he created a computational technique that combined different observations into a 3D map of one of the galaxies captured in the ALMA Lensing Cluster Survey. The method merged JWST’s infrared images of a galaxy’s faint starlight and ALMA’s radio-wave observations, which discern how fast a galaxy is rotating as one side moves toward us and the other away from us. It revealed some strange characteristics.\n\nThe galaxy, seen as it was just 930 million years after the Big Bang, had at least 15 dense, star-forming clumps, whereas earlier Hubble images had made it look like a single smooth object. That could have indicated an unusual galaxy resulting from a chaotic pile-up. But Fujimoto also showed that the clumps were calmly orbiting the center of the galaxy, which could suggest that galaxies simply grow in this clumpy manner. “Maybe this is very common in the early universe,” says Steven Finkelstein, his supervisor at the time. “It’s possible that all galaxies are like that.”\n\nFujimoto’s wife said the map looked like “cosmic grapes,” and the name stuck. “She is a professional ballerina, so she has a nice artistic sense,” he says.\n\nThe same technique could explore how other early galaxies developed, but Fujimoto, who left Austin for Toronto in 2025, wants to push even deeper into the universe’s past. He has a new project on JWST called VENUS (Vast Exploration for Nascent, Unexplored Sources) that is peering through the powerful gravitational lenses formed by 60 galaxy clusters to observe further back in time than ever before. This could, perhaps, help him see the first galaxies in the universe.\n\nVENUS is a mammoth project that has been allocated 300 hours of observing time. “The holy grail is to find a galaxy emerging from darkness,” says Ellis. Using JWST so far, astronomers have seen back to the first 250 million years after the Big Bang, he says, but models suggest that galaxies likely started to form even earlier.\n\nIf any such galaxies can be found, Fujimoto and a team of more than 175 collaborators might spot something never seen before: the very first stars that ever switched on. Known as Population III stars, these behemoths lived bright but brief lives. “Our ultimate goal is the first stars,” says Fujimoto. But if it’s not possible to see the light from those stars while they were alive, he thinks VENUS might still be able to spot the flash from some going supernova as they sparked out of existence. “There’s a little bit of luck involved,” says Kartaltepe, who is also working on the project. “But it has a lot of potential.”\n\nEven if those first stars aren’t found, Fujimoto has no plans to slow down. This past September, he finished submitting a fresh batch of proposals for time on JWST. “I stopped counting my ongoing projects,” he says. “I’m always juggling.”\n\nBeing so prolific has been beneficial but also a challenge, Fujimoto says, particularly when it comes to handling the deadlines associated with applying to so many different telescopes. But he says he has enjoyed the collaborations that have sprung up through his myriad projects. “I used to think research was a battle of brainpower,” he says. “It turned out to be teamwork.”\n\n*Jonathan O’Callaghan is a space and science journalist based in Bangkok.*",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Seiji Fujimoto’s work on the first galaxies is giving us a whole new window into how the universe began."
+        },
+        {
+          "type": "paragraph",
+          "text": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "But it was here—as a postdoctoral researcher at the Cosmic Dawn Center, a hub focused on the beginnings of the cosmos and jointly operated by the University of Copenhagen and the Technical University of Denmark—that Fujimoto would make his name in astronomy. With plenty of time on his hands during lockdown, he submitted proposal after proposal for time on telescopes and built a vast network of international collaborators. His time in the dark yielded the discovery of an unusual distant object—still unexplained—and laid the groundwork for a new computational technique that could reveal how some of the universe’s earliest galaxies took shape, reconstructing their structure and motion in unprecedented detail."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fujimoto has since moved to slightly sunnier climes—he is now an assistant professor at the University of Toronto—but he has maintained a relentless pace in his work, contributing to, all told, about 300 papers, 19 as lead author. “He’s always working on something,” says Jeyhan Kartaltepe, an associate professor of astrophysics at the Rochester Institute of Technology who has collaborated with Fujimoto. “I don’t know how he finds the time.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Not only are Fujimoto’s enthusiasm and ambition infectious, says Richard Ellis, another collaborator and a professor of astrophysics at University College London, but his work has had a big impact in the field. “He’s shown how many of the stories that we had about the early universe have turned out to be incorrect,” Ellis says."
+        },
+        {
+          "type": "paragraph",
+          "text": "Like many astronomers, Fujimoto examines distant objects by exploiting gravitational lensing, a celestial phenomenon in which the gravity of an object, such as a cluster of galaxies, can magnify the light of more distant objects as that light makes its way to Earth. With that bent light, he’s been able to peer far enough back to piece together how galaxies came together in the first billion years of the universe."
+        },
+        {
+          "type": "paragraph",
+          "text": "But he doesn’t plan on stopping there. Already well known for his productivity, Fujimoto was awarded time on the James Webb Space Telescope (JWST) in March 2025 for a massive project that will take his search even deeper, into the earliest moments of the cosmos. “I want to know when and how the first galaxies, the first stars, and the first black holes formed,” he says."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fujimoto was born in Kyoto, Japan, in 1991. His parents ran a local patisserie, but he did not share their skill—“I’m not good at cooking,” he says—and he instead found himself increasingly interested in how the world works. The best way to learn more, he decided, was to pursue the mystery of the universe itself."
+        },
+        {
+          "type": "paragraph",
+          "text": "He left Kyoto to study astronomy at the University of Tokyo in 2010 and was soon captivated by the cosmos. The move came at a perfect time. In the 2010s, astronomers began using the powerful Atacama Large Millimeter/submillimeter Array (ALMA), a vast network of antennas spread across the Atacama Desert in Chile, to study distant galaxies. “I was fascinated by the great power of ALMA,” Fujimoto says."
+        },
+        {
+          "type": "paragraph",
+          "text": "**If it’s not possible to see the light from the universe’s very first stars, the effort might still be able to spot the flash from some going supernova as they sparked out of existence.**"
+        },
+        {
+          "type": "paragraph",
+          "text": "While working on his master’s degree and PhD in Tokyo, he explored topics such as how stars formed in distant galaxies. He ultimately decided he wanted to experience life outside Japan, so he applied to institutions abroad, settling on the Cosmic Dawn Center. It was in Denmark, as he holed up during covid, that he became known for his unrivaled work ethic. Over two years, he wrote 50 proposals to use many different telescopes, roughly half of which were accepted."
+        },
+        {
+          "type": "paragraph",
+          "text": "As the astrophysics community eagerly awaited the launch of the James Webb Space Telescope in 2021, Fujimoto chipped away at our understanding of what happened soon after the Big Bang. Using time on the Hubble Space Telescope, for example, he published an influential finding in *Nature* that identified a small red object in the early universe. It appeared to be an extremely dusty or compact galaxy—perhaps the progenitor of a supermassive black hole. JWST would later find more such objects, nicknamed “little red dots,” that are unlike anything seen before and remain a mystery today."
+        },
+        {
+          "type": "paragraph",
+          "text": "Many of Fujimoto’s papers have focused on the structure and appearance of early galaxies. For example, he was part of a group of astronomers who worked on the ALMA Lensing Cluster Survey in 2018 and 2019. The effort combined ALMA’s powerful array with the effects of gravitational lensing to uncover and study distant or faint galaxies. It was through one of these galaxies that Fujimoto would do some of his most important work."
+        },
+        {
+          "type": "paragraph",
+          "text": "In 2022, Fujimoto left the Cosmic Dawn Center to become a NASA Hubble Fellow at the University of Texas at Austin. There he created a computational technique that combined different observations into a 3D map of one of the galaxies captured in the ALMA Lensing Cluster Survey. The method merged JWST’s infrared images of a galaxy’s faint starlight and ALMA’s radio-wave observations, which discern how fast a galaxy is rotating as one side moves toward us and the other away from us. It revealed some strange characteristics."
+        },
+        {
+          "type": "paragraph",
+          "text": "The galaxy, seen as it was just 930 million years after the Big Bang, had at least 15 dense, star-forming clumps, whereas earlier Hubble images had made it look like a single smooth object. That could have indicated an unusual galaxy resulting from a chaotic pile-up. But Fujimoto also showed that the clumps were calmly orbiting the center of the galaxy, which could suggest that galaxies simply grow in this clumpy manner. “Maybe this is very common in the early universe,” says Steven Finkelstein, his supervisor at the time. “It’s possible that all galaxies are like that.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fujimoto’s wife said the map looked like “cosmic grapes,” and the name stuck. “She is a professional ballerina, so she has a nice artistic sense,” he says."
+        },
+        {
+          "type": "paragraph",
+          "text": "The same technique could explore how other early galaxies developed, but Fujimoto, who left Austin for Toronto in 2025, wants to push even deeper into the universe’s past. He has a new project on JWST called VENUS (Vast Exploration for Nascent, Unexplored Sources) that is peering through the powerful gravitational lenses formed by 60 galaxy clusters to observe further back in time than ever before. This could, perhaps, help him see the first galaxies in the universe."
+        },
+        {
+          "type": "paragraph",
+          "text": "VENUS is a mammoth project that has been allocated 300 hours of observing time. “The holy grail is to find a galaxy emerging from darkness,” says Ellis. Using JWST so far, astronomers have seen back to the first 250 million years after the Big Bang, he says, but models suggest that galaxies likely started to form even earlier."
+        },
+        {
+          "type": "paragraph",
+          "text": "If any such galaxies can be found, Fujimoto and a team of more than 175 collaborators might spot something never seen before: the very first stars that ever switched on. Known as Population III stars, these behemoths lived bright but brief lives. “Our ultimate goal is the first stars,” says Fujimoto. But if it’s not possible to see the light from those stars while they were alive, he thinks VENUS might still be able to spot the flash from some going supernova as they sparked out of existence. “There’s a little bit of luck involved,” says Kartaltepe, who is also working on the project. “But it has a lot of potential.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Even if those first stars aren’t found, Fujimoto has no plans to slow down. This past September, he finished submitting a fresh batch of proposals for time on JWST. “I stopped counting my ongoing projects,” he says. “I’m always juggling.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Being so prolific has been beneficial but also a challenge, Fujimoto says, particularly when it comes to handling the deadlines associated with applying to so many different telescopes. But he says he has enjoyed the collaborations that have sprung up through his myriad projects. “I used to think research was a battle of brainpower,” he says. “It turned out to be teamwork.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "*Jonathan O’Callaghan is a space and science journalist based in Bangkok.*"
+        }
+      ],
+      "block_count": 22,
+      "paragraph_count": 22,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-24/04_mit-technology-review_2026-12-23_this-astrophysicist-s-techniques-could-reveal-the-very-first-stars.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-24/04_mit-technology-review_2026-12-23_this-astrophysicist-s-techniques-could-reveal-the-very-first-stars.json"
+    },
+    {
+      "title": "Trump has transformed government's oversight offices. Ethics groups sound the alarm",
+      "author": "Matthew Brown",
+      "published": "2026-12-23",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/23/g-s1-160778/trump-nominations-inspector-general",
+      "word_count": 1211,
+      "body_markdown": "The Senate this weekend confirmed several of President Trump's inspector general nominees as part of a broader package approved by the outgoing Congress. But liberal oversight groups say the new government watchdog officials are partisan and unqualified.\n\nThe government watchdogs could soon be put to the test as Washington prepares for a new era of oversight under Democratic control of Capitol Hill. Democrats can hold hearings with inspectors general and request or subpoena offices for information.\n\nThe Dec. 20 confirmations included inspectors general tasked with monitoring the departments of Education and Housing and Urban Development, as well as the National Aeronautics and Space Administration and General Services Administration.\n\nSome agencies, including the State and Interior departments, still lack a Senate-confirmed inspector general despite Trump designating nominees. Trump's nominees are likely to face a harder path through a Democrat-controlled Congress in the new year.\n\nTraditionally seen as nonpartisan internal watchdogs within various federal agencies, the offices of inspectors general have served as bulwarks against fraud and a refuge for whistleblowers within the federal government.\n\nBut liberal legal groups have criticized the professional backgrounds and past statements of several of the president's OIG nominees and confirmed picks.\n\n\"Fundamentally, Donald Trump doesn't really care about oversight and doesn't understand the mission of inspectors general,\" said Doug Pasternak, the research director for Public Citizen's Trump Accountability Project, which tracks the administration's changes to the federal apparatus and alleged instances of corruption.\n\nPasternak authored a report this month that critiqued the president's inspector general appointments for various agencies as \"appointed due to their political connections,\" while others \"seem fully unqualified for these vitally important oversight roles.\"\n\nHe pointed to examples such as Dennis Kirk, Trump's inspector general pick for the Interior Department who co-authored a chapter of Project 2025, a blueprint for conservative governance led by the Heritage Foundation, a right-wing think tank.\n\nThat chapter took a skeptical view of the federal workforce — which it described as an \"impenetrable bureaucracy\" — and argued that purported failures of the civil service \"are rooted in the progressive ideology that unelected experts can and should be trusted to promote the general welfare in just about every area of social life.\"\n\nPasternak argued that Kirk \"may not uphold the integrity of the IG's office and focus on nonpartisan investigations of waste, fraud, abuse, mismanagement and corruption, but rather he may use the OIG as a political tool to help do the bidding of Donald Trump and his administration.\"\n\nDemocratic senators pressed Kirk about his participation in Project 2025 and ties to Republican causes during a November confirmation hearing. Kirk responded that \"What I do, I do it for everybody\" and that \"I would hope everybody who serves the president under our Constitution remembers that the taxpayers and Constitution allows people to get people into office.\"\n\nKirk's nomination has stalled without getting through committees. The White House did not respond to a request for comment.\n\n### Questions about independence from politics\n\nDemocratic senators excoriated Trump's inspectors general appointments as unfit for office in multiple congressional hearings. Republican senators, by contrast, have supported most of the president's picks, including after some publicly committed to independent reviews.\n\nSen. Rand Paul (R-Ky.), for instance, questioned two of Trump's inspector general picks about their independence during a November confirmation hearing before later supporting the December bloc confirmation package.\n\n\"If you were asked by the administration to stop an investigation, start an investigation or get involved, will you have the wherewithal to say 'It's none of your business, we are an independent agency'?,\" Paul asked Robert Steinau and Maria D'Avanzo, Trump's picks to oversee NASA and the GSA. Both said they would stand up to outside interference.\n\nBut the Trump administration has already transformed the federal government's anti-corruption guardrails through his appointments to inspectors general offices.\n\nOn the fourth day of his second term, Trump fired seventeen inspectors general across federal agencies as part of an early blitz to cut and reshape the federal workforce to align it with the president's vision of executive power.\n\nA judge later found the firings were improper but declined to force their reinstatement.\n\n### Fewer reports issued\n\nThe president's new appointees have made overtly partisan comments, according to the Public Citizen report, while the oversight output of the offices has declined nearly two years into Trump's second term, according to outside watchdog groups.\n\nAt least eleven of the fifteen major federal departments issued fewer agency audits in the first half of 2026 compared to the average number of reviews between 2020 and 2024, according to a report by the Partnership for Public Service, a nonpartisan civil servant group.\n\nThat same report found that staffing levels in the offices had been reduced across departments, and that many inspectors general had launched significantly fewer investigations into their departments over the same period, though that trend may be changing in some areas — like the Transportation Department OIG's recent probes into air traffic controllers' timekeeping practices and the department's information security programs.\n\n\"What's striking is that at the same time that the second Trump administration has articulated a war on fraud or waste as a priority, it has disabled the most historically effective means by which fraud and waste is identified,\" said Aziz Huq, a scholar of constitutional law at the University of Chicago.\n\nHuq referred to the fact that Trump has directed Vice President JD Vance to lead an anti-fraud task force and focus on corruption with government spending.\n\n### Post-Watergate reforms rolled back\n\nThe OIG roles date back to the 1970s post-Watergate reforms, when lawmakers passed the Inspector General Act in a bid to improve transparency and tackle corruption across federal agencies.\n\nTheir transformation adds to a series of Trump administration actions to roll back the post-Watergate changes, shattering norms about ethics in government and the traditional independence of the Department of Justice, among others.\n\nThe president's apparent hostility to traditional inspectors general dates back to his first term, when some inspectors general inquiries played a small part in his first impeachment. That 2019 impeachment hinged on accusations that Trump abused his power in pressuring Ukrainian President Volodymyr Zelenskyy to open an inquiry into then former-Vice President Joe Biden.\n\nIn the spring of 2020 during the coronavirus pandemic, Trump fired the inspectors general overseeing five departments, including those overseeing the Defense and State departments and the intelligence community.\n\nIn his second term, the president has gone further in removing and appointing inspectors general aligned with his vision of government oversight.\n\nAfter firing 17 inspectors general in his first month back in the White House last year, Trump made a comment that Public Citizen's Pasternak said he found shocking.\n\n\"He said, 'They're not my people.' He was essentially saying they're not loyal to him,\" Pasternak said. \"That should not be a criteria for an inspector general. They're supposed to be independent and nonpartisan, and that is not what has happened.\"\n\nAmong Trump's appointments are administration allies who have repeatedly posted on social media lambasting Democrats and praising the president; several who have publicly criticized former inspectors general for their watchdog work in partisan terms; and some who have previously pursued political office as Republicans.\n\nIt is unclear whether the remaining pending nominees will get a vote in the incoming Democratic-led Senate.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Senate this weekend confirmed several of President Trump's inspector general nominees as part of a broader package approved by the outgoing Congress. But liberal oversight groups say the new government watchdog officials are partisan and unqualified."
+        },
+        {
+          "type": "paragraph",
+          "text": "The government watchdogs could soon be put to the test as Washington prepares for a new era of oversight under Democratic control of Capitol Hill. Democrats can hold hearings with inspectors general and request or subpoena offices for information."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Dec. 20 confirmations included inspectors general tasked with monitoring the departments of Education and Housing and Urban Development, as well as the National Aeronautics and Space Administration and General Services Administration."
+        },
+        {
+          "type": "paragraph",
+          "text": "Some agencies, including the State and Interior departments, still lack a Senate-confirmed inspector general despite Trump designating nominees. Trump's nominees are likely to face a harder path through a Democrat-controlled Congress in the new year."
+        },
+        {
+          "type": "paragraph",
+          "text": "Traditionally seen as nonpartisan internal watchdogs within various federal agencies, the offices of inspectors general have served as bulwarks against fraud and a refuge for whistleblowers within the federal government."
+        },
+        {
+          "type": "paragraph",
+          "text": "But liberal legal groups have criticized the professional backgrounds and past statements of several of the president's OIG nominees and confirmed picks."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Fundamentally, Donald Trump doesn't really care about oversight and doesn't understand the mission of inspectors general,\" said Doug Pasternak, the research director for Public Citizen's Trump Accountability Project, which tracks the administration's changes to the federal apparatus and alleged instances of corruption."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pasternak authored a report this month that critiqued the president's inspector general appointments for various agencies as \"appointed due to their political connections,\" while others \"seem fully unqualified for these vitally important oversight roles.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "He pointed to examples such as Dennis Kirk, Trump's inspector general pick for the Interior Department who co-authored a chapter of Project 2025, a blueprint for conservative governance led by the Heritage Foundation, a right-wing think tank."
+        },
+        {
+          "type": "paragraph",
+          "text": "That chapter took a skeptical view of the federal workforce — which it described as an \"impenetrable bureaucracy\" — and argued that purported failures of the civil service \"are rooted in the progressive ideology that unelected experts can and should be trusted to promote the general welfare in just about every area of social life.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Pasternak argued that Kirk \"may not uphold the integrity of the IG's office and focus on nonpartisan investigations of waste, fraud, abuse, mismanagement and corruption, but rather he may use the OIG as a political tool to help do the bidding of Donald Trump and his administration.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Democratic senators pressed Kirk about his participation in Project 2025 and ties to Republican causes during a November confirmation hearing. Kirk responded that \"What I do, I do it for everybody\" and that \"I would hope everybody who serves the president under our Constitution remembers that the taxpayers and Constitution allows people to get people into office.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Kirk's nomination has stalled without getting through committees. The White House did not respond to a request for comment."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Questions about independence from politics"
+        },
+        {
+          "type": "paragraph",
+          "text": "Democratic senators excoriated Trump's inspectors general appointments as unfit for office in multiple congressional hearings. Republican senators, by contrast, have supported most of the president's picks, including after some publicly committed to independent reviews."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sen. Rand Paul (R-Ky.), for instance, questioned two of Trump's inspector general picks about their independence during a November confirmation hearing before later supporting the December bloc confirmation package."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"If you were asked by the administration to stop an investigation, start an investigation or get involved, will you have the wherewithal to say 'It's none of your business, we are an independent agency'?,\" Paul asked Robert Steinau and Maria D'Avanzo, Trump's picks to oversee NASA and the GSA. Both said they would stand up to outside interference."
+        },
+        {
+          "type": "paragraph",
+          "text": "But the Trump administration has already transformed the federal government's anti-corruption guardrails through his appointments to inspectors general offices."
+        },
+        {
+          "type": "paragraph",
+          "text": "On the fourth day of his second term, Trump fired seventeen inspectors general across federal agencies as part of an early blitz to cut and reshape the federal workforce to align it with the president's vision of executive power."
+        },
+        {
+          "type": "paragraph",
+          "text": "A judge later found the firings were improper but declined to force their reinstatement."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Fewer reports issued"
+        },
+        {
+          "type": "paragraph",
+          "text": "The president's new appointees have made overtly partisan comments, according to the Public Citizen report, while the oversight output of the offices has declined nearly two years into Trump's second term, according to outside watchdog groups."
+        },
+        {
+          "type": "paragraph",
+          "text": "At least eleven of the fifteen major federal departments issued fewer agency audits in the first half of 2026 compared to the average number of reviews between 2020 and 2024, according to a report by the Partnership for Public Service, a nonpartisan civil servant group."
+        },
+        {
+          "type": "paragraph",
+          "text": "That same report found that staffing levels in the offices had been reduced across departments, and that many inspectors general had launched significantly fewer investigations into their departments over the same period, though that trend may be changing in some areas — like the Transportation Department OIG's recent probes into air traffic controllers' timekeeping practices and the department's information security programs."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"What's striking is that at the same time that the second Trump administration has articulated a war on fraud or waste as a priority, it has disabled the most historically effective means by which fraud and waste is identified,\" said Aziz Huq, a scholar of constitutional law at the University of Chicago."
+        },
+        {
+          "type": "paragraph",
+          "text": "Huq referred to the fact that Trump has directed Vice President JD Vance to lead an anti-fraud task force and focus on corruption with government spending."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Post-Watergate reforms rolled back"
+        },
+        {
+          "type": "paragraph",
+          "text": "The OIG roles date back to the 1970s post-Watergate reforms, when lawmakers passed the Inspector General Act in a bid to improve transparency and tackle corruption across federal agencies."
+        },
+        {
+          "type": "paragraph",
+          "text": "Their transformation adds to a series of Trump administration actions to roll back the post-Watergate changes, shattering norms about ethics in government and the traditional independence of the Department of Justice, among others."
+        },
+        {
+          "type": "paragraph",
+          "text": "The president's apparent hostility to traditional inspectors general dates back to his first term, when some inspectors general inquiries played a small part in his first impeachment. That 2019 impeachment hinged on accusations that Trump abused his power in pressuring Ukrainian President Volodymyr Zelenskyy to open an inquiry into then former-Vice President Joe Biden."
+        },
+        {
+          "type": "paragraph",
+          "text": "In the spring of 2020 during the coronavirus pandemic, Trump fired the inspectors general overseeing five departments, including those overseeing the Defense and State departments and the intelligence community."
+        },
+        {
+          "type": "paragraph",
+          "text": "In his second term, the president has gone further in removing and appointing inspectors general aligned with his vision of government oversight."
+        },
+        {
+          "type": "paragraph",
+          "text": "After firing 17 inspectors general in his first month back in the White House last year, Trump made a comment that Public Citizen's Pasternak said he found shocking."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"He said, 'They're not my people.' He was essentially saying they're not loyal to him,\" Pasternak said. \"That should not be a criteria for an inspector general. They're supposed to be independent and nonpartisan, and that is not what has happened.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Among Trump's appointments are administration allies who have repeatedly posted on social media lambasting Democrats and praising the president; several who have publicly criticized former inspectors general for their watchdog work in partisan terms; and some who have previously pursued political office as Republicans."
+        },
+        {
+          "type": "paragraph",
+          "text": "It is unclear whether the remaining pending nominees will get a vote in the incoming Democratic-led Senate."
+        }
+      ],
+      "block_count": 36,
+      "paragraph_count": 33,
+      "heading_count": 3,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-24/02_npr_2026-12-23_trump-has-transformed-government-s-oversight-offices-ethics-groups-sound.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-24/02_npr_2026-12-23_trump-has-transformed-government-s-oversight-offices-ethics-groups-sound.json"
+    },
+    {
+      "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
+      "author": "Robin George Andrews",
+      "published": "2026-12-16",
+      "source": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216",
+      "word_count": 1663,
+      "body_markdown": "## Introduction\n\nImagine spinning pizza dough around with your hands: Whirl too fast, and dough will splatter across the walls. The same is thought to be true of most asteroids. “If you spin them fast, they just disappear,” said Dmitrii Vavilov, an astronomer at the University of Washington.\n\nBut new discoveries are upending this assumption in a big way. Astronomers recently spotted dozens of asteroids spinning like figure skaters while somehow remaining intact. The observations suggest we need new theories to explain the structures of these mysterious solar system bodies.\n\nAsteroids aren’t interchangeable rocks lounging about in space. Some are brimming with water and carbon, while others are stony and suffused with metal. Some are rigid, monolithic monsters, but most — by some estimates, the vast majority — have the disunity of a children’s ball pit.\n\nScientists have a rule of thumb for these asteroids — if they spin on their axis faster than once every 2.2 hours, they must be small, no bigger than 150 to 200 meters or so in diameter. Any larger than that, and the immense rotational forces acting on them would tear them apart. But whenever scientists try to put natural phenomena into neat boxes, nature tends to laugh. Case in point: After looking through some of the earliest images taken by the Vera C. Rubin Observatory, Vavilov and his colleagues found 66 asteroids spinning much faster than once every 2.2 hours. Almost all of them are bigger than 150 meters across. And, as reported in a preprint, a pair of them are at least 2 kilometers across, and both spin once every five or so minutes.\n\nAsteroids like this shouldn’t exist. Most are thought to be fragile collections of boulders, which should easily succumb to spin-based self-destruction. And yet, here are 66 asteroids pirouetting like defiant rocky ballerinas. “Maybe we need some new ideas, or to edit our theories and our models and our understanding here,” said Sarah Greenstreet, an astronomer at the University of Washington and one of the authors of the preprint.\n\nWorking out what’s going on here won’t just enlighten scientists as to how asteroids — and rocky planets, their considerably bigger siblings — first took shape. It will also have pragmatic consequences. Very rarely, large asteroids strike Earth. Space agencies have the technology to divert these threats, chiefly by ramming into them with spacecraft.\n\n“You want to really know what your object is made of before you try and deflect it,” said Federica Spoto, an asteroid dynamicist at the Harvard-Smithsonian Center for Astrophysics. Firing something at a rigid monolith is quite a different prospect from attacking a crumbly space rock. When it comes to saving the world, Spoto added, “you don’t want to shoot blindly.”\n\n## **Spin Cycle**\n\nIn 2022, NASA’s DART spacecraft — that’s Double Asteroid Redirection Test — crashed into an asteroid. The idea was to see if the impact could change its orbit, just in case one like it was earthward bound in the future. DART demonstrated, with aplomb, that it could — while also revealing just how flimsy many of these rocks are.\n\nDART’s target, Dimorphos, was like many others visited by spacecraft: a rubble pile. These asteroids are “made of smaller rocks held together by gravity,” Vavilov said.\n\nSince at least the 1980s, astronomers have suspected that most large asteroids are like this, and the recent fleet of asteroid-approaching spacecraft seemed to validate that idea. Only a few asteroids appeared to be rigid stony shards, and they were usually quite small.\n\nMore evidence for this view came from the way asteroids spin. Several things can make an asteroid rotate, including a collision with another one. Often, sunlight is the accelerant: When a slowly rotating asteroid’s sunward side gets hot, then turns to face the darkness, the release of that heat back into space acts like a small thruster. “That can cause an object to spin pretty quickly,” said Sean Stokes, a planetary defense researcher at Lawrence Livermore National Laboratory in California.\n\nAstronomers in the early 20th century began to catalog these spinning asteroids, and by the mid-1990s, they couldn’t find any larger than a kilometer across spinning faster than once every 2.2 hours. As telescope technology improved, smaller asteroids around 200 meters across were found spinning madly, but the 2.2-hour barrier held.\n\nThe limit supported the idea that almost all asteroids are rubble piles. Those big asteroids just can’t rotate past the speed limit without breaking up. And while a handful of heftier asteroids defying this barrier were known, these were the exceptions that proved the rule.\n\nIn 2026, the spin barrier was still seen as more or less steadfast. Then the Rubin telescope opened its eyes.\n\n## **The Gang of 66**\n\nRubin, sitting atop a Chilean mountain, is an immensely powerful observatory. Due to its enormous field of view and its house-size nest of mirrors, it can drink up the faintest reflected light from the farthest reaches of the solar system. It’s forecast to find a staggering 3.7 million new asteroids in the belt, along with 89,000 near-Earth asteroids, over the next decade.\n\nRubin became fully operational by June 2026. But even the initial data, from when the telescope was still being fine-tuned, allowed Vavilov, Greenstreet, and Siegfried Eggl of the University of Illinois, Urbana-Champaign to find 66 superfast rotator asteroids spinning quicker than once every 2.2 hours.\n\nMost remarkable are the two giants. One of them, roughly 2 kilometers long, spins once every 5.34 minutes. The other is 2.5 kilometers across and spins once every 4.18 minutes, making it the largest ultrafast rotator asteroid ever found. Astronomers struggle to imagine what it would be like to stand on the surface of this pinwheeling space rock. “I get motion sickness even going in a car,” Spoto said. “I think I would die on top of this one.”\n\nBut all this rotation raises some questions: Just what are these whirligigs made of? And if they’re not made of the same stuff that most other asteroids are, then where, exactly, did they come from?\n\nBased on their color, the study’s authors think that the two large asteroids are C-types, rocky objects rich in carbon-bearing compounds and hydrous minerals like clays. Asteroids like this tend to be crumbly, said Cristina Thomas, a planetary astronomer at Northern Arizona University. We know because spacecraft that have touched down on them to grab some of their pebbles found that they can have the consistency of cappuccino foam.\n\nIt would make more sense if these tremendous spinners were run through with tougher stuff — more rigid rocks, or perhaps even a bunch of metal. “In order to keep their structure, they must be very strong,” said Sabina Rǎducan, a planetary scientist at the Free University of Brussels.\n\nA metallic interior layered with a bunch of rock makes scientists think of planets. The four inner planets — Mercury, Venus, Earth, and Mars — are all rocky worlds with metal-rich interiors. Most scientists think that they initially took shape when a cascade of large asteroid-like objects slammed into one another. This titanic pileup generated a lot of heat, as did all the radioactively decaying elements swept up in the fracas. Surrounded by enough rocky insulation, the insides of these protoplanets became gooey and molten. The denser elements, like iron, then sank into their deep cores, while the lighter silicate-bearing rocks floated up top.\n\nThis process, known as planetary differentiation, isn’t exclusive to planets. Vesta, a 525-kilometer-long mega-asteroid in the belt, also experienced this internal rearrangement. Thanks to NASA’s Dawn spacecraft, which studied Vesta up close, we know that this sizable space rock has a crust, a mantle, and a core, a little like Earth. These differentiated geologic layers are considerably more compact, rigid, and mechanically strong than rubble piles.\n\nIt’s easy to imagine that several other planetary embryos like Vesta once existed. And big asteroids make for big targets. Throw one at another, and boom — you’ve just sent huge pieces of them spinning off into space.\n\nSeveral of these 66 superfast rotators, then — particularly the two giant ones — “may be the shards of the interiors of seriously large asteroids that formed early on,” Greenstreet said. And as the science of building planets is also debated, these spinning objects “are giving us a new probe and understanding into the process by which asteroids and planets can form.”\n\nThey may also shift our understanding as to what kinds of asteroids can threaten Earth.\n\n## **On Target**\n\nWhen the DART spacecraft hit the asteroid Dimorphos, it didn’t just transfer its momentum to the asteroid. Because Dimorphos is a rubble pile, a huge amount of material was blasted off its surface. This spray acted like a temporary rocket booster, giving Dimorphos a far greater backward impulse. It made DART deflect the asteroid more than expected.\n\nConversely, trying to ram a rapidly spinning, super-tough asteroid would not generate the same kind of rocky spray, meaning you would get a weaker deflection — literally less bang for your buck. In this case, Rǎducan said, you would need additional spacecraft to ram it, one after another.\n\n“For planetary defense, it absolutely matters whether an object is this loosely held together aggregate of a bunch of small things, or if it’s a solid chunk of rock,” Greenstreet said. Even now, after these 66 have been identified, most asteroids are still thought to be rubble piles. But, she added, “it looks like there’s more of these solid bodies as well than we originally thought.”\n\nIf we have to defend the planet from a killer asteroid, space agencies would prefer to send a reconnaissance spacecraft to the interloper first to nail down its composition and internal structure. But if time is short, we can rely on our telescopes to give us clues. If we see that the incoming asteroid is breaking the spin barrier, it may be safe to assume it’s an especially tough cookie — one that might need a bigger thwack.",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Introduction"
+        },
+        {
+          "type": "paragraph",
+          "text": "Imagine spinning pizza dough around with your hands: Whirl too fast, and dough will splatter across the walls. The same is thought to be true of most asteroids. “If you spin them fast, they just disappear,” said Dmitrii Vavilov, an astronomer at the University of Washington."
+        },
+        {
+          "type": "paragraph",
+          "text": "But new discoveries are upending this assumption in a big way. Astronomers recently spotted dozens of asteroids spinning like figure skaters while somehow remaining intact. The observations suggest we need new theories to explain the structures of these mysterious solar system bodies."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asteroids aren’t interchangeable rocks lounging about in space. Some are brimming with water and carbon, while others are stony and suffused with metal. Some are rigid, monolithic monsters, but most — by some estimates, the vast majority — have the disunity of a children’s ball pit."
+        },
+        {
+          "type": "paragraph",
+          "text": "Scientists have a rule of thumb for these asteroids — if they spin on their axis faster than once every 2.2 hours, they must be small, no bigger than 150 to 200 meters or so in diameter. Any larger than that, and the immense rotational forces acting on them would tear them apart. But whenever scientists try to put natural phenomena into neat boxes, nature tends to laugh. Case in point: After looking through some of the earliest images taken by the Vera C. Rubin Observatory, Vavilov and his colleagues found 66 asteroids spinning much faster than once every 2.2 hours. Almost all of them are bigger than 150 meters across. And, as reported in a preprint, a pair of them are at least 2 kilometers across, and both spin once every five or so minutes."
+        },
+        {
+          "type": "paragraph",
+          "text": "Asteroids like this shouldn’t exist. Most are thought to be fragile collections of boulders, which should easily succumb to spin-based self-destruction. And yet, here are 66 asteroids pirouetting like defiant rocky ballerinas. “Maybe we need some new ideas, or to edit our theories and our models and our understanding here,” said Sarah Greenstreet, an astronomer at the University of Washington and one of the authors of the preprint."
+        },
+        {
+          "type": "paragraph",
+          "text": "Working out what’s going on here won’t just enlighten scientists as to how asteroids — and rocky planets, their considerably bigger siblings — first took shape. It will also have pragmatic consequences. Very rarely, large asteroids strike Earth. Space agencies have the technology to divert these threats, chiefly by ramming into them with spacecraft."
+        },
+        {
+          "type": "paragraph",
+          "text": "“You want to really know what your object is made of before you try and deflect it,” said Federica Spoto, an asteroid dynamicist at the Harvard-Smithsonian Center for Astrophysics. Firing something at a rigid monolith is quite a different prospect from attacking a crumbly space rock. When it comes to saving the world, Spoto added, “you don’t want to shoot blindly.”"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Spin Cycle"
+        },
+        {
+          "type": "paragraph",
+          "text": "In 2022, NASA’s DART spacecraft — that’s Double Asteroid Redirection Test — crashed into an asteroid. The idea was to see if the impact could change its orbit, just in case one like it was earthward bound in the future. DART demonstrated, with aplomb, that it could — while also revealing just how flimsy many of these rocks are."
+        },
+        {
+          "type": "paragraph",
+          "text": "DART’s target, Dimorphos, was like many others visited by spacecraft: a rubble pile. These asteroids are “made of smaller rocks held together by gravity,” Vavilov said."
+        },
+        {
+          "type": "paragraph",
+          "text": "Since at least the 1980s, astronomers have suspected that most large asteroids are like this, and the recent fleet of asteroid-approaching spacecraft seemed to validate that idea. Only a few asteroids appeared to be rigid stony shards, and they were usually quite small."
+        },
+        {
+          "type": "paragraph",
+          "text": "More evidence for this view came from the way asteroids spin. Several things can make an asteroid rotate, including a collision with another one. Often, sunlight is the accelerant: When a slowly rotating asteroid’s sunward side gets hot, then turns to face the darkness, the release of that heat back into space acts like a small thruster. “That can cause an object to spin pretty quickly,” said Sean Stokes, a planetary defense researcher at Lawrence Livermore National Laboratory in California."
+        },
+        {
+          "type": "paragraph",
+          "text": "Astronomers in the early 20th century began to catalog these spinning asteroids, and by the mid-1990s, they couldn’t find any larger than a kilometer across spinning faster than once every 2.2 hours. As telescope technology improved, smaller asteroids around 200 meters across were found spinning madly, but the 2.2-hour barrier held."
+        },
+        {
+          "type": "paragraph",
+          "text": "The limit supported the idea that almost all asteroids are rubble piles. Those big asteroids just can’t rotate past the speed limit without breaking up. And while a handful of heftier asteroids defying this barrier were known, these were the exceptions that proved the rule."
+        },
+        {
+          "type": "paragraph",
+          "text": "In 2026, the spin barrier was still seen as more or less steadfast. Then the Rubin telescope opened its eyes."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The Gang of 66"
+        },
+        {
+          "type": "paragraph",
+          "text": "Rubin, sitting atop a Chilean mountain, is an immensely powerful observatory. Due to its enormous field of view and its house-size nest of mirrors, it can drink up the faintest reflected light from the farthest reaches of the solar system. It’s forecast to find a staggering 3.7 million new asteroids in the belt, along with 89,000 near-Earth asteroids, over the next decade."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rubin became fully operational by June 2026. But even the initial data, from when the telescope was still being fine-tuned, allowed Vavilov, Greenstreet, and Siegfried Eggl of the University of Illinois, Urbana-Champaign to find 66 superfast rotator asteroids spinning quicker than once every 2.2 hours."
+        },
+        {
+          "type": "paragraph",
+          "text": "Most remarkable are the two giants. One of them, roughly 2 kilometers long, spins once every 5.34 minutes. The other is 2.5 kilometers across and spins once every 4.18 minutes, making it the largest ultrafast rotator asteroid ever found. Astronomers struggle to imagine what it would be like to stand on the surface of this pinwheeling space rock. “I get motion sickness even going in a car,” Spoto said. “I think I would die on top of this one.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "But all this rotation raises some questions: Just what are these whirligigs made of? And if they’re not made of the same stuff that most other asteroids are, then where, exactly, did they come from?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Based on their color, the study’s authors think that the two large asteroids are C-types, rocky objects rich in carbon-bearing compounds and hydrous minerals like clays. Asteroids like this tend to be crumbly, said Cristina Thomas, a planetary astronomer at Northern Arizona University. We know because spacecraft that have touched down on them to grab some of their pebbles found that they can have the consistency of cappuccino foam."
+        },
+        {
+          "type": "paragraph",
+          "text": "It would make more sense if these tremendous spinners were run through with tougher stuff — more rigid rocks, or perhaps even a bunch of metal. “In order to keep their structure, they must be very strong,” said Sabina Rǎducan, a planetary scientist at the Free University of Brussels."
+        },
+        {
+          "type": "paragraph",
+          "text": "A metallic interior layered with a bunch of rock makes scientists think of planets. The four inner planets — Mercury, Venus, Earth, and Mars — are all rocky worlds with metal-rich interiors. Most scientists think that they initially took shape when a cascade of large asteroid-like objects slammed into one another. This titanic pileup generated a lot of heat, as did all the radioactively decaying elements swept up in the fracas. Surrounded by enough rocky insulation, the insides of these protoplanets became gooey and molten. The denser elements, like iron, then sank into their deep cores, while the lighter silicate-bearing rocks floated up top."
+        },
+        {
+          "type": "paragraph",
+          "text": "This process, known as planetary differentiation, isn’t exclusive to planets. Vesta, a 525-kilometer-long mega-asteroid in the belt, also experienced this internal rearrangement. Thanks to NASA’s Dawn spacecraft, which studied Vesta up close, we know that this sizable space rock has a crust, a mantle, and a core, a little like Earth. These differentiated geologic layers are considerably more compact, rigid, and mechanically strong than rubble piles."
+        },
+        {
+          "type": "paragraph",
+          "text": "It’s easy to imagine that several other planetary embryos like Vesta once existed. And big asteroids make for big targets. Throw one at another, and boom — you’ve just sent huge pieces of them spinning off into space."
+        },
+        {
+          "type": "paragraph",
+          "text": "Several of these 66 superfast rotators, then — particularly the two giant ones — “may be the shards of the interiors of seriously large asteroids that formed early on,” Greenstreet said. And as the science of building planets is also debated, these spinning objects “are giving us a new probe and understanding into the process by which asteroids and planets can form.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "They may also shift our understanding as to what kinds of asteroids can threaten Earth."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "On Target"
+        },
+        {
+          "type": "paragraph",
+          "text": "When the DART spacecraft hit the asteroid Dimorphos, it didn’t just transfer its momentum to the asteroid. Because Dimorphos is a rubble pile, a huge amount of material was blasted off its surface. This spray acted like a temporary rocket booster, giving Dimorphos a far greater backward impulse. It made DART deflect the asteroid more than expected."
+        },
+        {
+          "type": "paragraph",
+          "text": "Conversely, trying to ram a rapidly spinning, super-tough asteroid would not generate the same kind of rocky spray, meaning you would get a weaker deflection — literally less bang for your buck. In this case, Rǎducan said, you would need additional spacecraft to ram it, one after another."
+        },
+        {
+          "type": "paragraph",
+          "text": "“For planetary defense, it absolutely matters whether an object is this loosely held together aggregate of a bunch of small things, or if it’s a solid chunk of rock,” Greenstreet said. Even now, after these 66 have been identified, most asteroids are still thought to be rubble piles. But, she added, “it looks like there’s more of these solid bodies as well than we originally thought.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "If we have to defend the planet from a killer asteroid, space agencies would prefer to send a reconnaissance spacecraft to the interloper first to nail down its composition and internal structure. But if time is short, we can rely on our telescopes to give us clues. If we see that the incoming asteroid is breaking the spin barrier, it may be safe to assume it’s an especially tough cookie — one that might need a bigger thwack."
+        }
+      ],
+      "block_count": 33,
+      "paragraph_count": 29,
+      "heading_count": 4,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-24/03_quanta-magazine_2026-12-16_these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-don-t.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-24/03_quanta-magazine_2026-12-16_these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-don-t.json"
+    },
+    {
+      "title": "Europe seeks spaceflight independence amid growing U.S. rift",
+      "author": "Jonathan O'Callaghan",
+      "published": "2026-12-23",
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/europe-seeks-its-own-human-spaceflight-program-by-2036",
+      "word_count": 1151,
+      "body_markdown": "The final straw for Europe came back in March. NASA, at the behest of its new administrator Jared Isaacman, decided to scrap its plan for a station in orbit around the moon, called Gateway, and to instead focus on a lunar base. While the news was welcomed by some who had deemed Gateway irrelevant, it was not welcomed in Europe, where considerable time and money had already been spent on several European-led components.\n\nFast-forward nine months, and Europe has had enough. It no longer want its space activities to be tied to the whims of the U.S. Now it is increasingly acting alone in this area—and the latest major development is that it will, for the first time in history, attempt to fly its own astronauts to space within a decade at an estimated cost of €10 billion ($10.7 billion).\n\nThe goal for Europe is to “move from seeking access— to providing it,” said Josef Aschbacher, head of the European Space Agency (ESA), at an intermediate ministerial meeting of the agency in Rome on December 15. “Every year we delay, the capability gap widens.”\n\nIt was here that ministers unanimously voted to approve ESA’s plan to look into developing its own human spaceflight program. Never before has a European astronaut flown to space on a European vehicle. A final decision on whether to move ahead with the program will be made at ESA’s next full ministerial meeting in November 2028.\n\nThe initial plans are modest. ESA has allocated €260 million ($278 million) toward design studies and preliminary technology development. The agency is asking companies to submit proposals for crewed spacecraft and will select three in February for further study. It is also studying whether some Gateway hardware could be repurposed for a potential European space station and planning robotic missions to the moon.\n\nBy the end of 2028, ESA hopes to have selected one of the concepts as the final spacecraft, says Didier Schmitt, head of future preparation at the agency. “We don’t have the means to have two, like NASA has done with Crew Dragon and Starliner,” says Schmitt, referring to NASA’s Commercial Crew Program, under which SpaceX and Boeing respectively built those two crew capsules for the U.S. space agency in the 2010s. (The future of both capsules is now uncertain.)\n\nBefore Europe flies its own astronauts for the first time—or can, one day, potentially fly American astronauts, too, in a bizarre twist of fate— it will conduct two uncrewed test flights of its selected vehicle. A first launch by 2036 is “ambitious but achievable,” says Anastasia Prosina, a space architect and founder of the U.S. company Stellar Amenities. “SpaceX took about eight years to go from its first cargo Dragon flight to flying crew.”\n\nWhat Europe’s spacecraft would be is an open question. It could be a capsule that, like Crew Dragon, would launch on top of a rocket or a space plane that would fly back to Earth for a landing on the ground. Several companies in Europe are already looking into a variety of ideas such as the Nyx capsule from the Exploration Company in Germany and a vertical landing spacecraft called SUSIE from the ArianeGroup in France. “We’re completely open,” Schmitt says. Companies will be asked to design a spacecraft that could launch on an Ariane 6 rocket from Europe’s spaceport in French Guiana in South America, but a final decision on what rocket will be used will be made in 2031, so the designs need to be launcher-agnostic.\n\nOne constraining factor will be the launch abort system. ESA wants to ensure the safety of any design it picks, so it must be able to include a launch abort system that could pull astronauts to safety in the event of rocket failure. A design similar to NASA’s space shuttle, which infamously had no such abort system, wouldn’t get the go-ahead.\n\nEurope has toyed with human spaceflight before. In the 1980s it studied a space plane called Hermes as a means to take astronauts to space, but the proposal collapsed in 1992 of issues with funding and other areas. Other studies in the 1990s and 2000s looked at building a European crew capsule but never got off the ground.\n\nThings might be different this time, with Europe increasingly running into problems with its international partners. “There is an urgency that I haven’t felt so much before,” says Philipp Kürten, a researcher at the University of Vienna in Austria, who studies the future of Europe in space. Congress pulled the plug on NASA’s Mars Sample Return, on which ESA was a partner, in January 2026, while ESA’s Rosalind Franklin Mars rover lost its launch provider in Russia after the country invaded Ukraine in 2022. The rover is now planned to launch in 2028, with the help of NASA.\n\nESA has also been keen to end its reliance on SpaceX, which launches many of Europe’s satellites and astronauts. Europe is already developing its own alternative to Starlink, called IRIS², and has a growing rocket launch industry, with the first commercial orbital launch from the continent’s soil taking place in September. “It has become a necessity to come up with our own futures,” Kürten says.\n\nWhere Europe’s astronauts will go is a bit uncertain. The International Space Station is earmarked for retirement in 2031, so it is an unlikely destination. Commercial space stations might be an option if they are up and running in time, but Europe is also floating the possibility of developing its own modest space station, possibly in partnership with countries such as India, Canada or Japan. “We’re also studying the option of having a European-led LEO \\[low-Earth orbit\\] infrastructure,” Schmitt says.\n\nEurope is not just limiting itself to Earth orbit either; the possibility of one day sending missions to the moon and maybe even Mars is also on the table. “The baseline structure should be compatible if eventually we want to have a return vehicle from higher velocities,” Schmitt says.\n\nThe value of developing human spaceflight is not just for independence. Starting a program from scratch could foster big commercial growth in Europe, with companies likely to be called on to develop not just the spacecraft but also various other components, from space suits to life-support systems. ESA has estimated that a human spaceflight program and European-led space station could generate €15 billion ($16 billion) in European GDP.\n\nIf all goes to plan, within a decade, we might see Europe launch its own astronauts to space for the first time ever. It would be a monumental achievement. And while Europe’s rate of flights is unlikely to rival that of NASA or SpaceX, the milestone would give the continent a key capability it has never had before: power over its own space activities.\n\n“Every European astronaut has flown with a foreign partner,” Aschbacher said in his speech. That might not be the case for much longer.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The final straw for Europe came back in March. NASA, at the behest of its new administrator Jared Isaacman, decided to scrap its plan for a station in orbit around the moon, called Gateway, and to instead focus on a lunar base. While the news was welcomed by some who had deemed Gateway irrelevant, it was not welcomed in Europe, where considerable time and money had already been spent on several European-led components."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fast-forward nine months, and Europe has had enough. It no longer want its space activities to be tied to the whims of the U.S. Now it is increasingly acting alone in this area—and the latest major development is that it will, for the first time in history, attempt to fly its own astronauts to space within a decade at an estimated cost of €10 billion ($10.7 billion)."
+        },
+        {
+          "type": "paragraph",
+          "text": "The goal for Europe is to “move from seeking access— to providing it,” said Josef Aschbacher, head of the European Space Agency (ESA), at an intermediate ministerial meeting of the agency in Rome on December 15. “Every year we delay, the capability gap widens.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "It was here that ministers unanimously voted to approve ESA’s plan to look into developing its own human spaceflight program. Never before has a European astronaut flown to space on a European vehicle. A final decision on whether to move ahead with the program will be made at ESA’s next full ministerial meeting in November 2028."
+        },
+        {
+          "type": "paragraph",
+          "text": "The initial plans are modest. ESA has allocated €260 million ($278 million) toward design studies and preliminary technology development. The agency is asking companies to submit proposals for crewed spacecraft and will select three in February for further study. It is also studying whether some Gateway hardware could be repurposed for a potential European space station and planning robotic missions to the moon."
+        },
+        {
+          "type": "paragraph",
+          "text": "By the end of 2028, ESA hopes to have selected one of the concepts as the final spacecraft, says Didier Schmitt, head of future preparation at the agency. “We don’t have the means to have two, like NASA has done with Crew Dragon and Starliner,” says Schmitt, referring to NASA’s Commercial Crew Program, under which SpaceX and Boeing respectively built those two crew capsules for the U.S. space agency in the 2010s. (The future of both capsules is now uncertain.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Before Europe flies its own astronauts for the first time—or can, one day, potentially fly American astronauts, too, in a bizarre twist of fate— it will conduct two uncrewed test flights of its selected vehicle. A first launch by 2036 is “ambitious but achievable,” says Anastasia Prosina, a space architect and founder of the U.S. company Stellar Amenities. “SpaceX took about eight years to go from its first cargo Dragon flight to flying crew.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "What Europe’s spacecraft would be is an open question. It could be a capsule that, like Crew Dragon, would launch on top of a rocket or a space plane that would fly back to Earth for a landing on the ground. Several companies in Europe are already looking into a variety of ideas such as the Nyx capsule from the Exploration Company in Germany and a vertical landing spacecraft called SUSIE from the ArianeGroup in France. “We’re completely open,” Schmitt says. Companies will be asked to design a spacecraft that could launch on an Ariane 6 rocket from Europe’s spaceport in French Guiana in South America, but a final decision on what rocket will be used will be made in 2031, so the designs need to be launcher-agnostic."
+        },
+        {
+          "type": "paragraph",
+          "text": "One constraining factor will be the launch abort system. ESA wants to ensure the safety of any design it picks, so it must be able to include a launch abort system that could pull astronauts to safety in the event of rocket failure. A design similar to NASA’s space shuttle, which infamously had no such abort system, wouldn’t get the go-ahead."
+        },
+        {
+          "type": "paragraph",
+          "text": "Europe has toyed with human spaceflight before. In the 1980s it studied a space plane called Hermes as a means to take astronauts to space, but the proposal collapsed in 1992 of issues with funding and other areas. Other studies in the 1990s and 2000s looked at building a European crew capsule but never got off the ground."
+        },
+        {
+          "type": "paragraph",
+          "text": "Things might be different this time, with Europe increasingly running into problems with its international partners. “There is an urgency that I haven’t felt so much before,” says Philipp Kürten, a researcher at the University of Vienna in Austria, who studies the future of Europe in space. Congress pulled the plug on NASA’s Mars Sample Return, on which ESA was a partner, in January 2026, while ESA’s Rosalind Franklin Mars rover lost its launch provider in Russia after the country invaded Ukraine in 2022. The rover is now planned to launch in 2028, with the help of NASA."
+        },
+        {
+          "type": "paragraph",
+          "text": "ESA has also been keen to end its reliance on SpaceX, which launches many of Europe’s satellites and astronauts. Europe is already developing its own alternative to Starlink, called IRIS², and has a growing rocket launch industry, with the first commercial orbital launch from the continent’s soil taking place in September. “It has become a necessity to come up with our own futures,” Kürten says."
+        },
+        {
+          "type": "paragraph",
+          "text": "Where Europe’s astronauts will go is a bit uncertain. The International Space Station is earmarked for retirement in 2031, so it is an unlikely destination. Commercial space stations might be an option if they are up and running in time, but Europe is also floating the possibility of developing its own modest space station, possibly in partnership with countries such as India, Canada or Japan. “We’re also studying the option of having a European-led LEO \\[low-Earth orbit\\] infrastructure,” Schmitt says."
+        },
+        {
+          "type": "paragraph",
+          "text": "Europe is not just limiting itself to Earth orbit either; the possibility of one day sending missions to the moon and maybe even Mars is also on the table. “The baseline structure should be compatible if eventually we want to have a return vehicle from higher velocities,” Schmitt says."
+        },
+        {
+          "type": "paragraph",
+          "text": "The value of developing human spaceflight is not just for independence. Starting a program from scratch could foster big commercial growth in Europe, with companies likely to be called on to develop not just the spacecraft but also various other components, from space suits to life-support systems. ESA has estimated that a human spaceflight program and European-led space station could generate €15 billion ($16 billion) in European GDP."
+        },
+        {
+          "type": "paragraph",
+          "text": "If all goes to plan, within a decade, we might see Europe launch its own astronauts to space for the first time ever. It would be a monumental achievement. And while Europe’s rate of flights is unlikely to rival that of NASA or SpaceX, the milestone would give the continent a key capability it has never had before: power over its own space activities."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Every European astronaut has flown with a foreign partner,” Aschbacher said in his speech. That might not be the case for much longer."
+        }
+      ],
+      "block_count": 17,
+      "paragraph_count": 17,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-24/05_scientific-american_2026-12-23_europe-seeks-spaceflight-independence-amid-growing-u-s-rift.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-24/05_scientific-american_2026-12-23_europe-seeks-spaceflight-independence-amid-growing-u-s-rift.json"
+    },
+    {
+      "title": "The year AI came for math",
+      "author": "Joseph Howlett; Jeffery DelViscio; Oscar Durand; Dipen Maharjan; Ruben Del Rio; Carin Leong; Naeem Amarsy",
+      "published": "2026-12-23",
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/ai-comes-for-math",
+      "word_count": 1141,
+      "body_markdown": "This year was the most transformative in math’s millennia-long history. As artificial intelligence has continued to snag mathematicians’ most coveted prizes and hallowed aspirations from the rafters, the community is struggling to make sense of the chaos.\n\n## Jacob Tsimerman\n\nFears that superintelligent AI could destroy humanity\n\n**Jacob Tsimerman** won a Fields Medal, math’s highest honor, at this summer’s International Congress of Mathematicians in Philadelphia. He’s been using the megaphone this afforded him to stress the importance of AI safety—putting up guardrails around AI so it doesn’t harm humans. Immediately after his win, he took leave from the University of Toronto and founded the Mathematical AI Safety Institute in Emeryville, Calif. There he will bring mathematicians together to help erect guardrails around the technology he feels they ignored for too long. “The vast majority of society has gotten AI wrong so far, and I include myself in that. And I feel like there’s not enough grappling with that fact,” he says. “If you keep being surprised day in and day out, you’re doing something wrong.”\n\n## Melanie Matchett Wood\n\nIs in the “what a time to be alive” camp\n\n**Melanie Matchett Wood** is a mathematician at Harvard University. Since earlier this year, she has criticized AI’s handling of norms in the field. In May, referring to missing citations in OpenAI’s “unit distance” proof, she told SciAm that “if a human had been familiar with those results and not credited them, then that would be professional malpractice.” She’s since joined the Advisory Group on Mathematics and Artificial Intelligence, and as a member, she has advocated for more transparency from AI companies on math results. “I am in the ‘what a time to be alive’ camp,” she says. “But also, what I’ve been dealing with in the last few months are the very real challenges of a field that has to transform what feels like overnight.”\n\n## Ken Ono\n\nHates that the tech is dividing mathematicians\n\n**Ken Ono** is a well-known number theorist at the University of Virginia but has always engaged in interesting extracurriculars, such as consulting for the U.S. Olympic swim team. His latest side quest meant going on academic leave to join Axiom Math, a Palo Alto start-up using AI to advance “formalization,” the technology that automatically checks whether a math proof is logically sound. He was too wowed to stand on the sidelines after his first experience trying to stump an internal ChatGPT model on math. It didn’t just answer correctly—it got snarky about it. “Imagine being in my position, thinking, ‘I’m going to write these hard problems; the models can’t get them right,’ and then I get an insult after being shocked.”\n\n## Emily Riehl\n\nFeels humbled by AI’s math achievements\n\n**Emily Riehl**, a mathematician at Johns Hopkins University, works in the field of category theory, which remains largely untouched by AI. But she sees how it is fundamentally changing the practice of math and has gotten involved—particularly with making mathematical proofs (AI or human) objectively verifiable. She’s also concerned about the gap in resources between academic mathematicians and those at AI research labs. “The mathematicians there have access to much more powerful models than the rest of us,” she says—“agent swarms of a degree that would completely dwarf an academic researcher’s budget.”\n\n## Srivatsav Kunnawalkam Elayavalli\n\nSays AI won’t stop at math; it will permeate into everything\n\n**Srivatsav Kunnawalkam Elayavalli**, who goes by Sri, is an assistant professor at the University of California, Berkeley. He’s relatively early in his career, and the field he’s entered has already shifted dramatically beneath his feet. He has no doubt that AI will continue to advance in mathematics and every other scientific field—“the aspect of science in the profession has been taken away from us,” he says—but for him, that was never the entire point. “We were artists. We really cared about the beauty of what we were doing, and that was what actually kept us motivated every single day,” he says. In order to confront AI, Elayavalli argues, “we need to understand what is it that we care about as human beings.”\n\n## Lauren Williams\n\nWorries how the companies are reshaping math’s norms in real time\n\n**Lauren Williams** helped organize the First Proof project in February as an independent assessment of AI’s improvement. The Harvard University mathematician has been vocal from the beginning about how math’s hard-won standards of academic openness and access are being disrupted by AI. “Our norms are being reshaped in real time,” she says. Williams remains focused on preserving the math community and making sure it benefits from what she sees as an exciting technology—she’s less interested in which model solved which famous problem first. “What it looks like is two companies that are trying to one-up each other,” she says. “And they don’t really care if they’re devastating young mathematicians everywhere.”\n\n## Ravi Vakil\n\nFeels tremendous uncertainty about math’s future\n\n**Ravi Vakil** is a mathematician at Stanford University and president of the American Mathematical Society for the term spanning 2025 and 2026. His job has been to guide the math community in the U.S. through the most intense period of crisis in its history. His most striking concern is how the ongoing fight for math’s soul affects the next generation of would-be mathematicians coming up now. “People say silly things like ‘math is solved,’ a phrase which doesn’t actually have any meaning,” he says. “It worries me because it’s being used by people as a Trojan horse for some sort of anti-intellectualism—a movement against science.”\n\n## Daniel Litt\n\nIs cautiously optimistic that AI will make math better\n\n**Daniel Litt’s** popular X account started with fun math riddles and observational dad comedy. But the University of Toronto mathematician has become one of the community’s most respected and moderated voices on the AI revolution. He stands out for pushing back on tech companies’ academic practices and tendencies for hype while also clearly acknowledging his own shock at the models’ rapid improvement. “More mathematics than has been produced in the last thousand years will be produced in the next five years, and most of it won’t be read by anyone,” he tells SciAm. “A lot of what we’re going to have to do is figure out what we’re interested in.”\n\nWords fail to express just how staggering the pace has been. In a year, AIs have gone from performing like an exceptional high school student to solving problems most world-leading experts thought would require decades or centuries of work.\n\nMath will never be over. Each answer unlocks more new questions, and the AI-generated proofs of this year are loaded with as-yet unplumbed mathematical treasures that will take generations to unravel. But AI has exploded math’s hard-won norms. Now mathematicians are fighting to build a future in which AI will realize its potential to make math better, not worse.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This year was the most transformative in math’s millennia-long history. As artificial intelligence has continued to snag mathematicians’ most coveted prizes and hallowed aspirations from the rafters, the community is struggling to make sense of the chaos."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Jacob Tsimerman"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fears that superintelligent AI could destroy humanity"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Jacob Tsimerman** won a Fields Medal, math’s highest honor, at this summer’s International Congress of Mathematicians in Philadelphia. He’s been using the megaphone this afforded him to stress the importance of AI safety—putting up guardrails around AI so it doesn’t harm humans. Immediately after his win, he took leave from the University of Toronto and founded the Mathematical AI Safety Institute in Emeryville, Calif. There he will bring mathematicians together to help erect guardrails around the technology he feels they ignored for too long. “The vast majority of society has gotten AI wrong so far, and I include myself in that. And I feel like there’s not enough grappling with that fact,” he says. “If you keep being surprised day in and day out, you’re doing something wrong.”"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Melanie Matchett Wood"
+        },
+        {
+          "type": "paragraph",
+          "text": "Is in the “what a time to be alive” camp"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Melanie Matchett Wood** is a mathematician at Harvard University. Since earlier this year, she has criticized AI’s handling of norms in the field. In May, referring to missing citations in OpenAI’s “unit distance” proof, she told SciAm that “if a human had been familiar with those results and not credited them, then that would be professional malpractice.” She’s since joined the Advisory Group on Mathematics and Artificial Intelligence, and as a member, she has advocated for more transparency from AI companies on math results. “I am in the ‘what a time to be alive’ camp,” she says. “But also, what I’ve been dealing with in the last few months are the very real challenges of a field that has to transform what feels like overnight.”"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Ken Ono"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hates that the tech is dividing mathematicians"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Ken Ono** is a well-known number theorist at the University of Virginia but has always engaged in interesting extracurriculars, such as consulting for the U.S. Olympic swim team. His latest side quest meant going on academic leave to join Axiom Math, a Palo Alto start-up using AI to advance “formalization,” the technology that automatically checks whether a math proof is logically sound. He was too wowed to stand on the sidelines after his first experience trying to stump an internal ChatGPT model on math. It didn’t just answer correctly—it got snarky about it. “Imagine being in my position, thinking, ‘I’m going to write these hard problems; the models can’t get them right,’ and then I get an insult after being shocked.”"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Emily Riehl"
+        },
+        {
+          "type": "paragraph",
+          "text": "Feels humbled by AI’s math achievements"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Emily Riehl**, a mathematician at Johns Hopkins University, works in the field of category theory, which remains largely untouched by AI. But she sees how it is fundamentally changing the practice of math and has gotten involved—particularly with making mathematical proofs (AI or human) objectively verifiable. She’s also concerned about the gap in resources between academic mathematicians and those at AI research labs. “The mathematicians there have access to much more powerful models than the rest of us,” she says—“agent swarms of a degree that would completely dwarf an academic researcher’s budget.”"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Srivatsav Kunnawalkam Elayavalli"
+        },
+        {
+          "type": "paragraph",
+          "text": "Says AI won’t stop at math; it will permeate into everything"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Srivatsav Kunnawalkam Elayavalli**, who goes by Sri, is an assistant professor at the University of California, Berkeley. He’s relatively early in his career, and the field he’s entered has already shifted dramatically beneath his feet. He has no doubt that AI will continue to advance in mathematics and every other scientific field—“the aspect of science in the profession has been taken away from us,” he says—but for him, that was never the entire point. “We were artists. We really cared about the beauty of what we were doing, and that was what actually kept us motivated every single day,” he says. In order to confront AI, Elayavalli argues, “we need to understand what is it that we care about as human beings.”"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Lauren Williams"
+        },
+        {
+          "type": "paragraph",
+          "text": "Worries how the companies are reshaping math’s norms in real time"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Lauren Williams** helped organize the First Proof project in February as an independent assessment of AI’s improvement. The Harvard University mathematician has been vocal from the beginning about how math’s hard-won standards of academic openness and access are being disrupted by AI. “Our norms are being reshaped in real time,” she says. Williams remains focused on preserving the math community and making sure it benefits from what she sees as an exciting technology—she’s less interested in which model solved which famous problem first. “What it looks like is two companies that are trying to one-up each other,” she says. “And they don’t really care if they’re devastating young mathematicians everywhere.”"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Ravi Vakil"
+        },
+        {
+          "type": "paragraph",
+          "text": "Feels tremendous uncertainty about math’s future"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Ravi Vakil** is a mathematician at Stanford University and president of the American Mathematical Society for the term spanning 2025 and 2026. His job has been to guide the math community in the U.S. through the most intense period of crisis in its history. His most striking concern is how the ongoing fight for math’s soul affects the next generation of would-be mathematicians coming up now. “People say silly things like ‘math is solved,’ a phrase which doesn’t actually have any meaning,” he says. “It worries me because it’s being used by people as a Trojan horse for some sort of anti-intellectualism—a movement against science.”"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Daniel Litt"
+        },
+        {
+          "type": "paragraph",
+          "text": "Is cautiously optimistic that AI will make math better"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Daniel Litt’s** popular X account started with fun math riddles and observational dad comedy. But the University of Toronto mathematician has become one of the community’s most respected and moderated voices on the AI revolution. He stands out for pushing back on tech companies’ academic practices and tendencies for hype while also clearly acknowledging his own shock at the models’ rapid improvement. “More mathematics than has been produced in the last thousand years will be produced in the next five years, and most of it won’t be read by anyone,” he tells SciAm. “A lot of what we’re going to have to do is figure out what we’re interested in.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Words fail to express just how staggering the pace has been. In a year, AIs have gone from performing like an exceptional high school student to solving problems most world-leading experts thought would require decades or centuries of work."
+        },
+        {
+          "type": "paragraph",
+          "text": "Math will never be over. Each answer unlocks more new questions, and the AI-generated proofs of this year are loaded with as-yet unplumbed mathematical treasures that will take generations to unravel. But AI has exploded math’s hard-won norms. Now mathematicians are fighting to build a future in which AI will realize its potential to make math better, not worse."
+        }
+      ],
+      "block_count": 27,
+      "paragraph_count": 19,
+      "heading_count": 8,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-24/01_scientific-american_2026-12-23_the-year-ai-came-for-math.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-24/01_scientific-american_2026-12-23_the-year-ai-came-for-math.json"
+    },
     {
       "title": "Why I Changed My Mind About the Death Penalty",
       "author": "Tom Junod",
