@@ -1,8 +1,656 @@
 {
   "date": "2026-12-25",
-  "generated_at": "2026-12-25T04:02:45+08:00",
-  "count": 3,
+  "generated_at": "2026-12-25T09:38:25+08:00",
+  "count": 8,
   "articles": [
+    {
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "author": "Paul Adams",
+      "published": "2026-12-24",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno",
+      "word_count": 850,
+      "body_markdown": "**It's the morning of Christmas Eve, hours after the start of a two-day ceasefire between Russia and Ukraine.**\n\nIn a cramped but tidy underground bunker in the forest outside the north-eastern Ukrainian city of Sumy, soldiers of the country's 68th Airmobile Brigade are hunched over computers and scanning wall-mounted screens for any ceasefire violations.\n\nTheir Russian opponents are moving around in the so-called \"kill zone\" - 25-30km (16-19 miles) of contested ground where troops spend up to months living in small pits known as foxholes, in constant danger of being hunted down by drones.\n\nAny move towards Ukrainian positions may be interpreted as hostile and a breach of the ceasefire.\n\nMajor Roman Farat, the 25-year-old battalion commander, says he won't hesitate to act if he feels the Russians are preparing to attack.\n\nBut for now, all is quiet in his snowbound sector of the front line.\n\n\"It's silent,\" he tells me. \"At the moment, the enemy is not carrying out any activity on our positions. We haven't observed any significant movement either.\"\n\nThe first of three short US-brokered truces until 7 January - the date of Orthodox Christmas - took effect at 23:00 on Wednesday (21:00 GMT). So far it has largely held, although both sides have accused each other of violations.\n\nUkrainian and several European leaders have called for the ceasefires to be extended into a \"full and continuous\" truce between the Christmases.\n\nShortly before this one started, Russia launched more than 80 missiles and 200 drones, killing a 58-year-old woman in Dnipro and setting the Kyiv offices of the International Committee of the Red Cross (ICRC) on fire.\n\nNear Sumy, too, the forest was echoing to the sound of bombardment in recent days as Russian troops, some using snowmobiles, attempted to infiltrate through Ukrainian lines.\n\nThis is no moment to relax.\n\n\"We remain on constant combat alert here,\" Maj Farat says. \"We carry out continuous surveillance and report any enemy build-up.\"\n\nAs he speaks, surveillance drones fly along tree lines and open fields, checking for movement.\n\nThe feed from one briefly zooms into a muddy pit where Russian soldiers are thought to be hiding.\n\nIn the absence of a ceasefire, anyone rash enough to show himself for more than a few minutes runs the risk of being killed from above.\n\nMaj Farat smiles at the mention of US President Donald Trump's bold prediction on Truth Social that \"today marks an important step toward PEACE.\"\n\n\"I am more than convinced that the fighting will continue,\" he says. \"We have no reason to trust the enemy.\"\n\nFor troops fighting in this brutal, precarious environment, the pause brings relief, Maj Farat says; a chance to evacuate the wounded, recover dead bodies, send ammunition forward and, crucially, rotate soldiers in and out of the kill zone.\n\nIn another screen in the bunker, the camera moves along a rutted forest track: an unmanned vehicle, tasked with delivering supplies.\n\n\"It's a useful period,\" Maj Farat says. \"For both sides.\"\n\nEarlier in the day, Russia and Ukraine swapped soldiers' bodies at a Belarusian border crossing. Kyiv's prisoner-of-war agency said 251 presumed Ukrainian soldiers were returned to Ukraine, while Belarusian state media reported Russia receiving 22 bodies.\n\nAway from the front line, in Sumy's city centre, there are glimmers of a Christmas spirit.\n\nAlthough chilly rain, rather than Russian bombs, is keeping people off the street, we find a repurposed ground drone decked out with Christmas lights dispensing pots of kutia â a syrupy, ceremonial grain pudding â to anyone willing to sing a carol.\n\nThe city's main Christmas tree is decorated but not illuminated. Nearby, a small forest of flags and pictures, surrounded by piles of dirty, melting snow, commemorates some of the city's many fallen soldiers.\n\nWe drive down main streets draped in netting, which offers a measure of protection against Russian drones, past houses scarred by almost five years of bombardment.\n\nAt a cottage where windows broken by a nearby explosion in the summer remain boarded up, Yana Lypchenko and her 13-year-old son, Andriy, show me the drone detector they carry when moving around Sumy. Since attacks on the city intensified more than a year ago, the detector, which sends out a warning signal when a drone is less than 4km (2.5 miles) away, has become a vital piece of equipment.\n\nThere's a Christmas tree by the window, a stack of presents waiting underneath. Andriy is getting a new laptop.\n\nBut there's little joy this year. Yana's husband, a soldier, died of his injuries back in January.\n\nAnd the ceasefire just makes Yana nervous.\n\n\"The silence frightens us,\" she says. \"We're already afraid of the quiet because we understand that after a lull there will be very heavy shelling.\"\n\nFor those willing to brave the elements on this first evening of the ceasefire, a Christmas concert of traditional Ukrainian music is held in Sumy's Philharmonic Theatre.\n\nOrganisers said it would have gone ahead, with or without the truce.\n\n\"You can't postpone Christmas,\" one of the organisers told us.\n\nThere are no sirens or explosions tonight. Just for a while, Sumy seems at peace.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**It's the morning of Christmas Eve, hours after the start of a two-day ceasefire between Russia and Ukraine.**"
+        },
+        {
+          "type": "paragraph",
+          "text": "In a cramped but tidy underground bunker in the forest outside the north-eastern Ukrainian city of Sumy, soldiers of the country's 68th Airmobile Brigade are hunched over computers and scanning wall-mounted screens for any ceasefire violations."
+        },
+        {
+          "type": "paragraph",
+          "text": "Their Russian opponents are moving around in the so-called \"kill zone\" - 25-30km (16-19 miles) of contested ground where troops spend up to months living in small pits known as foxholes, in constant danger of being hunted down by drones."
+        },
+        {
+          "type": "paragraph",
+          "text": "Any move towards Ukrainian positions may be interpreted as hostile and a breach of the ceasefire."
+        },
+        {
+          "type": "paragraph",
+          "text": "Major Roman Farat, the 25-year-old battalion commander, says he won't hesitate to act if he feels the Russians are preparing to attack."
+        },
+        {
+          "type": "paragraph",
+          "text": "But for now, all is quiet in his snowbound sector of the front line."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"It's silent,\" he tells me. \"At the moment, the enemy is not carrying out any activity on our positions. We haven't observed any significant movement either.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "The first of three short US-brokered truces until 7 January - the date of Orthodox Christmas - took effect at 23:00 on Wednesday (21:00 GMT). So far it has largely held, although both sides have accused each other of violations."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ukrainian and several European leaders have called for the ceasefires to be extended into a \"full and continuous\" truce between the Christmases."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shortly before this one started, Russia launched more than 80 missiles and 200 drones, killing a 58-year-old woman in Dnipro and setting the Kyiv offices of the International Committee of the Red Cross (ICRC) on fire."
+        },
+        {
+          "type": "paragraph",
+          "text": "Near Sumy, too, the forest was echoing to the sound of bombardment in recent days as Russian troops, some using snowmobiles, attempted to infiltrate through Ukrainian lines."
+        },
+        {
+          "type": "paragraph",
+          "text": "This is no moment to relax."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"We remain on constant combat alert here,\" Maj Farat says. \"We carry out continuous surveillance and report any enemy build-up.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "As he speaks, surveillance drones fly along tree lines and open fields, checking for movement."
+        },
+        {
+          "type": "paragraph",
+          "text": "The feed from one briefly zooms into a muddy pit where Russian soldiers are thought to be hiding."
+        },
+        {
+          "type": "paragraph",
+          "text": "In the absence of a ceasefire, anyone rash enough to show himself for more than a few minutes runs the risk of being killed from above."
+        },
+        {
+          "type": "paragraph",
+          "text": "Maj Farat smiles at the mention of US President Donald Trump's bold prediction on Truth Social that \"today marks an important step toward PEACE.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "\"I am more than convinced that the fighting will continue,\" he says. \"We have no reason to trust the enemy.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "For troops fighting in this brutal, precarious environment, the pause brings relief, Maj Farat says; a chance to evacuate the wounded, recover dead bodies, send ammunition forward and, crucially, rotate soldiers in and out of the kill zone."
+        },
+        {
+          "type": "paragraph",
+          "text": "In another screen in the bunker, the camera moves along a rutted forest track: an unmanned vehicle, tasked with delivering supplies."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"It's a useful period,\" Maj Farat says. \"For both sides.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Earlier in the day, Russia and Ukraine swapped soldiers' bodies at a Belarusian border crossing. Kyiv's prisoner-of-war agency said 251 presumed Ukrainian soldiers were returned to Ukraine, while Belarusian state media reported Russia receiving 22 bodies."
+        },
+        {
+          "type": "paragraph",
+          "text": "Away from the front line, in Sumy's city centre, there are glimmers of a Christmas spirit."
+        },
+        {
+          "type": "paragraph",
+          "text": "Although chilly rain, rather than Russian bombs, is keeping people off the street, we find a repurposed ground drone decked out with Christmas lights dispensing pots of kutia â a syrupy, ceremonial grain pudding â to anyone willing to sing a carol."
+        },
+        {
+          "type": "paragraph",
+          "text": "The city's main Christmas tree is decorated but not illuminated. Nearby, a small forest of flags and pictures, surrounded by piles of dirty, melting snow, commemorates some of the city's many fallen soldiers."
+        },
+        {
+          "type": "paragraph",
+          "text": "We drive down main streets draped in netting, which offers a measure of protection against Russian drones, past houses scarred by almost five years of bombardment."
+        },
+        {
+          "type": "paragraph",
+          "text": "At a cottage where windows broken by a nearby explosion in the summer remain boarded up, Yana Lypchenko and her 13-year-old son, Andriy, show me the drone detector they carry when moving around Sumy. Since attacks on the city intensified more than a year ago, the detector, which sends out a warning signal when a drone is less than 4km (2.5 miles) away, has become a vital piece of equipment."
+        },
+        {
+          "type": "paragraph",
+          "text": "There's a Christmas tree by the window, a stack of presents waiting underneath. Andriy is getting a new laptop."
+        },
+        {
+          "type": "paragraph",
+          "text": "But there's little joy this year. Yana's husband, a soldier, died of his injuries back in January."
+        },
+        {
+          "type": "paragraph",
+          "text": "And the ceasefire just makes Yana nervous."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"The silence frightens us,\" she says. \"We're already afraid of the quiet because we understand that after a lull there will be very heavy shelling.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "For those willing to brave the elements on this first evening of the ceasefire, a Christmas concert of traditional Ukrainian music is held in Sumy's Philharmonic Theatre."
+        },
+        {
+          "type": "paragraph",
+          "text": "Organisers said it would have gone ahead, with or without the truce."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"You can't postpone Christmas,\" one of the organisers told us."
+        },
+        {
+          "type": "paragraph",
+          "text": "There are no sirens or explosions tonight. Just for a while, Sumy seems at peace."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Published8 hours ago",
+            "Published12 hours ago"
+          ]
+        }
+      ],
+      "block_count": 36,
+      "paragraph_count": 35,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-25/03_bbc-news_2026-12-24_we-re-on-constant-combat-alert-uneasy-christmas-near-ukraine-front-line.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-25/03_bbc-news_2026-12-24_we-re-on-constant-combat-alert-uneasy-christmas-near-ukraine-front-line.json"
+    },
+    {
+      "title": "AI is giving people an extreme case of future shock",
+      "author": "Lee Vinsel",
+      "published": "2026-12-24",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock",
+      "word_count": 2517,
+      "body_markdown": "The technology is currently racing ahead of our ability to regulate it, but past cycles of innovation offer some reassurance.\n\nLast August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the history profession. Following Hyman’s directions, Claude’s agents built out the program, identified possible speakers, drafted emails, and more. Hyman makes one thing clear: If he didn’t have AI tools, the conference would never have happened. He prioritizes his son above all, and his job gives him the autonomy to do so. Using Claude enabled him to bring value into the world while also preserving his leisure and his family bonds.\n\nA counterpoint—perhaps the most extreme counterpoint possible—to this story made headlines just a month later. An artificial-intelligence researcher named Jacob Coxon resigned from Anthropic, declaring on X that the leading AI labs are “racing straight to self-improving superintelligence and gambling with our lives.” Surprising some, Anthropic CEO Dario Amodei and then OpenAI CEO Sam Altman publicly agreed with Coxon and called for a slowdown in AI development.\n\nSome commentators saw that as a convenient ploy to offload responsibility for a deceleration that might come anyway if rising interest rates, data center cancellations, and worries about the AI firms’ mounting debts force the field to hit the brakes. Others saw industry calls for regulation as a strategy to control whatever rules end up being created and, for example, set up barriers to entry for competitors and upstarts.\n\nBut clearly people in many corners of society believe that this technology poses very real threats. Our culture today is full of scary stories about the harms—some quite immediate—that it’s bringing into the world, including undermining education, killing critical thinking, destroying markets for art and design, exacerbating environmental destruction, spreading misinformation and algorithmic discrimination, making infrastructure more fragile, and amplifying cybersecurity threats. The list goes on.\n\nSome sense that AI is changing our lives faster than technology ever has before, leaving our institutions, laws, and norms in the dust. Is it? The perception of an unusually rapid rate of progress is one the world has experienced before. And there is no one objective measure that can be used to rank the AI era against previous periods of upheaval like the early to mid-20th century, which in a few decades brought us cars, airplanes, widespread electrification, plastics, powerful pharmaceuticals and fertilizers, radio, television, computers, and more.\n\nRegardless of how the coming years play out, though, many feel that the changes wrought by AI are already happening faster than we can really handle. A tremendous amount of uncertainty hangs over this moment. AI tools could open up new possibilities and create new value, all while giving us more free time—just as they have for Lou Hyman. But they could also ruin work for many people—making it more intense, stressful, mind-numbing, or scarce—or lead to even worse disasters, as Coxon and other AI researchers warn. Recent books, like Cory Doctorow’s *The Reverse Centaur’s Guide to Life After AI: How to Think About Artificial Intelligence—Before It’s Too Late* and Christopher Kelty’s *The Internet We Could Have Had*, make clear that these concerns reflect deeper issues around how societies adopt technologies. Perhaps our best available antidote to fear is understanding that both technological and political change come in recurring cycles, and we are only in the first stage. Often our creaky political systems and regulatory frameworks catch up as we watch, experiment, voice our likes and dislikes about technological systems, and advocate for reform.\n\n### Shock wave\n\nThe feeling that technology is racing ahead, going beyond the control of even its makers, is hardly a new one. In the 1920s, the American sociologist William Fielding Ogburn coined the term “cultural lag” to describe periods when, as he put it, “the material conditions change and the changes in the adaptive culture follow later.” Lots of damage can fill that gap. In the 1960s, the futurist Alvin Toffler created another, more memorable term for this sensation, which became the title of his best-selling 1970 book, *Future Shock*. Future shock, as one dictionary defines it, is “the physical and psychological distress suffered by one who is unable to cope with the rapidity of social and technological changes.” Are you feeling it now? Many people clearly are.\n\nThere is a heightened state of tension in moments like the one we’re in. For one thing, the technology is still changing; we do not know the final forms it will take. Companies all over the world are pushing and experimenting on all fronts, and it will take years, maybe decades, for these experiments to settle down and yield something coherent.\n\nPerhaps even more important, it is never clear how people—or organizations, like governments, that can foist systems on the public whether they like it or not—will end up *using* a new technology. Finding use cases is its own socially mediated process of experimentation, discovery, and learning. It takes time to learn where tools are genuinely useful and productivity-enhancing; maybe that’s even more true with something as nebulous, weird, and often unreliable as generative AI can be. In his famous 1990 essay, “The Dynamo and the Computer,” the economist Paul David argued that it takes decades for the full economic and social effects of a given technology to emerge.\n\nPerhaps the main place most of us will see these questions play out is at work, whether we are required to use a technology or opt to do so ourselves. (If your employer has never required you to use a crappy tool or software package that makes your life worse, you are very lucky indeed.) Experts currently have little sense of how much technology adoption in workplaces is bottom-up and how much is top-down. But it is clear that both types of processes are currently happening with AI.\n\n**The feeling that technology is racing ahead, going beyond the control of even its makers, is hardly a new one.**\n\nYou can see this tension play out in the opening pages of Doctorow’s book. As a successful author and activist, Doctorow is a lot like Louis Hyman. He can set his own agenda. He uses AI to benefit and enrich his life. One example he provides is that he used OpenAI’s Whisper, an open-source model that can transcribe speech, to search for a quotation in 30 or 40 hours of podcasts he listened to. The tool did just what Doctorow asked it to. It found the quote, which he then used in an article he was writing. He writes, “This was a *great* experience. It was a great *AI* experience.”\n\nBut Doctorow goes on to compare his experience with that of Marco Buscaglia, a Chicago-based freelance writer who briefly became internet famous in 2025 when the *Chicago Sun-Times* published a syndicated summer reading guide containing 10 books that did not exist. The reading guide was one of several lists in a 64-page “Best of Summer” newspaper supplement, most of which was produced by Buscaglia. Doctorow himself used to write lists and product reviews like this for *Wired* magazine, and he points out that doing one such feature properly can take a month of work, including lots of back and forth with editors and fact checkers.\n\n“To be frank, there’s *no way* that Buscaglia could have written all those lists and summer guides,” Doctorow concludes, suggesting that any editor who assigned such a volume of work is “either tacitly or explicitly” inviting a writer to use a chatbot. And we have lots of other stories about companies that are *requiring* their workers to use AI tools.\n\nSuch developments give rise to Doctorow’s concept of the “reverse centaur.” A “centaur,” as he defines it, is a person who uses technology to get things done. But a reverse centaur, Doctorow writes, “is a human who is conscripted into acting as an assistant *to* a machine.” Asking who will end up in a reverse centaur position requires us to examine what kinds of jobs people have—in particular, how much autonomy they have to set their pace and do the work the way they see fit.\n\nEven people who feel they have autonomy can be affected. In a paper posted to the arXiv preprint server in 2025, Gabriel Alcaras and Donato Ricci, sociology and design experts based in France, studied professionals who were using LLMs and found that even those who considered the tools useful felt that their work had become what the researchers called “desaturated”—flatter, degraded, more boring.\n\nAnd these technologies tend to have a ratcheting effect. In her 1983 book *More Work for Mother*, the historian Ruth Cowan famously argued that early-20th-century domestic cleaning technologies, like washing machines and vacuum cleaners, ushered in rising cleanliness standards, reinforcing the feeling that a woman’s work was never done. If AI tools are accompanied by expectations of increased output, will we all end up in this position? When I led a discussion about AI at Virginia Tech, where I teach, one of my colleagues worried, justifiably, that the productivity gains from AI tools would only further contribute to cultures of overwork.\n\n### Taming the change\n\nOften enough, new technologies have consequences that harm not only users, including workers, but also nonusers. Early steam boilers, trains, cars, planes, electrical systems, and so many other technologies killed, maimed, and polluted, among other injurious effects. Moreover, taking the lead in using or producing a technology can enable firms to gain monopolistic power, which they can use to jack up prices and degrade product quality.\n\nThe economist Karl Polanyi memorably described a “double movement” in periods of economic change: In the first phase, capitalists introduce innovations that break free of traditional bonds and norms. These innovations can also cause damage. Only then, in reaction, does a second movement emerge, as activists and influential elites tame the change and bring it more in line with their values. Put another way, regulation typically takes time. This is perhaps particularly true in the United States. The US legislative system was designed to be conservative, slow, and built upon consensus—both about what a problem is and about how it might be solved. For example, it took Congress 58 years to establish federal automotive standards after the introduction of the Model T Ford, and meaningful automotive pollution regulations took even longer.\n\n**This lack of hope, the belief that industrial elites will have their way, is probably the darkest and most worrying aspect of AI’s emergence.**\n\nIf anything, we should be impressed by how quickly people have mobilized against data center construction and by how many are calling for immediate regulation of AI. Part of the speedy and widespread backlash against AI no doubt stems from our current understanding of the way technology influences economic and social power.\n\nPublic outcry against Big Tech and influential writings on the subject have been rolling for a good decade or so already. In *The Internet We Could Have Had*, one of the latest entries, the information studies scholar Christopher Kelty reminds readers of the values that surrounded early thinking about the internet. “It was open, participatory, decentralized, flexible, modifiable, extensible, complex, emergent, spontaneous: a space of endless possibility,” he writes. What we got instead, Kelty argues, were giant firms like Google, Amazon, and Meta; walled gardens; centralized, monopolistic platforms; surveillance capitalism that tracks our every click; and “social media” that feels a lot more like traditional broadcast media than something participatory.\n\nThe current dominance of oligopolistic “frontier labs” in AI has spurred others to imagine and advocate for alternative visions of how the technology might be structured. Activists like Doctorow have called for more focus on open-source AI systems. More than 270 companies and organizations, including powerful firms like Microsoft and Nvidia, have signed an open letter arguing for the importance of open-weight AI models in achieving a thriving economy. And a wide variety of governments—including the European Union, Canada, and India—have called for so-called “sovereign AI,” homegrown systems that would enhance national independence from American tech firms.\n\n**$260 billion**: **An October estimate of the value of US data center contracts canceled in 2026**\n\nThere are plenty of reasons to believe that the dominance of our current “tech oligarchs” will be temporary. Being a first mover in an industry is no guarantee you will survive. To assume that OpenAI and Anthropic will remain leaders of the pack in a decade, you must take as given that these firms’ models will remain must-have services. If users come to find open-weight or open-source models or cheaper Chinese versions perfectly serviceable, these frontier firms, with their mountains of debt, may end up on the ash piles of history.\n\nAI elites face precarious political futures too. Local revolts led to the cancellation of at least $260 billion worth of data center projects in the United States in 2026, according to an October estimate from *Heatmap*. And Democratic politicians shoveling out heaping servings of anti–Big Tech rhetoric performed exceedingly well in the US midterm elections.\n\nSome thinkers have argued that there are more direct ways for societies to shape technologies than the slow, reactive path of regulation. Figures like Alondra Nelson, a professor of social science at the Institute of Advanced Study who served in the Office of Science and Technology Policy during the Biden administration, envision a more participatory way of making decisions about federal research spending and government policy. Others argue that democratically controlled investment mechanisms, such as public forms of venture capital, would allow societies to develop beneficial technologies free from the profit-seeking corporate logic that gives rise to harmful phenomena like surveillance capitalism and addictive algorithms. I find many of these ideas appealing, but many of them have been around for at least 60 years—some much longer. Voters have rarely, if ever, embraced them in a thoroughgoing fashion.\n\nEven more modest goals, like new labor laws that would protect workers from job degradation, can seem out of reach these days. In theory, if generative AI turns out to greatly enhance productivity it could improve most people’s lives—for example, by expanding free time and leisure. But few seem to imagine that this will happen. Perhaps that’s because people intuitively know what scholars have shown: that one major impact of digital tools, including things as simple as email, has been to expand work into every facet and moment of our lives. And to date, at least in the United States, there has been no legal or regulatory pushback.\n\nThis lack of hope, the belief that industrial elites will have their way, is probably the darkest and most worrying aspect of AI’s emergence. But our technological past is marked by recurring waves of regulation and reform. Another one could lie just over the horizon.\n\n*Lee Vinsel is an associate professor of science, technology, and society at Virginia Tech and host of the technology studies podcasts* Peoples & Things *and* How to Think About Technology*.*",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The technology is currently racing ahead of our ability to regulate it, but past cycles of innovation offer some reassurance."
+        },
+        {
+          "type": "paragraph",
+          "text": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the history profession. Following Hyman’s directions, Claude’s agents built out the program, identified possible speakers, drafted emails, and more. Hyman makes one thing clear: If he didn’t have AI tools, the conference would never have happened. He prioritizes his son above all, and his job gives him the autonomy to do so. Using Claude enabled him to bring value into the world while also preserving his leisure and his family bonds."
+        },
+        {
+          "type": "paragraph",
+          "text": "A counterpoint—perhaps the most extreme counterpoint possible—to this story made headlines just a month later. An artificial-intelligence researcher named Jacob Coxon resigned from Anthropic, declaring on X that the leading AI labs are “racing straight to self-improving superintelligence and gambling with our lives.” Surprising some, Anthropic CEO Dario Amodei and then OpenAI CEO Sam Altman publicly agreed with Coxon and called for a slowdown in AI development."
+        },
+        {
+          "type": "paragraph",
+          "text": "Some commentators saw that as a convenient ploy to offload responsibility for a deceleration that might come anyway if rising interest rates, data center cancellations, and worries about the AI firms’ mounting debts force the field to hit the brakes. Others saw industry calls for regulation as a strategy to control whatever rules end up being created and, for example, set up barriers to entry for competitors and upstarts."
+        },
+        {
+          "type": "paragraph",
+          "text": "But clearly people in many corners of society believe that this technology poses very real threats. Our culture today is full of scary stories about the harms—some quite immediate—that it’s bringing into the world, including undermining education, killing critical thinking, destroying markets for art and design, exacerbating environmental destruction, spreading misinformation and algorithmic discrimination, making infrastructure more fragile, and amplifying cybersecurity threats. The list goes on."
+        },
+        {
+          "type": "paragraph",
+          "text": "Some sense that AI is changing our lives faster than technology ever has before, leaving our institutions, laws, and norms in the dust. Is it? The perception of an unusually rapid rate of progress is one the world has experienced before. And there is no one objective measure that can be used to rank the AI era against previous periods of upheaval like the early to mid-20th century, which in a few decades brought us cars, airplanes, widespread electrification, plastics, powerful pharmaceuticals and fertilizers, radio, television, computers, and more."
+        },
+        {
+          "type": "paragraph",
+          "text": "Regardless of how the coming years play out, though, many feel that the changes wrought by AI are already happening faster than we can really handle. A tremendous amount of uncertainty hangs over this moment. AI tools could open up new possibilities and create new value, all while giving us more free time—just as they have for Lou Hyman. But they could also ruin work for many people—making it more intense, stressful, mind-numbing, or scarce—or lead to even worse disasters, as Coxon and other AI researchers warn. Recent books, like Cory Doctorow’s *The Reverse Centaur’s Guide to Life After AI: How to Think About Artificial Intelligence—Before It’s Too Late* and Christopher Kelty’s *The Internet We Could Have Had*, make clear that these concerns reflect deeper issues around how societies adopt technologies. Perhaps our best available antidote to fear is understanding that both technological and political change come in recurring cycles, and we are only in the first stage. Often our creaky political systems and regulatory frameworks catch up as we watch, experiment, voice our likes and dislikes about technological systems, and advocate for reform."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Shock wave"
+        },
+        {
+          "type": "paragraph",
+          "text": "The feeling that technology is racing ahead, going beyond the control of even its makers, is hardly a new one. In the 1920s, the American sociologist William Fielding Ogburn coined the term “cultural lag” to describe periods when, as he put it, “the material conditions change and the changes in the adaptive culture follow later.” Lots of damage can fill that gap. In the 1960s, the futurist Alvin Toffler created another, more memorable term for this sensation, which became the title of his best-selling 1970 book, *Future Shock*. Future shock, as one dictionary defines it, is “the physical and psychological distress suffered by one who is unable to cope with the rapidity of social and technological changes.” Are you feeling it now? Many people clearly are."
+        },
+        {
+          "type": "paragraph",
+          "text": "There is a heightened state of tension in moments like the one we’re in. For one thing, the technology is still changing; we do not know the final forms it will take. Companies all over the world are pushing and experimenting on all fronts, and it will take years, maybe decades, for these experiments to settle down and yield something coherent."
+        },
+        {
+          "type": "paragraph",
+          "text": "Perhaps even more important, it is never clear how people—or organizations, like governments, that can foist systems on the public whether they like it or not—will end up *using* a new technology. Finding use cases is its own socially mediated process of experimentation, discovery, and learning. It takes time to learn where tools are genuinely useful and productivity-enhancing; maybe that’s even more true with something as nebulous, weird, and often unreliable as generative AI can be. In his famous 1990 essay, “The Dynamo and the Computer,” the economist Paul David argued that it takes decades for the full economic and social effects of a given technology to emerge."
+        },
+        {
+          "type": "paragraph",
+          "text": "Perhaps the main place most of us will see these questions play out is at work, whether we are required to use a technology or opt to do so ourselves. (If your employer has never required you to use a crappy tool or software package that makes your life worse, you are very lucky indeed.) Experts currently have little sense of how much technology adoption in workplaces is bottom-up and how much is top-down. But it is clear that both types of processes are currently happening with AI."
+        },
+        {
+          "type": "paragraph",
+          "text": "**The feeling that technology is racing ahead, going beyond the control of even its makers, is hardly a new one.**"
+        },
+        {
+          "type": "paragraph",
+          "text": "You can see this tension play out in the opening pages of Doctorow’s book. As a successful author and activist, Doctorow is a lot like Louis Hyman. He can set his own agenda. He uses AI to benefit and enrich his life. One example he provides is that he used OpenAI’s Whisper, an open-source model that can transcribe speech, to search for a quotation in 30 or 40 hours of podcasts he listened to. The tool did just what Doctorow asked it to. It found the quote, which he then used in an article he was writing. He writes, “This was a *great* experience. It was a great *AI* experience.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "But Doctorow goes on to compare his experience with that of Marco Buscaglia, a Chicago-based freelance writer who briefly became internet famous in 2025 when the *Chicago Sun-Times* published a syndicated summer reading guide containing 10 books that did not exist. The reading guide was one of several lists in a 64-page “Best of Summer” newspaper supplement, most of which was produced by Buscaglia. Doctorow himself used to write lists and product reviews like this for *Wired* magazine, and he points out that doing one such feature properly can take a month of work, including lots of back and forth with editors and fact checkers."
+        },
+        {
+          "type": "paragraph",
+          "text": "“To be frank, there’s *no way* that Buscaglia could have written all those lists and summer guides,” Doctorow concludes, suggesting that any editor who assigned such a volume of work is “either tacitly or explicitly” inviting a writer to use a chatbot. And we have lots of other stories about companies that are *requiring* their workers to use AI tools."
+        },
+        {
+          "type": "paragraph",
+          "text": "Such developments give rise to Doctorow’s concept of the “reverse centaur.” A “centaur,” as he defines it, is a person who uses technology to get things done. But a reverse centaur, Doctorow writes, “is a human who is conscripted into acting as an assistant *to* a machine.” Asking who will end up in a reverse centaur position requires us to examine what kinds of jobs people have—in particular, how much autonomy they have to set their pace and do the work the way they see fit."
+        },
+        {
+          "type": "paragraph",
+          "text": "Even people who feel they have autonomy can be affected. In a paper posted to the arXiv preprint server in 2025, Gabriel Alcaras and Donato Ricci, sociology and design experts based in France, studied professionals who were using LLMs and found that even those who considered the tools useful felt that their work had become what the researchers called “desaturated”—flatter, degraded, more boring."
+        },
+        {
+          "type": "paragraph",
+          "text": "And these technologies tend to have a ratcheting effect. In her 1983 book *More Work for Mother*, the historian Ruth Cowan famously argued that early-20th-century domestic cleaning technologies, like washing machines and vacuum cleaners, ushered in rising cleanliness standards, reinforcing the feeling that a woman’s work was never done. If AI tools are accompanied by expectations of increased output, will we all end up in this position? When I led a discussion about AI at Virginia Tech, where I teach, one of my colleagues worried, justifiably, that the productivity gains from AI tools would only further contribute to cultures of overwork."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Taming the change"
+        },
+        {
+          "type": "paragraph",
+          "text": "Often enough, new technologies have consequences that harm not only users, including workers, but also nonusers. Early steam boilers, trains, cars, planes, electrical systems, and so many other technologies killed, maimed, and polluted, among other injurious effects. Moreover, taking the lead in using or producing a technology can enable firms to gain monopolistic power, which they can use to jack up prices and degrade product quality."
+        },
+        {
+          "type": "paragraph",
+          "text": "The economist Karl Polanyi memorably described a “double movement” in periods of economic change: In the first phase, capitalists introduce innovations that break free of traditional bonds and norms. These innovations can also cause damage. Only then, in reaction, does a second movement emerge, as activists and influential elites tame the change and bring it more in line with their values. Put another way, regulation typically takes time. This is perhaps particularly true in the United States. The US legislative system was designed to be conservative, slow, and built upon consensus—both about what a problem is and about how it might be solved. For example, it took Congress 58 years to establish federal automotive standards after the introduction of the Model T Ford, and meaningful automotive pollution regulations took even longer."
+        },
+        {
+          "type": "paragraph",
+          "text": "**This lack of hope, the belief that industrial elites will have their way, is probably the darkest and most worrying aspect of AI’s emergence.**"
+        },
+        {
+          "type": "paragraph",
+          "text": "If anything, we should be impressed by how quickly people have mobilized against data center construction and by how many are calling for immediate regulation of AI. Part of the speedy and widespread backlash against AI no doubt stems from our current understanding of the way technology influences economic and social power."
+        },
+        {
+          "type": "paragraph",
+          "text": "Public outcry against Big Tech and influential writings on the subject have been rolling for a good decade or so already. In *The Internet We Could Have Had*, one of the latest entries, the information studies scholar Christopher Kelty reminds readers of the values that surrounded early thinking about the internet. “It was open, participatory, decentralized, flexible, modifiable, extensible, complex, emergent, spontaneous: a space of endless possibility,” he writes. What we got instead, Kelty argues, were giant firms like Google, Amazon, and Meta; walled gardens; centralized, monopolistic platforms; surveillance capitalism that tracks our every click; and “social media” that feels a lot more like traditional broadcast media than something participatory."
+        },
+        {
+          "type": "paragraph",
+          "text": "The current dominance of oligopolistic “frontier labs” in AI has spurred others to imagine and advocate for alternative visions of how the technology might be structured. Activists like Doctorow have called for more focus on open-source AI systems. More than 270 companies and organizations, including powerful firms like Microsoft and Nvidia, have signed an open letter arguing for the importance of open-weight AI models in achieving a thriving economy. And a wide variety of governments—including the European Union, Canada, and India—have called for so-called “sovereign AI,” homegrown systems that would enhance national independence from American tech firms."
+        },
+        {
+          "type": "paragraph",
+          "text": "**$260 billion**: **An October estimate of the value of US data center contracts canceled in 2026**"
+        },
+        {
+          "type": "paragraph",
+          "text": "There are plenty of reasons to believe that the dominance of our current “tech oligarchs” will be temporary. Being a first mover in an industry is no guarantee you will survive. To assume that OpenAI and Anthropic will remain leaders of the pack in a decade, you must take as given that these firms’ models will remain must-have services. If users come to find open-weight or open-source models or cheaper Chinese versions perfectly serviceable, these frontier firms, with their mountains of debt, may end up on the ash piles of history."
+        },
+        {
+          "type": "paragraph",
+          "text": "AI elites face precarious political futures too. Local revolts led to the cancellation of at least $260 billion worth of data center projects in the United States in 2026, according to an October estimate from *Heatmap*. And Democratic politicians shoveling out heaping servings of anti–Big Tech rhetoric performed exceedingly well in the US midterm elections."
+        },
+        {
+          "type": "paragraph",
+          "text": "Some thinkers have argued that there are more direct ways for societies to shape technologies than the slow, reactive path of regulation. Figures like Alondra Nelson, a professor of social science at the Institute of Advanced Study who served in the Office of Science and Technology Policy during the Biden administration, envision a more participatory way of making decisions about federal research spending and government policy. Others argue that democratically controlled investment mechanisms, such as public forms of venture capital, would allow societies to develop beneficial technologies free from the profit-seeking corporate logic that gives rise to harmful phenomena like surveillance capitalism and addictive algorithms. I find many of these ideas appealing, but many of them have been around for at least 60 years—some much longer. Voters have rarely, if ever, embraced them in a thoroughgoing fashion."
+        },
+        {
+          "type": "paragraph",
+          "text": "Even more modest goals, like new labor laws that would protect workers from job degradation, can seem out of reach these days. In theory, if generative AI turns out to greatly enhance productivity it could improve most people’s lives—for example, by expanding free time and leisure. But few seem to imagine that this will happen. Perhaps that’s because people intuitively know what scholars have shown: that one major impact of digital tools, including things as simple as email, has been to expand work into every facet and moment of our lives. And to date, at least in the United States, there has been no legal or regulatory pushback."
+        },
+        {
+          "type": "paragraph",
+          "text": "This lack of hope, the belief that industrial elites will have their way, is probably the darkest and most worrying aspect of AI’s emergence. But our technological past is marked by recurring waves of regulation and reform. Another one could lie just over the horizon."
+        },
+        {
+          "type": "paragraph",
+          "text": "*Lee Vinsel is an associate professor of science, technology, and society at Virginia Tech and host of the technology studies podcasts* Peoples & Things *and* How to Think About Technology*.*"
+        }
+      ],
+      "block_count": 33,
+      "paragraph_count": 31,
+      "heading_count": 2,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-25/05_mit-technology-review_2026-12-24_ai-is-giving-people-an-extreme-case-of-future-shock.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-25/05_mit-technology-review_2026-12-24_ai-is-giving-people-an-extreme-case-of-future-shock.json"
+    },
+    {
+      "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+      "author": "Steve Kastenbaum",
+      "published": "2026-12-24",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+      "word_count": 1367,
+      "body_markdown": "New York City spent much of 2026 dealing with water where it didn't belong. Streets in Queens and Brooklyn turned into rivers, subway stations flooded, as the National Weather Service issued 13 flood warnings for the area over the summer. It was the city's wettest summer in five years, and the rain kept coming into the fall, including a slow-moving nor'easter that soaked the region in late September.\n\nHeavy rains are an increasing problem for a city whose sewers were built for a different era. Parts of the system are more than a century old, designed to handle about 1.75 inches of rain an hour. Over the summer, storms dumped rain on the city at a rate of two inches or more per hour on at least six occasions, according to rain gauges across the city. Then another one hit on Thanksgiving, prompting the postponement of the annual parade. More than two inches of rain fell on the city, the most ever recorded on the holiday.\n\n### Climate change fuels extreme rain events\n\nWarmer oceans send more moisture into the air, and a warmer atmosphere has more room for it: up to 4% more water vapor for every degree Fahrenheit, according to the National Oceanic and Atmospheric Administration. When a storm taps into that moisture, the result can be a torrential downpour that overwhelms a city's sewers.\n\nStorms that produce dangerous flash floods are becoming more common, and no part of the country has seen a bigger jump than the Northeast. Extreme precipitation there is up by about 60% since the late 1950s, according to the Fifth National Climate Assessment, a federal report released in 2023. The Midwest is up about 45%.\n\nThat amount of water exceeds the New York City sewer system's capacity. The overflow backs up into streets, basements and subway stations. The rain can also bring deadly flash floods. In 2021, the remnants of Hurricane Ida killed 11 people in flooded basement apartments in the city.\n\nThe obvious solution, bigger pipes, is also the hardest. Replacing sewers, water mains and the streets above them costs tens and sometimes hundreds of millions of dollars, takes years to complete and tears up neighborhoods along the way.\n\nMeanwhile, New York has installed thousands of smaller, less costly fixes. Each one addresses a specific, localized issue. Raised steps at subway entrances and sidewalk rain gardens now dot the cityscape. Some paved courtyards have been turned into underground holding tanks. Taken together, they're low-cost climate solutions, helping the city adapt to more extreme rainfalls.\n\nCities across the country and around the world are trying the same approach, including dozens in China, where they're known as \"sponge cities.\"\n\nNew York now recovers from flash floods faster than it did a decade ago.\n\n### Water has a memory\n\nBackhoes recently dug up what was once a paved yard at the Jefferson Houses, a public housing complex in the East Harlem section of Manhattan.\n\nRit Aggarwala, New York City's former commissioner of environmental protection and former chief climate officer, said that work happened because of what once ran through the area. \"There used to be a Harlem creek that flowed down 116th Street,\" he said.\n\nMuch of New York was built over buried streams and wetlands. Those are the places most prone to flooding today. When it rains, water wants to go to where it was historically.\n\nAt the peak of a severe storm, rain can fall at a rate of six inches an hour, more than three times what Manhattan's sewers are designed for.\n\n\"All of that water trying to get into the sewer system, it's like taking a two-liter bottle of water and trying to dump it into an eight-ounce cup,\" Aggarwala said.\n\nAt the Jefferson Houses, crews buried tanks beneath the yard and topped them with permeable pavers that let rain seep through the soil into the storage area below. Instead of an impervious concrete slab that creates flooding in the area, Aggarwala said, \"this actually becomes a solution that keeps the apartment buildings from getting flooded.\"\n\n### Simple, low-cost solutions\n\nThe city's most basic flood defense sits on every street corner. Across the city are roughly 150,000 catch basins, also known as storm drains. Rushing water pulls leaves, plastic bags and other litter onto the grates and blocks water from entering the sewer system. When that happens, intersections flood.\n\nSo the city started a pilot program in the Greenpoint section of Brooklyn that trains volunteers and gives them rakes to clear the storm drains during storms.\n\n\"A good citizen will just rake aside whatever's covering it over, and the intersection will drain in a matter of minutes, often,\" Aggarwala said.\n\nIn Harlem, the 116th Street subway station on the 2 and 3 lines was swamped during hurricanes Henri and Ida in 2021. Water rushed down staircases like cascading river rapids. Now, each entrance has a raised step, about six inches high, so people step up before they head down into the station.\n\n\"That little elevation creates just enough of a runoff mitigation to keep rainwater from going down into the stairs below,\" said Eric Wilson, a senior vice president at the Metropolitan Transportation Authority.\n\nThe agency installed similar platforms in front of entrances at dozens of flood prone stations across the city. The MTA also raised some sidewalk ventilation grates, boxing them in so air still flows but water can't get in.\n\nExtreme rainfall used to shut down entire subway lines for hours. Thanks to the changes, though, disruptions were localized and short-lived during the recent nor'easters in September and November, and several flash floods over the summer had a limited impact.\n\n### Part of the larger solution\n\nFlood protection is also built into sidewalks. In Brooklyn's Gowanus neighborhood, Andrea Parker, executive director of the Gowanus Canal Conservancy, showed off a curbside rain garden thick with shrubs and late-blooming flowers. A cut in the curb channels runoff from the street into the garden instead of into the sewer.\n\n\"Then it soaks in,\" Parker said. \"There's about three feet of soil and then two feet of gravel that have tons of pore space for that water to percolate into.\"\n\nEach rain garden on the block holds about 3,000 gallons of storm water, and there are four of them.\n\nDown the street, the city is building a four-million-gallon sewage retention tank.\n\n\"Obviously the four-million-gallon tank can manage a lot more,\" Parker said, \"but the rain doesn't just fall where that tank is.\"\n\nThere are 90 rain gardens across the Gowanus watershed.\n\n\"Each of those pieces of decentralized green infrastructure is part of the larger solution,\" Parker said.\n\nBigger pipes in the sewer system come at a much higher price than these gardens. In the Brooklyn neighborhood of Bushwick, the city has committed $390 million to replace nearly three miles of sewers, along with water mains and other infrastructure. By contrast, one curbside rain garden costs a little over $40,000 to build, according to the city comptroller's office.\n\nThe catch, Parker said, is upkeep, which cities find harder to fund than construction.\n\n\"That maintenance really needs to be done by people who get paid,\" she said.\n\nCurrently, the city relies on local community organizations to maintain rain gardens in their neighborhoods.\n\n### Bouncing back\n\nAs the climate warms, extreme rainfall is becoming more frequent in the Northeast. Even if New York wanted to rebuild its sewers for the storms of the future, it couldn't do it quickly. After Hurricane Ida, the city estimated that redesigning the system for storms that intense could take decades and cost as much as $100 billion. The rain won't wait.\n\nEach of the smaller climate solutions is a drop in the bucket on its own. But the heaviest downpours can be brief, and across thousands of projects, every gallon held back buys the sewers time to catch up.\n\nHow fast a neighborhood recovers depends on how much damage the water is allowed to do.\n\n\"If you have water in the street, it drains. Nobody's really hurt,\" Aggarwala said. \"If you have water in the basement, that's bad. If you have water in your electrical room, you might lose power for your entire building for a week.\"",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "New York City spent much of 2026 dealing with water where it didn't belong. Streets in Queens and Brooklyn turned into rivers, subway stations flooded, as the National Weather Service issued 13 flood warnings for the area over the summer. It was the city's wettest summer in five years, and the rain kept coming into the fall, including a slow-moving nor'easter that soaked the region in late September."
+        },
+        {
+          "type": "paragraph",
+          "text": "Heavy rains are an increasing problem for a city whose sewers were built for a different era. Parts of the system are more than a century old, designed to handle about 1.75 inches of rain an hour. Over the summer, storms dumped rain on the city at a rate of two inches or more per hour on at least six occasions, according to rain gauges across the city. Then another one hit on Thanksgiving, prompting the postponement of the annual parade. More than two inches of rain fell on the city, the most ever recorded on the holiday."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Climate change fuels extreme rain events"
+        },
+        {
+          "type": "paragraph",
+          "text": "Warmer oceans send more moisture into the air, and a warmer atmosphere has more room for it: up to 4% more water vapor for every degree Fahrenheit, according to the National Oceanic and Atmospheric Administration. When a storm taps into that moisture, the result can be a torrential downpour that overwhelms a city's sewers."
+        },
+        {
+          "type": "paragraph",
+          "text": "Storms that produce dangerous flash floods are becoming more common, and no part of the country has seen a bigger jump than the Northeast. Extreme precipitation there is up by about 60% since the late 1950s, according to the Fifth National Climate Assessment, a federal report released in 2023. The Midwest is up about 45%."
+        },
+        {
+          "type": "paragraph",
+          "text": "That amount of water exceeds the New York City sewer system's capacity. The overflow backs up into streets, basements and subway stations. The rain can also bring deadly flash floods. In 2021, the remnants of Hurricane Ida killed 11 people in flooded basement apartments in the city."
+        },
+        {
+          "type": "paragraph",
+          "text": "The obvious solution, bigger pipes, is also the hardest. Replacing sewers, water mains and the streets above them costs tens and sometimes hundreds of millions of dollars, takes years to complete and tears up neighborhoods along the way."
+        },
+        {
+          "type": "paragraph",
+          "text": "Meanwhile, New York has installed thousands of smaller, less costly fixes. Each one addresses a specific, localized issue. Raised steps at subway entrances and sidewalk rain gardens now dot the cityscape. Some paved courtyards have been turned into underground holding tanks. Taken together, they're low-cost climate solutions, helping the city adapt to more extreme rainfalls."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cities across the country and around the world are trying the same approach, including dozens in China, where they're known as \"sponge cities.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "New York now recovers from flash floods faster than it did a decade ago."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Water has a memory"
+        },
+        {
+          "type": "paragraph",
+          "text": "Backhoes recently dug up what was once a paved yard at the Jefferson Houses, a public housing complex in the East Harlem section of Manhattan."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rit Aggarwala, New York City's former commissioner of environmental protection and former chief climate officer, said that work happened because of what once ran through the area. \"There used to be a Harlem creek that flowed down 116th Street,\" he said."
+        },
+        {
+          "type": "paragraph",
+          "text": "Much of New York was built over buried streams and wetlands. Those are the places most prone to flooding today. When it rains, water wants to go to where it was historically."
+        },
+        {
+          "type": "paragraph",
+          "text": "At the peak of a severe storm, rain can fall at a rate of six inches an hour, more than three times what Manhattan's sewers are designed for."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"All of that water trying to get into the sewer system, it's like taking a two-liter bottle of water and trying to dump it into an eight-ounce cup,\" Aggarwala said."
+        },
+        {
+          "type": "paragraph",
+          "text": "At the Jefferson Houses, crews buried tanks beneath the yard and topped them with permeable pavers that let rain seep through the soil into the storage area below. Instead of an impervious concrete slab that creates flooding in the area, Aggarwala said, \"this actually becomes a solution that keeps the apartment buildings from getting flooded.\""
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Simple, low-cost solutions"
+        },
+        {
+          "type": "paragraph",
+          "text": "The city's most basic flood defense sits on every street corner. Across the city are roughly 150,000 catch basins, also known as storm drains. Rushing water pulls leaves, plastic bags and other litter onto the grates and blocks water from entering the sewer system. When that happens, intersections flood."
+        },
+        {
+          "type": "paragraph",
+          "text": "So the city started a pilot program in the Greenpoint section of Brooklyn that trains volunteers and gives them rakes to clear the storm drains during storms."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"A good citizen will just rake aside whatever's covering it over, and the intersection will drain in a matter of minutes, often,\" Aggarwala said."
+        },
+        {
+          "type": "paragraph",
+          "text": "In Harlem, the 116th Street subway station on the 2 and 3 lines was swamped during hurricanes Henri and Ida in 2021. Water rushed down staircases like cascading river rapids. Now, each entrance has a raised step, about six inches high, so people step up before they head down into the station."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"That little elevation creates just enough of a runoff mitigation to keep rainwater from going down into the stairs below,\" said Eric Wilson, a senior vice president at the Metropolitan Transportation Authority."
+        },
+        {
+          "type": "paragraph",
+          "text": "The agency installed similar platforms in front of entrances at dozens of flood prone stations across the city. The MTA also raised some sidewalk ventilation grates, boxing them in so air still flows but water can't get in."
+        },
+        {
+          "type": "paragraph",
+          "text": "Extreme rainfall used to shut down entire subway lines for hours. Thanks to the changes, though, disruptions were localized and short-lived during the recent nor'easters in September and November, and several flash floods over the summer had a limited impact."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Part of the larger solution"
+        },
+        {
+          "type": "paragraph",
+          "text": "Flood protection is also built into sidewalks. In Brooklyn's Gowanus neighborhood, Andrea Parker, executive director of the Gowanus Canal Conservancy, showed off a curbside rain garden thick with shrubs and late-blooming flowers. A cut in the curb channels runoff from the street into the garden instead of into the sewer."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Then it soaks in,\" Parker said. \"There's about three feet of soil and then two feet of gravel that have tons of pore space for that water to percolate into.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Each rain garden on the block holds about 3,000 gallons of storm water, and there are four of them."
+        },
+        {
+          "type": "paragraph",
+          "text": "Down the street, the city is building a four-million-gallon sewage retention tank."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Obviously the four-million-gallon tank can manage a lot more,\" Parker said, \"but the rain doesn't just fall where that tank is.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "There are 90 rain gardens across the Gowanus watershed."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Each of those pieces of decentralized green infrastructure is part of the larger solution,\" Parker said."
+        },
+        {
+          "type": "paragraph",
+          "text": "Bigger pipes in the sewer system come at a much higher price than these gardens. In the Brooklyn neighborhood of Bushwick, the city has committed $390 million to replace nearly three miles of sewers, along with water mains and other infrastructure. By contrast, one curbside rain garden costs a little over $40,000 to build, according to the city comptroller's office."
+        },
+        {
+          "type": "paragraph",
+          "text": "The catch, Parker said, is upkeep, which cities find harder to fund than construction."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"That maintenance really needs to be done by people who get paid,\" she said."
+        },
+        {
+          "type": "paragraph",
+          "text": "Currently, the city relies on local community organizations to maintain rain gardens in their neighborhoods."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Bouncing back"
+        },
+        {
+          "type": "paragraph",
+          "text": "As the climate warms, extreme rainfall is becoming more frequent in the Northeast. Even if New York wanted to rebuild its sewers for the storms of the future, it couldn't do it quickly. After Hurricane Ida, the city estimated that redesigning the system for storms that intense could take decades and cost as much as $100 billion. The rain won't wait."
+        },
+        {
+          "type": "paragraph",
+          "text": "Each of the smaller climate solutions is a drop in the bucket on its own. But the heaviest downpours can be brief, and across thousands of projects, every gallon held back buys the sewers time to catch up."
+        },
+        {
+          "type": "paragraph",
+          "text": "How fast a neighborhood recovers depends on how much damage the water is allowed to do."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"If you have water in the street, it drains. Nobody's really hurt,\" Aggarwala said. \"If you have water in the basement, that's bad. If you have water in your electrical room, you might lose power for your entire building for a week.\""
+        }
+      ],
+      "block_count": 42,
+      "paragraph_count": 37,
+      "heading_count": 5,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-25/04_npr_2026-12-24_small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-25/04_npr_2026-12-24_small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains.json"
+    },
+    {
+      "title": "10 brain discoveries that blew our minds in 2026",
+      "author": "Allison Parshall",
+      "published": "2026-12-23",
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/10-brain-discoveries-that-blew-our-minds-in-2026",
+      "word_count": 1225,
+      "body_markdown": "Each of our brains contains about the same number of cells as there are stars in the Milky Way—on the order of 100 billion. This tiny galaxy in our heads is the reason we can do or know anything at all. But we know very little about how it works compared with most other organs.\n\n“Sometimes we, or at least I, lose sight of just how hard the problems are that we’re trying to solve,” said John Jay Ngai, director of the National Institutes of Health’s BRAIN Initiative, at a press briefing in November. “I think \\[understanding the brain\\] is a problem more complex than understanding the cosmos, and we’re just now getting the tools to start unraveling these mysteries.”\n\nThis year has seen several of those little mysteries solved and intriguing new clues discovered, from consciousness to Alzheimer’s disease to the neural basis of language. Here are our 2026 top 10 brain discoveries.\n\n## A hidden order in psychedelic consciousness\n\nUnder the influence of psychedelic drugs, some people report feeling at one with the world. That sense of order is strange, because the brain on psychedelics is actually deeply chaotic. Normal patterns of brain activity scatter; this shake-up might be part of why psychedelics show potential for treating certain mental health conditions. To try and tease out why people feel this sense of oneness, then, researchers gave participants doses of psilocybin and scanned their brains while they did various tasks.\n\nThe researchers found hidden patterns in the apparent chaos. The brain’s balance between internal and external processing shifted. Even more interesting, the researchers hypothesized that the apparent separation between the self and the rest of the world may be an illusion created and enforced by our brains.\n\n## Alzheimer’s window of opportunity\n\nDuring menopause, the body’s hormonal system undergoes a total renovation. Researchers have theorized that this dramatic shift might contribute to women's higher risk for Alzheimer’s disease—and that hormone therapy could help prevent it. And this year saw a bevy of new studies suggesting that these treatments could improve cognition and decrease risk of Alzheimer’s.\n\nQuestions still remain, though: some studies have tied menopause hormone therapy to an *increased* risk of Alzheimer’s, and the difference may come down to what kind of hormones people take, how they are introduced to the body and when in life they are prescribed.\n\n## A “watershed moment” for CTE\n\nThe devastating effects of repeated head trauma from contact sports are becoming clearer. In October a study of former National Football League (NFL) players found that 75 percent had chronic traumatic encephalopathy (CTE) when they died.\n\nThe condition, which is marked by mood swings and progressive dementia, can only be definitively diagnosed after death—but in November scientists published a study demonstrating a potential new blood test that could provide earlier detection of harmful proteins that are hallmarks of the disease.\n\n## Kids’ zip codes change their brains\n\nChildren living in zip codes with less access to housing, food and education have more stressed and tired brains than those living in more affluent zip codes, according to a study published in June. Access to opportunity was by far the standout factor that explained differences in children’s brain structure and function. “A child who grows up at the lower end \\[of socioeconomic status\\], their brain looks more tired and stressed out,” said co-author Nico Dosenbach, a neurologist at Washington University in St. Louis, to *SciAm* at the time.\n\nBut importantly, the differences have little to do with intelligence. “The pattern of association completely spares the cognition areas of the brain,” Dosenbach said.\n\n## We’ve been underestimating neurons\n\nNeurons were once thought to be simple information processors—each of them a single computing unit that could either fire or stay silent. But for decades, neuroscientists have been gathering evidence that this isn’t true. In fact, neurons may do multiple computations at once across their many branched arms.\n\nIn July researchers published the first direct evidence of this branching activity in living animals, and the findings suggest that this may be important for memory. It dramatically expands the computing power of the brain as a whole and helps explain the mind’s extreme flexibility.\n\n## We were wrong about how the brain produces language\n\nFor 150 years, neuroscientists thought that a region of the brain called Wernicke’s area was only important for understanding speech. This left them with a paradox: Why does damage to this brain region cause people to speak in “word salad”? In a study published in November, researchers placed electrodes directly on the brains of people undergoing surgery for epilepsy and found that Wernicke’s area *does* produce speech. In fact, it seems to encode the “auditory image” of upcoming words. This discovery could be used to create better brain implants for people who can’t speak.\n\nAnd speaking of that potential application:\n\n## Brain implants are getting *very* good\n\nNeuroscientists have developed technology that can translate thoughts to speech directly by reading nerve impulses from implanted electrodes in the brain. Several of these devices, called brain-computer interfaces (BCIs), are currently undergoing clinical trials to help people who have lost motor control as a result of conditions such as amyotrophic lateral sclerosis (ALS).\n\nIn March researchers demonstrated a BCI that allowed people with paralysis to “type” at the speed of texting. And in November the team reported that it was able to adapt the BCI to work in a participant with ALS even after he had progressed to a “locked-in” state, unable to move his eyes. Leigh Hochberg, who directs the trials, said in a press briefing in November that he was “optimistic” that BCIs will soon become available to patients outside of clinical trials.\n\n## Scientists can now rewire living brains\n\nIn October three scientists won a Nobel Prize for creating a tool that can turn brain cells on and off using light. This technique, called optogenetics, revolutionized neuroscience upon its debut 20 years ago. Now researchers are chasing an even more ambitious dream: completely rewiring entire brain circuits in living animals. One team has figured out how to add and delete connections between neurons—and used these tools to implant memories and change the behavior of living mice.\n\n## A brain network could be the root of Parkinson’s\n\nParkinson’s disease causes tremors, muscle contractions and difficulty walking—but it also disrupts sleep, blood pressure regulation, digestion and cognitive function. What ties all of these symptoms together? In February researchers published evidence that a newly discovered brain network called the somato-cognitive action network is impaired in Parkinson’s. The network links movement, thinking, arousal and internal body control. Targeting it with little magnetic zaps helped improve people’s symptoms and could provide new avenues for treatment in the future.\n\n## You still process words under anesthesia\n\nWhen you go under general anesthesia for surgery, you cease to have a conscious experience of the world. But some parts of your brain keep working. In a study published in May, researchers measured activity directly from the brains of people undergoing surgery while excerpts from the podcast *The Moth Radio Hour* played. They found that the hippocampus, a key memory region, still processed the words much like it would while awake—even though the participants didn’t remember hearing them afterward. This raises the question of how much people might “hear” while they’re on the operating table, even while apparently unconscious.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Each of our brains contains about the same number of cells as there are stars in the Milky Way—on the order of 100 billion. This tiny galaxy in our heads is the reason we can do or know anything at all. But we know very little about how it works compared with most other organs."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Sometimes we, or at least I, lose sight of just how hard the problems are that we’re trying to solve,” said John Jay Ngai, director of the National Institutes of Health’s BRAIN Initiative, at a press briefing in November. “I think \\[understanding the brain\\] is a problem more complex than understanding the cosmos, and we’re just now getting the tools to start unraveling these mysteries.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "This year has seen several of those little mysteries solved and intriguing new clues discovered, from consciousness to Alzheimer’s disease to the neural basis of language. Here are our 2026 top 10 brain discoveries."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "A hidden order in psychedelic consciousness"
+        },
+        {
+          "type": "paragraph",
+          "text": "Under the influence of psychedelic drugs, some people report feeling at one with the world. That sense of order is strange, because the brain on psychedelics is actually deeply chaotic. Normal patterns of brain activity scatter; this shake-up might be part of why psychedelics show potential for treating certain mental health conditions. To try and tease out why people feel this sense of oneness, then, researchers gave participants doses of psilocybin and scanned their brains while they did various tasks."
+        },
+        {
+          "type": "paragraph",
+          "text": "The researchers found hidden patterns in the apparent chaos. The brain’s balance between internal and external processing shifted. Even more interesting, the researchers hypothesized that the apparent separation between the self and the rest of the world may be an illusion created and enforced by our brains."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Alzheimer’s window of opportunity"
+        },
+        {
+          "type": "paragraph",
+          "text": "During menopause, the body’s hormonal system undergoes a total renovation. Researchers have theorized that this dramatic shift might contribute to women's higher risk for Alzheimer’s disease—and that hormone therapy could help prevent it. And this year saw a bevy of new studies suggesting that these treatments could improve cognition and decrease risk of Alzheimer’s."
+        },
+        {
+          "type": "paragraph",
+          "text": "Questions still remain, though: some studies have tied menopause hormone therapy to an *increased* risk of Alzheimer’s, and the difference may come down to what kind of hormones people take, how they are introduced to the body and when in life they are prescribed."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "A “watershed moment” for CTE"
+        },
+        {
+          "type": "paragraph",
+          "text": "The devastating effects of repeated head trauma from contact sports are becoming clearer. In October a study of former National Football League (NFL) players found that 75 percent had chronic traumatic encephalopathy (CTE) when they died."
+        },
+        {
+          "type": "paragraph",
+          "text": "The condition, which is marked by mood swings and progressive dementia, can only be definitively diagnosed after death—but in November scientists published a study demonstrating a potential new blood test that could provide earlier detection of harmful proteins that are hallmarks of the disease."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Kids’ zip codes change their brains"
+        },
+        {
+          "type": "paragraph",
+          "text": "Children living in zip codes with less access to housing, food and education have more stressed and tired brains than those living in more affluent zip codes, according to a study published in June. Access to opportunity was by far the standout factor that explained differences in children’s brain structure and function. “A child who grows up at the lower end \\[of socioeconomic status\\], their brain looks more tired and stressed out,” said co-author Nico Dosenbach, a neurologist at Washington University in St. Louis, to *SciAm* at the time."
+        },
+        {
+          "type": "paragraph",
+          "text": "But importantly, the differences have little to do with intelligence. “The pattern of association completely spares the cognition areas of the brain,” Dosenbach said."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "We’ve been underestimating neurons"
+        },
+        {
+          "type": "paragraph",
+          "text": "Neurons were once thought to be simple information processors—each of them a single computing unit that could either fire or stay silent. But for decades, neuroscientists have been gathering evidence that this isn’t true. In fact, neurons may do multiple computations at once across their many branched arms."
+        },
+        {
+          "type": "paragraph",
+          "text": "In July researchers published the first direct evidence of this branching activity in living animals, and the findings suggest that this may be important for memory. It dramatically expands the computing power of the brain as a whole and helps explain the mind’s extreme flexibility."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "We were wrong about how the brain produces language"
+        },
+        {
+          "type": "paragraph",
+          "text": "For 150 years, neuroscientists thought that a region of the brain called Wernicke’s area was only important for understanding speech. This left them with a paradox: Why does damage to this brain region cause people to speak in “word salad”? In a study published in November, researchers placed electrodes directly on the brains of people undergoing surgery for epilepsy and found that Wernicke’s area *does* produce speech. In fact, it seems to encode the “auditory image” of upcoming words. This discovery could be used to create better brain implants for people who can’t speak."
+        },
+        {
+          "type": "paragraph",
+          "text": "And speaking of that potential application:"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Brain implants are getting *very* good"
+        },
+        {
+          "type": "paragraph",
+          "text": "Neuroscientists have developed technology that can translate thoughts to speech directly by reading nerve impulses from implanted electrodes in the brain. Several of these devices, called brain-computer interfaces (BCIs), are currently undergoing clinical trials to help people who have lost motor control as a result of conditions such as amyotrophic lateral sclerosis (ALS)."
+        },
+        {
+          "type": "paragraph",
+          "text": "In March researchers demonstrated a BCI that allowed people with paralysis to “type” at the speed of texting. And in November the team reported that it was able to adapt the BCI to work in a participant with ALS even after he had progressed to a “locked-in” state, unable to move his eyes. Leigh Hochberg, who directs the trials, said in a press briefing in November that he was “optimistic” that BCIs will soon become available to patients outside of clinical trials."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Scientists can now rewire living brains"
+        },
+        {
+          "type": "paragraph",
+          "text": "In October three scientists won a Nobel Prize for creating a tool that can turn brain cells on and off using light. This technique, called optogenetics, revolutionized neuroscience upon its debut 20 years ago. Now researchers are chasing an even more ambitious dream: completely rewiring entire brain circuits in living animals. One team has figured out how to add and delete connections between neurons—and used these tools to implant memories and change the behavior of living mice."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "A brain network could be the root of Parkinson’s"
+        },
+        {
+          "type": "paragraph",
+          "text": "Parkinson’s disease causes tremors, muscle contractions and difficulty walking—but it also disrupts sleep, blood pressure regulation, digestion and cognitive function. What ties all of these symptoms together? In February researchers published evidence that a newly discovered brain network called the somato-cognitive action network is impaired in Parkinson’s. The network links movement, thinking, arousal and internal body control. Targeting it with little magnetic zaps helped improve people’s symptoms and could provide new avenues for treatment in the future."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "You still process words under anesthesia"
+        },
+        {
+          "type": "paragraph",
+          "text": "When you go under general anesthesia for surgery, you cease to have a conscious experience of the world. But some parts of your brain keep working. In a study published in May, researchers measured activity directly from the brains of people undergoing surgery while excerpts from the podcast *The Moth Radio Hour* played. They found that the hippocampus, a key memory region, still processed the words much like it would while awake—even though the participants didn’t remember hearing them afterward. This raises the question of how much people might “hear” while they’re on the operating table, even while apparently unconscious."
+        }
+      ],
+      "block_count": 30,
+      "paragraph_count": 20,
+      "heading_count": 10,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-25/02_scientific-american_2026-12-23_10-brain-discoveries-that-blew-our-minds-in-2026.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-25/02_scientific-american_2026-12-23_10-brain-discoveries-that-blew-our-minds-in-2026.json"
+    },
     {
       "title": "Change-Up",
       "author": "Maggie Doherty",
@@ -190,6 +838,110 @@
       "heading_count": 0,
       "markdown_url": "https://cynil.github.io/daily-news/2026-12-25/02_the-economist_2026-12-17_the-man-who-saved-savers-over-570bn.md",
       "json_url": "https://cynil.github.io/daily-news/2026-12-25/02_the-economist_2026-12-17_the-man-who-saved-savers-over-570bn.json"
+    },
+    {
+      "title": "How Advent Calendars Teach Us What Counts",
+      "author": "Casey Cep",
+      "published": "2026-12-23",
+      "source": "The New Yorker",
+      "url": "https://www.newyorker.com/news/on-religion/how-advent-calendars-teach-us-what-counts",
+      "word_count": 2595,
+      "body_markdown": "A few years ago, friends of ours from Brooklyn mailed us an Advent calendar. Actually, the calendar wasn’t for us; it was for our cats, a twenty-four-day, perforated-panel smorgasbord of salmon and seaweed, made by Trader Joe’s. According to the couple who sent it to us, it was the most popular calendar at their local store, rarely ever in stock, even as stacks of the chocolate variety for humans piled up by the cash registers.\n\nI tried to convey to our three cats how fortunate they were, but for several days they simply crunched their treats ungratefully in the kitchen while I made the morning coffee. It’s unclear what religion, if any, our cats observe, although the black one, who is tall and thin as a top hat, seems so aloof and ancient that my wife likes to joke that he is a follower of Ra. Whatever his religious beliefs, he proved how little he cares about Christmas by dragging the calendar from atop the fridge one night, while we were sleeping, and eating his way through three weeks of treats.\n\nThus do many children wish they could devour the contents of their own Advent calendars. Plenty of parents know that these holiday timetables not only help teach children addition and subtraction but also hone other essential life skills, such as bargaining and begging: my nephew pleaded to start opening his the moment he saw it before Thanksgiving; one of my daughters tries a different negotiating tactic every morning, in an effort to get an extra day’s reward. Neither, however, has gone so far as the cat in taking matters into their own hands; in fact, I find the enthusiasm with which they greet each day of December to be like a little Christmas every morning, a spirit of wonder and anticipation that fulfills the intent of Advent in ways adults hardly ever manage.\n\nCounting up, or counting down, the days to Christ’s birth has long been one of the disciplines that believers practice, though opening elaborate miniature drawers to retrieve Dior perfume is no doubt not what the fourth-century Council of Saragossa intended when it regulated church attendance in the weeks before Epiphany; nor is feasting on Cadbury chocolates or Lindt truffles what the sixth-century Second Council of Tours hoped for when it set fasting rules for the weeks from St. Martin’s Day to the birth of Christ.\n\nAdvent is one of the seasons in the liturgical year of the church, like Christmas, Easter, and Ordinary Time. Since the church tends to mark time with Sundays, the season of Advent has been measured in Sundays, somewhere between four and six of them, for more than fifteen centuries now. This period of preparation for Christmas became known as Advent only after the sixth century, thanks, mostly, to St. Jerome, who in translating the Bible into Latin, chose the word *Adventus* for the Greek *Parousia*, deliberately linking the Incarnation with the Second Coming, connecting the “arrival” or “presence” of Jesus in the New Testament to the “coming” of Christ.\n\nSome of the earliest ecclesiastical sources do not associate Advent with Christmas so much as with Epiphany, when the divinity of Christ was revealed, long celebrated on the sixth of January. According to those sources, this liturgical season was first observed like another Lent, with fasting, prayer, and penance meant to ready the faithful and prepare converts for the revelation of Jesus Christ, not just by remembering his birth but by retelling a collection of episodes from the Gospels that, together, demonstrate how the world came to recognize the divinity of Jesus: the tale of the Magi, who came bearing gifts for the baby Jesus, even though they were Gentiles; the story of Christ’s baptism by the prophet John, when the dove of the Holy Spirit descended from heaven to announce God’s blessing; the miracle at Cana, when gobsmacked wedding guests watched Christ turn water into wine.\n\nAs the church calendar was fixed and formalized, with Christmas eventually assigned to the twenty-fifth of December, the two festivals of Epiphany and the Nativity became more distinct. For most people today, Christmas feels like the end of any given year, but Advent came to mark the beginning of the church’s liturgical year. It was soon shortened to four weeks, lasting anywhere from twenty-two to twenty-eight days, depending on where in the week December 25th falls; after Christmas came the Twelve Days of Christmas, followed by Epiphany. St. Nicholas might fill the stockings of children on the eve of Christmas in America, but the reason a witchlike figure called La Befana delivers sweets and treats to the empty stockings of Italian children on the fifth of January is that it is the eve of Epiphany. As legend has it, the Wise Men stopped by her house on their journey to meet Jesus in the manger, but she declared herself too busy cleaning to join them. Immediately regretting it, she grabbed her broomstick and tried to follow them, but never caught up; now she’s stuck hurrying around forever, while the rest of us are encouraged to slow down and celebrate the Messiah.\n\nThe advent of Advent as we know it, minus its original eschatological edges and plus some sentimentality and stuff, is relatively obscure. Plenty of pre-Christian cultures burned candles to celebrate winter festivals, and the Romans are known to have brought evergreen branches and garlands inside their homes for Saturnalia. Yule logs and Christmas trees harken to those earlier traditions, but so does the Advent calendar, a timekeeping device attempting to connect our earthly days with heavenly events.\n\nThe church counts by Sundays, but laypeople eventually started counting every day of December in their own homes. By the nineteenth century, German families were chalking twenty-four lines on their doors at the start of the month, and then erasing one each day until Christmas arrived; around the same time, French families started adding pieces of straw each day to the empty mangers of their crèches until they were full enough for the Jesus figurines to be placed gently inside on the Feast of the Nativity.\n\nThese folkloric traditions cost little, and left hardly any trace in the historical record, but a few specific events help explain the mass-market calendars we know today. First is the Advent wreath, often traced back to 1839, when, tired of being asked each morning whether it was Christmas, Johann Hinrich Wichern is said to have made a circular calendar of candles for the children’s home he ran in Hamburg: four white candles for each Sunday of Advent and smaller red ones to mark all the days in between. Wichern would go on to found the evangelical movement known as the Inner Mission, which sought to bring missionary zeal to one’s own country, by creating schools and residences to educate and house the poor. His calendar helped his charges channel their enthusiasm and track the days together, something more and more families were doing, often with supplies gathered from around their homes.\n\nAnother German teacher and social reformer, Elise Averdieck, who also ran a school for boys in Hamburg, wrote popular stories for children, and she includes a description of an Advent calendar in the collection “Karl und Marie,” which she published in 1850. Those title characters are siblings, and during Advent their mother teaches them something every night about the story of Christ’s birth. Before they go to bed, she shares a new picture of some aspect of the story: the angel Gabriel delivering his good news, the baby in the manger, the flight of the Holy Family to Egypt, “and still many, many more beautiful things.” The children know that, “when all twenty-four pictures hang on the wallpaper, then Christmas is here.”\n\nHalf a century later, Thomas Mann’s frail and sensitive Hanno Buddenbrook delights in a similar picture calendar, made for him by his nanny. As “the Christmas feast drew near,” Mann writes in “Buddenbrooks,” “little Hanno was counting the days, with a beating heart and the help of a calendar manufactured by Ida Jungmann, with a Christmas tree on the last leaf.” Ida’s pages join the family’s other seasonal decorations and festive treats, including gold tinsel and gingerbread and a wall hanging of Knecht Ruprecht, per German folklore one of Santa’s helpers, who soon shows up in costume to ask Hanno if he has been good.\n\nPrinted calendars of the kind that we associate with Advent appeared not long after, with one Hamburg bookstore known to have sold a paper Christmas clock in 1902, and a Stuttgart newspaper running a cutout calendar insert for readers in 1904. The publisher most often credited with popularizing such calendars is Gerhard Lang, whose own mother had sewn twenty-four Wibele biscuits onto a sheet of cardboard for him as a child, allowing him to eat one treat every day before Christmas. Born between Frankfurt and the Black Forest, in Maulbronn, Lang moved to Munich and began making his own Advent calendars: the first, in 1903, was a sheet of twenty-four miniature, ornately colored pictures, which families could cut and glue themselves, one image at a time, onto twenty-four numbered religious poems that Lang had written and printed, in correspondingly sized boxes, on another sheet.\n\nFor more than thirty years, Lang experimented with designs, trying out trees with attachable angels and three-dimensional houses; in 1920, he added doors that could be opened. Companies like Sellmer, Korsch Verlag, Haco, and Ars Sacra Josef Müller got into the market, making gorgeous sheets that looked like stained glass, tiny illuminated masterpieces for any home when all the panes were opened and lit on Christmas Eve. Exactly when edible treats appeared is a matter of some debate, though eventually thin chocolate wafers could be found in some of the die-cut cardboard calendars sold all around Germany.\n\nSnowy villages, Santa’s workshop, angelic choirs, sleepy moonlit towns, cherubic Nativities: many of the same scenes for sale today at Duane Reade or Target were already popular by the middle of the twentieth century, and the American soldiers sent to West Germany during the Cold War brought them home to the States by the armful. But, in much the way chocolates displaced the glitter and foil of the original printed Advent calendars, chocolate itself, to say nothing of the King of Kings, has lately been dethroned.\n\nThese days, behind the twenty-four or twenty-five doors of any given Advent calendar you can find almost anything you want. Bonne Maman offers an Advent calendar with honey, jellies, and preserves, while Louboutin and Sephora fill theirs with makeup and perfume. Williams-Sonoma will sell you a global spice Advent calendar filled by the Parisian spice specialist Le Comptoir Colonial, while the Vermont Country Store will ship you one filled with their own creamy maple candies. For anyone looking to make their Blue Christmas a little warmer, there’s the Mixologer Advent Calendar, with two dozen variations on bourbon, Cognac, gin, rum, Scotch, tequila, and vodka, for what they call “the ultimate Holiday sampling box.”\n\n*Vogue* makes something called a “festive calendar,” which this year consists of a tiny steamer trunk with drawers and boxes containing twenty-eight goods chosen by the magazine’s editors, from a Longchamp coin purse to Loop cashmere socks. Nothing has been spared shrinkflation, though, and some of the higher-end calendars now purport to celebrate the Twelve Days of Christmas instead of Advent, costing half as much to make but doubling down on the possibility that this is all a pretense for selling even more stuff, every holiday season. By contrast, while plenty of calendars are getting smaller, a few are getting bigger and cost nothing to appreciate. If you happen to be near the Black Forest, you can visit Gengenbach, which is home to one of the largest Advent calendars in the world: for more than twenty years now, all twenty-four tall windows of Gengenbach’s town hall facade have been decorated with art and illustrations, a new window unveiled every evening until Christmas.\n\nIn my neck of the woods, though, the Advent calendars are less fine art and more fine motor skills. You can find them filled with Legos and Magna-Tiles, along with Cra-Z-Slimy, Hot Wheels, NeeDoh, and Squishmallows. There’s a “Where’s Waldo?” calendar stuffed with twenty-four mini-books, and an S.E.O.-optimized Mondo Llama “25 days of Christmas Crafts Holiday Advent DIY Art Activity Kit.” In the name of research, I let my eldest have a go at both of those, and, suspending our usual Advent discipline of patience, let her do whatever she wanted with them: she made all twenty-five of the ornament crafts in a single Saturday; she’s been averaging three “Where’s Waldo?” books a day.\n\nThese two bonus calendars in one year were also an apology, of sorts, for the fact that she now has to share her actual Advent calendar with a younger sibling. But it turns out that many children have multiple Advent calendars these days. Kids are generally as good at counting as they are bad at waiting, so it’s not surprising that they might seek to multiply their miracles: one calendar filled with treats, another filled with toys; one calendar at home, another at their grandparents’; one calendar for their Elf on the Shelf, another for them. I wouldn’t be surprised to learn that someone somewhere has an Advent calendar for every day of Advent, since the commercialization of this liturgical season has caught up with the commercialization of the feast day it heralds; another multi-billion-dollar industry in a season full of them.\n\nStill, learning to number our days, as the psalmist says, may yet help us apply our hearts to wisdom. Behind whatever consumer trappings of whatever Advent calendar you find yourself opening this year, whether it cost you a dollar and forty-nine cents at Trader Joe’s or fourteen hundred dollars at Swarovski, there’s the undeniable passage of time. One of the beauties of Advent is that it anticipates a joyful birth in a season most associated with darkness and death. To count up is also, inevitably, to count down—to recognize that, the more time goes by, the less we have of it.\n\nOf course, the Christian faith promises something beyond that ending, a hope beautifully captured in a poem by Rowan Williams, a former Archbishop of Canterbury, called “Advent Calendar.” It has four wintry stanzas, dark and brooding, full of bone-cold wind and ice, each tracing a charged week of waiting: “He will come like last leaf’s fall,” the first says; “He will come like frost,” the second echoes; “He will come like dark,” the third observes. But decay does not have the last word, and the most urgent declaration of Williams’s poem spills across the final stanza: “He will come, will come, / will come like crying in the night.” That crying is not some desolate midnight weeping; it is a baby being born, as Williams makes clear in his arresting final line: “He will come like child.”\n\nThat line opens all the doors for me. The future tense, the absence of an article: it is a prayer, not a history. Chocolate is nowhere near bitter or sweet enough to focus my Advent thoughts the way it did when I was a child, but the poem does just that, reminding me that the anticipation of Advent does not culminate, much less terminate, on Christmas Day. A single birth was always meant to herald rebirth, on a time line that exceeds any calendar we can know. Peace among the nations, an end to all grief—for these we are still waiting. ♦",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A few years ago, friends of ours from Brooklyn mailed us an Advent calendar. Actually, the calendar wasn’t for us; it was for our cats, a twenty-four-day, perforated-panel smorgasbord of salmon and seaweed, made by Trader Joe’s. According to the couple who sent it to us, it was the most popular calendar at their local store, rarely ever in stock, even as stacks of the chocolate variety for humans piled up by the cash registers."
+        },
+        {
+          "type": "paragraph",
+          "text": "I tried to convey to our three cats how fortunate they were, but for several days they simply crunched their treats ungratefully in the kitchen while I made the morning coffee. It’s unclear what religion, if any, our cats observe, although the black one, who is tall and thin as a top hat, seems so aloof and ancient that my wife likes to joke that he is a follower of Ra. Whatever his religious beliefs, he proved how little he cares about Christmas by dragging the calendar from atop the fridge one night, while we were sleeping, and eating his way through three weeks of treats."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thus do many children wish they could devour the contents of their own Advent calendars. Plenty of parents know that these holiday timetables not only help teach children addition and subtraction but also hone other essential life skills, such as bargaining and begging: my nephew pleaded to start opening his the moment he saw it before Thanksgiving; one of my daughters tries a different negotiating tactic every morning, in an effort to get an extra day’s reward. Neither, however, has gone so far as the cat in taking matters into their own hands; in fact, I find the enthusiasm with which they greet each day of December to be like a little Christmas every morning, a spirit of wonder and anticipation that fulfills the intent of Advent in ways adults hardly ever manage."
+        },
+        {
+          "type": "paragraph",
+          "text": "Counting up, or counting down, the days to Christ’s birth has long been one of the disciplines that believers practice, though opening elaborate miniature drawers to retrieve Dior perfume is no doubt not what the fourth-century Council of Saragossa intended when it regulated church attendance in the weeks before Epiphany; nor is feasting on Cadbury chocolates or Lindt truffles what the sixth-century Second Council of Tours hoped for when it set fasting rules for the weeks from St. Martin’s Day to the birth of Christ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Advent is one of the seasons in the liturgical year of the church, like Christmas, Easter, and Ordinary Time. Since the church tends to mark time with Sundays, the season of Advent has been measured in Sundays, somewhere between four and six of them, for more than fifteen centuries now. This period of preparation for Christmas became known as Advent only after the sixth century, thanks, mostly, to St. Jerome, who in translating the Bible into Latin, chose the word *Adventus* for the Greek *Parousia*, deliberately linking the Incarnation with the Second Coming, connecting the “arrival” or “presence” of Jesus in the New Testament to the “coming” of Christ."
+        },
+        {
+          "type": "paragraph",
+          "text": "Some of the earliest ecclesiastical sources do not associate Advent with Christmas so much as with Epiphany, when the divinity of Christ was revealed, long celebrated on the sixth of January. According to those sources, this liturgical season was first observed like another Lent, with fasting, prayer, and penance meant to ready the faithful and prepare converts for the revelation of Jesus Christ, not just by remembering his birth but by retelling a collection of episodes from the Gospels that, together, demonstrate how the world came to recognize the divinity of Jesus: the tale of the Magi, who came bearing gifts for the baby Jesus, even though they were Gentiles; the story of Christ’s baptism by the prophet John, when the dove of the Holy Spirit descended from heaven to announce God’s blessing; the miracle at Cana, when gobsmacked wedding guests watched Christ turn water into wine."
+        },
+        {
+          "type": "paragraph",
+          "text": "As the church calendar was fixed and formalized, with Christmas eventually assigned to the twenty-fifth of December, the two festivals of Epiphany and the Nativity became more distinct. For most people today, Christmas feels like the end of any given year, but Advent came to mark the beginning of the church’s liturgical year. It was soon shortened to four weeks, lasting anywhere from twenty-two to twenty-eight days, depending on where in the week December 25th falls; after Christmas came the Twelve Days of Christmas, followed by Epiphany. St. Nicholas might fill the stockings of children on the eve of Christmas in America, but the reason a witchlike figure called La Befana delivers sweets and treats to the empty stockings of Italian children on the fifth of January is that it is the eve of Epiphany. As legend has it, the Wise Men stopped by her house on their journey to meet Jesus in the manger, but she declared herself too busy cleaning to join them. Immediately regretting it, she grabbed her broomstick and tried to follow them, but never caught up; now she’s stuck hurrying around forever, while the rest of us are encouraged to slow down and celebrate the Messiah."
+        },
+        {
+          "type": "paragraph",
+          "text": "The advent of Advent as we know it, minus its original eschatological edges and plus some sentimentality and stuff, is relatively obscure. Plenty of pre-Christian cultures burned candles to celebrate winter festivals, and the Romans are known to have brought evergreen branches and garlands inside their homes for Saturnalia. Yule logs and Christmas trees harken to those earlier traditions, but so does the Advent calendar, a timekeeping device attempting to connect our earthly days with heavenly events."
+        },
+        {
+          "type": "paragraph",
+          "text": "The church counts by Sundays, but laypeople eventually started counting every day of December in their own homes. By the nineteenth century, German families were chalking twenty-four lines on their doors at the start of the month, and then erasing one each day until Christmas arrived; around the same time, French families started adding pieces of straw each day to the empty mangers of their crèches until they were full enough for the Jesus figurines to be placed gently inside on the Feast of the Nativity."
+        },
+        {
+          "type": "paragraph",
+          "text": "These folkloric traditions cost little, and left hardly any trace in the historical record, but a few specific events help explain the mass-market calendars we know today. First is the Advent wreath, often traced back to 1839, when, tired of being asked each morning whether it was Christmas, Johann Hinrich Wichern is said to have made a circular calendar of candles for the children’s home he ran in Hamburg: four white candles for each Sunday of Advent and smaller red ones to mark all the days in between. Wichern would go on to found the evangelical movement known as the Inner Mission, which sought to bring missionary zeal to one’s own country, by creating schools and residences to educate and house the poor. His calendar helped his charges channel their enthusiasm and track the days together, something more and more families were doing, often with supplies gathered from around their homes."
+        },
+        {
+          "type": "paragraph",
+          "text": "Another German teacher and social reformer, Elise Averdieck, who also ran a school for boys in Hamburg, wrote popular stories for children, and she includes a description of an Advent calendar in the collection “Karl und Marie,” which she published in 1850. Those title characters are siblings, and during Advent their mother teaches them something every night about the story of Christ’s birth. Before they go to bed, she shares a new picture of some aspect of the story: the angel Gabriel delivering his good news, the baby in the manger, the flight of the Holy Family to Egypt, “and still many, many more beautiful things.” The children know that, “when all twenty-four pictures hang on the wallpaper, then Christmas is here.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Half a century later, Thomas Mann’s frail and sensitive Hanno Buddenbrook delights in a similar picture calendar, made for him by his nanny. As “the Christmas feast drew near,” Mann writes in “Buddenbrooks,” “little Hanno was counting the days, with a beating heart and the help of a calendar manufactured by Ida Jungmann, with a Christmas tree on the last leaf.” Ida’s pages join the family’s other seasonal decorations and festive treats, including gold tinsel and gingerbread and a wall hanging of Knecht Ruprecht, per German folklore one of Santa’s helpers, who soon shows up in costume to ask Hanno if he has been good."
+        },
+        {
+          "type": "paragraph",
+          "text": "Printed calendars of the kind that we associate with Advent appeared not long after, with one Hamburg bookstore known to have sold a paper Christmas clock in 1902, and a Stuttgart newspaper running a cutout calendar insert for readers in 1904. The publisher most often credited with popularizing such calendars is Gerhard Lang, whose own mother had sewn twenty-four Wibele biscuits onto a sheet of cardboard for him as a child, allowing him to eat one treat every day before Christmas. Born between Frankfurt and the Black Forest, in Maulbronn, Lang moved to Munich and began making his own Advent calendars: the first, in 1903, was a sheet of twenty-four miniature, ornately colored pictures, which families could cut and glue themselves, one image at a time, onto twenty-four numbered religious poems that Lang had written and printed, in correspondingly sized boxes, on another sheet."
+        },
+        {
+          "type": "paragraph",
+          "text": "For more than thirty years, Lang experimented with designs, trying out trees with attachable angels and three-dimensional houses; in 1920, he added doors that could be opened. Companies like Sellmer, Korsch Verlag, Haco, and Ars Sacra Josef Müller got into the market, making gorgeous sheets that looked like stained glass, tiny illuminated masterpieces for any home when all the panes were opened and lit on Christmas Eve. Exactly when edible treats appeared is a matter of some debate, though eventually thin chocolate wafers could be found in some of the die-cut cardboard calendars sold all around Germany."
+        },
+        {
+          "type": "paragraph",
+          "text": "Snowy villages, Santa’s workshop, angelic choirs, sleepy moonlit towns, cherubic Nativities: many of the same scenes for sale today at Duane Reade or Target were already popular by the middle of the twentieth century, and the American soldiers sent to West Germany during the Cold War brought them home to the States by the armful. But, in much the way chocolates displaced the glitter and foil of the original printed Advent calendars, chocolate itself, to say nothing of the King of Kings, has lately been dethroned."
+        },
+        {
+          "type": "paragraph",
+          "text": "These days, behind the twenty-four or twenty-five doors of any given Advent calendar you can find almost anything you want. Bonne Maman offers an Advent calendar with honey, jellies, and preserves, while Louboutin and Sephora fill theirs with makeup and perfume. Williams-Sonoma will sell you a global spice Advent calendar filled by the Parisian spice specialist Le Comptoir Colonial, while the Vermont Country Store will ship you one filled with their own creamy maple candies. For anyone looking to make their Blue Christmas a little warmer, there’s the Mixologer Advent Calendar, with two dozen variations on bourbon, Cognac, gin, rum, Scotch, tequila, and vodka, for what they call “the ultimate Holiday sampling box.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "*Vogue* makes something called a “festive calendar,” which this year consists of a tiny steamer trunk with drawers and boxes containing twenty-eight goods chosen by the magazine’s editors, from a Longchamp coin purse to Loop cashmere socks. Nothing has been spared shrinkflation, though, and some of the higher-end calendars now purport to celebrate the Twelve Days of Christmas instead of Advent, costing half as much to make but doubling down on the possibility that this is all a pretense for selling even more stuff, every holiday season. By contrast, while plenty of calendars are getting smaller, a few are getting bigger and cost nothing to appreciate. If you happen to be near the Black Forest, you can visit Gengenbach, which is home to one of the largest Advent calendars in the world: for more than twenty years now, all twenty-four tall windows of Gengenbach’s town hall facade have been decorated with art and illustrations, a new window unveiled every evening until Christmas."
+        },
+        {
+          "type": "paragraph",
+          "text": "In my neck of the woods, though, the Advent calendars are less fine art and more fine motor skills. You can find them filled with Legos and Magna-Tiles, along with Cra-Z-Slimy, Hot Wheels, NeeDoh, and Squishmallows. There’s a “Where’s Waldo?” calendar stuffed with twenty-four mini-books, and an S.E.O.-optimized Mondo Llama “25 days of Christmas Crafts Holiday Advent DIY Art Activity Kit.” In the name of research, I let my eldest have a go at both of those, and, suspending our usual Advent discipline of patience, let her do whatever she wanted with them: she made all twenty-five of the ornament crafts in a single Saturday; she’s been averaging three “Where’s Waldo?” books a day."
+        },
+        {
+          "type": "paragraph",
+          "text": "These two bonus calendars in one year were also an apology, of sorts, for the fact that she now has to share her actual Advent calendar with a younger sibling. But it turns out that many children have multiple Advent calendars these days. Kids are generally as good at counting as they are bad at waiting, so it’s not surprising that they might seek to multiply their miracles: one calendar filled with treats, another filled with toys; one calendar at home, another at their grandparents’; one calendar for their Elf on the Shelf, another for them. I wouldn’t be surprised to learn that someone somewhere has an Advent calendar for every day of Advent, since the commercialization of this liturgical season has caught up with the commercialization of the feast day it heralds; another multi-billion-dollar industry in a season full of them."
+        },
+        {
+          "type": "paragraph",
+          "text": "Still, learning to number our days, as the psalmist says, may yet help us apply our hearts to wisdom. Behind whatever consumer trappings of whatever Advent calendar you find yourself opening this year, whether it cost you a dollar and forty-nine cents at Trader Joe’s or fourteen hundred dollars at Swarovski, there’s the undeniable passage of time. One of the beauties of Advent is that it anticipates a joyful birth in a season most associated with darkness and death. To count up is also, inevitably, to count down—to recognize that, the more time goes by, the less we have of it."
+        },
+        {
+          "type": "paragraph",
+          "text": "Of course, the Christian faith promises something beyond that ending, a hope beautifully captured in a poem by Rowan Williams, a former Archbishop of Canterbury, called “Advent Calendar.” It has four wintry stanzas, dark and brooding, full of bone-cold wind and ice, each tracing a charged week of waiting: “He will come like last leaf’s fall,” the first says; “He will come like frost,” the second echoes; “He will come like dark,” the third observes. But decay does not have the last word, and the most urgent declaration of Williams’s poem spills across the final stanza: “He will come, will come, / will come like crying in the night.” That crying is not some desolate midnight weeping; it is a baby being born, as Williams makes clear in his arresting final line: “He will come like child.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "That line opens all the doors for me. The future tense, the absence of an article: it is a prayer, not a history. Chocolate is nowhere near bitter or sweet enough to focus my Advent thoughts the way it did when I was a child, but the poem does just that, reminding me that the anticipation of Advent does not culminate, much less terminate, on Christmas Day. A single birth was always meant to herald rebirth, on a time line that exceeds any calendar we can know. Peace among the nations, an end to all grief—for these we are still waiting. ♦"
+        }
+      ],
+      "block_count": 22,
+      "paragraph_count": 22,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-25/01_the-new-yorker_2026-12-23_how-advent-calendars-teach-us-what-counts.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-25/01_the-new-yorker_2026-12-23_how-advent-calendars-teach-us-what-counts.json"
     },
     {
       "title": "“Much Ado” on the Dance Floor",
