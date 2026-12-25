@@ -1,0 +1,289 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T04:02:53+08:00",
+  "requested": 3,
+  "selected": 3,
+  "sources": [
+    "The Atlantic",
+    "The Economist"
+  ],
+  "criteria": {
+    "requested_count": 3,
+    "full_text_only": true,
+    "exclude_paywalled_without_full_text": true,
+    "exclude_podcast_video_gallery_letters": true,
+    "exclude_sponsored_or_advertorial": true,
+    "exclude_interview": true,
+    "reading_length": "英语母语者5-15分钟；按200-250词/分钟折算约1000-3750词，本次采用1250-3000词区间",
+    "word_count_floor": 1250,
+    "word_count_ceiling": 3000,
+    "cross_day_dedup": true,
+    "dedup_scope": "GitHub daily-news gh-pages 历史 + 本地历史；合计 246 个标题、246 个URL"
+  },
+  "candidate_pool": {
+    "total": 287,
+    "available_before": 240,
+    "selected": 3,
+    "rejected": 226,
+    "rejected_by_reason": {
+      "篇幅不符": 175,
+      "跨天重复": 24,
+      "非全文/付费墙": 7,
+      "软广/导购": 8,
+      "体裁:poem": 1,
+      "体裁:interview": 11
+    },
+    "issues": {
+      "01_economist/te_2026.12.12": {
+        "source": "The Economist",
+        "added": 71,
+        "extracted": 72
+      },
+      "02_new_yorker/2026.12.14": {
+        "source": "The New Yorker",
+        "added": 18,
+        "extracted": 19
+      },
+      "04_atlantic/2026.09.02": {
+        "source": "The Atlantic",
+        "added": 13,
+        "extracted": 14
+      },
+      "05_wired/2026.12.02": {
+        "source": "Wired",
+        "added": 55,
+        "extracted": 55
+      },
+      "01_economist/te_2026.12.19": {
+        "source": "The Economist",
+        "added": 66,
+        "extracted": 69
+      },
+      "02_new_yorker/2026.12.21": {
+        "source": "The New Yorker",
+        "added": 17,
+        "extracted": 18
+      },
+      "04_atlantic/2027.01": {
+        "source": "The Atlantic",
+        "added": 15,
+        "extracted": 15
+      },
+      "02_new_yorker/2026.12.28": {
+        "source": "The New Yorker",
+        "added": 12,
+        "extracted": 13
+      }
+    },
+    "fallback_used": false,
+    "allow_interview": false,
+    "preferred": {
+      "date": "2026-12-26",
+      "ids": [
+        "atl-2027-01-how-jared-kushner-sparked-a-revolution-in-the-balkans",
+        "ec-te-2026-12-19-the-significance-of-19th-century-postal-scams",
+        "ec-te-2026-12-19-what-baseball-reveals-about-japan-south-korea-and-taiwan"
+      ]
+    }
+  },
+  "source_priority": {
+    "primary": "awesome-english-ebooks 最新期 EPUB",
+    "issues_checked": [
+      "01_economist/te_2026.12.12",
+      "01_economist/te_2026.12.19",
+      "02_new_yorker/2026.12.14",
+      "02_new_yorker/2026.12.21",
+      "02_new_yorker/2026.12.28",
+      "04_atlantic/2026.09.02",
+      "04_atlantic/2027.01",
+      "05_wired/2026.12.02"
+    ],
+    "fallback": "",
+    "reason_for_fallback": ""
+  },
+  "selected_articles": [
+    {
+      "source": "The Atlantic",
+      "title": "How Jared Kushner Sparked a Revolution in the Balkans",
+      "published": "2027-01-01",
+      "word_count": 2092,
+      "minutes_at_200_250wpm": "8.4-10.5",
+      "url": "https://www.theatlantic.com/magazine/2027/01/albania-kushner-flamingo-revolution/689407/",
+      "file": "01_the-atlantic_2027-01-01_how-jared-kushner-sparked-a-revolution-in-the-balkans"
+    },
+    {
+      "source": "The Economist",
+      "title": "The significance of 19th-century postal scams",
+      "published": "2026-12-17",
+      "word_count": 1376,
+      "minutes_at_200_250wpm": "5.5-6.9",
+      "url": "https://www.economist.com/christmas-specials/2026/12/17/the-significance-of-19th-century-postal-scams",
+      "file": "02_the-economist_2026-12-17_the-significance-of-19th-century-postal-scams"
+    },
+    {
+      "source": "The Economist",
+      "title": "What baseball reveals about Japan, South Korea and Taiwan",
+      "published": "2026-12-17",
+      "word_count": 1316,
+      "minutes_at_200_250wpm": "5.3-6.6",
+      "url": "https://www.economist.com/christmas-specials/2026/12/17/what-baseball-reveals-about-japan-south-korea-and-taiwan",
+      "file": "03_the-economist_2026-12-17_what-baseball-reveals-about-japan-south-korea-and-taiwan"
+    }
+  ],
+  "rejected_examples": [
+    {
+      "source": "The Atlantic",
+      "title": "A New Age of Sail",
+      "word_count": 4170,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "Bring Back the Blue-Book Exam",
+      "word_count": 1723,
+      "reason": "跨天重复"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "Everyone Needs a Wife",
+      "word_count": 10480,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "Hard-Luck Men in Hardscrabble Towns",
+      "word_count": 2113,
+      "reason": "跨天重复"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "J. D. Vance’s New Book Wasn’t Meant to Be Read",
+      "word_count": 1756,
+      "reason": "跨天重复"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "Look Closer: A Visual Love Letter",
+      "word_count": 321,
+      "reason": "非全文/付费墙"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "Look Closer: David Hockney’s Rules of Beauty",
+      "word_count": 313,
+      "reason": "非全文/付费墙"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "Marlon James Returns to Realism, and to Jamaica",
+      "word_count": 2366,
+      "reason": "跨天重复"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "Paul Thomas Anderson Announces the Arrival of a New Rock Star",
+      "word_count": 1214,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "Pete Hegseth, You Call That a Pull-Up?",
+      "word_count": 1404,
+      "reason": "跨天重复"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "The Bookstore",
+      "word_count": 156,
+      "reason": "非全文/付费墙"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "The Cities That Said Yes to Drugs",
+      "word_count": 5295,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "The Drill-Rap Murders",
+      "word_count": 11965,
+      "reason": "软广/导购"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "The Great Romance Slump",
+      "word_count": 6672,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "The Last Leopards of Palermo",
+      "word_count": 5734,
+      "reason": "软广/导购"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "The Return of the Monarch",
+      "word_count": 5233,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "The Smallest Coup in the World",
+      "word_count": 5510,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "The Texans Who See Sharia Law Around Every Corner",
+      "word_count": 5400,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "What Happened to al-Qaeda?",
+      "word_count": 6849,
+      "reason": "篇幅不符"
+    },
+    {
+      "source": "The Atlantic",
+      "title": "Why Widow’s Bay Is the Show of the Summer",
+      "word_count": 1091,
+      "reason": "篇幅不符"
+    }
+  ],
+  "notes": [
+    "抓取时点为 2026-12-26T04:02:53+08:00（UTC+8）。",
+    "本轮目标 3 篇，按候选池质量评分选稿。",
+    "候选池由 scripts/01a_ingest_issues.py 按整期 EPUB 全量清洗生成；不足部分由 scripts/01b_ingest_fallback.py 从公开网页补充。",
+    "未改写、未编造、未截断；仅清理转换空格、图注、相关阅读、页脚推广与文末信函征集。",
+    "已剔除播客、视频、图集、读者来信、产品导购、问答访谈等非目标体裁。",
+    "共 3 篇正文，分别为 2092、1376、1316 词，按200-250词/分钟计约 8.4-10.5、5.5-6.9、5.3-6.6 分钟。"
+  ],
+  "articles": [
+    {
+      "title": "How Jared Kushner Sparked a Revolution in the Balkans",
+      "source": "The Atlantic",
+      "published": "2027-01-01",
+      "word_count": 2092,
+      "blocks": 27,
+      "url": "https://www.theatlantic.com/magazine/2027/01/albania-kushner-flamingo-revolution/689407/"
+    },
+    {
+      "title": "The significance of 19th-century postal scams",
+      "source": "The Economist",
+      "published": "2026-12-17",
+      "word_count": 1376,
+      "blocks": 16,
+      "url": "https://www.economist.com/christmas-specials/2026/12/17/the-significance-of-19th-century-postal-scams"
+    },
+    {
+      "title": "What baseball reveals about Japan, South Korea and Taiwan",
+      "source": "The Economist",
+      "published": "2026-12-17",
+      "word_count": 1316,
+      "blocks": 20,
+      "url": "https://www.economist.com/christmas-specials/2026/12/17/what-baseball-reveals-about-japan-south-korea-and-taiwan"
+    }
+  ]
+}
