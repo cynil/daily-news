@@ -1,8 +1,439 @@
 {
   "date": "2026-12-27",
-  "generated_at": "2026-12-27T10:34:46+08:00",
-  "count": 4,
+  "generated_at": "2026-12-27T10:42:30+08:00",
+  "count": 7,
   "articles": [
+    {
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "author": "Kristina Völk",
+      "published": "2026-12-26",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo",
+      "word_count": 1178,
+      "body_markdown": "**At the beginning of this year, hundreds of German dubbing actors stopped working for Netflix. The streaming giant had introduced new AI contracts and the actors feared that, if they were signed, their voices would eventually end up being replaced by an AI version of themselves.**\n\nIn Germany, nearly all international movies, films and series are dubbed, so the role of the dubbing artist - or *Synchronsprecher -* is central to the audience's experience. Each foreign actor tends to have the same German voice throughout their career.\n\nWhat amounted to a boycott at the start has since lost some of its impetus. Some voice actors struggled with the loss of work. Then, last month, German film and TV actors' union BFFS negotiated a new contract with Netflix to add further protection for them.\n\nThe deal did not include an option to object to AI being trained on recordings of their voices.\n\nNetflix says its use of AI is in accordance with the law in the relevant territory.\n\nThat contract has divided Germany's dubbing community, and some of the country's most prominent voices have continued to oppose it and take on Netflix independently.\n\n\"We don't just want our culture to be taken away,\" says Patrick Winczewski, the German voice actor for Hugh Grant and Tom Cruise, who continues to object to the Netflix contract.\n\nFor Winczewski, the voice actor's contribution to German culture is in danger. He believes dubbing is an art form that goes beyond translating words to passing on cultural references and jokes.\n\nBut continuing the boycott also means \"great financial losses\", says Natascha Geisler, the German voice of Jennifer Lopez.\n\nA new German voice actor features in Lopez's 2026 film Office Romance, and Geisler understands why some of her colleagues have decided they \"can't take it anymore\" and have signed the contract.\n\n\"When you are not signing the contract, then goodbye,\" says Katrin Fröhlich, the German voice of Hollywood actor Cameron Diaz.\n\nFröhlich, like many of her colleagues, is not a member of the BFFS union that agreed last month's new \"joint remuneration deal\" for dubbing actors with Netflix, and feels the decision was made without their input.\n\nUnder the negotiated AI clause that comes into effect in January, Netflix needs to seek \"separate and explicit consent\" from voice actors, with a \"significant increase\" in future royalties if an AI clone of their voice is generated. It also includes a pledge by both Netflix and the union to develop initiatives to support the dubbing industry and provide opportunities for voice actors.\n\nThe Association of German Voice actors (VDS) believes the contract does not go far enough as it is still unclear what exactly might happen to the actors' recorded voices under the terms of the new deal.\n\nBut the BFFS points out that the deal requires Netflix to seek consent to use an artist's voice, even one that is \"not used in the actor's recognisable way\". For the union, that is a protection that goes much further than with other streaming services.\n\nThe voice-acting community is split.\n\nThere are those like Fröhlich, who do not believe the contract offers enough protection, but Till Völger, a BFFS board member who is both a lawyer and voice actor, says the negotiated Netflix deal offers far-reaching protections which German law does not include.\n\n\"Actors provide the raw material for something that can replace them, and are powerless to do anything about it,\" he says.\n\nEven if German law were updated and legal cases were decided in voice actors' favour, Völger points out that AI could simply move abroad to train itself on actors' voices to continue.\n\nNatascha Geisler remains concerned, because she says there is no option to continue working for Netflix without agreeing to the AI contract. All dubbing actors have to sign one before each production.\n\nMany voice actors are not completely opposed to AI but their concerns are rooted in Germany's strict privacy laws and the right to your own voice, which prohibits recording someone's voice without their explicit consent.\n\n\"I was very close to giving in and signing,\" says Fröhlich, who for German audiences has been the voice of Cameron Diaz for over 25 years. Diaz's new movie on Netflix has a different German voice, which \"doesn't feel good\", she says.\n\nMatti Klemm, who is the German voice of actor Jason Momoa, is taking the streaming platform to court for not seeking his consent, after a freedom of information request revealed his voice was already being used to train its AI.\n\n\"This is voice data, so it's really highly personal and sensitive data, and that's even more protected, it needs an explicit consent for the use,\" says Davy Wang, a lawyer at the Society for Civil Rights, who is representing Klemm. He alleges what Netflix is doing goes against European Data protection laws.\n\nNetflix told the BBC that it \"cannot comment on a court case that has not happened yet\".\n\nWhen it was put to the company that its AI was already being trained using Klemm's voice, it declined to comment. Rachel Schumacher - a senior director covering dubbing at Netflix - highlighted last month its \"support for dubbing actors as the industry continues to evolve\".\n\nSome 1,500 German voice actors initially took on Netflix, and Patrick Winczewski believes half still oppose the deal.\n\nAmong those who have now signed the contract is Claudia Urbschat-Mingues, one of Germany's most recognisable voices. Not only is she the voice of Angelina Jolie, Rachel Weisz and others, but her voice is immediately identifiable to Germans for introducing the evening news on TV.\n\n\"These actresses have grown close to my heart,\" says Urbschat-Mingues. She says the moment that changed her mind was when she saw actors she had voiced throughout her 30-year career with a different German voice.\n\nUrbschat-Mingues has seen her own voice downloaded and used elsewhere without her consent, and while she has found that \"shocking\", she says it is a wholly different matter when your livelihood is at risk.\n\nFor women over the age of 35, roles can be limited, she says. \"The voice is simply the biggest part of a personality.\"\n\nIt is not just the impact of AI on her profession that Urbschat-Mingues and many of her colleagues worry about, but the broader creative industry as well.\n\nMatti Klemm's AI case will go to a German court next month and the outcome will be widely watched as the industry struggles to find a balance between AI innovation and traditional ways of working.\n\n\"AI is transforming our profession, and not every response to this is comfortable,\" says Völger, a BFFS union board member.\n\nDubbing is widely used in Spain and Italy was well as France, but in Germany this protest has put actors who are usually invisible in the spotlight.\n\n\"We will have AI language content but also human content, and this is the one we have to protect,\" says voice actor Winczewski. \"And we have to make sure that if they take our data, that we are allowed to have a say in it.\"",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**At the beginning of this year, hundreds of German dubbing actors stopped working for Netflix. The streaming giant had introduced new AI contracts and the actors feared that, if they were signed, their voices would eventually end up being replaced by an AI version of themselves.**"
+        },
+        {
+          "type": "paragraph",
+          "text": "In Germany, nearly all international movies, films and series are dubbed, so the role of the dubbing artist - or *Synchronsprecher -* is central to the audience's experience. Each foreign actor tends to have the same German voice throughout their career."
+        },
+        {
+          "type": "paragraph",
+          "text": "What amounted to a boycott at the start has since lost some of its impetus. Some voice actors struggled with the loss of work. Then, last month, German film and TV actors' union BFFS negotiated a new contract with Netflix to add further protection for them."
+        },
+        {
+          "type": "paragraph",
+          "text": "The deal did not include an option to object to AI being trained on recordings of their voices."
+        },
+        {
+          "type": "paragraph",
+          "text": "Netflix says its use of AI is in accordance with the law in the relevant territory."
+        },
+        {
+          "type": "paragraph",
+          "text": "That contract has divided Germany's dubbing community, and some of the country's most prominent voices have continued to oppose it and take on Netflix independently."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"We don't just want our culture to be taken away,\" says Patrick Winczewski, the German voice actor for Hugh Grant and Tom Cruise, who continues to object to the Netflix contract."
+        },
+        {
+          "type": "paragraph",
+          "text": "For Winczewski, the voice actor's contribution to German culture is in danger. He believes dubbing is an art form that goes beyond translating words to passing on cultural references and jokes."
+        },
+        {
+          "type": "paragraph",
+          "text": "But continuing the boycott also means \"great financial losses\", says Natascha Geisler, the German voice of Jennifer Lopez."
+        },
+        {
+          "type": "paragraph",
+          "text": "A new German voice actor features in Lopez's 2026 film Office Romance, and Geisler understands why some of her colleagues have decided they \"can't take it anymore\" and have signed the contract."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"When you are not signing the contract, then goodbye,\" says Katrin Fröhlich, the German voice of Hollywood actor Cameron Diaz."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fröhlich, like many of her colleagues, is not a member of the BFFS union that agreed last month's new \"joint remuneration deal\" for dubbing actors with Netflix, and feels the decision was made without their input."
+        },
+        {
+          "type": "paragraph",
+          "text": "Under the negotiated AI clause that comes into effect in January, Netflix needs to seek \"separate and explicit consent\" from voice actors, with a \"significant increase\" in future royalties if an AI clone of their voice is generated. It also includes a pledge by both Netflix and the union to develop initiatives to support the dubbing industry and provide opportunities for voice actors."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Association of German Voice actors (VDS) believes the contract does not go far enough as it is still unclear what exactly might happen to the actors' recorded voices under the terms of the new deal."
+        },
+        {
+          "type": "paragraph",
+          "text": "But the BFFS points out that the deal requires Netflix to seek consent to use an artist's voice, even one that is \"not used in the actor's recognisable way\". For the union, that is a protection that goes much further than with other streaming services."
+        },
+        {
+          "type": "paragraph",
+          "text": "The voice-acting community is split."
+        },
+        {
+          "type": "paragraph",
+          "text": "There are those like Fröhlich, who do not believe the contract offers enough protection, but Till Völger, a BFFS board member who is both a lawyer and voice actor, says the negotiated Netflix deal offers far-reaching protections which German law does not include."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Actors provide the raw material for something that can replace them, and are powerless to do anything about it,\" he says."
+        },
+        {
+          "type": "paragraph",
+          "text": "Even if German law were updated and legal cases were decided in voice actors' favour, Völger points out that AI could simply move abroad to train itself on actors' voices to continue."
+        },
+        {
+          "type": "paragraph",
+          "text": "Natascha Geisler remains concerned, because she says there is no option to continue working for Netflix without agreeing to the AI contract. All dubbing actors have to sign one before each production."
+        },
+        {
+          "type": "paragraph",
+          "text": "Many voice actors are not completely opposed to AI but their concerns are rooted in Germany's strict privacy laws and the right to your own voice, which prohibits recording someone's voice without their explicit consent."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"I was very close to giving in and signing,\" says Fröhlich, who for German audiences has been the voice of Cameron Diaz for over 25 years. Diaz's new movie on Netflix has a different German voice, which \"doesn't feel good\", she says."
+        },
+        {
+          "type": "paragraph",
+          "text": "Matti Klemm, who is the German voice of actor Jason Momoa, is taking the streaming platform to court for not seeking his consent, after a freedom of information request revealed his voice was already being used to train its AI."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"This is voice data, so it's really highly personal and sensitive data, and that's even more protected, it needs an explicit consent for the use,\" says Davy Wang, a lawyer at the Society for Civil Rights, who is representing Klemm. He alleges what Netflix is doing goes against European Data protection laws."
+        },
+        {
+          "type": "paragraph",
+          "text": "Netflix told the BBC that it \"cannot comment on a court case that has not happened yet\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "When it was put to the company that its AI was already being trained using Klemm's voice, it declined to comment. Rachel Schumacher - a senior director covering dubbing at Netflix - highlighted last month its \"support for dubbing actors as the industry continues to evolve\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "Some 1,500 German voice actors initially took on Netflix, and Patrick Winczewski believes half still oppose the deal."
+        },
+        {
+          "type": "paragraph",
+          "text": "Among those who have now signed the contract is Claudia Urbschat-Mingues, one of Germany's most recognisable voices. Not only is she the voice of Angelina Jolie, Rachel Weisz and others, but her voice is immediately identifiable to Germans for introducing the evening news on TV."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"These actresses have grown close to my heart,\" says Urbschat-Mingues. She says the moment that changed her mind was when she saw actors she had voiced throughout her 30-year career with a different German voice."
+        },
+        {
+          "type": "paragraph",
+          "text": "Urbschat-Mingues has seen her own voice downloaded and used elsewhere without her consent, and while she has found that \"shocking\", she says it is a wholly different matter when your livelihood is at risk."
+        },
+        {
+          "type": "paragraph",
+          "text": "For women over the age of 35, roles can be limited, she says. \"The voice is simply the biggest part of a personality.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "It is not just the impact of AI on her profession that Urbschat-Mingues and many of her colleagues worry about, but the broader creative industry as well."
+        },
+        {
+          "type": "paragraph",
+          "text": "Matti Klemm's AI case will go to a German court next month and the outcome will be widely watched as the industry struggles to find a balance between AI innovation and traditional ways of working."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"AI is transforming our profession, and not every response to this is comfortable,\" says Völger, a BFFS union board member."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dubbing is widely used in Spain and Italy was well as France, but in Germany this protest has put actors who are usually invisible in the spotlight."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"We will have AI language content but also human content, and this is the one we have to protect,\" says voice actor Winczewski. \"And we have to make sure that if they take our data, that we are allowed to have a say in it.\""
+        }
+      ],
+      "block_count": 36,
+      "paragraph_count": 36,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-27/06_bbc-news_2026-12-26_german-voice-actors-who-fear-being-dubbed-out-of-existence-by-ai.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-27/06_bbc-news_2026-12-26_german-voice-actors-who-fear-being-dubbed-out-of-existence-by-ai.json"
+    },
+    {
+      "title": "Why new US chip controls will be all but impossible to enforce",
+      "author": "Katie Silver",
+      "published": "2026-12-23",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo",
+      "word_count": 918,
+      "body_markdown": "**Countries around the world have condemned US plans to further restrict the sale of the most powerful AI chips overseas.**\n\nAnd in Singapore and Malaysia, countries central to the alleged operation to smuggle Nvidia's chips to China, experts have warned efforts to curb China's access to them will be futile.\n\n\"The Chinese are a very determined bunch of people. They will find their own ways of getting around any of the restrictions or any of these chokeholds,\" Manoj Purush, a lawyer at Reed Smith's Singapore office, who advises data centre clients in the region, said.\n\nLess than a mile north of Singapore lies Johor, an area of Malaysia where jungles have been replaced by data centres. Here, it's boomtime. Analysts say it's having one of the fastest AI infrastructure buildouts in the world.\n\nForeign investment in the country increased by 40% in the year to October, the government said. Much of the investment is American and Chinese companies setting up data centres across the country.\n\nNow Malaysia and Singapore have found themselves at the centre of a geopolitical hurricane - as fallout from the Jensen Huang Nvidia scandal ricochets across the Malay peninsula.\n\nFor the semiconductor industry here, the impacts have been seismic. Malaysia and Singapore, along with Thailand, Indonesia and Brazil, have been placed on a banned list, currently unable to buy advanced Nvidia chips.\n\nAnd all countries outside the US are now restricted from renting the high level gear which provides processing power to Chinese companies. This is due to take effect in mid-February, with hyperscalers unsure what to do about contracts with Chinese companies.\n\nMalaysia's government has pledged to work with the US to enforce the export controls, desperate not to end up on President Donald Trump's bad side. Both Malaysia and Singapore have said they do not want to jeopardise relations with the world's largest economy.\n\nBut experts have warned enforcing the US rules - and ensuring Southeast Asia doesn't act as a way of circumventing them to smuggle chips to China - is all but impossible.\n\n## Impossible to tell what's what\n\nWhile chip companies have spent billions making chips as small as they can, shipping them is no small business. Nvidia chips are generally shipped as pre-assembled server racks, with 72 chips and 36 processors. The whole contraption weighs the same as an average car and is the size of a big refrigerator.\n\nIdentifying exactly which chips are in them is \"not within the expertise of customs officers,\" says James Chai, a Visiting Fellow at ISEAS - Yusof Ishak Institute. Generally the Nvidia silicon isn't visible and is covered by either cooling devices like fans or cables, or they're blocked by circuit boards.\n\nNot only are they hard to access, but customs declarations rely on self-reporting and multiple experts have told the BBC exporting companies lie.\n\n\"It all goes down to the declaration and labelling - people can tamper with these things,\" Manshan Singh, a lawyer at Skrine in Kuala Lumpur, told the BBC.\n\n\"Customs cannot check through everything one by one so they have to prioritise. They work on random checks and tip-offs so things do slip through,\" he said.\n\nIn the last few months, Malaysia's Customs Department says they have twice seized advanced AI chips that were mislabelled as electronic or computer spare parts. So far no charges have been laid.\n\nJames Chai says the seizures are performative: \"Suspiciously they were for the same value. I think it was to show they were trying to clamp down.\"\n\n## Impossible to tell how they're used\n\nThe other challenge has to do with compute. Until last month, foreign data centers were permitted to rent out computational power from high-end chips to Chinese companies.\n\nIt's quite an unbelievable loophole; for years Washington has prevented Chinese companies buying the best chips but not from accessing their computational power. It was due to be closed by the Biden administration's AI Diffusion bill, which was shelved by Trump in May 2025.\n\nAlex Capri from the National University Singapore says keeping this loophole open was financially motivated: \"Clearly making money for US companies was part of this.\"\n\nNow there are data centres in Malaysia with both advanced and lower-level Nvidia chips, with customers from China and elsewhere. It would be near-impossible for authorities to monitor that Chinese customers are only being linked up with the sub-par chips.\n\n## Impossible to balance US-China relationship\n\nThe other insurmountable issue is geopolitics. Countries in this region have walked a fine line between their relationships with Washington and Beijing, with many practicing a strategy of hedging to balance these risks.\n\nWith Beijing considering the likes of Malaysia and Singapore in its backyard, it wouldn't take it kindly to being sidelined or the mass cancellation of contracts.\n\nIt's a battle activists in Malaysia want the country to stay out of. Gandipan Nantha Gopalan is a member of Malaysia's Socialist Party and has been a vocal critic of the country's data centre push. He argues they use up the country's power and water and fail to create many jobs, all while making the country a geopolitical pawn:\n\n\"At the end of the day, it's a conflict between the US and China. Malaysia shouldn't get involved and get dragged down in this. We need to state our independence and we need to come up with our sovereign process in this.\"\n\nWith Beijing being as outspoken as it has been against the new rules, countries that rely on Chinese investment will struggle to enforce them.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Countries around the world have condemned US plans to further restrict the sale of the most powerful AI chips overseas.**"
+        },
+        {
+          "type": "paragraph",
+          "text": "And in Singapore and Malaysia, countries central to the alleged operation to smuggle Nvidia's chips to China, experts have warned efforts to curb China's access to them will be futile."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"The Chinese are a very determined bunch of people. They will find their own ways of getting around any of the restrictions or any of these chokeholds,\" Manoj Purush, a lawyer at Reed Smith's Singapore office, who advises data centre clients in the region, said."
+        },
+        {
+          "type": "paragraph",
+          "text": "Less than a mile north of Singapore lies Johor, an area of Malaysia where jungles have been replaced by data centres. Here, it's boomtime. Analysts say it's having one of the fastest AI infrastructure buildouts in the world."
+        },
+        {
+          "type": "paragraph",
+          "text": "Foreign investment in the country increased by 40% in the year to October, the government said. Much of the investment is American and Chinese companies setting up data centres across the country."
+        },
+        {
+          "type": "paragraph",
+          "text": "Now Malaysia and Singapore have found themselves at the centre of a geopolitical hurricane - as fallout from the Jensen Huang Nvidia scandal ricochets across the Malay peninsula."
+        },
+        {
+          "type": "paragraph",
+          "text": "For the semiconductor industry here, the impacts have been seismic. Malaysia and Singapore, along with Thailand, Indonesia and Brazil, have been placed on a banned list, currently unable to buy advanced Nvidia chips."
+        },
+        {
+          "type": "paragraph",
+          "text": "And all countries outside the US are now restricted from renting the high level gear which provides processing power to Chinese companies. This is due to take effect in mid-February, with hyperscalers unsure what to do about contracts with Chinese companies."
+        },
+        {
+          "type": "paragraph",
+          "text": "Malaysia's government has pledged to work with the US to enforce the export controls, desperate not to end up on President Donald Trump's bad side. Both Malaysia and Singapore have said they do not want to jeopardise relations with the world's largest economy."
+        },
+        {
+          "type": "paragraph",
+          "text": "But experts have warned enforcing the US rules - and ensuring Southeast Asia doesn't act as a way of circumventing them to smuggle chips to China - is all but impossible."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Impossible to tell what's what"
+        },
+        {
+          "type": "paragraph",
+          "text": "While chip companies have spent billions making chips as small as they can, shipping them is no small business. Nvidia chips are generally shipped as pre-assembled server racks, with 72 chips and 36 processors. The whole contraption weighs the same as an average car and is the size of a big refrigerator."
+        },
+        {
+          "type": "paragraph",
+          "text": "Identifying exactly which chips are in them is \"not within the expertise of customs officers,\" says James Chai, a Visiting Fellow at ISEAS - Yusof Ishak Institute. Generally the Nvidia silicon isn't visible and is covered by either cooling devices like fans or cables, or they're blocked by circuit boards."
+        },
+        {
+          "type": "paragraph",
+          "text": "Not only are they hard to access, but customs declarations rely on self-reporting and multiple experts have told the BBC exporting companies lie."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"It all goes down to the declaration and labelling - people can tamper with these things,\" Manshan Singh, a lawyer at Skrine in Kuala Lumpur, told the BBC."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Customs cannot check through everything one by one so they have to prioritise. They work on random checks and tip-offs so things do slip through,\" he said."
+        },
+        {
+          "type": "paragraph",
+          "text": "In the last few months, Malaysia's Customs Department says they have twice seized advanced AI chips that were mislabelled as electronic or computer spare parts. So far no charges have been laid."
+        },
+        {
+          "type": "paragraph",
+          "text": "James Chai says the seizures are performative: \"Suspiciously they were for the same value. I think it was to show they were trying to clamp down.\""
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Impossible to tell how they're used"
+        },
+        {
+          "type": "paragraph",
+          "text": "The other challenge has to do with compute. Until last month, foreign data centers were permitted to rent out computational power from high-end chips to Chinese companies."
+        },
+        {
+          "type": "paragraph",
+          "text": "It's quite an unbelievable loophole; for years Washington has prevented Chinese companies buying the best chips but not from accessing their computational power. It was due to be closed by the Biden administration's AI Diffusion bill, which was shelved by Trump in May 2025."
+        },
+        {
+          "type": "paragraph",
+          "text": "Alex Capri from the National University Singapore says keeping this loophole open was financially motivated: \"Clearly making money for US companies was part of this.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Now there are data centres in Malaysia with both advanced and lower-level Nvidia chips, with customers from China and elsewhere. It would be near-impossible for authorities to monitor that Chinese customers are only being linked up with the sub-par chips."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Impossible to balance US-China relationship"
+        },
+        {
+          "type": "paragraph",
+          "text": "The other insurmountable issue is geopolitics. Countries in this region have walked a fine line between their relationships with Washington and Beijing, with many practicing a strategy of hedging to balance these risks."
+        },
+        {
+          "type": "paragraph",
+          "text": "With Beijing considering the likes of Malaysia and Singapore in its backyard, it wouldn't take it kindly to being sidelined or the mass cancellation of contracts."
+        },
+        {
+          "type": "paragraph",
+          "text": "It's a battle activists in Malaysia want the country to stay out of. Gandipan Nantha Gopalan is a member of Malaysia's Socialist Party and has been a vocal critic of the country's data centre push. He argues they use up the country's power and water and fail to create many jobs, all while making the country a geopolitical pawn:"
+        },
+        {
+          "type": "paragraph",
+          "text": "\"At the end of the day, it's a conflict between the US and China. Malaysia shouldn't get involved and get dragged down in this. We need to state our independence and we need to come up with our sovereign process in this.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "With Beijing being as outspoken as it has been against the new rules, countries that rely on Chinese investment will struggle to enforce them."
+        }
+      ],
+      "block_count": 29,
+      "paragraph_count": 26,
+      "heading_count": 3,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-27/05_bbc-news_2026-12-23_why-new-us-chip-controls-will-be-all-but-impossible-to-enforce.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-27/05_bbc-news_2026-12-23_why-new-us-chip-controls-will-be-all-but-impossible-to-enforce.json"
+    },
+    {
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "author": "Raffi Berg; Jaroslav Lukiv",
+      "published": "2026-12-25",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+      "word_count": 777,
+      "body_markdown": "**Ukrainian President Volodymyr Zelensky has warned of possible \"massive\" Russian strikes ahead of the new year, when the second of three short ceasefires between the two nations is due to happen.**\n\nZelensky said Ukrainian intelligence officers had \"obtained clear information that Russia is preparing new strikes\".\n\nHis warning comes after Moscow resumed strikes across Ukraine after the first two-day truce, held over Christmas, expired on Friday night.\n\nBallistic missiles hit the capital, Kyiv, within minutes of the 23:00 end time (21:00 GMT) passing, killing at least one and knocking out water supply to a large swathe of the city, local officials said.\n\nAnother person was killed in Sloviansk, while overnight strikes were reported in Zaporizhzhia and Odesa. Russia's defence ministry said it had intercepted 87 Ukrainian drones.\n\nThe resumption of Russia's attacks on Ukraine came after Moscow refused to extend the US-brokered ceasefire across the holiday period.\n\nThe next 48-hour ceasefire is timed to coincide with New Year's Eve and Day, while a third is scheduled for 5-7 January to cover Orthodox Christmas\n\n\"There could be a massive attack a few days before New Year,\" Zelensky said in a video.\n\nHe wrote on X that the strikes had targeted \"essential infrastructure\", including energy facilities and bridges across the Dnipro River.\n\n\"Putin is deliberately doing everything to discredit the diplomatic efforts of the American side and make life extremely difficult for people in our cities and communities, even during an agreed period of quiet,\" he said.\n\nZelensky also reported that at least 3,000 apartment buildings in Kyiv were without heating as a result of Russian attacks.\n\nKyiv Mayor Vitali Klitschko confirmed one person had died as a result of a Russian strike, with 14 others injured, seven of them seriously.\n\nThe city's military administration said a strike that hit a road in Kyiv's Dniprovsky district had damaged a nearby high-rise building and an educational institution.\n\nKlitschko also said an infrastructure facility had been hit, leaving residents on the entire east bank of the Dnipro River and some on the western bank without water.\n\nHe did not say how many people were without water, and gave no details about the facility that had been hit, but said specialists were working to restore supply.\n\nKyiv - which has an estimated population of three million - is split into two halves by the Dnipro River. Nearly 40% of residents live on the eastern side.\n\nPeople who spoke to the BBC while out enjoying the Christmas festivities gave a general sense of a grim recognition that the end of the ceasefire would bring fresh horror.\n\nIn Zaporizhzhia, five people were injured by a Russian strike that hit a nine-storey apartment block, causing a fire on three upper floors, regional head Mykhailo Semikin said.\n\nA cargo vessel near the Black Sea port of Odesa was also hit, while residential buildings were damaged in the western Ukrainian city of Vinnytsia, its mayor said.\n\n\"These attacks show that \\[Russian President Vladimir\\] Putin does not want to end the war,\" Ukrainian Foreign Minister Andrii Sybiha said.\n\nHe noted that the ceasefires were intended to \"help strengthen trust and advance diplomatic efforts\", as he accused Moscow of using the first reprieve \"to plan new attacks\".\n\nMeanwhile, Russian authorities in at least five regions reported a drone attack threat.\n\nShortly before the truce expired, the Finnish defence ministry said a Russian military aircraft had been detected in its airspace above the Gulf of Finland.\n\nIt comes after Finnish President Alexander Stubb said an unmanned flying object that was most likely a Russian missile had been shot down after violating his country's airspace on 23 December.\n\nFinland's defence committee chairman Heikki Autto said it did not have any evidence to suggest the latest alleged airspace violation had been deliberate and the government did not see \"any immediate threat\".\n\nHowever, he told BBC Radio 4's Today programme that Russia's full-scale invasion of Ukraine, which began in 2022, was causing \"all kinds of dangerous situations all around Europe\".\n\nKremlin spokesman Dmitry Peskov told news agency AFP that he would not comment \"until a proper investigation has been conducted\".\n\nBoth Russia and Ukraine accused each other of numerous violations of the ceasefire while it was in effect, though neither reported any major attacks.\n\nRussia's defence ministry said on Friday morning that Ukraine had broken the ceasefire 3,210 times in the past 24 hours. Ukraine's military reported 7,383 violations by Russia over the past two days.\n\nA woman in Zaporizhzhia was killed on Friday when a Russian drone hit a car and another person was killed in a drone attack on the city of Sloviansk in the eastern Donetsk region, local officials said.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Ukrainian President Volodymyr Zelensky has warned of possible \"massive\" Russian strikes ahead of the new year, when the second of three short ceasefires between the two nations is due to happen.**"
+        },
+        {
+          "type": "paragraph",
+          "text": "Zelensky said Ukrainian intelligence officers had \"obtained clear information that Russia is preparing new strikes\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "His warning comes after Moscow resumed strikes across Ukraine after the first two-day truce, held over Christmas, expired on Friday night."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ballistic missiles hit the capital, Kyiv, within minutes of the 23:00 end time (21:00 GMT) passing, killing at least one and knocking out water supply to a large swathe of the city, local officials said."
+        },
+        {
+          "type": "paragraph",
+          "text": "Another person was killed in Sloviansk, while overnight strikes were reported in Zaporizhzhia and Odesa. Russia's defence ministry said it had intercepted 87 Ukrainian drones."
+        },
+        {
+          "type": "paragraph",
+          "text": "The resumption of Russia's attacks on Ukraine came after Moscow refused to extend the US-brokered ceasefire across the holiday period."
+        },
+        {
+          "type": "paragraph",
+          "text": "The next 48-hour ceasefire is timed to coincide with New Year's Eve and Day, while a third is scheduled for 5-7 January to cover Orthodox Christmas"
+        },
+        {
+          "type": "paragraph",
+          "text": "\"There could be a massive attack a few days before New Year,\" Zelensky said in a video."
+        },
+        {
+          "type": "paragraph",
+          "text": "He wrote on X that the strikes had targeted \"essential infrastructure\", including energy facilities and bridges across the Dnipro River."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Putin is deliberately doing everything to discredit the diplomatic efforts of the American side and make life extremely difficult for people in our cities and communities, even during an agreed period of quiet,\" he said."
+        },
+        {
+          "type": "paragraph",
+          "text": "Zelensky also reported that at least 3,000 apartment buildings in Kyiv were without heating as a result of Russian attacks."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kyiv Mayor Vitali Klitschko confirmed one person had died as a result of a Russian strike, with 14 others injured, seven of them seriously."
+        },
+        {
+          "type": "paragraph",
+          "text": "The city's military administration said a strike that hit a road in Kyiv's Dniprovsky district had damaged a nearby high-rise building and an educational institution."
+        },
+        {
+          "type": "paragraph",
+          "text": "Klitschko also said an infrastructure facility had been hit, leaving residents on the entire east bank of the Dnipro River and some on the western bank without water."
+        },
+        {
+          "type": "paragraph",
+          "text": "He did not say how many people were without water, and gave no details about the facility that had been hit, but said specialists were working to restore supply."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kyiv - which has an estimated population of three million - is split into two halves by the Dnipro River. Nearly 40% of residents live on the eastern side."
+        },
+        {
+          "type": "paragraph",
+          "text": "People who spoke to the BBC while out enjoying the Christmas festivities gave a general sense of a grim recognition that the end of the ceasefire would bring fresh horror."
+        },
+        {
+          "type": "paragraph",
+          "text": "In Zaporizhzhia, five people were injured by a Russian strike that hit a nine-storey apartment block, causing a fire on three upper floors, regional head Mykhailo Semikin said."
+        },
+        {
+          "type": "paragraph",
+          "text": "A cargo vessel near the Black Sea port of Odesa was also hit, while residential buildings were damaged in the western Ukrainian city of Vinnytsia, its mayor said."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"These attacks show that \\[Russian President Vladimir\\] Putin does not want to end the war,\" Ukrainian Foreign Minister Andrii Sybiha said."
+        },
+        {
+          "type": "paragraph",
+          "text": "He noted that the ceasefires were intended to \"help strengthen trust and advance diplomatic efforts\", as he accused Moscow of using the first reprieve \"to plan new attacks\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "Meanwhile, Russian authorities in at least five regions reported a drone attack threat."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shortly before the truce expired, the Finnish defence ministry said a Russian military aircraft had been detected in its airspace above the Gulf of Finland."
+        },
+        {
+          "type": "paragraph",
+          "text": "It comes after Finnish President Alexander Stubb said an unmanned flying object that was most likely a Russian missile had been shot down after violating his country's airspace on 23 December."
+        },
+        {
+          "type": "paragraph",
+          "text": "Finland's defence committee chairman Heikki Autto said it did not have any evidence to suggest the latest alleged airspace violation had been deliberate and the government did not see \"any immediate threat\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "However, he told BBC Radio 4's Today programme that Russia's full-scale invasion of Ukraine, which began in 2022, was causing \"all kinds of dangerous situations all around Europe\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kremlin spokesman Dmitry Peskov told news agency AFP that he would not comment \"until a proper investigation has been conducted\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "Both Russia and Ukraine accused each other of numerous violations of the ceasefire while it was in effect, though neither reported any major attacks."
+        },
+        {
+          "type": "paragraph",
+          "text": "Russia's defence ministry said on Friday morning that Ukraine had broken the ceasefire 3,210 times in the past 24 hours. Ukraine's military reported 7,383 violations by Russia over the past two days."
+        },
+        {
+          "type": "paragraph",
+          "text": "A woman in Zaporizhzhia was killed on Friday when a Russian drone hit a car and another person was killed in a drone attack on the city of Sloviansk in the eastern Donetsk region, local officials said."
+        }
+      ],
+      "block_count": 30,
+      "paragraph_count": 30,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2026-12-27/07_bbc-news_2026-12-25_zelensky-warns-of-potential-massive-russian-strikes-ahead-of-next-ceasef.md",
+      "json_url": "https://cynil.github.io/daily-news/2026-12-27/07_bbc-news_2026-12-25_zelensky-warns-of-potential-massive-russian-strikes-ahead-of-next-ceasef.json"
+    },
     {
       "title": "The Birth of Britain: Introduction (2/105)",
       "author": "Winston S. Churchill",

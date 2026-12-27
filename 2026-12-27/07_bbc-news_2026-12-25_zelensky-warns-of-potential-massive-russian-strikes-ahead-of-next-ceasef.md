@@ -1,0 +1,79 @@
+---
+title: "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire"
+author: "Raffi Berg; Jaroslav Lukiv"
+published: "2026-12-25"
+source: "BBC News"
+url: "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+fetched_at: "2026-12-27T10:42:30+08:00"
+word_count: 777
+---
+
+# Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire
+
+- 作者：Raffi Berg; Jaroslav Lukiv
+- 发布时间：2026-12-25
+- 来源：BBC News
+- 原文链接：<https://www.bbc.co.uk/news/articles/cqlyyvv34eydo>
+- 字数：777（正文段落 30）
+
+---
+
+**Ukrainian President Volodymyr Zelensky has warned of possible "massive" Russian strikes ahead of the new year, when the second of three short ceasefires between the two nations is due to happen.**
+
+Zelensky said Ukrainian intelligence officers had "obtained clear information that Russia is preparing new strikes".
+
+His warning comes after Moscow resumed strikes across Ukraine after the first two-day truce, held over Christmas, expired on Friday night.
+
+Ballistic missiles hit the capital, Kyiv, within minutes of the 23:00 end time (21:00 GMT) passing, killing at least one and knocking out water supply to a large swathe of the city, local officials said.
+
+Another person was killed in Sloviansk, while overnight strikes were reported in Zaporizhzhia and Odesa. Russia's defence ministry said it had intercepted 87 Ukrainian drones.
+
+The resumption of Russia's attacks on Ukraine came after Moscow refused to extend the US-brokered ceasefire across the holiday period.
+
+The next 48-hour ceasefire is timed to coincide with New Year's Eve and Day, while a third is scheduled for 5-7 January to cover Orthodox Christmas
+
+"There could be a massive attack a few days before New Year," Zelensky said in a video.
+
+He wrote on X that the strikes had targeted "essential infrastructure", including energy facilities and bridges across the Dnipro River.
+
+"Putin is deliberately doing everything to discredit the diplomatic efforts of the American side and make life extremely difficult for people in our cities and communities, even during an agreed period of quiet," he said.
+
+Zelensky also reported that at least 3,000 apartment buildings in Kyiv were without heating as a result of Russian attacks.
+
+Kyiv Mayor Vitali Klitschko confirmed one person had died as a result of a Russian strike, with 14 others injured, seven of them seriously.
+
+The city's military administration said a strike that hit a road in Kyiv's Dniprovsky district had damaged a nearby high-rise building and an educational institution.
+
+Klitschko also said an infrastructure facility had been hit, leaving residents on the entire east bank of the Dnipro River and some on the western bank without water.
+
+He did not say how many people were without water, and gave no details about the facility that had been hit, but said specialists were working to restore supply.
+
+Kyiv - which has an estimated population of three million - is split into two halves by the Dnipro River. Nearly 40% of residents live on the eastern side.
+
+People who spoke to the BBC while out enjoying the Christmas festivities gave a general sense of a grim recognition that the end of the ceasefire would bring fresh horror.
+
+In Zaporizhzhia, five people were injured by a Russian strike that hit a nine-storey apartment block, causing a fire on three upper floors, regional head Mykhailo Semikin said.
+
+A cargo vessel near the Black Sea port of Odesa was also hit, while residential buildings were damaged in the western Ukrainian city of Vinnytsia, its mayor said.
+
+"These attacks show that \[Russian President Vladimir\] Putin does not want to end the war," Ukrainian Foreign Minister Andrii Sybiha said.
+
+He noted that the ceasefires were intended to "help strengthen trust and advance diplomatic efforts", as he accused Moscow of using the first reprieve "to plan new attacks".
+
+Meanwhile, Russian authorities in at least five regions reported a drone attack threat.
+
+Shortly before the truce expired, the Finnish defence ministry said a Russian military aircraft had been detected in its airspace above the Gulf of Finland.
+
+It comes after Finnish President Alexander Stubb said an unmanned flying object that was most likely a Russian missile had been shot down after violating his country's airspace on 23 December.
+
+Finland's defence committee chairman Heikki Autto said it did not have any evidence to suggest the latest alleged airspace violation had been deliberate and the government did not see "any immediate threat".
+
+However, he told BBC Radio 4's Today programme that Russia's full-scale invasion of Ukraine, which began in 2022, was causing "all kinds of dangerous situations all around Europe".
+
+Kremlin spokesman Dmitry Peskov told news agency AFP that he would not comment "until a proper investigation has been conducted".
+
+Both Russia and Ukraine accused each other of numerous violations of the ceasefire while it was in effect, though neither reported any major attacks.
+
+Russia's defence ministry said on Friday morning that Ukraine had broken the ceasefire 3,210 times in the past 24 hours. Ukraine's military reported 7,383 violations by Russia over the past two days.
+
+A woman in Zaporizhzhia was killed on Friday when a Russian drone hit a car and another person was killed in a drone attack on the city of Sloviansk in the eastern Donetsk region, local officials said.
