@@ -1,8 +1,759 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T12:47:15+08:00",
-  "count": 4,
+  "generated_at": "2027-01-01T14:05:03+08:00",
+  "count": 9,
   "articles": [
+    {
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "author": "Max Matza; Kwasi Gyamfi Asiedu; Christal Hayes",
+      "published": "2027-01-01",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+      "word_count": 888,
+      "body_markdown": "The Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, has been postponed due to severe weather for the first time in its 137-year history.\n\nThe parade in the city of Pasadena, east of Los Angeles, is known for its large flower-covered floats and marching bands from across the country.\n\nOrganisers said that the parade would be held instead on 2 January. The powerful storm, hitting the state with relentless rain and strong winds, was forecast to go on for days.\n\nThe storm already has caused evacuations and water rescues, the collapse of a beach pier and forced the cancellation of other large New Year's celebrations.\n\nThe Weather Prediction Center escalated its flash flood warning to the highest level for parts of Los Angeles and surrounding areas on Thursday.\n\nHeavy rain and flooding was \"still on its way,\" the National Weather Service (NWS) in Los Angeles wrote Thursday afternoon on X. \"Do not let the break in rain fool you.\n\n\"The core of the storm\" was expected to move through the area late Thursday and Friday, it continued, \"with big risks of flooding, severe storms, wind, mountain snow.\"\n\nThousands of spectators line the streets for the Rose Parade each year, with many camping out on the pavement the night before.\n\nThe pageant of elaborate plant-based floats has been postponed only a handful of times in its history - but never due to weather. The parade was called off in 2021 during the coronavirus pandemic and three times during World War Two.\n\nFor now, the accompanying Rose Bowl, an American football match for college playoffs, is still set for Friday, when the University of Texas at Austin will take on North Carolina's Wake Forest University.\n\nThe Tournament of Roses - which organises both the Rose Parade and Rose Bowl football game - told the BBC it would provide an update about the parade's new date on Thursday at a news conference.\n\nThe organisation said it had consulted the National Weather Service (NWS) and \"determined that hosting the parade that day is not a safe or viable option\".\n\nIt comes just a month after adverse weather forced organisers to postpone the 100th Macy's Thanksgiving Day Parade in New York City. It marked the first time the famous annual event had been postponed due to weather.\n\nMuch of California is being drenched by rain, which the National Weather Service (NWS) has warned could cause flash flooding, while parts of the mountains have been blanketed by several feet of snow.\n\nGavin Newsom, the outgoing California governor, dispatched emergency personnel and equipment across the state.\n\nThe state's Office of Emergency Services says it has deployed more than 1,100 personnel and 30 search and rescue teams.\n\nIn Los Angeles and surrounding areas, the worst of the storm is expected on New Year's Eve and New Year's Day.\n\n\"If you have outdoor plans or plans to travel on New Year's Eve or New Year's Day, it would be a good idea to adjust or even cancel those plans as the peak of the storm is still expected during that time frame,\" the NWS in Los Angeles said on Wednesday morning.\n\nLarge waves are also expected to create dangerous conditions at beaches, with at least moderate coastal flooding possible. Lightning, tornadoes and winds exceeding 60mph (97km/h) are also possible, the agency warned.\n\nIn central California, a large section of the pier at Avila Beach - about 93mi (149km) northwest of Santa Barbara - collapsed into the Pacific Ocean.\n\nCrews closed the beach after about 30ft (9m) of the pier collapsed. More of the structure appeared to be breaking loose as powerful waves battered the coast.\n\nPower outages and flight delays were also an issue throughout Wednesday and on Thursday. More than 35,000 customers across the state were without electricity as of Thursday morning, according to tracking site PowerOutage.us. Dozens of flights were delayed at airports in both San Francisco and Los Angeles, FlightAware reported.\n\nPowerful winds also are causing concern. A wind gust of 184mph was recorded by an NWS weather station on the top of Ward Peak, in the Lake Tahoe region, on Wednesday morning.\n\nThe West Coast has been hit by a series of powerful winter storms already this month that have hampered holiday travel and increased hazardous conditions.\n\nSnowfall is expected to continue through New Year's Eve in northern California with the NWS predicting more than 12in (30cm) in some areas. Parts of southern Oregon are also being hit by the storm.\n\nBlizzard warnings are in place across some sections of California and Nevada, with the NWS warning of heavy snow with \"near-zero visibility\".\n\n\"The weight of this snow will stress trees, power lines, and roofs, causing infrastructure damage,\" the NWS said. The conditions \"will create impossible travel, with mountain pass closures likely. Some mountain communities may be inaccessible for up to a week after this storm.\"\n\nThe storm is the first major test facing newly inaugurated Los Angeles Mayor Nithya Raman. On Tuesday, she said evacuation warnings were being issued for the Palisades and other areas hit by past wildfires because of a risk of mudslides, with around 200 properties considered \"particularly vulnerable\".\n\nThe city also was clearing storm drains, and opening additional shelter beds for homeless people and others who need to evacuate.\n",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, has been postponed due to severe weather for the first time in its 137-year history."
+        },
+        {
+          "type": "paragraph",
+          "text": "The parade in the city of Pasadena, east of Los Angeles, is known for its large flower-covered floats and marching bands from across the country."
+        },
+        {
+          "type": "paragraph",
+          "text": "Organisers said that the parade would be held instead on 2 January. The powerful storm, hitting the state with relentless rain and strong winds, was forecast to go on for days."
+        },
+        {
+          "type": "paragraph",
+          "text": "The storm already has caused evacuations and water rescues, the collapse of a beach pier and forced the cancellation of other large New Year's celebrations."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Weather Prediction Center escalated its flash flood warning to the highest level for parts of Los Angeles and surrounding areas on Thursday."
+        },
+        {
+          "type": "paragraph",
+          "text": "Heavy rain and flooding was \"still on its way,\" the National Weather Service (NWS) in Los Angeles wrote Thursday afternoon on X. \"Do not let the break in rain fool you."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"The core of the storm\" was expected to move through the area late Thursday and Friday, it continued, \"with big risks of flooding, severe storms, wind, mountain snow.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Thousands of spectators line the streets for the Rose Parade each year, with many camping out on the pavement the night before."
+        },
+        {
+          "type": "paragraph",
+          "text": "The pageant of elaborate plant-based floats has been postponed only a handful of times in its history - but never due to weather. The parade was called off in 2021 during the coronavirus pandemic and three times during World War Two."
+        },
+        {
+          "type": "paragraph",
+          "text": "For now, the accompanying Rose Bowl, an American football match for college playoffs, is still set for Friday, when the University of Texas at Austin will take on North Carolina's Wake Forest University."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Tournament of Roses - which organises both the Rose Parade and Rose Bowl football game - told the BBC it would provide an update about the parade's new date on Thursday at a news conference."
+        },
+        {
+          "type": "paragraph",
+          "text": "The organisation said it had consulted the National Weather Service (NWS) and \"determined that hosting the parade that day is not a safe or viable option\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "It comes just a month after adverse weather forced organisers to postpone the 100th Macy's Thanksgiving Day Parade in New York City. It marked the first time the famous annual event had been postponed due to weather."
+        },
+        {
+          "type": "paragraph",
+          "text": "Much of California is being drenched by rain, which the National Weather Service (NWS) has warned could cause flash flooding, while parts of the mountains have been blanketed by several feet of snow."
+        },
+        {
+          "type": "paragraph",
+          "text": "Gavin Newsom, the outgoing California governor, dispatched emergency personnel and equipment across the state."
+        },
+        {
+          "type": "paragraph",
+          "text": "The state's Office of Emergency Services says it has deployed more than 1,100 personnel and 30 search and rescue teams."
+        },
+        {
+          "type": "paragraph",
+          "text": "In Los Angeles and surrounding areas, the worst of the storm is expected on New Year's Eve and New Year's Day."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"If you have outdoor plans or plans to travel on New Year's Eve or New Year's Day, it would be a good idea to adjust or even cancel those plans as the peak of the storm is still expected during that time frame,\" the NWS in Los Angeles said on Wednesday morning."
+        },
+        {
+          "type": "paragraph",
+          "text": "Large waves are also expected to create dangerous conditions at beaches, with at least moderate coastal flooding possible. Lightning, tornadoes and winds exceeding 60mph (97km/h) are also possible, the agency warned."
+        },
+        {
+          "type": "paragraph",
+          "text": "In central California, a large section of the pier at Avila Beach - about 93mi (149km) northwest of Santa Barbara - collapsed into the Pacific Ocean."
+        },
+        {
+          "type": "paragraph",
+          "text": "Crews closed the beach after about 30ft (9m) of the pier collapsed. More of the structure appeared to be breaking loose as powerful waves battered the coast."
+        },
+        {
+          "type": "paragraph",
+          "text": "Power outages and flight delays were also an issue throughout Wednesday and on Thursday. More than 35,000 customers across the state were without electricity as of Thursday morning, according to tracking site PowerOutage.us. Dozens of flights were delayed at airports in both San Francisco and Los Angeles, FlightAware reported."
+        },
+        {
+          "type": "paragraph",
+          "text": "Powerful winds also are causing concern. A wind gust of 184mph was recorded by an NWS weather station on the top of Ward Peak, in the Lake Tahoe region, on Wednesday morning."
+        },
+        {
+          "type": "paragraph",
+          "text": "The West Coast has been hit by a series of powerful winter storms already this month that have hampered holiday travel and increased hazardous conditions."
+        },
+        {
+          "type": "paragraph",
+          "text": "Snowfall is expected to continue through New Year's Eve in northern California with the NWS predicting more than 12in (30cm) in some areas. Parts of southern Oregon are also being hit by the storm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Blizzard warnings are in place across some sections of California and Nevada, with the NWS warning of heavy snow with \"near-zero visibility\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"The weight of this snow will stress trees, power lines, and roofs, causing infrastructure damage,\" the NWS said. The conditions \"will create impossible travel, with mountain pass closures likely. Some mountain communities may be inaccessible for up to a week after this storm.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "The storm is the first major test facing newly inaugurated Los Angeles Mayor Nithya Raman. On Tuesday, she said evacuation warnings were being issued for the Palisades and other areas hit by past wildfires because of a risk of mudslides, with around 200 properties considered \"particularly vulnerable\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "The city also was clearing storm drains, and opening additional shelter beds for homeless people and others who need to evacuate."
+        }
+      ],
+      "block_count": 29,
+      "paragraph_count": 29,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2027-01-01/09_bbc-news_2027-01-01_california-s-rose-parade-postponed-for-first-time-ever-over-relentless-s.md",
+      "json_url": "https://cynil.github.io/daily-news/2027-01-01/09_bbc-news_2027-01-01_california-s-rose-parade-postponed-for-first-time-ever-over-relentless-s.json"
+    },
+    {
+      "title": "Energy bills rise for millions as new price cap kicks in",
+      "author": "Kevin Peachey",
+      "published": "2027-01-01",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
+      "word_count": 811,
+      "body_markdown": "Higher energy bills have kicked in for millions of households with charities warning that many will struggle to pay - despite extra government support.\n\nRegulator Ofgem's new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on variable tariffs in England, Scotland and Wales.\n\nThe rising costs, which come as temperatures dip, reflect the higher price of wholesale gas, caused primarily by the impact of the Iran war.\n\nThe government will start making one-off £100 payments to more than 20 million households from Monday but charities say debt and illness could rise.\n\n\"With several cold months still ahead of us, people struggling to make ends meet face the prospect of even higher bills when they can least afford them,\" said Matt Hartley, from National Debtline.\n\nHe said clients who had contacted the debt advice charity and were behind on their energy bills typically owed £2,505 - a 12% rise from a year earlier.\n\nThe level of increase on somebody's bill depends on how much energy a household uses, with estimates from the industry suggesting it could be as much as £80 extra a month from January until the start of April.\n\nA household using a typical amount of energy in England, Scotland and Wales and paying by direct debit, would see their annual bill rise from £1,723 to £2,166 if the increase was sustained for a year, Ofgem said.\n\nThe latest forecast by energy consultancy Cornwall Insight suggests the price cap will fall in April but by less than 1%. Any forecasts beyond that are highly speculative.\n\nAdvisers say many billpayers are expected to dip into savings to cover the increased charges in the coming months, while millions have already cut back on energy use. A relatively mild winter so far has helped limit some energy costs but a cold spell is expected just as prices rise.\n\nPritesh Patel and his wife Nisha, from Leicestershire, said: \"We have a family, two young kids, we need the heating to be on. Our wages aren't going up by 26%.\n\n\"It's worrying for everybody and it is going to be tough in January, but we have to do everything we can to combat that.\"\n\nHe described support from the government as a \"sticking plaster\", but Chancellor John Healey said the £100 payment would help with energy bill pressures.\n\n\"Government can't remove all the pressures, it can't solve the problems,\" Healey said.\n\n\"But these things are a sign of a government willing to give breathing space to households where we can.\"\n\nThe money will go to about 20 million households in council tax bands A to D in England, with an identical scheme operating in Wales, and a slightly expanded version in Scotland.\n\nFor most people, the money will be transferred automatically into the bank account they use for council tax direct debit payments.\n\nCampaigners and the industry trade body have questioned the choice of recipients for this financial support, arguing that a larger payment should be targeted more precisely at those in greater need.\n\nEnergy UK, which represents suppliers, said the payment as well as the ongoing VAT cut on electricity bills was \"well intentioned but poorly targeted\".\n\n\"Households are effectively paying more for their energy than at the height of the 2022-23 crisis. This means government, industry and customers must work together this winter and beyond,\" said the organisation's chief executive Dhara Vyas.\n\n\"Energy is an essential service, and suppliers are taking that responsibility seriously.\"\n\nSuppliers offer financial support as well as other help including more energy efficient white goods and free electric blankets, but urge anyone struggling to pay their bill to contact them as early as possible.\n\nThe warm home discount will take an additional £150 off bills for six million households on benefits this winter, and millions of pensioners are also receiving the winter fuel payment.\n\nOfgem is consulting on plans to write off some unmanageable debt built up in recent years by some struggling households.\n\nThe new price cap kicked in on 1 January and sets a maximum price for each unit of energy, not the total bill, in England, Scotland and Wales. Energy is regulated differently in Northern Ireland.\n\nThose on fixed deals are unaffected until the end of their term and still receive the £100 support payment, but for those on variable tariffs it means:\n\n- For electricity, average unit prices have gone up from 26.32p per kilowatt-hour to 32.69p. The electricity price is often pegged to gas, owing to gas-fired generation\n- Gas has increased from 7.97p per kilowatt-hour to 10.96p, higher than in the wake of the invasion of Ukraine\n- Daily standing charges are now 54.77p for electricity and 29.65p for gas\n\nThe cap is set every three months, based on the costs faced by suppliers as well as the cost of running the energy system.\n",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Higher energy bills have kicked in for millions of households with charities warning that many will struggle to pay - despite extra government support."
+        },
+        {
+          "type": "paragraph",
+          "text": "Regulator Ofgem's new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on variable tariffs in England, Scotland and Wales."
+        },
+        {
+          "type": "paragraph",
+          "text": "The rising costs, which come as temperatures dip, reflect the higher price of wholesale gas, caused primarily by the impact of the Iran war."
+        },
+        {
+          "type": "paragraph",
+          "text": "The government will start making one-off £100 payments to more than 20 million households from Monday but charities say debt and illness could rise."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"With several cold months still ahead of us, people struggling to make ends meet face the prospect of even higher bills when they can least afford them,\" said Matt Hartley, from National Debtline."
+        },
+        {
+          "type": "paragraph",
+          "text": "He said clients who had contacted the debt advice charity and were behind on their energy bills typically owed £2,505 - a 12% rise from a year earlier."
+        },
+        {
+          "type": "paragraph",
+          "text": "The level of increase on somebody's bill depends on how much energy a household uses, with estimates from the industry suggesting it could be as much as £80 extra a month from January until the start of April."
+        },
+        {
+          "type": "paragraph",
+          "text": "A household using a typical amount of energy in England, Scotland and Wales and paying by direct debit, would see their annual bill rise from £1,723 to £2,166 if the increase was sustained for a year, Ofgem said."
+        },
+        {
+          "type": "paragraph",
+          "text": "The latest forecast by energy consultancy Cornwall Insight suggests the price cap will fall in April but by less than 1%. Any forecasts beyond that are highly speculative."
+        },
+        {
+          "type": "paragraph",
+          "text": "Advisers say many billpayers are expected to dip into savings to cover the increased charges in the coming months, while millions have already cut back on energy use. A relatively mild winter so far has helped limit some energy costs but a cold spell is expected just as prices rise."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pritesh Patel and his wife Nisha, from Leicestershire, said: \"We have a family, two young kids, we need the heating to be on. Our wages aren't going up by 26%."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"It's worrying for everybody and it is going to be tough in January, but we have to do everything we can to combat that.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "He described support from the government as a \"sticking plaster\", but Chancellor John Healey said the £100 payment would help with energy bill pressures."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Government can't remove all the pressures, it can't solve the problems,\" Healey said."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"But these things are a sign of a government willing to give breathing space to households where we can.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "The money will go to about 20 million households in council tax bands A to D in England, with an identical scheme operating in Wales, and a slightly expanded version in Scotland."
+        },
+        {
+          "type": "paragraph",
+          "text": "For most people, the money will be transferred automatically into the bank account they use for council tax direct debit payments."
+        },
+        {
+          "type": "paragraph",
+          "text": "Campaigners and the industry trade body have questioned the choice of recipients for this financial support, arguing that a larger payment should be targeted more precisely at those in greater need."
+        },
+        {
+          "type": "paragraph",
+          "text": "Energy UK, which represents suppliers, said the payment as well as the ongoing VAT cut on electricity bills was \"well intentioned but poorly targeted\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Households are effectively paying more for their energy than at the height of the 2022-23 crisis. This means government, industry and customers must work together this winter and beyond,\" said the organisation's chief executive Dhara Vyas."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Energy is an essential service, and suppliers are taking that responsibility seriously.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Suppliers offer financial support as well as other help including more energy efficient white goods and free electric blankets, but urge anyone struggling to pay their bill to contact them as early as possible."
+        },
+        {
+          "type": "paragraph",
+          "text": "The warm home discount will take an additional £150 off bills for six million households on benefits this winter, and millions of pensioners are also receiving the winter fuel payment."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ofgem is consulting on plans to write off some unmanageable debt built up in recent years by some struggling households."
+        },
+        {
+          "type": "paragraph",
+          "text": "The new price cap kicked in on 1 January and sets a maximum price for each unit of energy, not the total bill, in England, Scotland and Wales. Energy is regulated differently in Northern Ireland."
+        },
+        {
+          "type": "paragraph",
+          "text": "Those on fixed deals are unaffected until the end of their term and still receive the £100 support payment, but for those on variable tariffs it means:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "For electricity, average unit prices have gone up from 26.32p per kilowatt-hour to 32.69p. The electricity price is often pegged to gas, owing to gas-fired generation",
+            "Gas has increased from 7.97p per kilowatt-hour to 10.96p, higher than in the wake of the invasion of Ukraine",
+            "Daily standing charges are now 54.77p for electricity and 29.65p for gas"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The cap is set every three months, based on the costs faced by suppliers as well as the cost of running the energy system."
+        }
+      ],
+      "block_count": 28,
+      "paragraph_count": 27,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2027-01-01/06_bbc-news_2027-01-01_energy-bills-rise-for-millions-as-new-price-cap-kicks-in.md",
+      "json_url": "https://cynil.github.io/daily-news/2027-01-01/06_bbc-news_2027-01-01_energy-bills-rise-for-millions-as-new-price-cap-kicks-in.json"
+    },
+    {
+      "title": "Lifelong smoking ban for under-18s starts in UK",
+      "author": "Chloe Hayward",
+      "published": "2027-01-01",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo",
+      "word_count": 900,
+      "body_markdown": "A new law banning the sale of cigarettes and tobacco to anyone born on or after 1 January 2009 has come into force in the UK.\n\nThe law means children who turn 18 from Friday onwards will never be able to buy cigarettes or tobacco legally, as part of government plans to create a smoke-free generation.\n\nThe ban will protect future generations by preventing hundreds of thousands of strokes, lung cancers and smoking-linked deaths by the end of the century, and reduce pressure on the health service, the government says.\n\nIt has been called a landmark law by those in support, but illiberal by those against it. The ban doesn't apply to vapes. There are concerns enforcing the new laws will be challenging.\n\n## 'Why can he buy cigarettes and I can't?'\n\nAt Sheldon School in Wiltshire, a sixth-form class is divided over the new law. Six pupils are aged over 18 and can access tobacco products for the rest of their lives. The other 13, who are 17, will never be able to have cigarettes or tobacco products sold to them legally.\n\n\"It's a free country – why should George be able to buy them and I can't?\" asks Ross.\n\n\"It's a bit of a weird legislation to put in place really,\" agrees George. \"When I'm 44, and he's 43, surely he's then old enough to make his own decisions?\"\n\nOthers are more supportive of the smoking ban.\n\n\"Smoking is a big burden on the NHS and I think it's good to stop it,\" says Eve.\n\nAnneka is looking to the future: \"It will be enforced much better when there's a whole big generation that comes through and none of them can do it.\"\n\nBut Kuzi is less convinced.\n\n\"If my friends want to smoke, they deserve the right to smoke,\" she says.\n\nUnder the new law, it will be an offence for anyone aged 18 or over to buy these products on behalf of a person born on or after 1 January 2009.\n\nThe legislation could have unintended consequences, Kuzi adds.\n\n\"If we stop people from smoking, they will see vaping as an alternative.\"\n\nAdult smoking rates in the UK have been falling in recent years. Latest figures show about 9.8% of adults in the UK smoked cigarettes in 2025, according to the Annual Population Survey (APS) - down from around 20% in 2011.\n\nBut smoking is still the leading cause of preventable death and disease, linked to 64,000 deaths in England each year.\n\nTobacco smoking releases a range of chemicals into a smoker's mouth and lungs that can cause cancers, heart damage and lung problems while also risking the health of anyone regularly breathing in cigarette smoke.\n\nRaising the age of sale of tobacco each year will improve people's health, reduce cancers, save the health and care system billions of pounds and cause 155,000 fewer deaths by 2100, the government says.\n\nProfessor Chris Whitty, Chief Medical Officer (CMO) for England, says the \"human face\" of smoking is \"people trapped in their houses because they can't breathe, having amputations, still births, dementia and so the impact of smoking is extraordinary\".\n\nThe policy was first announced by Rishi Sunak in 2023, when prime minister, and started its journey into law the following year.\n\nSixth-former Sophie says the law undoubtedly takes away some personal choice, but adds: \"If it helps the NHS, then it's definitely a good thing to try.\"\n\n## 'Vaping is bigger challenge'\n\nWhen he started teaching, head of sixth form Eugene Spiers would regularly catch pupils smoking, but he says vaping is now the bigger challenge.\n\nHe questions whether the new law might have been better introduced five or 10 years ago.\n\nThe legislation does not apply to vapes or nicotine pouches but Spiers says he is \"100%\" behind tougher restrictions on vaping.\n\nAnother sixth-former, Keira, agrees: \"We don't know the effects of vaping yet, so we could be storing up problems for the future.\"\n\nExperts agree that vaping is less harmful than smoking and is a good way to give up tobacco - but the long-term health impacts of inhaling nicotine and other chemicals in vaping are still unclear.\n\n## Retailers could struggle\n\nThere has been a sharp decline in smoking in many parts of the country, like Tower Hamlets, in east London, where stop-smoking clinics and other support services have played an important role in helping people quit.\n\nDr Somen Banerjee, director of public health in the borough and chair of the London Tobacco Alliance, describes the new legislation as a \"major gamechanger\" and a milestone for public health in the UK.\n\nBanerjee's hope is that the next generation will grow up without smoking being part of their lives at all.\n\nMichelle Mitchell, chief executive of Cancer Research UK, calls the smoking ban a \"fantastic landmark step\", but says the government must also ensure that funding and support are available for people who want to quit smoking now.\n\nHowever, enforcing the new rules could prove challenging. There are abundant illegal tobacco supplies in the UK. Retailers are also struggling to update their signage and train staff on the new legislation.\n\nTrading standards officers in Tower Hamlets, as well as across the country, have been doing door-to-door stops at retailers to make sure they are up to date.\n\nThe free market Adam Smith Institute says the ban was illiberal and it would fuel the criminal trade.\n",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A new law banning the sale of cigarettes and tobacco to anyone born on or after 1 January 2009 has come into force in the UK."
+        },
+        {
+          "type": "paragraph",
+          "text": "The law means children who turn 18 from Friday onwards will never be able to buy cigarettes or tobacco legally, as part of government plans to create a smoke-free generation."
+        },
+        {
+          "type": "paragraph",
+          "text": "The ban will protect future generations by preventing hundreds of thousands of strokes, lung cancers and smoking-linked deaths by the end of the century, and reduce pressure on the health service, the government says."
+        },
+        {
+          "type": "paragraph",
+          "text": "It has been called a landmark law by those in support, but illiberal by those against it. The ban doesn't apply to vapes. There are concerns enforcing the new laws will be challenging."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "'Why can he buy cigarettes and I can't?'"
+        },
+        {
+          "type": "paragraph",
+          "text": "At Sheldon School in Wiltshire, a sixth-form class is divided over the new law. Six pupils are aged over 18 and can access tobacco products for the rest of their lives. The other 13, who are 17, will never be able to have cigarettes or tobacco products sold to them legally."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"It's a free country – why should George be able to buy them and I can't?\" asks Ross."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"It's a bit of a weird legislation to put in place really,\" agrees George. \"When I'm 44, and he's 43, surely he's then old enough to make his own decisions?\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Others are more supportive of the smoking ban."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Smoking is a big burden on the NHS and I think it's good to stop it,\" says Eve."
+        },
+        {
+          "type": "paragraph",
+          "text": "Anneka is looking to the future: \"It will be enforced much better when there's a whole big generation that comes through and none of them can do it.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "But Kuzi is less convinced."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"If my friends want to smoke, they deserve the right to smoke,\" she says."
+        },
+        {
+          "type": "paragraph",
+          "text": "Under the new law, it will be an offence for anyone aged 18 or over to buy these products on behalf of a person born on or after 1 January 2009."
+        },
+        {
+          "type": "paragraph",
+          "text": "The legislation could have unintended consequences, Kuzi adds."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"If we stop people from smoking, they will see vaping as an alternative.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Adult smoking rates in the UK have been falling in recent years. Latest figures show about 9.8% of adults in the UK smoked cigarettes in 2025, according to the Annual Population Survey (APS) - down from around 20% in 2011."
+        },
+        {
+          "type": "paragraph",
+          "text": "But smoking is still the leading cause of preventable death and disease, linked to 64,000 deaths in England each year."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tobacco smoking releases a range of chemicals into a smoker's mouth and lungs that can cause cancers, heart damage and lung problems while also risking the health of anyone regularly breathing in cigarette smoke."
+        },
+        {
+          "type": "paragraph",
+          "text": "Raising the age of sale of tobacco each year will improve people's health, reduce cancers, save the health and care system billions of pounds and cause 155,000 fewer deaths by 2100, the government says."
+        },
+        {
+          "type": "paragraph",
+          "text": "Professor Chris Whitty, Chief Medical Officer (CMO) for England, says the \"human face\" of smoking is \"people trapped in their houses because they can't breathe, having amputations, still births, dementia and so the impact of smoking is extraordinary\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "The policy was first announced by Rishi Sunak in 2023, when prime minister, and started its journey into law the following year."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sixth-former Sophie says the law undoubtedly takes away some personal choice, but adds: \"If it helps the NHS, then it's definitely a good thing to try.\""
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "'Vaping is bigger challenge'"
+        },
+        {
+          "type": "paragraph",
+          "text": "When he started teaching, head of sixth form Eugene Spiers would regularly catch pupils smoking, but he says vaping is now the bigger challenge."
+        },
+        {
+          "type": "paragraph",
+          "text": "He questions whether the new law might have been better introduced five or 10 years ago."
+        },
+        {
+          "type": "paragraph",
+          "text": "The legislation does not apply to vapes or nicotine pouches but Spiers says he is \"100%\" behind tougher restrictions on vaping."
+        },
+        {
+          "type": "paragraph",
+          "text": "Another sixth-former, Keira, agrees: \"We don't know the effects of vaping yet, so we could be storing up problems for the future.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Experts agree that vaping is less harmful than smoking and is a good way to give up tobacco - but the long-term health impacts of inhaling nicotine and other chemicals in vaping are still unclear."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Retailers could struggle"
+        },
+        {
+          "type": "paragraph",
+          "text": "There has been a sharp decline in smoking in many parts of the country, like Tower Hamlets, in east London, where stop-smoking clinics and other support services have played an important role in helping people quit."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dr Somen Banerjee, director of public health in the borough and chair of the London Tobacco Alliance, describes the new legislation as a \"major gamechanger\" and a milestone for public health in the UK."
+        },
+        {
+          "type": "paragraph",
+          "text": "Banerjee's hope is that the next generation will grow up without smoking being part of their lives at all."
+        },
+        {
+          "type": "paragraph",
+          "text": "Michelle Mitchell, chief executive of Cancer Research UK, calls the smoking ban a \"fantastic landmark step\", but says the government must also ensure that funding and support are available for people who want to quit smoking now."
+        },
+        {
+          "type": "paragraph",
+          "text": "However, enforcing the new rules could prove challenging. There are abundant illegal tobacco supplies in the UK. Retailers are also struggling to update their signage and train staff on the new legislation."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trading standards officers in Tower Hamlets, as well as across the country, have been doing door-to-door stops at retailers to make sure they are up to date."
+        },
+        {
+          "type": "paragraph",
+          "text": "The free market Adam Smith Institute says the ban was illiberal and it would fuel the criminal trade."
+        }
+      ],
+      "block_count": 37,
+      "paragraph_count": 34,
+      "heading_count": 3,
+      "markdown_url": "https://cynil.github.io/daily-news/2027-01-01/08_bbc-news_2027-01-01_lifelong-smoking-ban-for-under-18s-starts-in-uk.md",
+      "json_url": "https://cynil.github.io/daily-news/2027-01-01/08_bbc-news_2027-01-01_lifelong-smoking-ban-for-under-18s-starts-in-uk.json"
+    },
+    {
+      "title": "South Africans turn to drones to help tackle sky-high crime rate",
+      "author": "Christian Parkinson",
+      "published": "2027-01-01",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo",
+      "word_count": 1016,
+      "body_markdown": "In a darkened room in Johannesburg, eight drone pilots sit behind their desks, their faces illuminated by the blue glow of their monitors.\n\nAmong them is 31-year-old Sylvester Mbuyane, who has been doing the job for two years.\n\n\"Aviation has always been my dream,\" he says with a smile. \"I love this, I love computer games and technology, so this is perfect for me.\"\n\nDrones are often associated with battlefields around the world. But here in South Africa, Mbuyane and his colleagues are deploying them for a different purpose: tracking suspects and helping to prevent crime.\n\nFrom the headquarters of private security company Fidelity Services Group, they operate a network of drones stationed at docking sites across the city.\n\nWithin moments of a suspected crime being reported, a drone can take to the skies, searching for suspects and relaying live images to the pilots. Equipped with thermal imaging cameras, they can also detect movement in the dark, making it harder for suspects to escape unseen.\n\nMbuyane recalls one incident in which he spotted illegal miners operating at a site covered by the company.\n\nHe alerted a response team on the ground, helping them disrupt the operation safely.\n\nStanding nearby is his boss, James Ramotlou, who heads the company's drone dock division. He has been overseeing the shift towards drones operated remotely from docking stations.\n\nThe system is much faster, he tells the BBC, than having to send an operator to a location to launch a drone manually. It also allows the aircraft to be deployed around the clock.\n\nIndependent figures on the effectiveness of the technology are difficult to come by. But Ramotlou says his team has logged more than 200,000 flight hours and spotted about 100,000 suspects, many of whom, he says, have subsequently been apprehended.\n\n\"A drone will never be able to throw handcuffs on a suspect,\" he says. \"And our civil aviation rules do not allow our drones to drop anything, so what we use as a deterrent is a spotlight and a speaker mechanism to deter suspects.\"\n\nThat is where men like MichelAngelo Lirumo come in.\n\nOn the other side of Johannesburg, Lirumo loads a magazine into his semi-automatic rifle and cocks it with a metallic clatter.\n\n\"Let's go,\" he says, climbing into the cab of his pick-up truck and starting the engine.\n\nHe and his colleague, Walter Tshikosi, are members of the company's elite rapid response team.\n\nAs the sun sets, we pull up beside a busy intersection on the edge of central Johannesburg. Lirumo and Tshikosi jump out, their weapons drawn and ready.\n\n\"Our job is to respond to all the high-risk activities that happen around here,\" Lirumo says.\n\n\"Hijackings, cash-in-transit robberies – that sort of thing. When I first started this job, I was scared like nobody's business. But as time has gone by, I don't get as nervous or scared. I've got used to it.\"\n\nAs I stand with the two men, another security vehicle pulls up. But this one is different.\n\nMounted on its roof is a box about a metre square. Slowly, its panels open and, within seconds, a large multi-rotor drone rises into the sky.\n\nI look inside the vehicle, expecting to find a pilot, but there is nobody there.\n\nThe drone is being operated remotely by Mbuyane, from the company's control room elsewhere in Johannesburg.\n\nSouth Africa's crime levels have fallen slightly but remain stubbornly high. The country records about 60 murders a day, more than 100 rapes and 322 residential burglaries.\n\nThe police force is stretched thin, while public confidence in it remains low. A 2025 survey found that only 22% of respondents trusted the police.\n\nFor businesses and residents who can afford it, private security has increasingly become an alternative source of protection.\n\nGovernment data suggests that just over 8% of South Africans use private security services to protect themselves against crime. For an ordinary residential home, the cost typically ranges from 500 to 700 rand ($28-$40; £22-30) a month – beyond the reach of the vast majority.\n\nIt is a vast industry. South Africa has more than 15,000 active security companies, employing over 630,000 security officers.\n\nFidelity is just one of several of those companies that now employ drones to help tackle crime.\n\nLocal municipalities are also using drone technology. In Nelson Mandela Bay, in South Africa's Eastern Cape province, seven drone docking stations have been placed in strategic locations across the town.\n\nAnd in Cape Town the city's Safety and Security Directorate is planning to increase the number of annual drone flights to 3,000 by June 2027.\n\nThe South African Police Service also has a drone unit that works across all nine provinces and SAPS plans to purchase 17 more units in the next three months.\n\nBut does putting more eyes in the sky necessarily make South Africans safer?\n\nNot everyone is convinced.\n\nBarbara Holtmann, a Johannesburg-based urban security specialist, argues that the country needs to focus on creating more inclusive public spaces. She believes private security companies should place greater emphasis on care, empathy and maintaining safer, cleaner urban environments.\n\n\"I think there's no logic to the introduction of drones in a society where cameras are already ubiquitous,\" she says.\n\n\"The motivation for security technology is either that people will not commit crimes in front of cameras, or that people will be caught and punished if they are seen committing crimes on camera. Neither of those things has been proven to be true in South Africa.\"\n\nBack on patrol in central Johannesburg, Lirumo and Tshikosi receive another call over their radio.\n\nA drone has spotted a group of men gathering on the street.\n\nThey speed around the block and pull up, only to find a group of friends enjoying a beer and a chat.\n\nThis time, it is a false alarm. Next time, it could be something more serious.\n\nBut Lirumo has little doubt about the value of having an extra pair of eyes in the sky.\n\nScanning the street, he says: \"Since we have been flying the drones around this area, our work has become way, way easier.\"\n",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In a darkened room in Johannesburg, eight drone pilots sit behind their desks, their faces illuminated by the blue glow of their monitors."
+        },
+        {
+          "type": "paragraph",
+          "text": "Among them is 31-year-old Sylvester Mbuyane, who has been doing the job for two years."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Aviation has always been my dream,\" he says with a smile. \"I love this, I love computer games and technology, so this is perfect for me.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Drones are often associated with battlefields around the world. But here in South Africa, Mbuyane and his colleagues are deploying them for a different purpose: tracking suspects and helping to prevent crime."
+        },
+        {
+          "type": "paragraph",
+          "text": "From the headquarters of private security company Fidelity Services Group, they operate a network of drones stationed at docking sites across the city."
+        },
+        {
+          "type": "paragraph",
+          "text": "Within moments of a suspected crime being reported, a drone can take to the skies, searching for suspects and relaying live images to the pilots. Equipped with thermal imaging cameras, they can also detect movement in the dark, making it harder for suspects to escape unseen."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mbuyane recalls one incident in which he spotted illegal miners operating at a site covered by the company."
+        },
+        {
+          "type": "paragraph",
+          "text": "He alerted a response team on the ground, helping them disrupt the operation safely."
+        },
+        {
+          "type": "paragraph",
+          "text": "Standing nearby is his boss, James Ramotlou, who heads the company's drone dock division. He has been overseeing the shift towards drones operated remotely from docking stations."
+        },
+        {
+          "type": "paragraph",
+          "text": "The system is much faster, he tells the BBC, than having to send an operator to a location to launch a drone manually. It also allows the aircraft to be deployed around the clock."
+        },
+        {
+          "type": "paragraph",
+          "text": "Independent figures on the effectiveness of the technology are difficult to come by. But Ramotlou says his team has logged more than 200,000 flight hours and spotted about 100,000 suspects, many of whom, he says, have subsequently been apprehended."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"A drone will never be able to throw handcuffs on a suspect,\" he says. \"And our civil aviation rules do not allow our drones to drop anything, so what we use as a deterrent is a spotlight and a speaker mechanism to deter suspects.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "That is where men like MichelAngelo Lirumo come in."
+        },
+        {
+          "type": "paragraph",
+          "text": "On the other side of Johannesburg, Lirumo loads a magazine into his semi-automatic rifle and cocks it with a metallic clatter."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Let's go,\" he says, climbing into the cab of his pick-up truck and starting the engine."
+        },
+        {
+          "type": "paragraph",
+          "text": "He and his colleague, Walter Tshikosi, are members of the company's elite rapid response team."
+        },
+        {
+          "type": "paragraph",
+          "text": "As the sun sets, we pull up beside a busy intersection on the edge of central Johannesburg. Lirumo and Tshikosi jump out, their weapons drawn and ready."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Our job is to respond to all the high-risk activities that happen around here,\" Lirumo says."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Hijackings, cash-in-transit robberies – that sort of thing. When I first started this job, I was scared like nobody's business. But as time has gone by, I don't get as nervous or scared. I've got used to it.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "As I stand with the two men, another security vehicle pulls up. But this one is different."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mounted on its roof is a box about a metre square. Slowly, its panels open and, within seconds, a large multi-rotor drone rises into the sky."
+        },
+        {
+          "type": "paragraph",
+          "text": "I look inside the vehicle, expecting to find a pilot, but there is nobody there."
+        },
+        {
+          "type": "paragraph",
+          "text": "The drone is being operated remotely by Mbuyane, from the company's control room elsewhere in Johannesburg."
+        },
+        {
+          "type": "paragraph",
+          "text": "South Africa's crime levels have fallen slightly but remain stubbornly high. The country records about 60 murders a day, more than 100 rapes and 322 residential burglaries."
+        },
+        {
+          "type": "paragraph",
+          "text": "The police force is stretched thin, while public confidence in it remains low. A 2025 survey found that only 22% of respondents trusted the police."
+        },
+        {
+          "type": "paragraph",
+          "text": "For businesses and residents who can afford it, private security has increasingly become an alternative source of protection."
+        },
+        {
+          "type": "paragraph",
+          "text": "Government data suggests that just over 8% of South Africans use private security services to protect themselves against crime. For an ordinary residential home, the cost typically ranges from 500 to 700 rand ($28-$40; £22-30) a month – beyond the reach of the vast majority."
+        },
+        {
+          "type": "paragraph",
+          "text": "It is a vast industry. South Africa has more than 15,000 active security companies, employing over 630,000 security officers."
+        },
+        {
+          "type": "paragraph",
+          "text": "Fidelity is just one of several of those companies that now employ drones to help tackle crime."
+        },
+        {
+          "type": "paragraph",
+          "text": "Local municipalities are also using drone technology. In Nelson Mandela Bay, in South Africa's Eastern Cape province, seven drone docking stations have been placed in strategic locations across the town."
+        },
+        {
+          "type": "paragraph",
+          "text": "And in Cape Town the city's Safety and Security Directorate is planning to increase the number of annual drone flights to 3,000 by June 2027."
+        },
+        {
+          "type": "paragraph",
+          "text": "The South African Police Service also has a drone unit that works across all nine provinces and SAPS plans to purchase 17 more units in the next three months."
+        },
+        {
+          "type": "paragraph",
+          "text": "But does putting more eyes in the sky necessarily make South Africans safer?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Not everyone is convinced."
+        },
+        {
+          "type": "paragraph",
+          "text": "Barbara Holtmann, a Johannesburg-based urban security specialist, argues that the country needs to focus on creating more inclusive public spaces. She believes private security companies should place greater emphasis on care, empathy and maintaining safer, cleaner urban environments."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"I think there's no logic to the introduction of drones in a society where cameras are already ubiquitous,\" she says."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"The motivation for security technology is either that people will not commit crimes in front of cameras, or that people will be caught and punished if they are seen committing crimes on camera. Neither of those things has been proven to be true in South Africa.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Back on patrol in central Johannesburg, Lirumo and Tshikosi receive another call over their radio."
+        },
+        {
+          "type": "paragraph",
+          "text": "A drone has spotted a group of men gathering on the street."
+        },
+        {
+          "type": "paragraph",
+          "text": "They speed around the block and pull up, only to find a group of friends enjoying a beer and a chat."
+        },
+        {
+          "type": "paragraph",
+          "text": "This time, it is a false alarm. Next time, it could be something more serious."
+        },
+        {
+          "type": "paragraph",
+          "text": "But Lirumo has little doubt about the value of having an extra pair of eyes in the sky."
+        },
+        {
+          "type": "paragraph",
+          "text": "Scanning the street, he says: \"Since we have been flying the drones around this area, our work has become way, way easier.\""
+        }
+      ],
+      "block_count": 43,
+      "paragraph_count": 43,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2027-01-01/07_bbc-news_2027-01-01_south-africans-turn-to-drones-to-help-tackle-sky-high-crime-rate.md",
+      "json_url": "https://cynil.github.io/daily-news/2027-01-01/07_bbc-news_2027-01-01_south-africans-turn-to-drones-to-help-tackle-sky-high-crime-rate.json"
+    },
+    {
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "author": "Nadine Yousif",
+      "published": "2027-01-01",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+      "word_count": 762,
+      "body_markdown": "President Donald Trump has raised US tariffs on Canadian vehicles by another 10%, marking an escalation in a trade war between the countries.\n\nTrump signed a proclamation on Thursday hiking auto tariffs from 25% to 35%. It will go into effect in a week.\n\nSpeaking later in Florida, Trump said he had increased the tariffs because Canada had \"taken advantage\" of the US for \"many, many years\".\n\nBut he said the countries would \"probably make a deal\". Washington and Ottawa have previously said a trade deal felt within reach, but that they had yet to resolve some key issues.\n\nExperts say the levies could result in disruptions to North America's motor industry.\n\nIt is the second-largest automotive sector in the world behind China and is deeply integrated between Canada, the US and Mexico.\n\nTrump previously threatened to hike auto tariffs to 50% after trade talks between Canada and the US collapsed in August.\n\nAt the time, both US and Canadian officials accused the opposing side of making unreasonable last-minute demands, but negotiations remained ongoing.\n\nThose efforts appear to have failed, at least for now. The White House said Trump's proclamation on Thursday will increase tariffs on Canadian passenger vehicles to 35%. Canadian core automobile parts will also face a 35% levy.\n\n\"President Trump is taking action to protect our national security and address Canada's retaliatory tariffs targeting the American automotive industry,\" the White House said in a statement.\n\nCanadian Prime Minister Mark Carney responded to the new levies on X, calling them \"entirely unjustified and directly violate U.S. obligations under the Canada–United States–Mexico Agreement\".\n\n\"If implemented, these new tariffs will harm the entire North American automotive industry, which directly employs 125,000 workers in Canada, 800,000 workers in Mexico, and 1 million workers in the United States,\" Carney wrote.\n\nThe White House, though, accused Canada of retaliatory actions against the US and said the new levies were about \"leveling the playing field\".\n\n\"Canada was offered the most generous trade deal of any U.S. trading partner,\" spokesman Matthew Middleton said in a statement. \"Instead of accepting that deal, Canada decided to make its relationship to the United States even more unfair and one-sided by engaging in senseless retaliation.\"\n\nCanada has been in search of a trade deal that would lower US tariffs on its key sectors, including steel, aluminium and autos.\n\nThe Trump administration, meanwhile, had asked for more market access to American dairy farmers and for US alcohol products to be reinstated on liquor store shelves, after they were pulled by most provinces in retaliation to the ongoing trade war.\n\nUS tariffs on Canadian autos were already disrupting the sector and manufacturing on both sides of the border.\n\nUS automakers rely on parts that are made and assembled in Canada, and a car crosses the US-Canada-Mexico borders multiple times before it is ready to be sold.\n\nCanadian auto production fell by 5.4% after the first year of tariffs in 2025, according to a report from Canadian bank TD, while sales of cars in the US were down 2% this year.\n\nThe slump has led Stellantis - the company behind models like the Jeep Wrangler and the Dodge Charger - to pause production at factories in Canada, the US and Mexico starting in January to manage costs.\n\nThe company also idled a plant in Brampton, Ontario, and shifted production to the US due to tariff pressures.\n\nEconomists say the slowdown in sales is due to inflation that is partially driven by tariffs.\n\nTrump has argued his tariff policy will help bring manufacturing jobs back to the US and protect key industries.\n\nThe Canadian government has tried to limit the impact of the levies on key sectors by offering financial help to companies directly hit.\n\nThis includes Stellantis, which recently received a three year, C$159m per year deal to cover benefits for about 2,200 furloughed workers at its Brampton plant, as well as another C$60m in tariff relief.\n\nCanada and the US have been in a trade war since Trump's return to the White House, when the president launched a tariff scheme on most US trade partners.\n\nThe levies were imposed despite a free trade deal between Canada, the US and Mexico that was signed during Trump's first term.\n\nThe future of that trade deal, known as the USMCA in the US and CUSMA in Canada, is now uncertain after the Trump administration said it did not want to renew it in its current form.\n\nCanada and Mexico have said they want it in place, with negotiations between the three North American countries still ongoing.\n",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "President Donald Trump has raised US tariffs on Canadian vehicles by another 10%, marking an escalation in a trade war between the countries."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trump signed a proclamation on Thursday hiking auto tariffs from 25% to 35%. It will go into effect in a week."
+        },
+        {
+          "type": "paragraph",
+          "text": "Speaking later in Florida, Trump said he had increased the tariffs because Canada had \"taken advantage\" of the US for \"many, many years\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "But he said the countries would \"probably make a deal\". Washington and Ottawa have previously said a trade deal felt within reach, but that they had yet to resolve some key issues."
+        },
+        {
+          "type": "paragraph",
+          "text": "Experts say the levies could result in disruptions to North America's motor industry."
+        },
+        {
+          "type": "paragraph",
+          "text": "It is the second-largest automotive sector in the world behind China and is deeply integrated between Canada, the US and Mexico."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trump previously threatened to hike auto tariffs to 50% after trade talks between Canada and the US collapsed in August."
+        },
+        {
+          "type": "paragraph",
+          "text": "At the time, both US and Canadian officials accused the opposing side of making unreasonable last-minute demands, but negotiations remained ongoing."
+        },
+        {
+          "type": "paragraph",
+          "text": "Those efforts appear to have failed, at least for now. The White House said Trump's proclamation on Thursday will increase tariffs on Canadian passenger vehicles to 35%. Canadian core automobile parts will also face a 35% levy."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"President Trump is taking action to protect our national security and address Canada's retaliatory tariffs targeting the American automotive industry,\" the White House said in a statement."
+        },
+        {
+          "type": "paragraph",
+          "text": "Canadian Prime Minister Mark Carney responded to the new levies on X, calling them \"entirely unjustified and directly violate U.S. obligations under the Canada–United States–Mexico Agreement\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"If implemented, these new tariffs will harm the entire North American automotive industry, which directly employs 125,000 workers in Canada, 800,000 workers in Mexico, and 1 million workers in the United States,\" Carney wrote."
+        },
+        {
+          "type": "paragraph",
+          "text": "The White House, though, accused Canada of retaliatory actions against the US and said the new levies were about \"leveling the playing field\"."
+        },
+        {
+          "type": "paragraph",
+          "text": "\"Canada was offered the most generous trade deal of any U.S. trading partner,\" spokesman Matthew Middleton said in a statement. \"Instead of accepting that deal, Canada decided to make its relationship to the United States even more unfair and one-sided by engaging in senseless retaliation.\""
+        },
+        {
+          "type": "paragraph",
+          "text": "Canada has been in search of a trade deal that would lower US tariffs on its key sectors, including steel, aluminium and autos."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Trump administration, meanwhile, had asked for more market access to American dairy farmers and for US alcohol products to be reinstated on liquor store shelves, after they were pulled by most provinces in retaliation to the ongoing trade war."
+        },
+        {
+          "type": "paragraph",
+          "text": "US tariffs on Canadian autos were already disrupting the sector and manufacturing on both sides of the border."
+        },
+        {
+          "type": "paragraph",
+          "text": "US automakers rely on parts that are made and assembled in Canada, and a car crosses the US-Canada-Mexico borders multiple times before it is ready to be sold."
+        },
+        {
+          "type": "paragraph",
+          "text": "Canadian auto production fell by 5.4% after the first year of tariffs in 2025, according to a report from Canadian bank TD, while sales of cars in the US were down 2% this year."
+        },
+        {
+          "type": "paragraph",
+          "text": "The slump has led Stellantis - the company behind models like the Jeep Wrangler and the Dodge Charger - to pause production at factories in Canada, the US and Mexico starting in January to manage costs."
+        },
+        {
+          "type": "paragraph",
+          "text": "The company also idled a plant in Brampton, Ontario, and shifted production to the US due to tariff pressures."
+        },
+        {
+          "type": "paragraph",
+          "text": "Economists say the slowdown in sales is due to inflation that is partially driven by tariffs."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trump has argued his tariff policy will help bring manufacturing jobs back to the US and protect key industries."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Canadian government has tried to limit the impact of the levies on key sectors by offering financial help to companies directly hit."
+        },
+        {
+          "type": "paragraph",
+          "text": "This includes Stellantis, which recently received a three year, C$159m per year deal to cover benefits for about 2,200 furloughed workers at its Brampton plant, as well as another C$60m in tariff relief."
+        },
+        {
+          "type": "paragraph",
+          "text": "Canada and the US have been in a trade war since Trump's return to the White House, when the president launched a tariff scheme on most US trade partners."
+        },
+        {
+          "type": "paragraph",
+          "text": "The levies were imposed despite a free trade deal between Canada, the US and Mexico that was signed during Trump's first term."
+        },
+        {
+          "type": "paragraph",
+          "text": "The future of that trade deal, known as the USMCA in the US and CUSMA in Canada, is now uncertain after the Trump administration said it did not want to renew it in its current form."
+        },
+        {
+          "type": "paragraph",
+          "text": "Canada and Mexico have said they want it in place, with negotiations between the three North American countries still ongoing."
+        }
+      ],
+      "block_count": 29,
+      "paragraph_count": 29,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2027-01-01/05_bbc-news_2027-01-01_trump-raises-us-auto-tariffs-on-canada-in-trade-war-escalation.md",
+      "json_url": "https://cynil.github.io/daily-news/2027-01-01/05_bbc-news_2027-01-01_trump-raises-us-auto-tariffs-on-canada-in-trade-war-escalation.json"
+    },
     {
       "title": "The Birth of Britain: Chapter One: Britannia (7/105)",
       "author": "Winston S. Churchill",
