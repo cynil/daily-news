@@ -1,7 +1,7 @@
 {
   "date": "2027-01-06",
-  "generated_at": "2026-12-26T10:05:00+08:00",
-  "count": 1,
+  "generated_at": "2027-01-01T13:04:56+08:00",
+  "count": 4,
   "articles": [
     {
       "title": "The Birth of Britain: Chapter Three: The Roman Province (12/105)",
@@ -52,6 +52,490 @@
       "heading_count": 2,
       "markdown_url": "https://cynil.github.io/daily-news/2027-01-06/01_the-birth-of-britain_1956_chapter-three-the-roman-province_012.md",
       "json_url": "https://cynil.github.io/daily-news/2027-01-06/01_the-birth-of-britain_1956_chapter-three-the-roman-province_012.json"
+    },
+    {
+      "title": "China scoffs at America’s new chip controls",
+      "author": "The Economist",
+      "published": "2026-12-30",
+      "source": "The Economist",
+      "url": "https://www.economist.com/china/2026/12/28/china-scoffs-at-americas-new-chip-controls",
+      "word_count": 984,
+      "body_markdown": "China | Chaguan\n\nOne of China’s oldest insults is to label an adversary a “paper tiger”. The term, coined centuries ago, was popularised by Mao in his criticism of American power, which he concluded was less frightening than many presumed. The metaphor has often featured in Chinese denunciations of America since Donald Trump launched his trade war with the People’s Republic in 2018. In the superpowers’ battle over artificial intelligence, Chinese commentators are using it again to scoff at American salvoes.\n\nThe latest was fired on December 21st when America’s Congress passed an act that aims to curb China’s access to the cutting-edge semiconductors used to develop AI. Most threateningly for China, it will also put pressure on other countries to join American blockades. In effect it would bar ASML, a Dutch firm, from selling China many of the lithography tools that are needed for chipmaking. Mr Trump has said he will not sign the bill, calling it too “hostile” to China. But he will not veto it either, so it will become law.\n\nIn its official statements, the Chinese government has grown steadily angrier. It started with formulaic language, saying that America’s actions were “overstretching” the concept of national security. By December 25th China was vowing resolute countermeasures and warning ominously of chaos in global supply chains. But Global Times, a nationalist tabloid, sneered. “The ‘harshest-ever ban on China’ is a paper tiger,” it said in a headline. The newspaper declared that successive American attempts to block China’s tech progress had backfired, forcing America to adopt ever tougher measures—and that these, too, would fail.\n\nThe mixture of outrage and confidence is a curious paradox. If the controls are feckless, and may spur Chinese innovation, why bother to kick up a fuss? Those most bullish on China’s tech tend to be the most dismissive of the American threat: they see China forging ahead with its own lithographic equipment and finding workarounds for its lack of ultra-efficient chips. Take MiniMax, an AI developer. It recently launched an AI model, M4, one of China’s best. It is designed to run on chips made by domestic giants.\n\nMao anticipated the paradox. Why, he asked in 1958, take a tiger seriously if it is not real? Because, he argued, it can be a paper one in the long run but dangerous for now. In his view, China should have little respect for its enemies strategically but remain mindful of their tactical strengths. That is a good way to understand China’s view of America’s latest chip controls . It is confident of prevailing eventually. For now, though, it is wary of getting mauled—and is plotting how to fight back.\n\nAt first the act may barely dent China’s ability to make its best semiconductors: its firms have stockpiled hundreds of machines. But producing these chips in large numbers will get trickier, say sober Chinese voices. At their toughest, the controls would stop foreign firms from selling many hardware tools to China and from servicing those it already has. Enforcement may prove feeble. Within a year, however, if foreign servicing were to cease, SMIC, China’s biggest chipmaker, might have to cannibalise its own machines for parts, reckons Dolphin Research, a Chinese consultancy. Figures from Guosen Securities, a broker, suggest that the controls could deprive China of roughly half the 200 or so new immersion-lithography machines the country needs to meet its chipmaking targets for 2027 and 2028. The law could raise China’s computing costs, says Huatai Securities, another broker. It would compound restrictions on China’s access to offshore data centres. All this is precisely what American legislators want.\n\nHarder-headed Chinese analysts do not think their country can simply innovate around the controls. Even after three full years of a cut-off, Chinese toolmakers would, at most, meet half the domestic chip industry’s needs, estimates Dolphin. In other words, it could be some time before the American export-control tiger turns to paper. China’s semiconductor association sounded alarmed on December 22nd in a statement on its website (later removed). It noted that it was the winter solstice, the longest night of the year, and expressed hope that when the cold was at its worst, new life would stir. Meanwhile, however, it called on China to strike at foreign firms that support the curbs.\n\nRare earths would be an obvious weapon. Under a trade truce, which has just been renewed for six months, China has promised to keep them flowing to America. Though it slow-walks approvals for rare-earth exports, it has been wary of a full block that would inflame tensions with America. But Chinese officials are bemused by the idea that America’s controls are consistent with the terms of the trade-war pause. “If their bans are OK, I am sure we can also devise countermeasures that abide by our truce,” says one adviser.\n\nAnother tack will be to lobby countries to ignore America. Privately, Chinese experts suggest the government will use a mix of methods. It will try shaming them: by following America’s rules, they would make a mockery of their own sovereignty. It will threaten: China could impose export controls on them, too, lest its rare earths stream into America via the back door. And it will offer inducements: if these countries would just do business freely with China, they would prosper enormously.\n\nFor all the bold talk, there is scant hope in China of driving a wedge between America and its allies. The fact that the new controls come from Congress, with true bipartisan support, makes them much more formidable. This is not a Trumpian gambit, harsh but ephemeral. The act is designed to outlast Mr Trump and gain other countries’ support, however grudging. In that sense, the paper-tiger language misses the mark most in its choice of animal. Tigers are solitary hunters. What China faces looks more like a wolf. America is at its most fearsome when it leads a pack.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "China | Chaguan"
+        },
+        {
+          "type": "paragraph",
+          "text": "One of China’s oldest insults is to label an adversary a “paper tiger”. The term, coined centuries ago, was popularised by Mao in his criticism of American power, which he concluded was less frightening than many presumed. The metaphor has often featured in Chinese denunciations of America since Donald Trump launched his trade war with the People’s Republic in 2018. In the superpowers’ battle over artificial intelligence, Chinese commentators are using it again to scoff at American salvoes."
+        },
+        {
+          "type": "paragraph",
+          "text": "The latest was fired on December 21st when America’s Congress passed an act that aims to curb China’s access to the cutting-edge semiconductors used to develop AI. Most threateningly for China, it will also put pressure on other countries to join American blockades. In effect it would bar ASML, a Dutch firm, from selling China many of the lithography tools that are needed for chipmaking. Mr Trump has said he will not sign the bill, calling it too “hostile” to China. But he will not veto it either, so it will become law."
+        },
+        {
+          "type": "paragraph",
+          "text": "In its official statements, the Chinese government has grown steadily angrier. It started with formulaic language, saying that America’s actions were “overstretching” the concept of national security. By December 25th China was vowing resolute countermeasures and warning ominously of chaos in global supply chains. But Global Times, a nationalist tabloid, sneered. “The ‘harshest-ever ban on China’ is a paper tiger,” it said in a headline. The newspaper declared that successive American attempts to block China’s tech progress had backfired, forcing America to adopt ever tougher measures—and that these, too, would fail."
+        },
+        {
+          "type": "paragraph",
+          "text": "The mixture of outrage and confidence is a curious paradox. If the controls are feckless, and may spur Chinese innovation, why bother to kick up a fuss? Those most bullish on China’s tech tend to be the most dismissive of the American threat: they see China forging ahead with its own lithographic equipment and finding workarounds for its lack of ultra-efficient chips. Take MiniMax, an AI developer. It recently launched an AI model, M4, one of China’s best. It is designed to run on chips made by domestic giants."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mao anticipated the paradox. Why, he asked in 1958, take a tiger seriously if it is not real? Because, he argued, it can be a paper one in the long run but dangerous for now. In his view, China should have little respect for its enemies strategically but remain mindful of their tactical strengths. That is a good way to understand China’s view of America’s latest chip controls . It is confident of prevailing eventually. For now, though, it is wary of getting mauled—and is plotting how to fight back."
+        },
+        {
+          "type": "paragraph",
+          "text": "At first the act may barely dent China’s ability to make its best semiconductors: its firms have stockpiled hundreds of machines. But producing these chips in large numbers will get trickier, say sober Chinese voices. At their toughest, the controls would stop foreign firms from selling many hardware tools to China and from servicing those it already has. Enforcement may prove feeble. Within a year, however, if foreign servicing were to cease, SMIC, China’s biggest chipmaker, might have to cannibalise its own machines for parts, reckons Dolphin Research, a Chinese consultancy. Figures from Guosen Securities, a broker, suggest that the controls could deprive China of roughly half the 200 or so new immersion-lithography machines the country needs to meet its chipmaking targets for 2027 and 2028. The law could raise China’s computing costs, says Huatai Securities, another broker. It would compound restrictions on China’s access to offshore data centres. All this is precisely what American legislators want."
+        },
+        {
+          "type": "paragraph",
+          "text": "Harder-headed Chinese analysts do not think their country can simply innovate around the controls. Even after three full years of a cut-off, Chinese toolmakers would, at most, meet half the domestic chip industry’s needs, estimates Dolphin. In other words, it could be some time before the American export-control tiger turns to paper. China’s semiconductor association sounded alarmed on December 22nd in a statement on its website (later removed). It noted that it was the winter solstice, the longest night of the year, and expressed hope that when the cold was at its worst, new life would stir. Meanwhile, however, it called on China to strike at foreign firms that support the curbs."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rare earths would be an obvious weapon. Under a trade truce, which has just been renewed for six months, China has promised to keep them flowing to America. Though it slow-walks approvals for rare-earth exports, it has been wary of a full block that would inflame tensions with America. But Chinese officials are bemused by the idea that America’s controls are consistent with the terms of the trade-war pause. “If their bans are OK, I am sure we can also devise countermeasures that abide by our truce,” says one adviser."
+        },
+        {
+          "type": "paragraph",
+          "text": "Another tack will be to lobby countries to ignore America. Privately, Chinese experts suggest the government will use a mix of methods. It will try shaming them: by following America’s rules, they would make a mockery of their own sovereignty. It will threaten: China could impose export controls on them, too, lest its rare earths stream into America via the back door. And it will offer inducements: if these countries would just do business freely with China, they would prosper enormously."
+        },
+        {
+          "type": "paragraph",
+          "text": "For all the bold talk, there is scant hope in China of driving a wedge between America and its allies. The fact that the new controls come from Congress, with true bipartisan support, makes them much more formidable. This is not a Trumpian gambit, harsh but ephemeral. The act is designed to outlast Mr Trump and gain other countries’ support, however grudging. In that sense, the paper-tiger language misses the mark most in its choice of animal. Tigers are solitary hunters. What China faces looks more like a wolf. America is at its most fearsome when it leads a pack."
+        }
+      ],
+      "block_count": 11,
+      "paragraph_count": 11,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2027-01-06/03_the-economist_2026-12-30_china-scoffs-at-america-s-new-chip-controls.md",
+      "json_url": "https://cynil.github.io/daily-news/2027-01-06/03_the-economist_2026-12-30_china-scoffs-at-america-s-new-chip-controls.json"
+    },
+    {
+      "title": "Surging electricity investment is transforming life in the global south",
+      "author": "The Economist",
+      "published": "2026-12-30",
+      "source": "The Economist",
+      "url": "https://www.economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+      "word_count": 1022,
+      "body_markdown": "Business | Power to the people\n\nOutside ASWAN, a city in southern Egypt, hundreds of kilometres of power lines have been strung through the desert, where they connect to the countless solar panels and vast arrays of batteries that are being installed amid the sands. Egypt is a net importer of energy and, as in many countries, its bills have grown since the start of the Iran war. It is responding with solar panels not just in the desert, but on the rooftops of homes and factories.\n\nEgypt is not alone. Investment in power generation is surging in the global south. Excluding China, emerging economies are expected to account for a third of the world’s growth in electricity demand between 2025 and 2030, according to the International Energy Agency (IEA), an intergovernmental body. As incomes grow, locals want to cool their homes, charge their phones and run their factories. The rapid installation of clean energy is making that possible. And unlike rich countries, where energy infrastructure was built in a centralised way, electricity generation is cropping up where there is demand. The result is a more distributed power system. It will change the lives of many of the world’s poorest people.\n\nAccess to reliable power has long been a struggle in the global south. Some 655m people across the world still go without electricity, almost all in poor countries. They either live too far from grids or cannot afford to pay for the power that flows along them. The grids themselves are often unreliable owing to underinvestment. The World Bank says in a typical month firms in South Asia experience 13 outages and those in sub-Saharan Africa are hit by eight, far above the global average of four.\n\nThe pressure will only grow, and not just because of expanding populations. In poor countries electrical appliances, from fridges to washing machines, are becoming more common. Consumers who can afford them are increasingly embracing electric vehicles, too. Moreover frequent heatwaves and higher temperatures have boosted the need for cooling. Across the emerging world about 85% of households face high temperatures, but less than a fifth have air conditioners.\n\nCheap clean energy is providing the solution. Solar-panel and battery costs have fallen by about 70% in the past decade, thanks largely to the scale and innovation of Chinese producers, the biggest suppliers of such gear to the poor world.\n\nAccording to the IEA, annual renewable-capacity additions in the global south, excluding China, are forecast to grow by nearly half between 2025 and 2031, from 18% to 25% of the worldwide total. Ember, a research firm, says that exports of solar panels from China to Africa rose by half in 2025. Since 2020 exports of all renewable-energy technology have tripled to Asia and quadrupled to Latin America.\n\nMuch of that is ending up off the grid. Thanks to falling equipment prices, consumers are typically able to pay off the upfront cost of installing residential solar plus a battery within two to five years, says Praveer Sinha, the boss of Tata Power, an Indian energy provider. Many are eager. “When infrastructure isn’t ready people don’t want to wait; they can’t wait to charge their cellphone,” points out Melton Chang, who runs the power-systems business of Schneider Electric, a French energy-technology company.\n\n“Solar scales up and scales down based on what people need,” adds Patrick Walsh, co-founder of Sun King, a company based in Nairobi that sells off-grid solar systems. In Machakos, a nearby town, a grocery-store owner who also has a small farm is now able to grind his own flour and run an incubator for chicken eggs thanks to one such system. A maternity clinic about an hour away can afford to stay open late into the evening and keep its ultrasound machines running.\n\nAt the same time, cheap renewables are being added directly to grids across the global south. The giant project outside Aswan, led by AMEA Power, an Emirati developer, is one of many under way. Over the next few years the governments of Indonesia and India, for example, both aim to channel billions of dollars towards the installation of grid-connected renewables.\n\nThat comes with challenges. At certain times solar farms in the Indian states of Rajasthan and Gujarat have to be shut down because transmission lines cannot handle the excess generation. One response is greater investment in grid infrastructure. Egypt’s state-owned electricity company is adding power lines and upgrading substations across the country. India has added more than 35,000km of transmission lines since 2023.\n\nYet bureaucracy often gets in the way. About one in ten transmission projects in India is completed on time, with most running roughly ten months late. Many emerging-market utilities are also cash-strapped. Among those that are publicly listed, capital expenditure as a share of revenue has waned in the past few years and debt-to-profit ratios have ticked up. The situation could worsen as customers continue to embrace off-grid systems, starving network operators of revenue.\n\nAnother response, requiring less capital, is to make grids smarter. Already some network operators in the global south, including Tata Power, are installing digital systems that help integrate intermittent power sources with the grid. Where connections to the network are in place, the solar panels and batteries already installed can be plugged in to make the grid more flexible. In December Octopus Energy, a British energy supplier, said it had acquired a majority stake in an Indian energy startup and would launch a “virtual power plant” in the country, using software to shift demand towards times when clean power is plentiful.\n\nThe kinds of decentralised power systems emerging in the global south offer advantages. Shorter transmission lines reduce power losses. Distributed generation sources typically require far less red tape to install than grid-scale ones. Though the model adds complexity, technology makes it increasingly manageable.\n\nThe result is cheaper, cleaner and more dependable power in places where perennial shortfalls in the supply of energy have hamstrung development. “The speed at which these things are happening is phenomenal,” says Mr Sinha of Tata Power. A faster, more flexible system will soon be a “normal thing for everyone”.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Business | Power to the people"
+        },
+        {
+          "type": "paragraph",
+          "text": "Outside ASWAN, a city in southern Egypt, hundreds of kilometres of power lines have been strung through the desert, where they connect to the countless solar panels and vast arrays of batteries that are being installed amid the sands. Egypt is a net importer of energy and, as in many countries, its bills have grown since the start of the Iran war. It is responding with solar panels not just in the desert, but on the rooftops of homes and factories."
+        },
+        {
+          "type": "paragraph",
+          "text": "Egypt is not alone. Investment in power generation is surging in the global south. Excluding China, emerging economies are expected to account for a third of the world’s growth in electricity demand between 2025 and 2030, according to the International Energy Agency (IEA), an intergovernmental body. As incomes grow, locals want to cool their homes, charge their phones and run their factories. The rapid installation of clean energy is making that possible. And unlike rich countries, where energy infrastructure was built in a centralised way, electricity generation is cropping up where there is demand. The result is a more distributed power system. It will change the lives of many of the world’s poorest people."
+        },
+        {
+          "type": "paragraph",
+          "text": "Access to reliable power has long been a struggle in the global south. Some 655m people across the world still go without electricity, almost all in poor countries. They either live too far from grids or cannot afford to pay for the power that flows along them. The grids themselves are often unreliable owing to underinvestment. The World Bank says in a typical month firms in South Asia experience 13 outages and those in sub-Saharan Africa are hit by eight, far above the global average of four."
+        },
+        {
+          "type": "paragraph",
+          "text": "The pressure will only grow, and not just because of expanding populations. In poor countries electrical appliances, from fridges to washing machines, are becoming more common. Consumers who can afford them are increasingly embracing electric vehicles, too. Moreover frequent heatwaves and higher temperatures have boosted the need for cooling. Across the emerging world about 85% of households face high temperatures, but less than a fifth have air conditioners."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cheap clean energy is providing the solution. Solar-panel and battery costs have fallen by about 70% in the past decade, thanks largely to the scale and innovation of Chinese producers, the biggest suppliers of such gear to the poor world."
+        },
+        {
+          "type": "paragraph",
+          "text": "According to the IEA, annual renewable-capacity additions in the global south, excluding China, are forecast to grow by nearly half between 2025 and 2031, from 18% to 25% of the worldwide total. Ember, a research firm, says that exports of solar panels from China to Africa rose by half in 2025. Since 2020 exports of all renewable-energy technology have tripled to Asia and quadrupled to Latin America."
+        },
+        {
+          "type": "paragraph",
+          "text": "Much of that is ending up off the grid. Thanks to falling equipment prices, consumers are typically able to pay off the upfront cost of installing residential solar plus a battery within two to five years, says Praveer Sinha, the boss of Tata Power, an Indian energy provider. Many are eager. “When infrastructure isn’t ready people don’t want to wait; they can’t wait to charge their cellphone,” points out Melton Chang, who runs the power-systems business of Schneider Electric, a French energy-technology company."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Solar scales up and scales down based on what people need,” adds Patrick Walsh, co-founder of Sun King, a company based in Nairobi that sells off-grid solar systems. In Machakos, a nearby town, a grocery-store owner who also has a small farm is now able to grind his own flour and run an incubator for chicken eggs thanks to one such system. A maternity clinic about an hour away can afford to stay open late into the evening and keep its ultrasound machines running."
+        },
+        {
+          "type": "paragraph",
+          "text": "At the same time, cheap renewables are being added directly to grids across the global south. The giant project outside Aswan, led by AMEA Power, an Emirati developer, is one of many under way. Over the next few years the governments of Indonesia and India, for example, both aim to channel billions of dollars towards the installation of grid-connected renewables."
+        },
+        {
+          "type": "paragraph",
+          "text": "That comes with challenges. At certain times solar farms in the Indian states of Rajasthan and Gujarat have to be shut down because transmission lines cannot handle the excess generation. One response is greater investment in grid infrastructure. Egypt’s state-owned electricity company is adding power lines and upgrading substations across the country. India has added more than 35,000km of transmission lines since 2023."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yet bureaucracy often gets in the way. About one in ten transmission projects in India is completed on time, with most running roughly ten months late. Many emerging-market utilities are also cash-strapped. Among those that are publicly listed, capital expenditure as a share of revenue has waned in the past few years and debt-to-profit ratios have ticked up. The situation could worsen as customers continue to embrace off-grid systems, starving network operators of revenue."
+        },
+        {
+          "type": "paragraph",
+          "text": "Another response, requiring less capital, is to make grids smarter. Already some network operators in the global south, including Tata Power, are installing digital systems that help integrate intermittent power sources with the grid. Where connections to the network are in place, the solar panels and batteries already installed can be plugged in to make the grid more flexible. In December Octopus Energy, a British energy supplier, said it had acquired a majority stake in an Indian energy startup and would launch a “virtual power plant” in the country, using software to shift demand towards times when clean power is plentiful."
+        },
+        {
+          "type": "paragraph",
+          "text": "The kinds of decentralised power systems emerging in the global south offer advantages. Shorter transmission lines reduce power losses. Distributed generation sources typically require far less red tape to install than grid-scale ones. Though the model adds complexity, technology makes it increasingly manageable."
+        },
+        {
+          "type": "paragraph",
+          "text": "The result is cheaper, cleaner and more dependable power in places where perennial shortfalls in the supply of energy have hamstrung development. “The speed at which these things are happening is phenomenal,” says Mr Sinha of Tata Power. A faster, more flexible system will soon be a “normal thing for everyone”."
+        }
+      ],
+      "block_count": 15,
+      "paragraph_count": 15,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2027-01-06/02_the-economist_2026-12-30_surging-electricity-investment-is-transforming-life-in-the-global-so.md",
+      "json_url": "https://cynil.github.io/daily-news/2027-01-06/02_the-economist_2026-12-30_surging-electricity-investment-is-transforming-life-in-the-global-so.json"
+    },
+    {
+      "title": "Out of Time",
+      "author": "Mary Gaitskill",
+      "published": "2026-12-07",
+      "source": "The New Yorker",
+      "url": "https://github.com/hehonghui/awesome-english-ebooks/blob/master/02_new_yorker/2026.12.07/new_yorker.2026.12.07.epub",
+      "word_count": 4786,
+      "body_markdown": "Photograph by Charlie Engman\n\nCarrie walked through the produce section in a daze, trying to remember what she had come to buy. Everyone around her looked dazed, too. The dull cacophony of the HVAC half blotted out the music issuing from the store’s sound system: a yearning love song from decades past, which eerily surged over, then sank under, the aural sludge. Beaten-down old people yelled in the aisles to make themselves heard: “If he doesn’t fix it, he’s gonna come home one day and find the God-damned thing bulldozed—I mean, just torn up out of the ground. He wants a fight, he’s got one!” “I know just who you mean, he’s always been like that, his damn wife’s like that!” All of these people who knew one another, strangers to her. The love song morbidly sparkled as the singer droned, “So baby talk to me / like lovers do.”\n\nO.K., focus: lettuce, cilantro, the young guy at the CVS. He was tall and unassuming, with a pleasant face and a bowl haircut; his expression was funny—modest yet vulturine. He flirted with older women, and she’d flirted back for months, but in an oddball way. Like, when he asked how she was, she’d make eye contact and say, “Fucking terrible.” And he’d say, “Tell me about it,” and then, “I like how you give straight answers. Why waste time with bullshit?” She’d sometimes thought about blowing him, but not in any serious way.\n\nThen one day she was walking down the street feeling truly terrible, and he stuck his head out of his car window and said, “Hey.” She told him how she felt; he said he felt the same. He said he’d often thought of “going down by the river and just ending it.” As she later told a friend, “Any normal person would have just said ‘I’m so sorry’ and ‘Goodbye.’ ” Instead, she’d reached into the car, inviting him to take her hand. Gamely, he took it.\n\nRead an interview with the author for the story behind the story.\n\n“Please don’t do that,” she said. “Things can get better.”\n\n“Do you want to hang out?” he asked.\n\n“I’m too old for you, honey.”\n\n“I don’t care about that. You’re a beautiful lady. How old are you?”\n\n“You don’t want to know.”\n\nIn the end, she gave him her number. He texted her three times before she even got home. “When can I see you?” “What are you doing tonight?” “Can you send me a picture of yourself?”\n\nIn the canned-goods aisle, the sound system was better; the memory of the young guy’s horny words was borne aloft by bright, cleanly strutting music, belled with wistful high notes: “You’re out of touch / I’m out of time”—light masculine voices, delighted to be suffering so deliciously—“but I’m out of my head when you’re not around.” The lead singer’s lilting voice on that last word touched the heart with practiced, empty sweetness.\n\nCarrie had asked if they could just talk on the phone. The conversation was jarring. He immediately began to speak about his broken relationship with his stepfather and how it could never be repaired. “Even though he was the only good thing in my life,” he said. “He taught me things, like how to have discipline. And I threw it all away. He will never know what he did for me.”\n\nPodcast: The Writer’s Voice Listen to Mary Gaitskill read “Out of Time.”\n\n“You could tell him,” she said. “It would probably mean a lot to him.”\n\n“No,” he answered. “I couldn’t do that. It would be a mockery.”\n\nWhich somehow turned into a conversation about his awful former girlfriend, who’d taken out a restraining order against him because he’d pushed her after she’d slapped him. “How hard did you push her?” Carrie asked. “Well, she did kind of fall,” he sheepishly replied. “But she didn’t get hurt. I was the one who was hit.”\n\nShe was frightened but fascinated. Here was an opportunity to speak with one of the radicalized young men she kept reading about. She tried to talk to him about incels (“Losers,” he sneered) and right-wing podcasts. He asked if she could meet him by the river that afternoon. She lied and said that she was married but that maybe they could have coffee. Then she never went back to the CVS. Still, she fantasized about getting lingerie to hide certain body issues and booking a hotel room so that he could fuck her mouth and low-key abuse her, then be nice and cuddle.\n\nHer thoughts were inspired in part by a novel that her book group had read, about a perimenopausal woman who left her family, spent twenty thousand dollars to elaborately renovate a cheap motel room, and then just lay around in it with a good-looking boy. He didn’t abuse her or fuck her anywhere, but they danced and he took her tampon out, then put a new one in. Carrie had found it entertaining, but she thought she’d want to do a whole lot more with CVS guy in that motel room. Most of the other women in the group were mad at the character for being rich and constantly letting the reader know it. They were outraged and utterly bewildered by the idea that she was able to renovate the motel room because she’d unexpectedly got that twenty thousand dollars for writing a single sentence about a blow job which had found its way into an ad for expensive liquor. Could such a thing actually happen in this author’s world? What planet did this woman live on? “If it was me, I’d fix my teeth and put aside something for my grandson,” a retired nurse said. “But I don’t even believe it—that kind of money for a sentence about a blow job ?”\n\nCarrie didn’t speak up, but she did believe it. She even understood it—all of it. Because she had at one time been a published writer who had left her marriage during perimenopause. She didn’t mention this in the book group, to avoid trying to appear special and at the same time to avoid humiliation. Although she regularly received a small royalty payment for a Japanese edition of a long essay about her divorce (which she’d cleverly disguised as an essay about her dead cat), not one of her books was currently in print. She’d written about many sex acts, but she’d never been paid any dollar amount for just a single line. (She wondered if the author of the novel herself had ever been paid twenty thousand dollars for one line; she almost Googled it but decided not to go down that bitter path.) However, she had occasionally been paid a ridiculous amount for writing an article about lipstick or something, or a script for a TV show that was never made. It would not have occurred to her to spend these gobs of cash on renovating a random motel room, but that was because she invariably had to use the money to pay down her always outrageous debt. Then she threw the rest away on clothes she hardly wore, crazily expensive beauty treatments, and things like pet psychics, so . . . really, she was in no position to judge.\n\nOut of touch / out of time / out of touch.\n\nShe paid for her lettuce and cilantro, plus beans, at the register, trying and failing to engage the wan, deferential cashier (panther tattoo, weak arms, beautiful pale lips), who did at least make some desolate eye contact. Then she went to her car and checked her phone. Oh! An online magazine she’d written for maybe five years ago had sent her an e-mail! It paid well, so she opened the message eagerly and discovered, less eagerly, that the editor, a self-identified “old woman,” wanted her to write about the undesirability of old women. “Are they objects of ridicule for still harboring desire and for imagining that they are desirable when they are clearly past it?” the editor wondered. “Is their desire seen as a perversion against nature?” And then, more expansively, “But what if love comes into it? Is that actually possible?”\n\nCartoon by Kyle Bravo\n\nGoddammit , Carrie thought. The first money offer in years, and it’s this. Again, her mind lit up with the gaudy thought of herself and CVS guy in a hotel room. Because that would be the only way to write the thing. Well, no, maybe she could just describe their phone call, leaving out the scary stuff, amping up the podcast/incels discussion, and ending with his finally asking her age. On hearing that she was almost seventy, he had paused, plainly taken aback. But then he’d said, “You don’t look it. And I don’t care, anyway. I don’t know why, but I . . . see something in you.”\n\nYeah , Carrie thought, pulling out of the lot. I’ll bet you do . She stopped at the light, turn signal blinking, facing the perpetually closed greaseball diner across the street. Small, sad-faced older lady who always has time to flirt, radiates lonely. Nice haircut, non-awful body, cool jacket—maybe money? Basically, someone he could take advantage of in every conceivable way. “Yeah,” she said aloud. “I know what you see, brother.”\n\nShe made the turn, imagining his rough physicality, his indifference to the vulnerability of her aged body, how that could amount to abuse even if he didn’t consciously mean it so—and he might mean it so. But then it occurred to her that he, too, might want affection, to be embraced and held with sincerity; most people did.\n\nMaybe she should meet him for that coffee, after all, so that she could write the article, maybe even . . . We can turn off the lights if that’s better for you. I don’t mind. I know men need to see something alluring. But, with the lights out, I can make you feel good. And, truly, he looked as if no one had made him feel good for some time.\n\nOr maybe she could just write about his come-on and her withdrawal and then segue to stories about her friends, one of whom, a pretty woman in her sixties, had met young men online, some of whom had fucked her brains out, lights on, even in front of a mirror once. Her friend had been recovering from a bad divorce and so enjoyed this period immensely—even though her favorite young man didn’t want to be seen with her in public and would only occasionally take her out for coffee. The worst thing about it was that friend’s writing group; she’d written a novel about her adventures, and the group was outraged and disgusted by it, particularly the queer men, who lectured her about how, if such a thing could even happen, the young men would just be using the character to pump up their egos, how they would find her revolting, and maybe one of them would even end up beating her to death. Which could be interesting dramatically?\n\nThen there was Tricia. For almost forty years, she’d been happily married to a veterinarian. Then he got whacked by a stroke, and she’d spent nearly all their money on his care. When he died, she had to renovate and rent out a portion of their house, and go to work for a caterer. She was so busy getting by that she didn’t realize how lonely she was until she met Bob, whom she found irresistible, even though, she said, he looked like the Pillsbury Doughboy. “I like rough sex,” Tricia said, “and I never got that with Evan. I just wanted to have great sex once before I died.”\n\nAnd that’s what she got. Great sex, once. Then Bob moved in, and suddenly the sex was quick and uncaring, on top of which he started to spend her money while trying to find other women online. When she confronted him, he got so abusive that she had to chase him out of the house with a hatchet. He’d come grovelling back, but the sex was still unfeeling, and then it took forever to get him to move out and stay out. Yet somehow they remained friends, or at least “friends.”\n\nHell, maybe she should write the piece. It would pay well, and people would love it—people always loved things like that.\n\nSighing, she gave herself over to elegiac wonder as the landscape rolled by, mountainous and grand, yet humbled by humanity with its directional road signs, convenience stores, and shabby yet spirited homes, this one strewn with complex junk (a wolf’s-head sculpture made of wood chips on the porch, a skeleton hitching a ride by the mailbox), that one with huge insect sculptures climbing its walls. Then, at the second exit on the traffic circle, there was the fallen egg box.\n\nAll summer, the egg box had perched atop a metal table outside a mysterious oblong shed with curtained windows, which suggested that it might actually be a dwelling. On the box was a bright, multicolored sign that read “Free Eggs.” The box had appeared during a time when eggs were so expensive that politicians and pundits made speeches about it. Every time Carrie drove past, she marvelled that someone would put eggs by the side of the road during the summer, when they would surely rot. She never stopped to check if they had in fact rotted, nor did she ever see anyone stop to take the eggs. Then one day she drove by and saw that someone had plowed into the table on which the box had rested, knocking the whole thing over. She was heart-struck to see that the box had actually been a little refrigerator. Its door was wide open and revealed several cartons of probably smashed eggs: the picture of generosity traduced. That had been months ago, and the table/box still lay where they had fallen, the door of the fridge wide open—though the eggs, at least, had been cleared away.\n\nHer phone rang. It was Wes, her ex-boyfriend from nearly five years past. It was not so unusual for her to hear from him, but the call stirred a vague anxiety.\n\n“Hi,” she said. “I’m in the car. What’s up?”\n\n“Nothing much,” he said. “Just wanted to hear your voice. What’s up with you?”\n\n“Nothing much here, errands, weird thoughts. Can’t get this song out of my head—oh, I got pitched to write something about old women not being hot, like news flash. ”\n\nWes laughed and said, “That’s grotesque.”\n\n“So is everything,” she replied. “They’re rounding people up at Home Depot now. Last week, they got the high-school janitor.” Then she remembered: it was the anniversary of Kira’s death, today or yesterday or tomorrow. “So how are you, honey?”\n\nKira was Wes’s daughter from a former marriage; Carrie had still been married—maybe a year before her divorce—when she first met the girl. Kira had been twenty-one and had looked about twelve. When Carrie and Wes started openly “dating”—a shameful word, somehow—she and Kira had predictably failed to get along, but Carrie had felt surreptitious affection for the girl’s earnest, unguarded demeanor, and she could still vividly remember the way Kira would tuck her head and wipe her nose with the back of her hand, or sprawl on the couch with legs innocently akimbo, a half-eaten box of pizza on her belly—boyish manners that were charming with her heavy eye makeup and feminine features.\n\n“I never thought the word ‘tremulous’ would ever apply to me,” Wes said. “It’s a word I sort of hate. But Dave is having another baby, and my happiness is tremulous to the point of fear.”\n\n“Oh!” Carrie said. “Congratulations! But—”\n\n“Thank you, I am happy, for them and just . . . another grandchild is a blessing. Emma is the single best thing in my life right now. But Dave’s wife just got laid off, and Dave—”\n\nKira, in spite of her several unfortunate traits—she was manipulative and prone to lying, theft, heavy drinking, and abusive relationships in which it was hard to tell who was the abuser and who the abused—had been Wes’s favorite child, the one who looked like him, the one with whom he most identified, even as she tortured him. He always took his daughter’s side over Carrie’s, which had probably contributed to their breakup, even though Kira had died of an overdose, which may or may not have been intentional, before the breakup.\n\n“Dave always drank too much,” she said. “But remember, he’s still the kind of guy who could lead the plane-crash victims out of the jungle.” That was how Wes had described him some lifetimes ago, and, indeed, Dave was a decisive and forceful person, who as a teen-ager had once beaten the holy hell out of another boy who had shared a video of himself sexually tormenting a mentally disabled girl.\n\n“And being a father is profound for him,” Wes said. “He’s like me—he sees fatherhood as a linchpin of his identity.”\n\n“Yeah,” Carrie said. They were silent a moment as something large and bilious passed through them, straining some vital, protective membrane as it possessed, then linked, them. So much pain. So much sweetness ruined. “Do you want to get a drink tonight?” Wes asked.\n\n“Yeah,” Carrie said. “I’ll call when I get home.”\n\n“Love you.”\n\n“Me, too, you.”\n\nPerhaps it wasn’t surprising that she then thought of the CVS guy. His name was Len. He had texted several more times after the phone call. He’d sent her some pictures of himself smiling, the river flowing in the background, with the message “Nice here.”\n\nMaybe she could put that in the article, or was it too sad? Well, then, there was something else: a man her age whom she’d known since he made a play for her decades earlier, a conceited alpha prick, actually named Chad, who had recently resurfaced and started asking her out to lunch. He was divorced but had a serious girlfriend, a married, frisky fifty-eight-year-old. He flirted with Carrie, and so did the girlfriend; Carrie had heard from mutual friends about their predilection for three-ways and suspected that they wanted to recruit her. She could not have been less interested, and blankly ignored Chad’s blustering intimations that he understood the “power of cruelty” and “sweet humiliation”—experiences she did not think he’d had visited on him even once in his life. Impulsively, she took a turn toward the river.\n\nStill, she continued to meet Chad for lunch. Because she liked him more now than she had in the past. As an old man, he was less conceited, warmer, more curious, and more generous. She liked the girlfriend, too, her frank appetite and her vanity, her stylish clothes and hair.\n\nFor the article, though, she wasn’t sure that their desire fully counted, as it was almost certainly based on Chad’s feelings for her in the past—meaning she was on his bucket list. And she did not desire him or the girlfriend. She could not even see them as fantasy material in the way that she saw Len: sad, broken, and potentially dangerous. She remembered another part of the phone call with him. She had said that, when she felt like ending her life, there were three things that stopped her. Somewhat dubious, he asked what they were.\n\nShe said, “One, you don’t actually know what will happen after you die. It could be worse than this.”\n\nHe said what everybody said: “I don’t think anything else happens after this.”\n\nShe said, “Yeah, but you don’t really know. And you are going to die eventually—why rush?”\n\n“O.K.,” he said. “What’s the second thing?”\n\n“It would really hurt other people. Even just the people you work with.”\n\n“They’d get over it,” he said. “Like in a day or two.”\n\n“Is that all I get for a lifetime of service? Fifty gazillion dollars?”\n\nCartoon by Roland High\n\n“Your father wouldn’t,” she said. “He’d never get over it.”\n\n“My father ? You mean my stepfather ? Did you even—” He sounded furious but stopped himself. “O.K.,” he said. “What’s the third thing?”\n\n“That your body wants to live. Maybe in your mind you want to die, but your body is just this animal that wants to eat and sleep and play and fuck. It’s your job to take care of it. That’s really all you have to do. You can make money, you can seek power, you can have kids, you can create art. You can do all of that. But you don’t have to. You just have to take care of this animal that wants to live.”\n\nShe didn’t remember what he’d said to that.\n\nThe dirt road to the river turned rough. She passed a flipped-over abandoned motorcycle, its broken geometry beautiful and stark against the ravening foliage, the front wheel crazily angled up, its tire flat and cracked but holding its round shape, a twisted handlebar, a glint of mirror. She wondered about the chances of seeing Len here now. You could access the river from more than one place, and he was probably at work, but it seemed as though this would be exactly his kind of spot.\n\nAt the end of the road was an illegible wooden sign that had perhaps once named this tiny preserve. She was relieved to note that the one car in the small parking area was not his. It most likely belonged to a young couple who were sitting on a decrepit picnic table, the girl on the bench, leaning back between the spread legs of the boy seated on the table above her, embracing his calf, her face against his thigh.\n\nCarrie smiled at them, went closer to the water, and seated herself on a barely hospitable rock. The light on the water gently touched her spirit. The place was neglected, and, to her eye, the vegetation had a bitter, tenacious quality. Still, there was a curious splendor in the air.\n\nA memory of Kira rippled through the deep gray selfishness of her mind: Kira in Wes’s back yard, holding a bag of garden soil, paused in motion, looking at Carrie open-mouthed, her eyes wide, her entire face asking a perpetual question.\n\nThis was perhaps the most vivid memory she had of the girl. Why? She did not often think of Kira. She hadn’t really known her. Kira had moved out of Wes’s house less than a year after Carrie had become involved with him, and then out of town. Why did her memory repeatedly offer her this picture so void of anything but a striking facial expression?\n\nThere were other memories, of course. Carrie had once arrived at Wes’s house as he was in the middle of a screaming fight with his daughter. On seeing Carrie at the screen door, Kira had thrown a cup across the room, yanked the door open, whispered “Bitch,” and torn off on her bike. Another time, there had been a dinner; all the particulars had blurred in Carrie’s memory, except for Kira, sitting at the table after everyone had got up, amusing a toddler with drawings on a paper plate. And then there was the play, a community-theatre production in which Kira had had a secondary but powerful role, powerful because she appeared at a moment of conflict (something to do with a girl having an abortion?) to sing a song of love and forgiveness. Kira had a beautiful, haunting voice; her song had made the audience cry, and it had made her father broadly grin at this confirmation that, yes, what he knew about his daughter was real and now everyone else could see it, too.\n\nBut these memories were pale and so distant. Even her memories of Wes. She could remember events, many happy times, simple times: eating dinner from plates on their laps while they watched TV; going to the county fair, where they ran into Kira and a friend, laughing and eating candied apples together; stopping to look at cows on a country road; reading stories to each other at night, acting out the characters; laughter. . . . There had been such tenderness! She knew it, but she could not fully remember the feeling of it.\n\nThe grief, yes, she remembered. For days, Wes was silent, stoic, refusing the comfort of friends. She lay close to him in the bed and held his hand. He held her back, but his hand, his body, had gone rigid against the pain, and she could not feel him. She instead felt herself as something peripheral, a late addition to the layers of his life and being. They had been together for only three years, after all.\n\nShe thought of Len, the way he had looked when she’d reached for his hand and said, “Please don’t do that.” Surprised. Hungry. Innocent as a hungry animal. “Things can get better,” she’d said. But they probably wouldn’t.\n\nKira had felt mistreated by Wes. Carrie knew this only because Wes had told her. Kira had said that he’d disrespected her mother, that he’d been callous and rough, that he’d once yanked her up the stairs by her arm so hard that she was sore for days. She’d said that, when she was only nine, he’d locked her in the attic for hours, even though he knew that she was terrified of spiders and there were spiders there. He related these things with guilt and bewilderment; yes, he had lost his temper at times, but she had been hard to handle, and he had put her in the attic only for maybe a ten-minute time-out! Her mother hadn’t had an easy time with her, either, and had taken her for years to therapy, which Wes had paid for, plus singing lessons, horseback riding, whatever she wanted. And still it had not been enough. His love had not been enough.\n\nThe sun making a spot on the water shine—it was a simple phenomenon, but it seemed so mysterious to her.\n\nCarrie could imagine Wes being callous sometimes. His broad grin when Kira’s singing made people cry—it was pride in her, a father’s natural pride, but there was something hard in it, too, something proprietary, oblivious of the exquisite ache that rose and receded in his daughter’s voice. Carrie had felt this even in the moment.\n\nBut there was love, too, so much of it that it had sometimes made her jealous. She saw it in his eyes when Kira didn’t know he was looking at her and in his touch, which Kira barely seemed to feel. One night, years after Kira had left town, he’d woken up overcome with such fear for his daughter that he’d cried out, saying, “I don’t think she’s all right, I don’t think she’s going to be all right.” She’d stroked his head and then his chest, and as his body relaxed so did hers; it was as if they were the same person. He placed his hand over hers, and the loop was complete.\n\nYes. There was the tenderness. Gratefully, she closed her eyes as her body woke to it. Out of time . Yes. It would exist forever. Outside of time. She’d had these feelings with her husband, too. She remembered how he’d cried with her when her cat was hit by a car. She remembered dancing with him, making wild animal noises. She remembered, before they were married, lying with him on a flimsy mattress, listening to a piece of music that he loved; he’d wanted to feel her heartbeat against his during a particular phrase.\n\nShe wished that she could have an experience like this with Len, wished that he could touch with his body what felt most lost, despised, and sad in her, because he would know these things in himself. She wanted to touch him, hold him with her hands on his upper back, supporting his enraged and broken heart.\n\nThe sun was behind a cloud; the light on the river was gone. She glanced behind her and saw that, although the couple’s car was still there, they were no longer on the picnic table. She looked back at the darkened river. Again, she saw Kira’s face, with its innocent question, the question that perhaps saturated her being. A question that Carrie would never know, let alone answer, a question that perhaps Kira herself hadn’t known. She stood up, stretched, and walked to her car. She didn’t want to be here if Len did show up. She could write the article without seeing him again. If she wrote it. ♦\n\nBy Deborah Treisman",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Photograph by Charlie Engman"
+        },
+        {
+          "type": "paragraph",
+          "text": "Carrie walked through the produce section in a daze, trying to remember what she had come to buy. Everyone around her looked dazed, too. The dull cacophony of the HVAC half blotted out the music issuing from the store’s sound system: a yearning love song from decades past, which eerily surged over, then sank under, the aural sludge. Beaten-down old people yelled in the aisles to make themselves heard: “If he doesn’t fix it, he’s gonna come home one day and find the God-damned thing bulldozed—I mean, just torn up out of the ground. He wants a fight, he’s got one!” “I know just who you mean, he’s always been like that, his damn wife’s like that!” All of these people who knew one another, strangers to her. The love song morbidly sparkled as the singer droned, “So baby talk to me / like lovers do.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "O.K., focus: lettuce, cilantro, the young guy at the CVS. He was tall and unassuming, with a pleasant face and a bowl haircut; his expression was funny—modest yet vulturine. He flirted with older women, and she’d flirted back for months, but in an oddball way. Like, when he asked how she was, she’d make eye contact and say, “Fucking terrible.” And he’d say, “Tell me about it,” and then, “I like how you give straight answers. Why waste time with bullshit?” She’d sometimes thought about blowing him, but not in any serious way."
+        },
+        {
+          "type": "paragraph",
+          "text": "Then one day she was walking down the street feeling truly terrible, and he stuck his head out of his car window and said, “Hey.” She told him how she felt; he said he felt the same. He said he’d often thought of “going down by the river and just ending it.” As she later told a friend, “Any normal person would have just said ‘I’m so sorry’ and ‘Goodbye.’ ” Instead, she’d reached into the car, inviting him to take her hand. Gamely, he took it."
+        },
+        {
+          "type": "paragraph",
+          "text": "Read an interview with the author for the story behind the story."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Please don’t do that,” she said. “Things can get better.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Do you want to hang out?” he asked."
+        },
+        {
+          "type": "paragraph",
+          "text": "“I’m too old for you, honey.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“I don’t care about that. You’re a beautiful lady. How old are you?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“You don’t want to know.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "In the end, she gave him her number. He texted her three times before she even got home. “When can I see you?” “What are you doing tonight?” “Can you send me a picture of yourself?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "In the canned-goods aisle, the sound system was better; the memory of the young guy’s horny words was borne aloft by bright, cleanly strutting music, belled with wistful high notes: “You’re out of touch / I’m out of time”—light masculine voices, delighted to be suffering so deliciously—“but I’m out of my head when you’re not around.” The lead singer’s lilting voice on that last word touched the heart with practiced, empty sweetness."
+        },
+        {
+          "type": "paragraph",
+          "text": "Carrie had asked if they could just talk on the phone. The conversation was jarring. He immediately began to speak about his broken relationship with his stepfather and how it could never be repaired. “Even though he was the only good thing in my life,” he said. “He taught me things, like how to have discipline. And I threw it all away. He will never know what he did for me.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Podcast: The Writer’s Voice Listen to Mary Gaitskill read “Out of Time.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“You could tell him,” she said. “It would probably mean a lot to him.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“No,” he answered. “I couldn’t do that. It would be a mockery.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Which somehow turned into a conversation about his awful former girlfriend, who’d taken out a restraining order against him because he’d pushed her after she’d slapped him. “How hard did you push her?” Carrie asked. “Well, she did kind of fall,” he sheepishly replied. “But she didn’t get hurt. I was the one who was hit.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "She was frightened but fascinated. Here was an opportunity to speak with one of the radicalized young men she kept reading about. She tried to talk to him about incels (“Losers,” he sneered) and right-wing podcasts. He asked if she could meet him by the river that afternoon. She lied and said that she was married but that maybe they could have coffee. Then she never went back to the CVS. Still, she fantasized about getting lingerie to hide certain body issues and booking a hotel room so that he could fuck her mouth and low-key abuse her, then be nice and cuddle."
+        },
+        {
+          "type": "paragraph",
+          "text": "Her thoughts were inspired in part by a novel that her book group had read, about a perimenopausal woman who left her family, spent twenty thousand dollars to elaborately renovate a cheap motel room, and then just lay around in it with a good-looking boy. He didn’t abuse her or fuck her anywhere, but they danced and he took her tampon out, then put a new one in. Carrie had found it entertaining, but she thought she’d want to do a whole lot more with CVS guy in that motel room. Most of the other women in the group were mad at the character for being rich and constantly letting the reader know it. They were outraged and utterly bewildered by the idea that she was able to renovate the motel room because she’d unexpectedly got that twenty thousand dollars for writing a single sentence about a blow job which had found its way into an ad for expensive liquor. Could such a thing actually happen in this author’s world? What planet did this woman live on? “If it was me, I’d fix my teeth and put aside something for my grandson,” a retired nurse said. “But I don’t even believe it—that kind of money for a sentence about a blow job ?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Carrie didn’t speak up, but she did believe it. She even understood it—all of it. Because she had at one time been a published writer who had left her marriage during perimenopause. She didn’t mention this in the book group, to avoid trying to appear special and at the same time to avoid humiliation. Although she regularly received a small royalty payment for a Japanese edition of a long essay about her divorce (which she’d cleverly disguised as an essay about her dead cat), not one of her books was currently in print. She’d written about many sex acts, but she’d never been paid any dollar amount for just a single line. (She wondered if the author of the novel herself had ever been paid twenty thousand dollars for one line; she almost Googled it but decided not to go down that bitter path.) However, she had occasionally been paid a ridiculous amount for writing an article about lipstick or something, or a script for a TV show that was never made. It would not have occurred to her to spend these gobs of cash on renovating a random motel room, but that was because she invariably had to use the money to pay down her always outrageous debt. Then she threw the rest away on clothes she hardly wore, crazily expensive beauty treatments, and things like pet psychics, so . . . really, she was in no position to judge."
+        },
+        {
+          "type": "paragraph",
+          "text": "Out of touch / out of time / out of touch."
+        },
+        {
+          "type": "paragraph",
+          "text": "She paid for her lettuce and cilantro, plus beans, at the register, trying and failing to engage the wan, deferential cashier (panther tattoo, weak arms, beautiful pale lips), who did at least make some desolate eye contact. Then she went to her car and checked her phone. Oh! An online magazine she’d written for maybe five years ago had sent her an e-mail! It paid well, so she opened the message eagerly and discovered, less eagerly, that the editor, a self-identified “old woman,” wanted her to write about the undesirability of old women. “Are they objects of ridicule for still harboring desire and for imagining that they are desirable when they are clearly past it?” the editor wondered. “Is their desire seen as a perversion against nature?” And then, more expansively, “But what if love comes into it? Is that actually possible?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cartoon by Kyle Bravo"
+        },
+        {
+          "type": "paragraph",
+          "text": "Goddammit , Carrie thought. The first money offer in years, and it’s this. Again, her mind lit up with the gaudy thought of herself and CVS guy in a hotel room. Because that would be the only way to write the thing. Well, no, maybe she could just describe their phone call, leaving out the scary stuff, amping up the podcast/incels discussion, and ending with his finally asking her age. On hearing that she was almost seventy, he had paused, plainly taken aback. But then he’d said, “You don’t look it. And I don’t care, anyway. I don’t know why, but I . . . see something in you.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Yeah , Carrie thought, pulling out of the lot. I’ll bet you do . She stopped at the light, turn signal blinking, facing the perpetually closed greaseball diner across the street. Small, sad-faced older lady who always has time to flirt, radiates lonely. Nice haircut, non-awful body, cool jacket—maybe money? Basically, someone he could take advantage of in every conceivable way. “Yeah,” she said aloud. “I know what you see, brother.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "She made the turn, imagining his rough physicality, his indifference to the vulnerability of her aged body, how that could amount to abuse even if he didn’t consciously mean it so—and he might mean it so. But then it occurred to her that he, too, might want affection, to be embraced and held with sincerity; most people did."
+        },
+        {
+          "type": "paragraph",
+          "text": "Maybe she should meet him for that coffee, after all, so that she could write the article, maybe even . . . We can turn off the lights if that’s better for you. I don’t mind. I know men need to see something alluring. But, with the lights out, I can make you feel good. And, truly, he looked as if no one had made him feel good for some time."
+        },
+        {
+          "type": "paragraph",
+          "text": "Or maybe she could just write about his come-on and her withdrawal and then segue to stories about her friends, one of whom, a pretty woman in her sixties, had met young men online, some of whom had fucked her brains out, lights on, even in front of a mirror once. Her friend had been recovering from a bad divorce and so enjoyed this period immensely—even though her favorite young man didn’t want to be seen with her in public and would only occasionally take her out for coffee. The worst thing about it was that friend’s writing group; she’d written a novel about her adventures, and the group was outraged and disgusted by it, particularly the queer men, who lectured her about how, if such a thing could even happen, the young men would just be using the character to pump up their egos, how they would find her revolting, and maybe one of them would even end up beating her to death. Which could be interesting dramatically?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Then there was Tricia. For almost forty years, she’d been happily married to a veterinarian. Then he got whacked by a stroke, and she’d spent nearly all their money on his care. When he died, she had to renovate and rent out a portion of their house, and go to work for a caterer. She was so busy getting by that she didn’t realize how lonely she was until she met Bob, whom she found irresistible, even though, she said, he looked like the Pillsbury Doughboy. “I like rough sex,” Tricia said, “and I never got that with Evan. I just wanted to have great sex once before I died.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "And that’s what she got. Great sex, once. Then Bob moved in, and suddenly the sex was quick and uncaring, on top of which he started to spend her money while trying to find other women online. When she confronted him, he got so abusive that she had to chase him out of the house with a hatchet. He’d come grovelling back, but the sex was still unfeeling, and then it took forever to get him to move out and stay out. Yet somehow they remained friends, or at least “friends.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hell, maybe she should write the piece. It would pay well, and people would love it—people always loved things like that."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sighing, she gave herself over to elegiac wonder as the landscape rolled by, mountainous and grand, yet humbled by humanity with its directional road signs, convenience stores, and shabby yet spirited homes, this one strewn with complex junk (a wolf’s-head sculpture made of wood chips on the porch, a skeleton hitching a ride by the mailbox), that one with huge insect sculptures climbing its walls. Then, at the second exit on the traffic circle, there was the fallen egg box."
+        },
+        {
+          "type": "paragraph",
+          "text": "All summer, the egg box had perched atop a metal table outside a mysterious oblong shed with curtained windows, which suggested that it might actually be a dwelling. On the box was a bright, multicolored sign that read “Free Eggs.” The box had appeared during a time when eggs were so expensive that politicians and pundits made speeches about it. Every time Carrie drove past, she marvelled that someone would put eggs by the side of the road during the summer, when they would surely rot. She never stopped to check if they had in fact rotted, nor did she ever see anyone stop to take the eggs. Then one day she drove by and saw that someone had plowed into the table on which the box had rested, knocking the whole thing over. She was heart-struck to see that the box had actually been a little refrigerator. Its door was wide open and revealed several cartons of probably smashed eggs: the picture of generosity traduced. That had been months ago, and the table/box still lay where they had fallen, the door of the fridge wide open—though the eggs, at least, had been cleared away."
+        },
+        {
+          "type": "paragraph",
+          "text": "Her phone rang. It was Wes, her ex-boyfriend from nearly five years past. It was not so unusual for her to hear from him, but the call stirred a vague anxiety."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Hi,” she said. “I’m in the car. What’s up?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Nothing much,” he said. “Just wanted to hear your voice. What’s up with you?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Nothing much here, errands, weird thoughts. Can’t get this song out of my head—oh, I got pitched to write something about old women not being hot, like news flash. ”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Wes laughed and said, “That’s grotesque.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“So is everything,” she replied. “They’re rounding people up at Home Depot now. Last week, they got the high-school janitor.” Then she remembered: it was the anniversary of Kira’s death, today or yesterday or tomorrow. “So how are you, honey?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kira was Wes’s daughter from a former marriage; Carrie had still been married—maybe a year before her divorce—when she first met the girl. Kira had been twenty-one and had looked about twelve. When Carrie and Wes started openly “dating”—a shameful word, somehow—she and Kira had predictably failed to get along, but Carrie had felt surreptitious affection for the girl’s earnest, unguarded demeanor, and she could still vividly remember the way Kira would tuck her head and wipe her nose with the back of her hand, or sprawl on the couch with legs innocently akimbo, a half-eaten box of pizza on her belly—boyish manners that were charming with her heavy eye makeup and feminine features."
+        },
+        {
+          "type": "paragraph",
+          "text": "“I never thought the word ‘tremulous’ would ever apply to me,” Wes said. “It’s a word I sort of hate. But Dave is having another baby, and my happiness is tremulous to the point of fear.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Oh!” Carrie said. “Congratulations! But—”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Thank you, I am happy, for them and just . . . another grandchild is a blessing. Emma is the single best thing in my life right now. But Dave’s wife just got laid off, and Dave—”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kira, in spite of her several unfortunate traits—she was manipulative and prone to lying, theft, heavy drinking, and abusive relationships in which it was hard to tell who was the abuser and who the abused—had been Wes’s favorite child, the one who looked like him, the one with whom he most identified, even as she tortured him. He always took his daughter’s side over Carrie’s, which had probably contributed to their breakup, even though Kira had died of an overdose, which may or may not have been intentional, before the breakup."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Dave always drank too much,” she said. “But remember, he’s still the kind of guy who could lead the plane-crash victims out of the jungle.” That was how Wes had described him some lifetimes ago, and, indeed, Dave was a decisive and forceful person, who as a teen-ager had once beaten the holy hell out of another boy who had shared a video of himself sexually tormenting a mentally disabled girl."
+        },
+        {
+          "type": "paragraph",
+          "text": "“And being a father is profound for him,” Wes said. “He’s like me—he sees fatherhood as a linchpin of his identity.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Yeah,” Carrie said. They were silent a moment as something large and bilious passed through them, straining some vital, protective membrane as it possessed, then linked, them. So much pain. So much sweetness ruined. “Do you want to get a drink tonight?” Wes asked."
+        },
+        {
+          "type": "paragraph",
+          "text": "“Yeah,” Carrie said. “I’ll call when I get home.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Love you.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Me, too, you.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Perhaps it wasn’t surprising that she then thought of the CVS guy. His name was Len. He had texted several more times after the phone call. He’d sent her some pictures of himself smiling, the river flowing in the background, with the message “Nice here.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Maybe she could put that in the article, or was it too sad? Well, then, there was something else: a man her age whom she’d known since he made a play for her decades earlier, a conceited alpha prick, actually named Chad, who had recently resurfaced and started asking her out to lunch. He was divorced but had a serious girlfriend, a married, frisky fifty-eight-year-old. He flirted with Carrie, and so did the girlfriend; Carrie had heard from mutual friends about their predilection for three-ways and suspected that they wanted to recruit her. She could not have been less interested, and blankly ignored Chad’s blustering intimations that he understood the “power of cruelty” and “sweet humiliation”—experiences she did not think he’d had visited on him even once in his life. Impulsively, she took a turn toward the river."
+        },
+        {
+          "type": "paragraph",
+          "text": "Still, she continued to meet Chad for lunch. Because she liked him more now than she had in the past. As an old man, he was less conceited, warmer, more curious, and more generous. She liked the girlfriend, too, her frank appetite and her vanity, her stylish clothes and hair."
+        },
+        {
+          "type": "paragraph",
+          "text": "For the article, though, she wasn’t sure that their desire fully counted, as it was almost certainly based on Chad’s feelings for her in the past—meaning she was on his bucket list. And she did not desire him or the girlfriend. She could not even see them as fantasy material in the way that she saw Len: sad, broken, and potentially dangerous. She remembered another part of the phone call with him. She had said that, when she felt like ending her life, there were three things that stopped her. Somewhat dubious, he asked what they were."
+        },
+        {
+          "type": "paragraph",
+          "text": "She said, “One, you don’t actually know what will happen after you die. It could be worse than this.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "He said what everybody said: “I don’t think anything else happens after this.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "She said, “Yeah, but you don’t really know. And you are going to die eventually—why rush?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“O.K.,” he said. “What’s the second thing?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“It would really hurt other people. Even just the people you work with.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“They’d get over it,” he said. “Like in a day or two.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Is that all I get for a lifetime of service? Fifty gazillion dollars?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cartoon by Roland High"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Your father wouldn’t,” she said. “He’d never get over it.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“My father ? You mean my stepfather ? Did you even—” He sounded furious but stopped himself. “O.K.,” he said. “What’s the third thing?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "“That your body wants to live. Maybe in your mind you want to die, but your body is just this animal that wants to eat and sleep and play and fuck. It’s your job to take care of it. That’s really all you have to do. You can make money, you can seek power, you can have kids, you can create art. You can do all of that. But you don’t have to. You just have to take care of this animal that wants to live.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "She didn’t remember what he’d said to that."
+        },
+        {
+          "type": "paragraph",
+          "text": "The dirt road to the river turned rough. She passed a flipped-over abandoned motorcycle, its broken geometry beautiful and stark against the ravening foliage, the front wheel crazily angled up, its tire flat and cracked but holding its round shape, a twisted handlebar, a glint of mirror. She wondered about the chances of seeing Len here now. You could access the river from more than one place, and he was probably at work, but it seemed as though this would be exactly his kind of spot."
+        },
+        {
+          "type": "paragraph",
+          "text": "At the end of the road was an illegible wooden sign that had perhaps once named this tiny preserve. She was relieved to note that the one car in the small parking area was not his. It most likely belonged to a young couple who were sitting on a decrepit picnic table, the girl on the bench, leaning back between the spread legs of the boy seated on the table above her, embracing his calf, her face against his thigh."
+        },
+        {
+          "type": "paragraph",
+          "text": "Carrie smiled at them, went closer to the water, and seated herself on a barely hospitable rock. The light on the water gently touched her spirit. The place was neglected, and, to her eye, the vegetation had a bitter, tenacious quality. Still, there was a curious splendor in the air."
+        },
+        {
+          "type": "paragraph",
+          "text": "A memory of Kira rippled through the deep gray selfishness of her mind: Kira in Wes’s back yard, holding a bag of garden soil, paused in motion, looking at Carrie open-mouthed, her eyes wide, her entire face asking a perpetual question."
+        },
+        {
+          "type": "paragraph",
+          "text": "This was perhaps the most vivid memory she had of the girl. Why? She did not often think of Kira. She hadn’t really known her. Kira had moved out of Wes’s house less than a year after Carrie had become involved with him, and then out of town. Why did her memory repeatedly offer her this picture so void of anything but a striking facial expression?"
+        },
+        {
+          "type": "paragraph",
+          "text": "There were other memories, of course. Carrie had once arrived at Wes’s house as he was in the middle of a screaming fight with his daughter. On seeing Carrie at the screen door, Kira had thrown a cup across the room, yanked the door open, whispered “Bitch,” and torn off on her bike. Another time, there had been a dinner; all the particulars had blurred in Carrie’s memory, except for Kira, sitting at the table after everyone had got up, amusing a toddler with drawings on a paper plate. And then there was the play, a community-theatre production in which Kira had had a secondary but powerful role, powerful because she appeared at a moment of conflict (something to do with a girl having an abortion?) to sing a song of love and forgiveness. Kira had a beautiful, haunting voice; her song had made the audience cry, and it had made her father broadly grin at this confirmation that, yes, what he knew about his daughter was real and now everyone else could see it, too."
+        },
+        {
+          "type": "paragraph",
+          "text": "But these memories were pale and so distant. Even her memories of Wes. She could remember events, many happy times, simple times: eating dinner from plates on their laps while they watched TV; going to the county fair, where they ran into Kira and a friend, laughing and eating candied apples together; stopping to look at cows on a country road; reading stories to each other at night, acting out the characters; laughter. . . . There had been such tenderness! She knew it, but she could not fully remember the feeling of it."
+        },
+        {
+          "type": "paragraph",
+          "text": "The grief, yes, she remembered. For days, Wes was silent, stoic, refusing the comfort of friends. She lay close to him in the bed and held his hand. He held her back, but his hand, his body, had gone rigid against the pain, and she could not feel him. She instead felt herself as something peripheral, a late addition to the layers of his life and being. They had been together for only three years, after all."
+        },
+        {
+          "type": "paragraph",
+          "text": "She thought of Len, the way he had looked when she’d reached for his hand and said, “Please don’t do that.” Surprised. Hungry. Innocent as a hungry animal. “Things can get better,” she’d said. But they probably wouldn’t."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kira had felt mistreated by Wes. Carrie knew this only because Wes had told her. Kira had said that he’d disrespected her mother, that he’d been callous and rough, that he’d once yanked her up the stairs by her arm so hard that she was sore for days. She’d said that, when she was only nine, he’d locked her in the attic for hours, even though he knew that she was terrified of spiders and there were spiders there. He related these things with guilt and bewilderment; yes, he had lost his temper at times, but she had been hard to handle, and he had put her in the attic only for maybe a ten-minute time-out! Her mother hadn’t had an easy time with her, either, and had taken her for years to therapy, which Wes had paid for, plus singing lessons, horseback riding, whatever she wanted. And still it had not been enough. His love had not been enough."
+        },
+        {
+          "type": "paragraph",
+          "text": "The sun making a spot on the water shine—it was a simple phenomenon, but it seemed so mysterious to her."
+        },
+        {
+          "type": "paragraph",
+          "text": "Carrie could imagine Wes being callous sometimes. His broad grin when Kira’s singing made people cry—it was pride in her, a father’s natural pride, but there was something hard in it, too, something proprietary, oblivious of the exquisite ache that rose and receded in his daughter’s voice. Carrie had felt this even in the moment."
+        },
+        {
+          "type": "paragraph",
+          "text": "But there was love, too, so much of it that it had sometimes made her jealous. She saw it in his eyes when Kira didn’t know he was looking at her and in his touch, which Kira barely seemed to feel. One night, years after Kira had left town, he’d woken up overcome with such fear for his daughter that he’d cried out, saying, “I don’t think she’s all right, I don’t think she’s going to be all right.” She’d stroked his head and then his chest, and as his body relaxed so did hers; it was as if they were the same person. He placed his hand over hers, and the loop was complete."
+        },
+        {
+          "type": "paragraph",
+          "text": "Yes. There was the tenderness. Gratefully, she closed her eyes as her body woke to it. Out of time . Yes. It would exist forever. Outside of time. She’d had these feelings with her husband, too. She remembered how he’d cried with her when her cat was hit by a car. She remembered dancing with him, making wild animal noises. She remembered, before they were married, lying with him on a flimsy mattress, listening to a piece of music that he loved; he’d wanted to feel her heartbeat against his during a particular phrase."
+        },
+        {
+          "type": "paragraph",
+          "text": "She wished that she could have an experience like this with Len, wished that he could touch with his body what felt most lost, despised, and sad in her, because he would know these things in himself. She wanted to touch him, hold him with her hands on his upper back, supporting his enraged and broken heart."
+        },
+        {
+          "type": "paragraph",
+          "text": "The sun was behind a cloud; the light on the river was gone. She glanced behind her and saw that, although the couple’s car was still there, they were no longer on the picnic table. She looked back at the darkened river. Again, she saw Kira’s face, with its innocent question, the question that perhaps saturated her being. A question that Carrie would never know, let alone answer, a question that perhaps Kira herself hadn’t known. She stood up, stretched, and walked to her car. She didn’t want to be here if Len did show up. She could write the article without seeing him again. If she wrote it. ♦"
+        },
+        {
+          "type": "paragraph",
+          "text": "By Deborah Treisman"
+        }
+      ],
+      "block_count": 83,
+      "paragraph_count": 83,
+      "heading_count": 0,
+      "markdown_url": "https://cynil.github.io/daily-news/2027-01-06/04_the-new-yorker_2026-12-07_out-of-time.md",
+      "json_url": "https://cynil.github.io/daily-news/2027-01-06/04_the-new-yorker_2026-12-07_out-of-time.json"
     }
   ]
 }
