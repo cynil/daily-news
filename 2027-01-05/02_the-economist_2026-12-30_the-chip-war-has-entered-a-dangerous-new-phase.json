@@ -1,0 +1,60 @@
+{
+  "title": "The chip war has entered a dangerous new phase",
+  "author": "The Economist",
+  "published": "2026-12-30",
+  "source": "The Economist",
+  "url": "https://www.economist.com/business/2026/12/29/the-chip-war-has-entered-a-dangerous-new-phase",
+  "word_count": 809,
+  "body_markdown": "Business | Silicon squeeze\n\nFew people have lobbied harder to sell artificial-intelligence technology to China than Jensen Huang. The boss of Nvidia, a Silicon Valley chip giant, likes to say that the best way to beat China in AI is to keep it hooked on American chips. Yet Mr Huang may have done more than anyone to cut China off. His string of affairs, one of them with a businesswoman officials suspect of spying for China, helped speed the passage of one of the toughest export-control bills in American history.\n\nThe bill, known as the Export Controls Modernisation Act, passed the House of Representatives unanimously on December 21st. A day earlier it similarly sailed through the Senate. Donald Trump said he would not veto it. It will give Congress oversight of sales of advanced AI chips to China , a power that until now rested with the Commerce Department alone. The bill requires exported AI chips to include technology that verifies where they end up, and restricts Chinese firms from renting American chips in data centres abroad. Most important, it pushes America’s allies to cut China off from older chipmaking tools.\n\nWhen the Biden administration widened the export controls introduced by Mr Trump in his first term, officials described their approach as “small yard and high fence”. That meant blocking the sales of only the most advanced technology. By extending the curbs to older tech, the bill enlarges the yard. It has annoyed America’s allies, whose firms will bear much of the cost. China has said America is creating a “silicon curtain” and has promised “ resolute countermeasures ”.\n\nTech firms are feeling the pinch. Many Chinese AI labs, cut off from buying America’s best chips, have instead rented them in data centres abroad. The Institute for Progress, a think-tank in Washington, estimates that a third of China’s computing capacity sits overseas. That route is now in effect closed. On December 15th Oracle, an American cloud-computing giant that operates data centres in Malaysia, said it would refund about $13bn in prepayments to customers caught by curbs on renting computing power to Chinese firms. Nvidia is planning to rent, rather than sell, its most advanced AI processors to foreign cloud providers, giving it more visibility into who gets to use them.\n\nThe makers of chipmaking tools are likely to suffer, too. Since 2019 ASML, a Dutch firm, has been barred by American rules from selling China its most advanced, extreme-ultraviolet (EUV) lithography machines. The new bill restricts the sale of machines used to make older generations of chips, too. It also requires a licence to service tools, including those previously installed. China’s chipmakers have over 340 of ASML’s lithography machines, which need regular maintenance. ASML’s sales in China have fallen from 36% of the total in 2024 to around 15%.\n\nOther toolmakers hurt by the new rules include BESI, another Dutch firm, and Kokusai Electric and Tokyo Electron of Japan. All generate a large chunk of their sales in China. SemiAnalysis, a consultancy, estimates that by 2028 the bill’s restrictions could reduce the combined revenue of the world’s toolmakers by 8%.\n\nChina has more at stake. Domestic suppliers’ share of chipmaking tools sold there has risen from 4% in 2019 to about a quarter in 2025. Yet China still relies on foreign vendors such as ASML for the most advanced gear: its imports of chipmaking tools tripled over the same period, to almost $40bn. Shanghai Aishengna, a Chinese toolmaker, has reportedly begun making old versions of ASML’s machines, though analysts reckon they are inferior to the Dutch originals.\n\nIn response, Chinese officials are considering curbs on exports of rare earths, minerals used to make most electronics, according to Reuters. China may also extend its controls to foreign-made chipmaking equipment containing these minerals, which could disrupt semiconductor supply chains. It is a weapon China has used to good effect before. In October 2025 it deployed its dominance of the supply of these materials to force a trade truce with the Trump administration.\n\nMeanwhile America’s allies are publicly objecting to the bill. The Dutch government has called the legislation “unnecessary and ill-advised”. Ursula von der Leyen, the president of the European Commission, lamented that the European Union “regrets” a law that will impose extraterritorial controls even on America’s “closest partners”. Japan has been more muted, but its trade minister warned that the bill could undermine the premise that “countries should co-operate in export controls”.\n\nWhen the bill becomes law in early January, the job of enforcing it will fall to the Bureau of Industry and Security (BIS), the arm of the Commerce Department that oversees export controls. SemiAnalysis notes that the BIS is short of staff for the duties it already has. Such weak enforcement may encourage more smuggling of America’s coveted AI chips. The Huang scandal may not be the last.",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Business | Silicon squeeze"
+    },
+    {
+      "type": "paragraph",
+      "text": "Few people have lobbied harder to sell artificial-intelligence technology to China than Jensen Huang. The boss of Nvidia, a Silicon Valley chip giant, likes to say that the best way to beat China in AI is to keep it hooked on American chips. Yet Mr Huang may have done more than anyone to cut China off. His string of affairs, one of them with a businesswoman officials suspect of spying for China, helped speed the passage of one of the toughest export-control bills in American history."
+    },
+    {
+      "type": "paragraph",
+      "text": "The bill, known as the Export Controls Modernisation Act, passed the House of Representatives unanimously on December 21st. A day earlier it similarly sailed through the Senate. Donald Trump said he would not veto it. It will give Congress oversight of sales of advanced AI chips to China , a power that until now rested with the Commerce Department alone. The bill requires exported AI chips to include technology that verifies where they end up, and restricts Chinese firms from renting American chips in data centres abroad. Most important, it pushes America’s allies to cut China off from older chipmaking tools."
+    },
+    {
+      "type": "paragraph",
+      "text": "When the Biden administration widened the export controls introduced by Mr Trump in his first term, officials described their approach as “small yard and high fence”. That meant blocking the sales of only the most advanced technology. By extending the curbs to older tech, the bill enlarges the yard. It has annoyed America’s allies, whose firms will bear much of the cost. China has said America is creating a “silicon curtain” and has promised “ resolute countermeasures ”."
+    },
+    {
+      "type": "paragraph",
+      "text": "Tech firms are feeling the pinch. Many Chinese AI labs, cut off from buying America’s best chips, have instead rented them in data centres abroad. The Institute for Progress, a think-tank in Washington, estimates that a third of China’s computing capacity sits overseas. That route is now in effect closed. On December 15th Oracle, an American cloud-computing giant that operates data centres in Malaysia, said it would refund about $13bn in prepayments to customers caught by curbs on renting computing power to Chinese firms. Nvidia is planning to rent, rather than sell, its most advanced AI processors to foreign cloud providers, giving it more visibility into who gets to use them."
+    },
+    {
+      "type": "paragraph",
+      "text": "The makers of chipmaking tools are likely to suffer, too. Since 2019 ASML, a Dutch firm, has been barred by American rules from selling China its most advanced, extreme-ultraviolet (EUV) lithography machines. The new bill restricts the sale of machines used to make older generations of chips, too. It also requires a licence to service tools, including those previously installed. China’s chipmakers have over 340 of ASML’s lithography machines, which need regular maintenance. ASML’s sales in China have fallen from 36% of the total in 2024 to around 15%."
+    },
+    {
+      "type": "paragraph",
+      "text": "Other toolmakers hurt by the new rules include BESI, another Dutch firm, and Kokusai Electric and Tokyo Electron of Japan. All generate a large chunk of their sales in China. SemiAnalysis, a consultancy, estimates that by 2028 the bill’s restrictions could reduce the combined revenue of the world’s toolmakers by 8%."
+    },
+    {
+      "type": "paragraph",
+      "text": "China has more at stake. Domestic suppliers’ share of chipmaking tools sold there has risen from 4% in 2019 to about a quarter in 2025. Yet China still relies on foreign vendors such as ASML for the most advanced gear: its imports of chipmaking tools tripled over the same period, to almost $40bn. Shanghai Aishengna, a Chinese toolmaker, has reportedly begun making old versions of ASML’s machines, though analysts reckon they are inferior to the Dutch originals."
+    },
+    {
+      "type": "paragraph",
+      "text": "In response, Chinese officials are considering curbs on exports of rare earths, minerals used to make most electronics, according to Reuters. China may also extend its controls to foreign-made chipmaking equipment containing these minerals, which could disrupt semiconductor supply chains. It is a weapon China has used to good effect before. In October 2025 it deployed its dominance of the supply of these materials to force a trade truce with the Trump administration."
+    },
+    {
+      "type": "paragraph",
+      "text": "Meanwhile America’s allies are publicly objecting to the bill. The Dutch government has called the legislation “unnecessary and ill-advised”. Ursula von der Leyen, the president of the European Commission, lamented that the European Union “regrets” a law that will impose extraterritorial controls even on America’s “closest partners”. Japan has been more muted, but its trade minister warned that the bill could undermine the premise that “countries should co-operate in export controls”."
+    },
+    {
+      "type": "paragraph",
+      "text": "When the bill becomes law in early January, the job of enforcing it will fall to the Bureau of Industry and Security (BIS), the arm of the Commerce Department that oversees export controls. SemiAnalysis notes that the BIS is short of staff for the duties it already has. Such weak enforcement may encourage more smuggling of America’s coveted AI chips. The Huang scandal may not be the last."
+    }
+  ],
+  "block_count": 11,
+  "paragraph_count": 11,
+  "heading_count": 0,
+  "markdown_url": "https://cynil.github.io/daily-news/2027-01-05/02_the-economist_2026-12-30_the-chip-war-has-entered-a-dangerous-new-phase.md",
+  "json_url": "https://cynil.github.io/daily-news/2027-01-05/02_the-economist_2026-12-30_the-chip-war-has-entered-a-dangerous-new-phase.json"
+}
