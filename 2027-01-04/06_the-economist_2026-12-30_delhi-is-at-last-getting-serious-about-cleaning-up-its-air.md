@@ -1,0 +1,23 @@
+# Delhi is at last getting serious about cleaning up its air
+
+*The Economist · 2026-12-30*
+
+Asia | Ashoka
+
+A COMMON CRITICISM of Indian politicians is that they prioritise showy short-term stunts over the slog of long-term fixes. That is certainly true when it comes to the country’s appalling air quality. Authorities across the land install “smog towers” (which do nothing), spray mist through “fog cannons” (which do almost nothing), and shut down construction (which does something but is unsustainable). In 2025 officials in Delhi even tried inducing rain to scrub the skies. (They failed.) Such measures tackle symptoms. They do not address the sources of pollution, prominent among which is the growing number of cars on India’s perpetually clogged roads.
+
+A new electric-vehicle (EV) policy from Delhi is a welcome exception to this rule. From January 1st 2027 India’s most severely polluted metropolis will register only electric versions of the autorickshaws that its residents rely on for short commutes. And from April 1st 2028 the same restriction will apply to scooters and motorcycles, which make up the great majority of private vehicles on Delhi’s roads. Together, autorickshaws, scooters and motorbikes account for around three-quarters of all vehicles registered in the city each year.
+
+Delhi has wisely left for later the battle over mandates for cars. Only about a fifth of Delhi households owned one in 2021, the latest year for which data are available. They are the richest and noisiest people in the city. They complain about air quality even as they assail urban authorities for committing such sins as installing bus lanes. And though cars produce much more pollution per vehicle, the sheer number of two- and three-wheelers means the smaller vehicles make the larger contribution.
+
+It helps that scooters and motorcycles, owned by over half of Delhi’s households, are used almost exclusively for intracity commuting. That makes them well suited to overnight home-charging and reduces the need for a big public charging network. Another good reason to focus on them is that the market already offers dozens of electric scooters and motorcycles across a range of prices. Electric autorickshaws, too, are widely available. The same cannot be said for cars.
+
+The policy has many limitations. Old vehicles of all three types will be allowed to remain on the road for 15 years, which means it could take until 2043 for a complete turnover in the stock of two- and three-wheelers. Delhi’s urban extent overspills its administrative boundaries, so ingenious residents will be able to find ways to register their vehicles in neighbouring states. Worse, substantial numbers of vehicles from those places enter Delhi every day anyway. And air does not respect political borders—much of north India would need to adopt similar policies for Delhi’s air actually to get cleaner.
+
+Yet to focus on those shortcomings is to miss its significance. If the EV mandate is a success it will help weaken resistance from car-owners. The privileged few will find it difficult to demand exemptions from rules that others must follow. More important, it will set an example. India’s federal system encourages states to copy each other’s successful policies. Delhi has created a template for other states to use.
+
+The mandate is a sign that Narendra Modi’s Bharatiya Janata Party (BJP) is serious about dealing with the most urgent problem facing Delhi. Cleaning up the air was a core manifesto commitment in its campaign to win an election in the territory in 2025. The BJP argued that handing it control would let it implement difficult policies. The party now runs India’s central government, Delhi’s quasi-state government and the city’s local authorities. Voters will demand results by the next election.
+
+Which is what makes the policy all the more impressive. The difference that the EV rules will make to air pollution by the time Delhi goes to the polls in 2030 is minimal. The benefits will be apparent only many years later, and are contingent on other states following Delhi’s example. The policy is also politically risky. Many Delhiites will face extra costs just two years before an election. The party is, rather bravely, accepting that some voters will be annoyed.
+
+The government must now tackle other big causes of air pollution. Delhi needs more public transport, dedicated bus lanes, tighter rules on construction, better enforcement of existing regulation and much more. Other states should do the same. Cleaning up India’s air will be the work of a generation. It has at last begun. ■
